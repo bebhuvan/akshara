@@ -618,6 +618,7 @@ mark { background: color-mix(in srgb, var(--g) 85%, var(--k) 15%); color: var(--
 .bk-text { margin-top: 22px; display: flex; flex-direction: column; }
 .bk-text .about { order: 1; }
 .bk-text .facts { order: 2; }
+.bk-text .read-note { order: 3; }
 .bk-text .no { font-size: var(--fs-aside); color: var(--k); }
 .bk-text .no a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .bk-text h1 { margin-top: 6px; font-weight: 300; font-size: clamp(34px, 9.4vw, 72px); line-height: 1.02; letter-spacing: -0.028em; text-wrap: balance; }
@@ -634,12 +635,22 @@ mark { background: color-mix(in srgb, var(--g) 85%, var(--k) 15%); color: var(--
 /* Read it whole: the second way in, drawn in the book's ink on the paper rather than as a block of it */
 .bk-actions .whole-in { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; max-width: 420px; min-height: 50px; padding: 13px 20px;
   border: 1px solid color-mix(in srgb, var(--k) 55%, transparent); color: var(--k); font-size: var(--fs-body); line-height: 1.2; transition: background-color .2s; }
+.bk-actions .whole-in span:first-child { white-space: nowrap; }
 .bk-actions .whole-in span:last-child { font-size: var(--fs-aside); color: var(--ink-2); text-align: right; }
 .bk-actions .whole-in:hover { background: color-mix(in srgb, var(--k) 8%, transparent); }
-.bk-actions .dl { font-size: var(--fs-aside); line-height: 1.5; color: var(--ink-2); }
+.bk-actions .dl { max-width: 420px; font-size: var(--fs-aside); line-height: 1.5; color: var(--ink-2); }
 .bk-actions .dl a { color: var(--ink); border-bottom: 1px solid color-mix(in srgb, var(--k) 40%, transparent); }
-.bk-actions .dl a:last-child { color: var(--ink-2); white-space: nowrap; }
-.facts { display: flex; flex-wrap: wrap; gap: 14px 34px; margin-top: 26px; padding-top: 14px; border-top: 1px solid color-mix(in srgb, var(--k) 25%, transparent); max-width: 460px; }
+.bk-ways { max-width: 420px; margin-top: 2px; border-bottom: 1px solid color-mix(in srgb, var(--k) 22%, transparent); }
+.bk-ways > div { display: grid; grid-template-columns: 5.4em 1fr; align-items: baseline; column-gap: 10px; font-size: var(--fs-note); line-height: 1.4; }
+.bk-ways > div + div { border-top: 1px solid color-mix(in srgb, var(--k) 18%, transparent); }
+.bk-ways dt { padding: 10px 0; color: var(--ink-2); }
+.bk-ways dd { display: flex; flex-wrap: wrap; align-items: baseline; }
+.bk-ways dd span { display: inline-flex; align-items: baseline; white-space: nowrap; }
+.bk-ways dd span + span::before { content: "·"; margin: 0 7px; color: var(--ink-3); }
+.bk-ways dd a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--k) 42%, transparent); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.bk-ways dd a.quiet-ln { color: var(--ink-2); text-decoration-color: color-mix(in srgb, var(--k) 28%, transparent); }
+.bk-ways dd a:hover { color: var(--k); text-decoration-color: var(--k); }
+.facts { display: flex; flex-wrap: wrap; gap: 14px 34px; margin-top: 26px; max-width: 420px; }
 .facts div { display: grid; gap: 4px; }
 .facts b { font-weight: 300; font-size: 32px; line-height: 1; letter-spacing: -0.03em; color: var(--k); font-variation-settings: "opsz" 60; font-variant-numeric: lining-nums; }
 .facts span { font-size: var(--fs-note); color: var(--ink-2); }
@@ -748,7 +759,7 @@ table.ledger .n { text-align: right; }
   .bk-in { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 300px 1fr; gap: 64px; align-items: center; padding-block: 56px; }
   .bk-cover { width: 100%; margin: 0; }
   .bk-text { margin-top: 0; }
-  .bk-text .about, .bk-text .facts { order: 0; }
+  .bk-text .about, .bk-text .facts, .bk-text .read-note { order: 0; }
   .bk-text .about { margin-top: 18px; }
   .bk-actions { margin-top: 24px; }
   .strip { grid-auto-columns: calc((100% - var(--gut) - var(--gut-r) - 36px) / 4); max-width: 1240px; margin: 0 auto; }

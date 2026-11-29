@@ -62,13 +62,29 @@ for those, the record's own period, places and subjects are shown as two plain l
       {{- with site.GetPage (printf "%swhole" .RelPermalink) }}
       <a class="whole-in" href="{{ .RelPermalink }}"><span>Read it whole</span><span>every chapter on one page</span></a>
       {{- end }}
-      {{- /* the downloads as one sentence; each address is escaped by the template, never marked safe */}}
+      {{- /* Two quiet ledger lines aligned to the 420px action column: the portable files, and the open record */}}
       {{- $forms := slice }}
       {{- with $p.download_epub }}{{ $forms = $forms | append (dict "url" . "name" "EPUB" "dl" (not (hasPrefix . "http"))) }}{{ end }}
       {{- with $p.download_pdf }}{{ $forms = $forms | append (dict "url" . "name" "PDF") }}{{ end }}
-      {{- with $p.download_html }}{{ $forms = $forms | append (dict "url" . "name" "a single web page" "dl" true) }}{{ end }}
-      {{- if $forms }}{{ $last := sub (len $forms) 1 }}
-      <p class="dl">Or take it away as {{ range $i, $f := $forms }}{{ if and $i (lt $i $last) }}, {{ else if and $i (eq $i $last) }} or {{ end }}<a href="{{ $f.url }}"{{ if $f.dl }} download{{ end }}>{{ $f.name }}</a>{{ end }}{{ if $p.download_html }} to save and read offline{{ end }}{{ with $p.github_folder_url }}, or inspect its <a href="{{ . }}">raw files and audit trail on GitHub</a>{{ end }}. <a href="#h-edition">All the forms</a></p>
+      {{- with $p.download_html }}{{ $forms = $forms | append (dict "url" . "name" "One page" "dl" true) }}{{ end }}
+      {{- $open := slice }}
+      {{- if not $isV1 }}{{ $open = $open | append (dict "url" ($p.proofing_url | default site.Params.proofing_url) "name" "Proofread") }}{{ end }}
+      {{- with $p.github_folder_url }}{{ $open = $open | append (dict "url" . "name" "GitHub files & audit") }}{{ end }}
+      {{- if or $forms $open }}
+      <dl class="bk-ways">
+        {{- if $forms }}
+        <div>
+          <dt>Take away</dt>
+          <dd>{{ range $f := $forms }}<span><a href="{{ $f.url }}"{{ if $f.dl }} download{{ end }}>{{ $f.name }}</a></span>{{ end }}<span><a class="quiet-ln" href="#h-edition">All</a></span></dd>
+        </div>
+        {{- end }}
+        {{- with $open }}
+        <div>
+          <dt>The record</dt>
+          <dd>{{ range $o := . }}<span><a href="{{ $o.url }}">{{ $o.name }}</a></span>{{ end }}</dd>
+        </div>
+        {{- end }}
+      </dl>
       {{- else }}{{ with $p.download_url }}
       <p class="dl">Or take away <a href="{{ . }}">the files of this edition</a>.</p>
       {{- end }}{{ end }}

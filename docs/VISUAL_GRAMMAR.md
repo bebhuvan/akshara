@@ -352,9 +352,11 @@ Each is a class in `plate.css`; the comment above it says what it is for.
 - **The book head (`.bk-head`).** One full-width band in the shelf's paper: the cover (paler than the band),
   then in reading order the series line in the shelf's ink, the short title at display weight with
   any volume in italic, the rest of the title in light italic, the author (a link) with place and year in
-  the shelf's ink, the Begin reading block naming the first chapter, the downloads as one sentence, the
-  description, and the book's measure as light figures on one hairline. On a phone the cover is small and
-  centred and Begin reading comes before the description, so it is on the first screen.
+  the shelf's ink, the Begin reading block naming the first chapter, Read it whole, a two-row hairlined
+  register (`.bk-ways`, held to the same 420px column: `Take away` for EPUB, PDF, One page and All forms;
+  `The record` for Proofread and GitHub files & audit), the description, and the book's measure as light
+  figures beneath. On a phone the cover is small and centred and the actions come before the description,
+  while `.read-note` stays beneath `.facts`, so Begin reading stays on the first screen. (D42)
 - **How it begins (`.opening`).** The book's own first sentence (from its first real chapter, forty-five words at
   most) set as an epigraph: light italic in the text's ink, one large quotation mark hung in the margin in the
   shelf's ink, the source beneath after a dash. Printed capitals on the first words are set in lower case.

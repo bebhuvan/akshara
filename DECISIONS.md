@@ -608,3 +608,18 @@ for inspection on GitHub.
 
 **Rejected.** Badges, GitHub logos, floating banners or pill buttons (banned by `docs/VISUAL_GRAMMAR.md` §1). Adding a
 fourth word to the phone masthead, which would crowd 360px screens.
+
+## D42: A hairlined two-row register (`.bk-ways`) in place of the run-on downloads sentence (2026-11-29)
+
+**Decision.** Under `Begin reading` and `Read it whole` in `.bk-head`, the prose paragraph `.dl` ("Or take it away as
+EPUB, PDF or a single web page…") becomes a two-row definition list `.bk-ways` held to the same 420px width as the two
+action blocks above and `.facts` below: `Take away` (`EPUB · PDF · One page · All forms`) over a faint shelf-ink
+hairline, then `The record` (`Proofread · GitHub files & audit`), with 44px tap targets and unbroken links. On phones,
+`.read-note` gets `order: 3` so it stays beneath `.facts` instead of jumping above `.about`.
+
+**Why.** Once five links of uneven length shared one prose sentence without a `max-width`, the line spilled 350px past
+the 420px button column on desktop and wrapped mid-link across three dense underlined lines on phones. Two quiet
+ledger rows in the exact 420px column match the book's contents and study lists without adding boxes, pills or icons.
+
+**Rejected.** Keeping a run-on prose sentence with five underlines; adding more boxed buttons under `Read it whole`
+(which competes with `Begin reading`).
