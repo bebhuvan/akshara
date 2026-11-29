@@ -592,3 +592,19 @@ serves binary downloads up to 2 GB at zero cost.
 **Rejected.** Compressing scan or print PDFs under 25 MB to fit inside Git or Cloudflare (lossy compression degrades
 300-DPI fine print needed for proofreading). Duplicating binary e-books on Cloudflare when GitHub Releases already
 serves them with `Content-Disposition: attachment`.
+
+## D41: Prominent GitHub links across the masthead, home page, book heads, and every chapter (2026-11-29)
+
+**Decision.** Every page of the site offers a clear way to the open code, raw files and audit trails in the house's own
+styles: `Code` (`/github/`) in the wide masthead beside `Journal` and `About`; a `.more` link at the foot of "How a book
+is made" on the opening page; on a book's page, in the first-screen `.dl` line, as a `.more` link in the shelf's ink
+beside "Proofread a page of this book →" under "How this text was read", and in "For study"; and on every chapter and
+whole-book page, in the opener's `.op-read` line, inside the Contents drawer (`.rpanel`), and in `.chap-ways` at the
+chapter's end.
+
+**Why.** Putting the link only inside a paragraph and at the foot of a book's page meant readers inside a chapter—where
+misreadings are actually spotted—or on non-book pages never saw that the raw files, corrections and audit trail are open
+for inspection on GitHub.
+
+**Rejected.** Badges, GitHub logos, floating banners or pill buttons (banned by `docs/VISUAL_GRAMMAR.md` §1). Adding a
+fourth word to the phone masthead, which would crowd 360px screens.

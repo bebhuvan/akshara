@@ -50,9 +50,14 @@ set as part of the edition. Takes dict "p" (the book page's Params), "isV1", "id
     {{- end }}
   </div>
   <div class="rd-call">
-    <p>Machines have brought these books this far; only people can finish them. That is why Akshara is open. It is meant to become a community of readers who care for India’s written heritage: people who will sit with a page and its photograph, and put it right.{{ if $isV1 }} When this book is set again it will go to the proofreading desk, each page with its scan beside it.{{ else }} Every page of this book is on the proofreading desk with its scan beside it, and one page takes about five minutes.{{ with $p.github_folder_url }} Its <a class="ln" href="{{ . }}">raw files, corrections and audit trail</a> are open on GitHub.{{ end }}{{ end }}</p>
+    <p>Machines have brought these books this far; only people can finish them. That is why Akshara is open. It is meant to become a community of readers who care for India’s written heritage: people who will sit with a page and its photograph, and put it right.{{ if $isV1 }} When this book is set again it will go to the proofreading desk, each page with its scan beside it.{{ else }} Every page of this book is on the proofreading desk with its scan beside it, and one page takes about five minutes.{{ end }}</p>
     {{- if not $isV1 }}
-    <p><a class="more" href="{{ $p.proofing_url | default site.Params.proofing_url }}">Proofread a page of this book <span aria-hidden="true">→</span></a></p>
+    <p class="rd-ways">
+      <a class="more" href="{{ $p.proofing_url | default site.Params.proofing_url }}">Proofread a page of this book <span aria-hidden="true">→</span></a>
+      {{- with $p.github_folder_url }}
+      <a class="more" href="{{ . }}">Inspect the raw files and audit trail on GitHub <span aria-hidden="true">→</span></a>
+      {{- end }}
+    </p>
     {{- end }}
   </div>
 </section>

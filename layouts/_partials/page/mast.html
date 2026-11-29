@@ -11,6 +11,7 @@ On a phone only the mark, Library and Search show. */ -}}
   <nav class="hd-r" aria-label="The house">
     {{- partial "page/navlink" (dict "here" $here "href" "/blog/" "match" "/blog/" "label" "Journal" "cls" "wide") -}}
     {{- partial "page/navlink" (dict "here" $here "href" "/about/" "match" "/about/" "label" "About" "cls" "wide") -}}
+    {{- partial "page/navlink" (dict "here" $here "href" "/github/" "match" "/github/" "label" "Code" "cls" "wide") -}}
     {{- partial "page/navlink" (dict "here" $here "href" "/search/" "match" "/search/" "label" `<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="6.8" cy="6.8" r="4.6" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M10.3 10.3 14 14" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg><span>Search</span>` "cls" "srch") -}}
   </nav>
 </div></header>

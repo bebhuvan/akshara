@@ -36,7 +36,7 @@ several; a book without one (or whose only picture is a photograph) opens on the
       <h1 data-pagefind-meta="title"{{ if gt (strings.RuneCount $n.title) 60 }} class="long"{{ end }}>{{ $n.title }}</h1>
       <p class="meta"><i>{{ $b.cover_title }}</i>, {{ $b.author }}, {{ $b.year }}{{ with $folioFrom }} · from page {{ . }}{{ end }}{{ with findRE `^\d+` (printf "%v" ($.Params.reading_time | default "")) 1 }}{{ $mins := int (index . 0) }}{{ if gt $mins 0 }} · about {{ $mins }} minutes{{ end }}{{ end }}</p>
       {{- $checked := int ($book.Params.human_verified_pages | default 0) }}
-      <p class="op-read"><a href="{{ $book.RelPermalink }}#h-reading">{{ if $isV1 }}An earlier edition, not yet checked against its scans. It may hold errors.{{ else if $checked }}Read by machine; {{ $checked }} pages since checked by a person. It may hold small errors.{{ else }}Read by machine, not yet checked by a person. It may hold small errors.{{ end }}</a></p>
+      <p class="op-read"><a href="{{ $book.RelPermalink }}#h-reading">{{ if $isV1 }}An earlier edition, not yet checked against its scans. It may hold errors.{{ else if $checked }}Read by machine; {{ $checked }} pages since checked by a person. It may hold small errors.{{ else }}Read by machine, not yet checked by a person. It may hold small errors.{{ end }}</a>{{ if not $isV1 }} · <a href="{{ $.Params.proofing_url | default (printf "%s/" site.Params.proofing_url) }}">Proofread</a>{{ with $book.Params.github_folder_url }} · <a href="{{ . }}">GitHub</a>{{ end }}{{ end }}</p>
     </div>
   </header>
 
@@ -56,6 +56,7 @@ several; a book without one (or whose only picture is a photograph) opens on the
       {{- with $prev }}{{ $pn := partial "chapter/name.html" . }}<a href="{{ .RelPermalink }}"><span aria-hidden="true">←</span> {{ $pn.title }}</a>{{ end }}
       <a href="{{ $book.RelPermalink }}#h-toc">The book’s contents</a>
       {{- if not $isV1 }}<a href="{{ .Params.proofing_url | default (printf "%s/" site.Params.proofing_url) }}">Correct a misreading, beside the scan</a>{{ end }}
+      {{- with $book.Params.github_folder_url }}<a href="{{ . }}">Raw files and audit trail on GitHub</a>{{ end }}
     </nav>
   </footer>
 

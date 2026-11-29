@@ -1003,8 +1003,8 @@ the text column, each under a smaller opener of its own. A chapter off screen is
 .rpanel #rtoc a:hover, .rpanel #rtoc a[aria-current] { color: var(--k); }
 .rpanel #rtoc .rn { color: var(--k); }
 .rpanel #rtoc .pg { color: var(--ink-3); font-variant-numeric: tabular-nums; }
-.rp-whole { margin-top: 18px; font-size: var(--fs-aside); }
-.rp-whole a { color: var(--k); border-bottom: 1px solid color-mix(in srgb, var(--k) 40%, transparent); }
+.rp-whole { margin-top: 14px; font-size: var(--fs-aside); }
+.rp-whole a { display: inline-flex; align-items: center; min-height: 44px; color: var(--k); border-bottom: 1px solid color-mix(in srgb, var(--k) 40%, transparent); }
 .rp-scrim { position: fixed; inset: 0; z-index: 39; background: rgba(var(--shadow), .1); }
 /* The scan leaf: the camera's photograph of the page, beside the text. */
 .leaf { position: fixed; top: 0; right: 0; bottom: 0; z-index: 30; width: min(28rem, 100vw); background: var(--paper); border-left: 1px solid var(--hair);
@@ -1226,6 +1226,8 @@ html[data-theme="dark"] .k-portrait .pic .plate, html[data-theme="dark"] .k-phot
 .rd-caveat { margin-top: 18px; padding-top: 14px; border-top: 1px solid color-mix(in srgb, var(--k) 25%, transparent); font-size: var(--fs-note); line-height: 1.5; color: var(--ink-2); text-wrap: pretty; }
 .rd-call { margin-top: 34px; max-width: 40em; }
 .rd-call p:first-child { font-size: var(--fs-ui); line-height: 1.6; color: var(--ink); text-wrap: pretty; }
+.rd-ways { display: flex; flex-wrap: wrap; gap: 6px 26px; margin-top: 10px; }
+.made-more { margin-top: 26px; }
 @media (min-width: 900px) { .rd { grid-template-columns: minmax(0, 1fr) 320px; gap: 64px; } }
 
 /* Italic means one thing in this house: someone else's words, or the title of a book (D29). These <i>/<em> carry

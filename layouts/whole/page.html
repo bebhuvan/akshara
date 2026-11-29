@@ -27,7 +27,7 @@ Not indexed for search: the chapters already are, and a reader should find a pas
       <h1>{{ $b.cover.title }}{{ with $b.cover.line }}, {{ . }}{{ end }}</h1>
       <p class="meta">{{ $b.author }}, {{ $b.year }} · {{ partial "words.html" (len $all) | strings.FirstUpper }} {{ cond (eq (len $all) 1) "part" "parts" }} on one page{{ with $hours }} · about {{ . }} {{ cond (eq . "1") "hour" "hours" }}{{ end }}</p>
       {{- $checked := int ($book.Params.human_verified_pages | default 0) }}
-      <p class="op-read"><a href="{{ $book.RelPermalink }}#h-reading">{{ if $isV1 }}An earlier edition, not yet checked against its scans. It may hold errors.{{ else if $checked }}Read by machine; {{ $checked }} pages since checked by a person. It may hold small errors.{{ else }}Read by machine, not yet checked by a person. It may hold small errors.{{ end }}</a></p>
+      <p class="op-read"><a href="{{ $book.RelPermalink }}#h-reading">{{ if $isV1 }}An earlier edition, not yet checked against its scans. It may hold errors.{{ else if $checked }}Read by machine; {{ $checked }} pages since checked by a person. It may hold small errors.{{ else }}Read by machine, not yet checked by a person. It may hold small errors.{{ end }}</a>{{ if not $isV1 }} · <a href="{{ $book.Params.proofing_url | default (printf "%s/" site.Params.proofing_url) }}">Proofread</a>{{ with $book.Params.github_folder_url }} · <a href="{{ . }}">GitHub</a>{{ end }}{{ end }}</p>
     </div>
   </header>
 
@@ -71,6 +71,7 @@ Not indexed for search: the chapters already are, and a reader should find a pas
     <nav class="chap-ways" aria-label="Other ways from here">
       <a href="#contents"><span aria-hidden="true">↑</span> The contents</a>
       {{- if not $isV1 }}<a href="{{ $book.Params.proofing_url | default (printf "%s/" site.Params.proofing_url) }}">Correct a misreading, beside the scan</a>{{ end }}
+      {{- with $book.Params.github_folder_url }}<a href="{{ . }}">Raw files and audit trail on GitHub</a>{{ end }}
     </nav>
   </footer>
 

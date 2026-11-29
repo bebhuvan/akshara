@@ -207,15 +207,25 @@ class TheOriginal(unittest.TestCase):
 
     def test_every_v6_book_links_its_github_folder_and_serves_epub_from_github_releases(self):
         self.assertEqual(list((PUBLIC / "downloads").rglob("*.epub")), [])
+        home_html = (PUBLIC / "index.html").read_text(encoding="utf-8")
+        self.assertIn("Open the code, editions and audit trails on GitHub", home_html)
+        self.assertRegex(home_html, r'href="?/github/"?[^>]*>Code<')
         for record in (ROOT / "content/books").glob("*/_index.md"):
             txt = record.read_text(encoding="utf-8")
             if 'edition_tier: "v1_archive"' in txt:
                 continue
             bid = record.parent.name
             html_txt = (PUBLIC / "books" / bid / "index.html").read_text(encoding="utf-8")
-            self.assertIn(f"https://github.com/bebhuvan/akshara-library/tree/main/collections/", html_txt, bid)
-            self.assertIn("raw files, corrections and audit trail", html_txt, bid)
+            self.assertIn("https://github.com/bebhuvan/akshara-library/tree/main/collections/", html_txt, bid)
+            self.assertIn("Inspect the raw files and audit trail on GitHub", html_txt, bid)
             self.assertIn(f"https://github.com/bebhuvan/akshara-library/releases/download/edition-{bid}/{bid}.epub", html_txt, bid)
+            sample_chap = next((PUBLIC / "books" / bid / "chapters").glob("*/index.html"), None)
+            if sample_chap is not None:
+                chap_html = sample_chap.read_text(encoding="utf-8")
+                self.assertIn("Raw files and audit trail on GitHub", chap_html, sample_chap)
+            whole_page = PUBLIC / "books" / bid / "whole/index.html"
+            if whole_page.is_file():
+                self.assertIn("Raw files and audit trail on GitHub", whole_page.read_text(encoding="utf-8"), whole_page)
 
 
 class ReadingType(unittest.TestCase):

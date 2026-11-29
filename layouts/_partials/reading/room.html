@@ -75,6 +75,13 @@ whole (true on the whole-book page, whose contents link to its own sections, #c1
         {{- if not $whole }}{{ with site.GetPage (printf "%swhole" $book.RelPermalink) }}
         <p class="rp-whole"><a href="{{ .RelPermalink }}">Read it whole: every chapter on one page</a></p>
         {{- end }}{{ end }}
+        {{- if ne $b.tier "v1_archive" }}
+        {{- $proofHref := $book.Params.proofing_url | default (printf "%s/" site.Params.proofing_url) }}{{ if $here }}{{ with $here.Params.proofing_url }}{{ $proofHref = . }}{{ end }}{{ end }}
+        <p class="rp-whole"><a href="{{ $proofHref }}">Proofread beside the scan</a></p>
+        {{- end }}
+        {{- with $book.Params.github_folder_url }}
+        <p class="rp-whole"><a href="{{ . }}">Raw files and audit trail on GitHub</a></p>
+        {{- end }}
       </section>
     </div>
   </aside>

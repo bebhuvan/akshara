@@ -68,7 +68,7 @@ for those, the record's own period, places and subjects are shown as two plain l
       {{- with $p.download_pdf }}{{ $forms = $forms | append (dict "url" . "name" "PDF") }}{{ end }}
       {{- with $p.download_html }}{{ $forms = $forms | append (dict "url" . "name" "a single web page" "dl" true) }}{{ end }}
       {{- if $forms }}{{ $last := sub (len $forms) 1 }}
-      <p class="dl">Or take it away as {{ range $i, $f := $forms }}{{ if and $i (lt $i $last) }}, {{ else if and $i (eq $i $last) }} or {{ end }}<a href="{{ $f.url }}"{{ if $f.dl }} download{{ end }}>{{ $f.name }}</a>{{ end }}{{ if $p.download_html }} to save and read offline{{ end }}. <a href="#h-edition">All the forms</a></p>
+      <p class="dl">Or take it away as {{ range $i, $f := $forms }}{{ if and $i (lt $i $last) }}, {{ else if and $i (eq $i $last) }} or {{ end }}<a href="{{ $f.url }}"{{ if $f.dl }} download{{ end }}>{{ $f.name }}</a>{{ end }}{{ if $p.download_html }} to save and read offline{{ end }}{{ with $p.github_folder_url }}, or inspect its <a href="{{ . }}">raw files and audit trail on GitHub</a>{{ end }}. <a href="#h-edition">All the forms</a></p>
       {{- else }}{{ with $p.download_url }}
       <p class="dl">Or take away <a href="{{ . }}">the files of this edition</a>.</p>
       {{- end }}{{ end }}

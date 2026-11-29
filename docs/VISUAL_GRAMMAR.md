@@ -286,8 +286,8 @@ Each is a class in `plate.css`; the comment above it says what it is for.
 
 - **Header (`.hd`).** A masthead with one hairline beneath. It scrolls away with the page; only a chapter's
   reading bar stays to hand (it hides going down and returns going up). Wide:
-  Library, Plates, Authors · the mark · Journal, About, Search. Phone: the mark left; Library and Search
-  right. The mark always prints its Kannada in the Surveys shelf's ink. No colour band. (D13)
+  Library, Plates, Authors · the mark · Journal, About, Code, Search. Phone: the mark left; Library and Search
+  right. The mark always prints its Kannada in the Surveys shelf's ink. No colour band. (D13, D41)
 - **Footer (`.ft`).** A colophon, centred: the printer's device in neutral grey, ಅಕ್ಷರ Akshara, its gloss,
   one sentence, the ways back in on one line, a last line with Bhuvan elsewhere. (D14)
 - **Buttons and links.** One solid button style (`.cta`, `.cta-solo`): a block of the shelf's ink, square
@@ -403,7 +403,8 @@ Each is a class in `plate.css`; the comment above it says what it is for.
   margin (at the very edge on a phone), each opening the scan of that page; the shelf's ink on hover.
 - **Chapter end (`.chap-end`).** A 40px rule, "End of chapter I", then the next chapter as one block
   on the shelf's paper ("Turn to chapter II", its name large, an arrow that moves), then the other ways out on
-  one quiet centred line: the previous chapter, the book's contents, correcting a misreading.
+  one quiet centred line: the previous chapter, the book's contents, correcting a misreading, and the book's
+  raw files and audit trail on GitHub.
 - **The panel (`.rpanel`) and the scan leaf (`.leaf`).** Slide in from the right. Settings are words, A's
   and small sheets of paper, never boxes; the chosen one is in full ink with a 2px rule in the shelf's ink. Type comes
   first (Book, Clear, Plain, named in words with one quiet line on what each is; never shown in its own face).
