@@ -1,5 +1,5 @@
 ---
-title: "APPENDIX C: Extracts from the speech of the Hon. Mr. C. P. Ilbert introducing the Bengal Tenancy Bill into the Governor-General's "
+title: "APPENDIX C: Extracts from the speech of the Hon. Mr. C. P. Ilbert introducing the Bengal Tenancy Bill into the Governor-General's"
 chapter_number: "APP. C"
 section_kind: "appendix"
 weight: 5

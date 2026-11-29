@@ -514,7 +514,7 @@ A reference to guilds and regulations is found in the *Ain-i-Akbari*, or Institu
 <!-- page: 84 | folio: 62 -->
 > "Out of each class of artificers he shall select one to be at their head, and appoint another their broker for buying and selling, and regulate the business of the class by their reports; and they shall regularly furnish him with journals attested by their respective seals. . . . He shall see that the market prices are moderate, and not suffer anyone to go out of the city to purchase grain; neither shall he allow the rich to buy more than is necessary for their own consumption."[^sec-08-fn-003]
 
-To this day the citizens of Srinagar lament the prosperous days of old, when the trade was not free, as it is now.
+To this day the citizens of Srinagar lament the prosperous days of old, when the trade was not free, as it is now is.
 
 "They have a common saying to the effect that when the taxation went the prosperity of the city went also, and they explain this by the fact that the removal of taxation led to the breaking up of what were practically guilds sanctioned and protected by the State. When the taxation was removed outsiders rushed in, and competition at once reduced prices of art wares. Copper-work, which sold at seven rupees per seer in the days of taxation, now sells at three rupees, and this is the case with many other art wares."
 

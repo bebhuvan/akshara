@@ -1,5 +1,5 @@
 ---
-title: "APPENDIX: REPORT of the PRODUCTIONS, COMMERCE, and MANUFACTURES, of the SOUTHERN DISTRICTS in MALLEAM (Malayalam) framed by the Re"
+title: "APPENDIX: REPORT of the PRODUCTIONS, COMMERCE, and MANUFACTURES, of the SOUTHERN DISTRICTS in MALLEAM (Malayalam) framed by the"
 chapter_number: "APPENDIX"
 section_kind: "appendix"
 weight: 10

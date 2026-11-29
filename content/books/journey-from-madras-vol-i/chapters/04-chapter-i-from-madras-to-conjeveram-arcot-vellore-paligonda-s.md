@@ -1,5 +1,5 @@
 ---
-title: "CHAPTER I: From Madras to Conjeveram, Arcot, Vellore, Paligonda, Satgudam, Pedda Naikena Durga, Vencataghery, Baydamungulum, Walur"
+title: "CHAPTER I: From Madras to Conjeveram, Arcot, Vellore, Paligonda, Satgudam, Pedda Naikena Durga, Vencataghery, Baydamungulum"
 chapter_number: "I"
 section_kind: "chapter"
 weight: 4

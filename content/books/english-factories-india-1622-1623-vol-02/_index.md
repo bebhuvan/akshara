@@ -7,13 +7,13 @@ author_slug: "william-foster"
 year: 1908
 imprint: "Oxford: Clarendon Press"
 language: "English"
-pages: 430
-extracted_pages: 430
-reread_pages: 9
+pages: 434
+extracted_pages: 431
+reread_pages: 15
 human_verified_pages: 0
 chapters: 7
-footnotes_count: 296
-tables_count: 2
+footnotes_count: 310
+tables_count: 0
 figures_count: 1
 reading_time: "~15 hrs"
 type: "books"
@@ -21,8 +21,8 @@ layout: "book"
 collection_slug: "indian-economic-history"
 collection_title: "Indian Economic History"
 edition_generation: "v6"
-edition_tier: "community"
-rubric_score: 86.0
+edition_tier: "machine_checked"
+rubric_score: 100.0
 rubric_pillars:
   - name: "Structural Completeness"
     score: 25.0
@@ -37,17 +37,16 @@ rubric_pillars:
     max: 25.0
     notes: "Clean (0 deductions)"
   - name: "Orthography & Diacritics"
-    score: 11.0
+    score: 25.0
     max: 25.0
-    notes: "-3.0: 1 script/codepoint anomaly(ies); -6.0: 3 intra-book diacritic drift cluster(s); -5.0: 362 `<unclear>` ink span(s) awaiting scan check"
-reader_model: "Gemini 3.8 Flash"
-provenance_statement: "Automated reading (367 open review items); 9 of 430 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+    notes: "Clean (0 deductions)"
+reader_model: "Gemini 4 Hydrogen"
+provenance_statement: "Machine-checked; 15 of 431 pages had flagged passages re-read against the scan; no pages yet checked by a person."
 taxonomy_provenance:
-  - "Read: Gemini 3.8 Flash"
+  - "Read: Gemini 4 Hydrogen"
   - "Source: Camera JP2 Originals"
-  - "Scan-Triaged: 77 fixes · 9 pp. checked"
+  - "Scan-Triaged: 7 fixes · 15 pp. checked"
   - "Human Proofed: 0% (Machine + Scan-Crop Only)"
-  - "Tables: 1/1 Arithmetic-Checked"
 taxonomy_diplomatic:
   - "Diplomatic Orthography"
   - "Script: Latin"
@@ -68,9 +67,9 @@ subjects:
   - "Textile Prices"
   - "Coral And Bullion"
   - "Mughal Customs"
-archive_id: "tdl.46404-the-english-factories-in-india-1622-1623-a-calendar-of-documents-in-th"
-archive_url: "https://archive.org/details/tdl.46404-the-english-factories-in-india-1622-1623-a-calendar-of-documents-in-th"
-source_sha256: "4abe331a932239c545fea4eb62b3ea9664bbdf37cd5387056a4857875bacdf26"
+archive_id: "in.ernet.dli.2015.210931"
+archive_url: "https://archive.org/details/in.ernet.dli.2015.210931"
+source_sha256: "6ff18f165ad0628e1e66fe6f207b361d0b4f85113dccda3c93a5fe61af796e4a"
 cover: "/covers/english-factories-india-1622-1623-vol-02.webp"
 cover_svg: "/covers/english-factories-india-1622-1623-vol-02.svg"
 archetype: "maritime_company_records"
@@ -86,25 +85,9 @@ download_source_pdf: "https://github.com/bebhuvan/akshara-library/releases/downl
 github_folder_url: "https://github.com/bebhuvan/akshara-library/tree/main/collections/indian-economic-history/english-factories-india-1622-1623-vol-02"
 proofing_base_url: "https://proof.akshara.ink"
 proofing_url: "https://proof.akshara.ink/#book/english-factories-india-1622-1623-vol-02"
-has_datasets: true
-download_datasets: "/downloads/english-factories-india-1622-1623-vol-02/datasets/datapackage.json"
-tables_list:
-  - table_id: "tbl-001"
-    caption: "Table 1"
-    printed_folio: "307"
-    rows: 3
-    cols: 4
-    diplomatic_csv: "/downloads/english-factories-india-1622-1623-vol-02/datasets/tables/tbl-001_p0346.csv"
-    tidy_csv: "/downloads/english-factories-india-1622-1623-vol-02/datasets/tidy/tbl-001_p0346.tidy.csv"
-    section_url: "/books/english-factories-india-1622-1623-vol-02/chapters/05-the-english-factories-in-india-1623/#tbl-001"
-  - table_id: "tbl-002"
-    caption: "Table 2"
-    printed_folio: "308"
-    rows: 3
-    cols: 2
-    diplomatic_csv: "/downloads/english-factories-india-1622-1623-vol-02/datasets/tables/tbl-002_p0347.csv"
-    tidy_csv: "/downloads/english-factories-india-1622-1623-vol-02/datasets/tidy/tbl-002_p0347.tidy.csv"
-    section_url: "/books/english-factories-india-1622-1623-vol-02/chapters/05-the-english-factories-in-india-1623/#tbl-002"
+has_datasets: false
+download_datasets: ""
+tables_list: []
 cascade:
   type: "chapters"
 editorial_note_markdown: |-
@@ -117,37 +100,33 @@ editorial_note_markdown: |-
   - **Title**: *The English Factories in India, 1622–1623* (1908)
   - **Author(s)**: William Foster
   - **Imprint**: Oxford: Clarendon Press
-  - **Internet Archive Scan**: [`tdl.46404-the-english-factories-in-india-1622-1623-a-calendar-of-documents-in-th`](https://archive.org/details/tdl.46404-the-english-factories-in-india-1622-1623-a-calendar-of-documents-in-th)
+  - **Internet Archive Scan**: [`in.ernet.dli.2015.210931`](https://archive.org/details/in.ernet.dli.2015.210931)
   - **Source File**: `english-factories-india-1622-1623-vol-02.originals.pdf`
-  - **Source SHA-256**: `4abe331a932239c545fea4eb62b3ea9664bbdf37cd5387056a4857875bacdf26`
-  - **Leaf Accounting**: 430 PDF leaves — **430** content leaves transcribed, **0** blank/tissue leaves (`none`), **0** failed leaves.
-  - **Edition Status**: `community` (**86.0 / 100** Rubric Score)
+  - **Source SHA-256**: `6ff18f165ad0628e1e66fe6f207b361d0b4f85113dccda3c93a5fe61af796e4a`
+  - **Leaf Accounting**: 434 PDF leaves — **431** content leaves transcribed, **3** blank/tissue leaves (`2, 433, 434`), **0** failed leaves.
+  - **Edition Status**: `machine_checked` (**100.0 / 100** Rubric Score)
 
   ## 2. Editorial Policy: Presentation vs. Historical Text
 
-  - **Modernized (Presentation Only)**: Running heads and institutional library stamps (129 flyleaf/stamp block(s)) are excluded from reading prose; **225** paragraphs running across page breaks were rejoined (preserving `[p. N]` folio markers); **5** cross-page split footnotes and **0** multi-page tables were stitched; and **568** end-of-line hyphens were resolved against intra-book attestation.
-  - **Preserved Verbatim**: Period spellings, nineteenth-century romanization and diacritics (28 distinct non-ASCII characters across 341 leaves), and printed statistical figures (`Rs. a. p.`, `£ s. d.`, lakhs/crores). We never alter printed totals to force column arithmetic.
-  - **Reading Editions Only**: In the web chapters, the one-page edition, the EPUB and the PDF, the space the compositor set before `! ? ; :` and inside quotation marks is closed up (**399** places); **1164** straight quotation marks and apostrophes are set as curly ones. The TEI XML and Markdown keep the page exactly as printed.
+  - **Modernized (Presentation Only)**: Running heads and institutional library stamps (79 flyleaf/stamp block(s)) are excluded from reading prose; **228** paragraphs running across page breaks were rejoined (preserving `[p. N]` folio markers); **4** cross-page split footnotes and **0** multi-page tables were stitched; and **619** end-of-line hyphens were resolved against intra-book attestation.
+  - **Preserved Verbatim**: Period spellings, nineteenth-century romanization and diacritics (25 distinct non-ASCII characters across 351 leaves), and printed statistical figures (`Rs. a. p.`, `£ s. d.`, lakhs/crores). We never alter printed totals to force column arithmetic.
+  - **Reading Editions Only**: In the web chapters, the one-page edition, the EPUB and the PDF, the space the compositor set before `! ? ; :` and inside quotation marks is closed up (**1380** places); **354** straight quotation marks and apostrophes are set as curly ones. The TEI XML and Markdown keep the page exactly as printed.
 
   ## 3. Transcription Provenance & Remaining Open Checks
 
-  - **Models**: `gemini-3.6-flash` (1 pp.), `gemini-3.8-flash` (429 pp.).
-  - **Reader**: Read by gemini-3.8-flash on 429 of 430 pages, gemini-3.6-flash on 1 of 430 pages. Declared reader profile: english_prose (new readings use gemini-3.8-flash, with the book spelling note on prose pages).
-  - **Human Proofing**: 77 replayed correction(s). Automated reading (367 open review items); 9 of 430 pages had flagged passages re-read against the scan; no pages yet checked by a person.
+  - **Models**: `gemini-3.8-flash` (25 pp.), `gemini-4-hydrogen` (406 pp.).
+  - **Reader**: Read by gemini-4-hydrogen on 406 of 431 pages, gemini-3.8-flash on 25 of 431 pages. Declared reader profile: english_prose (new readings use gemini-3.8-flash, with the book spelling note on prose pages).
+  - **Human Proofing**: 7 replayed correction(s). Machine-checked; 15 of 431 pages had flagged passages re-read against the scan; no pages yet checked by a person.
 
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
-  - **362 finding(s) across 15 leaf(s)** (pp. 83, 121, 140, 141, 153, 181, 195, 257, 258, 259 (+5 more)): faded or blotted `<unclear>` passages awaiting human scan inspection.
-  - **12 finding(s) across 12 leaf(s)** (pp. 54, 102, 161, 172, 234, 239, 256, 261, 270, 411 (+2 more)): rare character.
-  - **7 finding(s) across 7 leaf(s)** (pp. 28, 48, 112, 150, 164, 220, 323): attested compositor spelling variants preserved diplomatically from the scan.
-  - **3 finding(s) across 3 leaf(s)** (pp. 135, 251, 284): proper nouns or transliterated terms whose diacritics vary across pages.
-  - **2 finding(s) across 2 leaf(s)** (pp. 181, 195): attested compositor footnote callout/note variants preserved diplomatically from the scan.
-  - **1 finding(s) across 1 leaf(s)** (pp. 67): control characters removed.
-  - **1 finding(s) across 1 leaf(s)** (pp. 102): script anomaly.
+  - **11 finding(s) across 11 leaf(s)** (pp. 117, 163, 169, 174, 272, 313, 351, 413, 416, 417 (+1 more)): rare character.
+  - **10 finding(s) across 10 leaf(s)** (pp. 30, 50, 114, 137, 143, 152, 166, 222, 325, 405): attested compositor spelling variants preserved diplomatically from the scan.
+  - **1 finding(s) across 1 leaf(s)** (pp. 318): attested compositor footnote callout/note variants preserved diplomatically from the scan.
 
   If you spot an error, the scan identified above is the final authority. We would rather be corrected than merely trusted.
 ---
 
 A Calendar of Documents in the India Office and British Museum. Archival scope: spanning 1622-1623; covering Surat, Agra, Ahmadabad, Broach, Masulipatam, Pulicat; focusing on factory records, ormuz capture, textile prices, coral and bullion, mughal customs. Original imprint: Oxford: Clarendon Press (1908).
 
-Digitized from Internet Archive copy [`tdl.46404-the-english-factories-in-india-1622-1623-a-calendar-of-documents-in-th`](https://archive.org/details/tdl.46404-the-english-factories-in-india-1622-1623-a-calendar-of-documents-in-th) using Akshara's v6 archival compiler (Gemini 3.8 Flash; Rubric score **86.0/100**, `community`). Historical orthography, nineteenth-century diacritics, footnotes (296), and statistical tables (2) are preserved faithfully from the source camera scans.
+Digitized from Internet Archive copy [`in.ernet.dli.2015.210931`](https://archive.org/details/in.ernet.dli.2015.210931) using Akshara's v6 archival compiler (Gemini 4 Hydrogen; Rubric score **100.0/100**, `machine_checked`). Historical orthography, nineteenth-century diacritics, footnotes (310), and statistical tables (0) are preserved faithfully from the source camera scans.

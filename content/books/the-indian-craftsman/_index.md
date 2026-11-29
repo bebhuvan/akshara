@@ -9,7 +9,7 @@ imprint: "London: Probsthain & Co."
 language: "English"
 pages: 160
 extracted_pages: 153
-reread_pages: 11
+reread_pages: 12
 human_verified_pages: 0
 chapters: 23
 footnotes_count: 63
@@ -41,11 +41,11 @@ rubric_pillars:
     max: 25.0
     notes: "Clean (0 deductions)"
 reader_model: "Gemini 3.8 Flash"
-provenance_statement: "Machine-checked; 11 of 153 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+provenance_statement: "Machine-checked; 12 of 153 pages had flagged passages re-read against the scan; no pages yet checked by a person."
 taxonomy_provenance:
   - "Read: Gemini 3.8 Flash"
   - "Source: Camera JP2 Originals"
-  - "Scan-Triaged: 21 fixes · 11 pp. checked"
+  - "Scan-Triaged: 20 fixes · 12 pp. checked"
   - "Human Proofed: 0% (Machine + Scan-Crop Only)"
 taxonomy_diplomatic:
   - "Diplomatic Orthography"
@@ -112,7 +112,7 @@ editorial_note_markdown: |-
 
   - **Models**: `gemini-3.8-flash` (153 pp.).
   - **Reader**: Read by gemini-3.8-flash on 153 of 153 pages. Declared reader profile: english_prose (new readings use gemini-3.8-flash, with the book spelling note on prose pages).
-  - **Human Proofing**: 21 replayed correction(s). Machine-checked; 11 of 153 pages had flagged passages re-read against the scan; no pages yet checked by a person.
+  - **Human Proofing**: 20 replayed correction(s). Machine-checked; 12 of 153 pages had flagged passages re-read against the scan; no pages yet checked by a person.
 
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 

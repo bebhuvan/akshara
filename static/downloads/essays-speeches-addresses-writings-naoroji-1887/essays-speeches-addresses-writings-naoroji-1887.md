@@ -1446,7 +1446,7 @@ Now, gentlemen, I have said my say, and leave to you to say or act as you think 
 [^sec-10-fn-004]: (‡) Ibid., vol. iii., ed. 1826, p. 300.
 [^sec-10-fn-005]: (§) Letter to Bengal Government, dated 23rd July 1824.
 [^sec-10-fn-006]: (*) Bombay Education Report, 1862-63, p. 94.
-[^sec-10-fn-007]: (*) Journal of the East India Association, No. 2, p. 182.
+- **(*)** Journal of the East India Association, No. 2, p. 182.
 [^sec-10-fn-008]: (*) ‘Educational Despatch of 1854’, p. 77.
 [^sec-10-fn-009]: (†) ‘Return, Moral, &c., Progress, 1867’, p. 88.
 [^sec-10-fn-010]: (*) Appendix B.
@@ -3033,7 +3033,7 @@ I take this opportunity of saying a few words about the recent telegram that Lor
 [^sec-14-fn-017]: (†) This appears to be a very large expenditure. Besides, the average is taken on the wrong principle, without taking the number of the prisoners in each district into account. The correct average will be above Rs. 50.
 [^sec-14-fn-018]: (*) Mr. Marriot's pamphlet re-published in 1857, page 13. The italics are mine.
 [^sec-14-fn-019]: (*) Mr. Robert Knight's paper read before the East India Association, 3rd March 1868.
-[^sec-14-fn-020]: (*) *Times of India Summary* of 6th June 1873.
+- **(*)** *Times of India Summary* of 6th June 1873.
 [^sec-14-fn-021]: (*) Malcolm's "Government of India," page 174.
 
 

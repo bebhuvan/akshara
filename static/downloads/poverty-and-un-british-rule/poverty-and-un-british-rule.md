@@ -5829,8 +5829,8 @@ Yours truly, <span class="sc">Dadabhai Naoroji.</span>
 ### Notes
 
 [^sec-12-fn-001]: (1) Speech in House of Commons, 3/6/1853
-[^sec-12-fn-002]: (2) *Ib.*, 23/8/83.
-[^sec-12-fn-003]: (3) “England's Work in India,” p. 131, 1880.
+- **(2)** *Ib.*, 23/8/83.
+- **(3)** “England's Work in India,” p. 131, 1880.
 [^sec-12-fn-004]: (1) House of Commons, 23/8/1883.
 [^sec-12-fn-005]: (2) “England’s Work in India,” p. 130.
 [^sec-12-fn-006]: (3) “England’s Work in India,” pp. 118-19.
@@ -5855,8 +5855,8 @@ Yours truly, <span class="sc">Dadabhai Naoroji.</span>
 [^sec-12-fn-025]: (4) “A Few Words on our Financial Relations with India.” (London, Richardson Bros., 1859.)
 [^sec-12-fn-026]: (1) Sir J. P. Willoughby, Mr. Mangles, Mr. Arbuthnot, Mr. MacNaughton, Sir E. Perry.
 [^sec-12-fn-027]: (2) Report of the first Indian National Congress, p. 30.
-[^sec-12-fn-028]: (3) I believe this to be in a Minute 30/5/1878 (?) to which the Government of India’s Despatch of 2/5/1878 refers. Par. Return [c. 2376, 1870, p. 15].
-[^sec-12-fn-029]: (1) Speech in House of Lords, 11/3/1869.
+- **(3)** I believe this to be in a Minute 30/5/1878 (?) to which the Government of India’s Despatch of 2/5/1878 refers. Par. Return [c. 2376, 1870, p. 15].
+- **(1)** Speech in House of Lords, 11/3/1869.
 [^sec-12-fn-030]: (2) Hansard, vol. 277, p. 1792, 9/4/1883.
 [^sec-12-fn-031]: (3) *Ib.*, p. 1798.
 [^sec-12-fn-032]: (4) House of Commons, 23/8/1883.

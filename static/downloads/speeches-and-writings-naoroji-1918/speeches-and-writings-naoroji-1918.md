@@ -2419,21 +2419,21 @@ Yours truly,
 
 [^sec-28-fn-001]: (*) Submitted by Mr. Naoroji to the Welby Commission, October 1895.
 [^sec-28-fn-002]: (†) Speech in House of Commons, 3/6/1853.
-[^sec-28-fn-003]: (‡) *Ib.*, 23/8/83.
-[^sec-28-fn-004]: (§) “England's Work in India,” p. 131, 1880.
-[^sec-28-fn-005]: (*) House of Commons, 23/8/1883.
-[^sec-28-fn-006]: (†) "England's Work in India," p. 130.
+- **(‡)** *Ib.*, 23/8/83.
+- **(§)** “England's Work in India,” p. 131, 1880.
+- **(*)** House of Commons, 23/8/1883.
+- **(†)** "England's Work in India," p. 130.
 [^sec-28-fn-007]: (*) "England's Work in India," pp. 118-19.
 [^sec-28-fn-008]: (†) House of Commons, 3/6/1853.
 [^sec-28-fn-009]: (*) Parliamentary Return 377 of 1812. Minute, para 132.
-[^sec-28-fn-010]: (†) Par. Return [c.4868], 1886.
+- **(†)** Par. Return [c.4868], 1886.
 [^sec-28-fn-011]: (*) Par. Return [c. 3086-1], 1881, p. 144. Minute, 29/4/75.
 [^sec-28-fn-012]: (*) Budget Debate, 15/8/94.
 [^sec-28-fn-013]: (*) Hansard, vol. 201, p. 521, 10/5/1870.
 [^sec-28-fn-014]: (†) Hansard, vol. 14, p. 622, 30/6/1893.
-[^sec-28-fn-015]: (‡) Par. Return 207, of 1893, Financial Statement, 23/3/93.
+- **(‡)** Par. Return 207, of 1893, Financial Statement, 23/3/93.
 [^sec-28-fn-016]: (§) *Ib.*, para. 28.
-[^sec-28-fn-017]: (‖) Par. Return 207, of 1893. Financial Statement, 23/3/93.
+- **(‖)** Par. Return 207, of 1893. Financial Statement, 23/3/93.
 [^sec-28-fn-018]: (¶) Par. Return 207, of 1893, p. 110. Financial Statement, 23/3/93.
 [^sec-28-fn-019]: (*) Par. Return [c. 7720-1], 1895. Lord Welby.
 [^sec-28-fn-020]: (*) Hansard, vol. 19, p. 533, 10/7/1833.
@@ -2445,7 +2445,7 @@ Yours truly,
 [^sec-28-fn-026]: (‡) "A Few Words on our Financial Relations with India." (London, Richardson Bros., 1859.)
 [^sec-28-fn-027]: (§) Sir J. P. Willoughby, Mr. Mangles, Mr. Arbuthnot, Mr. Mac-Naughton, Sir E. Perry.
 [^sec-28-fn-028]: (*) Report of the first Indian National Congress, p. 30.
-[^sec-28-fn-029]: (†) I believe this to be in a Minute 30/5/1878 (?) to which the Government of India’s Despatch of 2/5/1878 refers. Par. Return [C. 2376, 1870, p. 15].
+- **(†)** I believe this to be in a Minute 30/5/1878 (?) to which the Government of India’s Despatch of 2/5/1878 refers. Par. Return [C. 2376, 1870, p. 15].
 [^sec-28-fn-030]: (‡) Speech in House of Lords, 11/3/1869.
 [^sec-28-fn-031]: (§) Hansard, vol. 277, p. 1792, 9/4/1883.
 [^sec-28-fn-032]: (*) *Ib.*, p. 1798.
@@ -4029,7 +4029,7 @@ Next to this great reform for examinations solely or simultaneously in India for
 [^sec-33-fn-007]: (‡) Ibid., vol. iii., ed. 1826, p. 300.
 [^sec-33-fn-008]: (*) Letter to Bengal Government, dated 23rd July 1824.
 [^sec-33-fn-009]: (*) Bombay Education Report, 1862-63, p. 94.
-[^sec-33-fn-010]: (*) Journal of the East Indian Association, No, 2, p. 182.
+- **(*)** Journal of the East Indian Association, No, 2, p. 182.
 [^sec-33-fn-011]: (*) 'Educational Despatch of 1854', p. 77.
 [^sec-33-fn-012]: (†) 'Return, Moral, &c., Progress, 1867', p. 88.
 [^sec-33-fn-013]: (*) Appendix B.
@@ -4787,7 +4787,7 @@ Here, again, our gracious Empress in the year of her auspicious Jubilee once mor
 - **(Note)** *N. B.*—Some of the above figures are worked out of Whitaker's Almanac, 1886.
 [^sec-35-fn-004]: (*) *Supra*, pp. 193-196.
 [^sec-35-fn-005]: (*) *Supra*. pp. 33, 196-199.
-[^sec-35-fn-006]: (†) "Eastern India, 1838," vol. i. p. xii.
+- **(†)** "Eastern India, 1838," vol. i. p. xii.
 
 
 ## Expenses of the Abyssinian War

@@ -1539,7 +1539,7 @@ I have since been informed by Pandit Rajani Kanta Chakravartti of Maldah and Bab
 [^sec-08-fn-042]: (5) On right side.
 [^sec-08-fn-043]: (1) J.A.S.B (N.S.), Vol. VII, p. 757.
 [^sec-08-fn-044]: (2) J.A S.B., 1900, Pt. I, p. 100, no. 25.
-[^sec-08-fn-045]: (3) Bendall's Catalogue of Buddhist Sanskrit MSS. in the University Library, Cambridge, p. 188.
+- **(3)** Bendall's Catalogue of Buddhist Sanskrit MSS. in the University Library, Cambridge, p. 188.
 [^sec-08-fn-046]: (1) Bendall's Catalogue of Buddhist Sanskrit MSS. in the University Library, Cambridge, p 190.
 [^sec-08-fn-047]: (2) J.A.S.B., 1893, Pt. I, p. 253.
 [^sec-08-fn-048]: (1) J.R.A S. (N.S.), Vol. VIII (1876), p. 3; Astashasrika-Prajnaparamita (Bib. Ind., Calcutta, 1888), Preface, p. xxii, Note.

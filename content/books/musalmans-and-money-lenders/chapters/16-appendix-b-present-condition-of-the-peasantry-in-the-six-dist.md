@@ -1,5 +1,5 @@
 ---
-title: "APPENDIX B: Present Condition of the Peasantry in the Six Districts of the Northern Table-Land and in the Adjoining District of Gu"
+title: "APPENDIX B: Present Condition of the Peasantry in the Six Districts of the Northern Table-Land and in the Adjoining District of"
 chapter_number: "APP. B"
 section_kind: "appendix"
 weight: 16

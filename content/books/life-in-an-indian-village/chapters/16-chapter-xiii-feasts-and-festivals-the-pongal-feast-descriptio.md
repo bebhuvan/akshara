@@ -1,5 +1,5 @@
 ---
-title: "CHAPTER XIII. Feasts and festivals—The Pongal feast—Description of a festival in the temple—The story of the queen who committed s"
+title: "CHAPTER XIII. Feasts and festivals—The Pongal feast—Description of a festival in the temple—The story of the queen who committed"
 chapter_number: "XIII"
 section_kind: "chapter"
 weight: 16

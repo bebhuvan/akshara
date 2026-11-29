@@ -1,5 +1,5 @@
 ---
-title: "APPENDIX H: Minute on the Famine of 1802 in the Bombay Presidency. (By the Honorable Jonathan Duncan, Governor and President in Co"
+title: "APPENDIX H: Minute on the Famine of 1802 in the Bombay Presidency. (By the Honorable Jonathan Duncan, Governor and President in"
 chapter_number: "APP. H"
 section_kind: "appendix"
 weight: 11

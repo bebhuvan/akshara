@@ -3432,7 +3432,7 @@ Alienation Settlement Officer, S. D.
 - **(Note)** *Note.*—There is no information respecting
 
 
-## APPENDIX H: Minute on the Famine of 1802 in the Bombay Presidency. (By the Honorable Jonathan Duncan, Governor and President in Co
+## APPENDIX H: Minute on the Famine of 1802 in the Bombay Presidency. (By the Honorable Jonathan Duncan, Governor and President in
 
 
 <!-- page: 206 | folio: 194 -->

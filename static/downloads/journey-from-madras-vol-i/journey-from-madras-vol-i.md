@@ -157,7 +157,7 @@ Page.  line. 25   15 and 21.  }  for *Naieka*, *Naiekan'*, and *Naiekana*, 28   
 ![Pub.d June 12. 1806 by Cadell & Davies. Strand. — Neele. sculp. 352 Str](../figures/fig-002_p0021.webp)
 
 
-## CHAPTER I: From Madras to Conjeveram, Arcot, Vellore, Paligonda, Satgudam, Pedda Naikena Durga, Vencataghery, Baydamungulum, Walur
+## CHAPTER I: From Madras to Conjeveram, Arcot, Vellore, Paligonda, Satgudam, Pedda Naikena Durga, Vencataghery, Baydamungulum
 
 
 <!-- page: 23 | folio: 1 -->

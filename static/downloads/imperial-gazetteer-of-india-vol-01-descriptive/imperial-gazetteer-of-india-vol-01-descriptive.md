@@ -1429,7 +1429,7 @@ The oldest is a group of highly folded and foliated, immeasurably old, crystalli
 
 > _[Margin: Purāna group.]_
 
-The next is a great group of unfossiliferous strata lying with marked unconformity on the Archaean gneisses and schists, separated from the latter by a great physical ‘break,’ which is unmistakable throughout the Peninsula. This group is here distinguished as the *Purāna* (old), and it includes such isolated systems as the Cuddapahs, the Gwaliors, and the Vindhyans in the Peninsula—rocks which are sometimes locally folded, but never foliated, and often practically undisturbed. To what extent the Purāna group is represented in the unfossiliferous systems of the outer Himālayas it is impossible to say; for the only correlation data being lithological, the records have been mutilated by the folding of the Himālayan range. This group corresponds to much of what in America has been known as the Algonkian— rocks which lie between the base of the fossiliferous Cambrian
+The next is a great group of unfossiliferous strata lying with marked unconformity on the Archaean gneisses and schists, separated from the latter by a great physical ‘break,’ which is unmistakable throughout the Peninsula. This group is here distinguished as the *Purāna* (old), and it includes such isolated systems as the Cuddapahs, the Gwaliors, and the Vindhyans in the Peninsula—rocks which are sometimes locally folded, but never foliated, and often practically undisturbed. To what extent the Purāna group is represented in the unfossiliferous systems of the outer Himālayas it is impossible to say; for the only correlation data being lithological, the records have been mutilated by the folding of the Himālayan range. This group corresponds to much of what in America has been known as the Algonkian— rocks which lie between the base of the fossiliferous Cambrian [p. 56] and the eroded edges of the Archaean schists. Whether the younger stages of the Purāna group were formed before Cambrian times is not known; for on the Peninsula, where the Upper Vindhyans are the youngest strata in the Purāna group, they come into relation with no fossiliferous rocks older than the Permo-Carboniferous of Europe.
 
 
 <!-- page: 93 | folio: 55 -->
@@ -1441,10 +1441,6 @@ The next is a great group of unfossiliferous strata lying with marked unconformi
 |  | DRAVIDIAN GROUP. | *Upper Palaeozoic unconformity.* Fenestella shales of Central Himālayas; Zewān beds of Kashmīr; Limestones, &c., in Burma Chitrāl limestones, Maymyo limestones . . Silurian of Central Himālayas and Upper Burma . Haimantas in part of Central Himālayas . . Neobolus bed and associated Cambrian in the Salt Range. Olenellus zone or base of the Cambrian system . | Fresh-water formations unknown between the base of the Gondwānas and the uppermost Vindhyans. | Carboniferous Devonian Gothlandian (Silurian) Ordovician } Cambrian | PALAEOZOIC. |
 | UNFOS-SILIFEROUS. | PURANA GROUP. | Vindhyans, Kurnools, Upper Cuddapahs, Kalādgis, Pākhals, Bhīmas Lower Cuddapahs, Gwaliors, Bijāwars, and Pengangā series . | . . . . . . . | Keweenawan Animikie | ALGON-KIAN. |
 |  | ARCHAEAN GROUP. | *Great Eparchaean interval.* Dhārwārian . . . . . . . . . Eruptive gneisses and granites: charnockites and norites of Southern India; anorthosites of Bengal. Schistose gneisses, often with intruded pegmatites like those of the mica-mining areas . . Oldest gneisses . . . . . . . . |  | Huronian Laurentian Keewatin Coutchiching | ARCHAEAN. |
-
-
-<!-- page: 94 | folio: 56 -->
-and the eroded edges of the Archaean schists. Whether the younger stages of the Purāna group were formed before Cambrian times is not known; for on the Peninsula, where the Upper Vindhyans are the youngest strata in the Purāna group, they come into relation with no fossiliferous rocks older than the Permo-Carboniferous of Europe.
 
 > _[Margin: Grouping of the fossiliferous strata.]_
 > _[Margin: The Upper Palaeozoic break.]_
@@ -3547,7 +3543,7 @@ J. D. HOOKER.
 [^sec-07-fn-009]: (3) *Corallorhiza innata*, *Goodyera repens*, *Spiranthes autumnalis*, *Listera ovata*, *Epipogum aphyllum*, *Cephalanthera ensifolia*, *Epipactis latifolia*, *Orchis latifolia*, *Habenaria viridis*, *Herminium Monorchis*. All these are temperate Western Himālayan; a few are also Eastern.
 [^sec-07-fn-010]: (1) It need hardly be pointed out that throughout this Sketch numbers are approximate only, and are liable to revision.
 [^sec-07-fn-011]: (1) The independent Kingdom of Nepāl, extending for 500 miles between the Eastern and Western Himālayas, is here left out of account, from ignorance of its Flora. Except a very limited collection made in the valley of Kātmāndu by Wallich in 1821, the Flora of Nepāl is all but unknown. Great as are the differences between the Floras of Sikkim and Kumaun, the two meet in Nepāl, as indicated by Wallich's collections, which further contain a considerable number of endemic species.
-[^sec-07-fn-012]: (1) A fourth is devoted to Afghānistān and Baluchistān, which countries not being in British India are not included in this Sketch, except a small area in Baluchistān since acquired. See Appendix B, p. 209.
+- **(1)** A fourth is devoted to Afghānistān and Baluchistān, which countries not being in British India are not included in this Sketch, except a small area in Baluchistān since acquired. See Appendix B, p. 209.
 [^sec-07-fn-013]: (1) Of the Flora of the Mishmi Hills the only account is that of Griffith, who visited them in October to December, 1836, collecting upwards of 900 species of Flowering plants and 224 of Ferns and their allies. According to a list which he drew up and which is published in his ‘Posthumous Papers’ (vol. i, p. 57, Calcutta, 1847), the following is a decad of the largest Natural Orders, with the number of species in each: 1. *Compositae*, 80; 2. *Gramineae*, 73; 3. *Labiatae*, 50; 4. *Orchideae*, 43; 5. *Rubiaceae*, 42; 6. *Acanthaceae*, 38; 7. *Leguminosae*, 31; 8. *Cyperaceae*, 22; 9. *Gesneraceae*, 22; 10. *Euphorbiaceae*, 21. Most of these are presumably from the tropical zone. The predominance of *Compositae* is notable. It was during this visit that Griffith discovered the remarkable stemless and leafless root-parasite *Sapria himalayana*, a near ally of *Rafflesia Arnoldi*, which added the Natural Order *Cytinaceae* to the Himālayan Flora. It has not since been collected.
 [^sec-07-fn-014]: (1) The term ‘tarai’ as used in Sikkim is a misapplication of the word, as understood throughout the Western Himālayan Region. In the latter region a similar belt skirting the foothills is known as the ‘bhābar,’ and the ‘tarai’ is a more or less swampy belt along the foot of the ‘bhābar.’
 [^sec-07-fn-015]: (1) The Order *Platanaceae* is excluded, the Oriental Plane not being indigenous in any part of India.
@@ -4591,7 +4587,7 @@ R. Fick.—*Die sociale Gliederung im nordöstlichen Indien zu Buddha's Zeit* (K
 [^sec-09-fn-007]: (1) *Quart. Jour. Geol. Soc.*, xxix (1873).
 [^sec-09-fn-008]: (2) *Mem. Geol. Survey of India*, xxxi, part ii.
 [^sec-09-fn-009]: (1) *Baluchistān Census Report*, 1901.
-[^sec-09-fn-010]: (1) *Tribes and Castes of Bengal.*
+- **(1)** *Tribes and Castes of Bengal.*
 [^sec-09-fn-011]: (1) The distribution of the most important castes is shown, more generally, in the ethnographic map of the Atlas accompanying the *Gazetteer*.
 [^sec-09-fn-012]: (1) *Laws of Manu*, iii. 149–167.
 [^sec-09-fn-013]: (1) *Die sociale Gliederung im nordöstlichen Indien zu Buddha's Zeit* (1897).
@@ -6730,7 +6726,7 @@ The record of still-births has unfortunately not been maintained generally, but 
 
 > _[Margin: Recorded death-rates.]_
 
-The introductory remarks, and the account given of marriage and the birth-rate, will have prepared the reader for some of the notable characteristics of the mortality figures. The following table affords a review of the death-rates recorded
+The introductory remarks, and the account given of marriage and the birth-rate, will have prepared the reader for some of the notable characteristics of the mortality figures. The following table affords a review of the death-rates recorded [p. 513] in each Province during the twenty years ending with 1900, distinguishing for the second decade between the first and last quinquennia, as famine and epidemic disease, including plague, have disturbed the normal incidence of mortality in the areas noted since 1896.
 
 
 ***Mortality-rates per 1,000 in the Chief Provinces of British India, 1881–1900.***
@@ -6745,10 +6741,6 @@ The introductory remarks, and the account given of marriage and the birth-rate, 
 | Madras . . | 20·5 | 20·7 | 22·1 | { 26·2 { 16·2 | 36·0 | .. |
 | Bombay . . | 26·2 | 29·6 | 41·3[^sec-13-fn-009] | { 70·1 { 20·9 | 35·4 | 2 |
 | Lower Burma . | 17·5 | 20·7 | 26·2 | { 27·5 { 14·7 | 32 | .. |
-
-
-<!-- page: 551 | folio: 513 -->
-in each Province during the twenty years ending with 1900, distinguishing for the second decade between the first and last quinquennia, as famine and epidemic disease, including plague, have disturbed the normal incidence of mortality in the areas noted since 1896.
 
 > _[Margin: Causes which affect them.]_
 

@@ -458,7 +458,7 @@ With regard to the first of the above incidents, I came to know a few days after
 The pujaree, it will thus be seen, is a most deceitful person practising his trade with success among the ignorant villagers. Happily under the benign British rule education is spreading fast, and the intelligence of the country is advancing at a rapid rate, and the day is not far distant when the wretched class of men, one of whom I have in the above pages tried to depict, will soon have vanished off the face of the land.
 
 
-## CHAPTER V: The Panisiva—Account of the dispute between the Panisiva and the potter, and the part played therein by the Brahmin App
+## CHAPTER V: The Panisiva—Account of the dispute between the Panisiva and the potter, and the part played therein by the Brahmin
 
 
 <!-- page: 82 | folio: 74 -->
@@ -600,7 +600,7 @@ Ponny is the name of the *korathy*, who goes about the villages selling mats and
 > Will shine as doth the moon among the stars.
 
 
-## CHAPTER VII: The Indian village constitution—Hindu women—A conversation among the women of the village of Kélambakam—Duriyodana's 
+## CHAPTER VII: The Indian village constitution—Hindu women—A conversation among the women of the village of Kélambakam—Duriyodana's
 
 
 <!-- page: 105 | folio: 97 -->
@@ -982,7 +982,7 @@ The last, but not the least, of the performances which formed a most fitting clo
 Thus ended a pleasant afternoon's amusement. It formed the subject of the daily talk in Kélambakam for several days, and for months afterwards the people had a vivid recollection of this visit of the jugglers to the village.
 
 
-## CHAPTER X: Snake-charmers and animal-tamers—Hindu feeling regarding the serpent—The snake-charmer and his feats—The highly intelli
+## CHAPTER X: Snake-charmers and animal-tamers—Hindu feeling regarding the serpent—The snake-charmer and his feats—The highly
 
 
 <!-- page: 141 | folio: 133 -->
@@ -1098,7 +1098,7 @@ Indian actors are not much respected in society. Their remuneration is small—s
 [^sec-15-fn-001]: (1) *Svayamvara* (literally, *self-choice*)—the election of a husband by a princess or a daughter of a Kshatriya at a public assembly of suitors for the purpose.—*Monier Williams*.
 
 
-## CHAPTER XIII. Feasts and festivals—The Pongal feast—Description of a festival in the temple—The story of the queen who committed s
+## CHAPTER XIII. Feasts and festivals—The Pongal feast—Description of a festival in the temple—The story of the queen who committed
 
 
 <!-- page: 186 | folio: 178 -->

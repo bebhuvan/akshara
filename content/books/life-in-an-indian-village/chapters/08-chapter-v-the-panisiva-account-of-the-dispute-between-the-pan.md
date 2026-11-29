@@ -1,5 +1,5 @@
 ---
-title: "CHAPTER V: The Panisiva—Account of the dispute between the Panisiva and the potter, and the part played therein by the Brahmin App"
+title: "CHAPTER V: The Panisiva—Account of the dispute between the Panisiva and the potter, and the part played therein by the Brahmin"
 chapter_number: "V"
 section_kind: "chapter"
 weight: 8

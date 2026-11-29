@@ -1,5 +1,5 @@
 ---
-title: "CHAPTER X: Snake-charmers and animal-tamers—Hindu feeling regarding the serpent—The snake-charmer and his feats—The highly intelli"
+title: "CHAPTER X: Snake-charmers and animal-tamers—Hindu feeling regarding the serpent—The snake-charmer and his feats—The highly"
 chapter_number: "X"
 section_kind: "chapter"
 weight: 13

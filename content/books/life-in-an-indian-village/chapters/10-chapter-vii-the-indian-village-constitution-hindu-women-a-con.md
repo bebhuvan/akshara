@@ -1,5 +1,5 @@
 ---
-title: "CHAPTER VII: The Indian village constitution—Hindu women—A conversation among the women of the village of Kélambakam—Duriyodana's "
+title: "CHAPTER VII: The Indian village constitution—Hindu women—A conversation among the women of the village of Kélambakam—Duriyodana's"
 chapter_number: "VII"
 section_kind: "chapter"
 weight: 10

@@ -445,7 +445,7 @@ In 1915 the Government of India embarked upon a policy of entering into agreemen
 
 More than three-quarters of the total exports are now sent direct to responsible Governments, and the amount of opium sold by auction at Calcutta, which was 48,000 chests in 1901, fell to 19,840 in 1912, and in 1921 amounted to 705 chests only. Even in respect of this small quantity importing Governments have full power of control, and the Government of India would willingly co-operate in any measures suggested by those Governments in order to make that control more effective.
 
-The table on page 27 gives details of exports to a number of countries since the year 1870, and shows both the enormous diminution of the trade and its present exiguous proportions. The column for China includes also Hong Kong and Macao, and the figures for the years 1914–20 represent exports to those Colonies. As stated above, no Indian opium has been exported to China proper since 1913. The increasing figures for the United Kingdom from 1913 onwards represent medicinal needs
+The table on page 27 gives details of exports to a number of countries since the year 1870, and shows both the enormous diminution of the trade and its present exiguous proportions. The column for China includes also Hong Kong and Macao, and the figures for the years 1914–20 represent exports to those Colonies. As stated above, no Indian opium has been exported to China proper since 1913. The increasing figures for the United Kingdom from 1913 onwards represent medicinal needs [p. 28] caused by the war. At a later stage, in response to urgent appeals, the Government of India sent large quantities of medical opium direct to the Home Government. These are not recorded in the table, but amounted to 10,476 chests in all. No Indian opium has been exported to Great Britain by private merchants since 1916.
 
 
 <!-- page: 31 | folio: 27 -->
@@ -474,10 +474,6 @@ The table on page 27 gives details of exports to a number of countries since the
 | 1917–18 | 855 | 5,174 | — | — | 15 | — | — | — | 60 | 3,050 | 1,800 | — | — | 2,648 | 13,602 | 1917–18 |
 | 1918–19 | 1,001 | 4,003 | — | — | 42 | — | — | — | 70 | 3,490 | 2,400 | — | — | 3,822 | 14,828 | 1918–19 |
 | 1919–20 | 869 | 4,025 | — | — | 35 | — | — | — | 60 | 995 | 2,000 | — | — | 2,525 | 10,509 | 1919–20 |
-
-
-<!-- page: 32 | folio: 28 -->
-caused by the war. At a later stage, in response to urgent appeals, the Government of India sent large quantities of medical opium direct to the Home Government. These are not recorded in the table, but amounted to 10,476 chests in all. No Indian opium has been exported to Great Britain by private merchants since 1916.
 
 The principal importers recorded under the head “ Other Countries” in the table are Japan, Siam and British North Borneo. No opium is exported from India to the United States of America or to Great Britain. The Governments of British North Borneo and Siam both entered into agreements for the direct supply of opium in 1918. During the three calendar years 1918–20 the former has taken 120, 120 and 192 chests, while Siam has imported 1,700 chests annually. Japan, who has not yet entered into an agreement with the Government of India, and therefore purchases at the Calcutta auctions, began to import opium from India in 1911, and has taken the following quantities since that time :—
 

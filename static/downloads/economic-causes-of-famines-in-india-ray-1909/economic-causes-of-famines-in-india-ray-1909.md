@@ -399,7 +399,7 @@ The course of events which has been anticipated is, indeed, only that which has 
 | Central Provinces .. | 50,000 | 6,168 | 698 | 138,000 | 479 | 11 | 22 | 7·7 | 99 |
 
 
-## APPENDIX C: Extracts from the speech of the Hon. Mr. C. P. Ilbert introducing the Bengal Tenancy Bill into the Governor-General's 
+## APPENDIX C: Extracts from the speech of the Hon. Mr. C. P. Ilbert introducing the Bengal Tenancy Bill into the Governor-General's
 
 
 <!-- page: 77 | folio: 71 -->

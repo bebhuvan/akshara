@@ -6309,8 +6309,9 @@ Details for each Major work, and, as a whole, for the Minor works for which capi
 It will be seen that, although many individual works, especially those in Bengal and Bombay, show an insignificant return on the capital outlay, the Major works as a whole have proved a very profitable investment, the net revenue yielding a return of nearly 7 per cent., while the Minor works have been hardly less profitable. A brief description will now be given of the principal state irrigation works in each Province.
 
 > _[Margin: Punjab and Frontier Province]_
+> _[Margin: Major works.]_
 
-No Province presents greater facilities for irrigation than the Punjab with its snow-fed rivers and level plains. The
+No Province presents greater facilities for irrigation than the Punjab with its snow-fed rivers and level plains. The [p. 333] restoration of Fīroz Shāh's Canal on the west bank of the Jumna was commenced during the administration of the Marquis of Hastings (1814-23), and the canal was gradually brought into such a state of efficiency that it was capable of irrigating over 500,000 acres in the year 1870. By reason, however, of its original faulty alignment, this canal, although a very profitable work, caused great injury to the country by water-logging, and could not be extended owing to the insecurity of the supply. In 1870 it was decided that the canal should be wholly remodelled; and the greater part of it has since been re-aligned and reconstructed, while new branches have been made, so that in the famine year 1897-8 it irrigated 764,000 acres.
 
 
 <!-- page: 373 | folio: 331 -->
@@ -6388,12 +6389,6 @@ No Province presents greater facilities for irrigation than the Punjab with its 
 |  | <span class="sc">Grand Total</span> Major Works . . . | 39,52 | 12,222,471 | 6.9 |
 |  | <span class="sc">Grand Total</span> Minor Works (with Capital Accounts) . . | 3,27 | 1,818,448 | 6.0 |
 |  | <span class="sc">Grand Total</span> Major and Minor Works . | 42,79 | 14,040,919 | .. |
-
-
-<!-- page: 375 | folio: 333 -->
-> _[Margin: Major works.]_
-
-restoration of Fīroz Shāh's Canal on the west bank of the Jumna was commenced during the administration of the Marquis of Hastings (1814-23), and the canal was gradually brought into such a state of efficiency that it was capable of irrigating over 500,000 acres in the year 1870. By reason, however, of its original faulty alignment, this canal, although a very profitable work, caused great injury to the country by water-logging, and could not be extended owing to the insecurity of the supply. In 1870 it was decided that the canal should be wholly remodelled; and the greater part of it has since been re-aligned and reconstructed, while new branches have been made, so that in the famine year 1897-8 it irrigated 764,000 acres.
 
 The Bāri Doāb Canal, which takes off from the right bank of the Rāvi at the point where it debouches from the hills, and irrigates large portions of the Gurdāspur, Amritsar, and Lahore Districts, was undertaken almost immediately after the annexation of the Province, and was opened for irrigation in 1860-1, but it has since been greatly enlarged and extended. The Sirhind Canal, which taps the Sutlej at Rūpar, as it emerges from the Siwālik hills, was originally proposed by Sir William Baker in 1841, but the first estimate was only sanctioned in 1870, and the canal was opened by Lord Ripon in 1882. More than one-third of the cost of this canal has been contributed by the three Phulkiān States—Patiāla, Nābha, and Jīnd, which are entitled to a corresponding share of the supply. The canal irrigates large areas in these States, and also in the Farīdkot State and in the British Districts of Ludhiāna and Ferozepore. The Swāt River Canal, in the Peshāwar District of what is now the Frontier Province, is said to have been suggested by Sir Henry Lawrence soon after the annexation of the Punjab, but was first definitely proposed by Sir Henry Durand in December, 1870, and was opened for irrigation in February, 1885.
 

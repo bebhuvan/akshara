@@ -1,5 +1,5 @@
 ---
-title: "Appendix U: Royal Commission on Indian Expenditure: Evidence of Lords Northbrook, Ripon, Lansdowne, Wolseley and Roberts, Sir H. B"
+title: "Appendix U: Royal Commission on Indian Expenditure: Evidence of Lords Northbrook, Ripon, Lansdowne, Wolseley and Roberts, Sir H."
 chapter_number: "APP. U"
 section_kind: "appendix"
 weight: 31
