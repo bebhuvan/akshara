@@ -35,6 +35,7 @@ AUTHOR_SLUG_ALIASES: dict[str, str] = {
 
 LEGACY_PROOFING_APP_URL = "https://akshara-proofing.r-bhuvanesh2007.workers.dev"
 CANONICAL_PROOFING_APP_URL = "https://proof.akshara.ink"
+GITHUB_LIBRARY_REPO = "bebhuvan/akshara-library"
 
 COLLECTION_DEFINITIONS: list[dict[str, Any]] = [
     {
@@ -127,7 +128,7 @@ COLLECTION_DEFINITIONS: list[dict[str, Any]] = [
 ]
 
 _RELEASE_HELPER_TEMPLATE = """#!/usr/bin/env python3
-\"\"\"Upload heavy Print PDF and .originals.pdf camera scan assets to GitHub Releases.\"\"\"
+\"\"\"Upload EPUB, Print PDF, and .originals.pdf camera scan assets to GitHub Releases.\"\"\"
 
 from __future__ import annotations
 
@@ -136,6 +137,7 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import sys
 
 
 def resolve_pipeline_root(cli_root: str | None = None) -> Path:
@@ -148,48 +150,92 @@ def resolve_pipeline_root(cli_root: str | None = None) -> Path:
     return (lib_root.parent / "akshara_new").resolve()
 
 
+def _existing_release_assets(repo: str, tag: str) -> set[str] | None:
+    res = subprocess.run(
+        ["gh", "release", "view", tag, "--repo", repo, "--json", "assets"],
+        capture_output=True,
+        text=True,
+    )
+    if res.returncode != 0:
+        return None
+    data = json.loads(res.stdout or "{}")
+    return {str(a["name"]) for a in (data.get("assets") or []) if a.get("name")}
+
+
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Upload Print & Originals PDFs to GitHub Releases")
-    parser.add_argument("--book", help="Single book_id to upload")
+    parser = argparse.ArgumentParser(description="Upload EPUB, Print PDF & Originals PDFs to GitHub Releases")
+    parser.add_argument("--book", action="append", default=[], help="Book ID(s) to upload/verify (repeatable)")
     parser.add_argument("--pipeline-root", help="Path to akshara_new repository")
     parser.add_argument("--repo", default="bebhuvan/akshara-library", help="Target GitHub repo")
+    parser.add_argument("--clobber", action="store_true", help="Re-upload and overwrite assets that already exist on the release")
+    parser.add_argument("--verify-only", action="store_true", help="Fail if any expected release or asset is missing")
     parser.add_argument("--dry-run", action="store_true", help="Print commands without executing")
     args = parser.parse_args()
 
     lib_root = Path(__file__).resolve().parents[1]
     pipeline_root = resolve_pipeline_root(args.pipeline_root)
     catalog = json.loads((lib_root / "catalog.json").read_text(encoding="utf-8"))
-    books = [b for b in catalog["books"] if not args.book or b["book_id"] == args.book]
+    wanted = set(args.book)
+    books = [b for b in catalog["books"] if not wanted or b["book_id"] in wanted]
 
+    missing_problems: list[str] = []
     for b in books:
         bid = b["book_id"]
         col = b["collection"]
         ed_dir = pipeline_root / "library" / col / bid
+        lib_epub = lib_root / "collections" / col / bid / "epub" / f"{bid}.epub"
+        epub_path = lib_epub if lib_epub.is_file() else (ed_dir / "epub" / f"{bid}.epub")
         print_pdf = ed_dir / "print" / f"{bid}.pdf"
         orig_pdf = pipeline_root / "sources" / f"{bid}.originals.pdf"
-        assets = [str(p) for p in (print_pdf, orig_pdf) if p.is_file()]
-        if not assets:
-            print(f"SKIP {bid}: no heavy PDF assets found under {pipeline_root}")
-            continue
+        candidates = [p for p in (epub_path, print_pdf, orig_pdf) if p.is_file()]
+
         tag = f"edition-{bid}"
+        existing = _existing_release_assets(args.repo, tag)
+
+        if args.verify_only:
+            if existing is None:
+                missing_problems.append(f"{bid}: missing GitHub release {tag}")
+                continue
+            for req_name in (f"{bid}.epub", f"{bid}.pdf"):
+                if req_name not in existing:
+                    missing_problems.append(f"{bid}: release {tag} missing {req_name}")
+            if orig_pdf.is_file() and f"{bid}.originals.pdf" not in existing:
+                missing_problems.append(f"{bid}: release {tag} missing {bid}.originals.pdf")
+            continue
+
+        if not candidates:
+            print(f"SKIP {bid}: no release binary assets found under {pipeline_root}")
+            continue
+
         title = f"{b['title']} ({b.get('publication_year') or 'PD'})"
         notes = (
-            f"Compiled PDF and de-blotted Archive.org camera scan backup for `{bid}`.\\n\\n"
+            f"Typeset EPUB 3, Print PDF, and de-blotted Archive.org camera scan backup for `{bid}`.\\n\\n"
             f"- Tier: `{b['edition_tier']}` ({b['rubric_score']:.1f}/100)\\n"
-            f"- Online Reader: https://akshara.ink/books/{bid}/"
+            f"- Online Reader: https://akshara.ink/books/{bid}/\\n"
+            f"- Proofreading Desk: https://proof.akshara.ink/#book/{bid}\\n"
+            f"- Open Files & Audit Trail: https://github.com/{args.repo}/tree/main/collections/{col}/{bid}"
         )
-        exists = subprocess.run(
-            ["gh", "release", "view", tag, "--repo", args.repo],
-            capture_output=True,
-        ).returncode == 0
-        cmd = (
-            ["gh", "release", "upload", tag, "--repo", args.repo, "--clobber", *assets]
-            if exists
-            else ["gh", "release", "create", tag, "--repo", args.repo, "--title", title, "--notes", notes, *assets]
-        )
-        print(f"[{'UPLOAD' if exists else 'CREATE'}] {tag}: {len(assets)} file(s)")
-        if not args.dry_run:
-            subprocess.run(cmd, check=True)
+        if existing is None:
+            assets = [str(p) for p in candidates]
+            cmd = ["gh", "release", "create", tag, "--repo", args.repo, "--title", title, "--notes", notes, *assets]
+            print(f"[CREATE] {tag}: {', '.join(p.name for p in candidates)}", flush=True)
+            if not args.dry_run:
+                subprocess.run(cmd, check=True)
+        else:
+            to_upload = candidates if args.clobber else [p for p in candidates if p.name not in existing]
+            if not to_upload:
+                continue
+            cmd = ["gh", "release", "upload", tag, "--repo", args.repo, "--clobber", *(str(p) for p in to_upload)]
+            print(f"[UPLOAD] {tag}: {', '.join(p.name for p in to_upload)}", flush=True)
+            if not args.dry_run:
+                subprocess.run(cmd, check=True)
+
+    if args.verify_only:
+        if missing_problems:
+            for item in missing_problems:
+                print(f"MISSING: {item}", file=sys.stderr)
+            sys.exit(f"{len(missing_problems)} GitHub release problem(s) found.")
+        print(f"Verified all {len(books)} GitHub Releases on {args.repo} (EPUB + Print PDF + Scan PDF).")
 
 
 if __name__ == "__main__":
@@ -218,6 +264,113 @@ def _copy_clean_text(src: Path, dst: Path, scrub_fn: Any) -> None:
     dst.write_text(scrub_fn(raw), encoding="utf-8")
 
 
+def _stage_book_audit_trail(
+    pipeline_root: Path,
+    bid: str,
+    title: str,
+    lib_book_dir: Path,
+    scrub_fn: Any,
+    *,
+    audit_git_ref: str | None = None,
+) -> list[str]:
+    """Export scrubbed raw book state, corrections, scan checks, and proof ledger into `audit/`."""
+    import subprocess
+
+    audit_dir = lib_book_dir / "audit"
+    if audit_dir.exists():
+        shutil.rmtree(audit_dir)
+    audit_dir.mkdir(parents=True, exist_ok=True)
+
+    staged_files: list[str] = []
+    allowed_top = {"book.toml", "dossier.md", "scan_record.json", "chapter_map.json", "proof_ledger.json"}
+    allowed_subdirs = {"corrections", "scan_checks"}
+
+    if audit_git_ref:
+        ls_out = subprocess.check_output(
+            ["git", "-C", str(pipeline_root), "ls-tree", "-r", "--name-only", audit_git_ref, f"books/{bid}/"],
+            text=True,
+        ).splitlines()
+        prefix = f"books/{bid}/"
+        for git_path in sorted(ls_out):
+            if not git_path.startswith(prefix):
+                continue
+            rel = git_path[len(prefix) :]
+            parts = Path(rel).parts
+            if not (
+                (len(parts) == 1 and parts[0] in allowed_top)
+                or (len(parts) == 2 and parts[0] in allowed_subdirs and parts[1].endswith(".json"))
+            ):
+                continue
+            raw = subprocess.check_output(
+                ["git", "-C", str(pipeline_root), "show", f"{audit_git_ref}:{git_path}"],
+            ).decode("utf-8", errors="replace")
+            dst = audit_dir / rel
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            dst.write_text(scrub_fn(raw), encoding="utf-8")
+            staged_files.append(rel)
+    else:
+        book_src = pipeline_root / "books" / bid
+        if book_src.is_dir():
+            for top_name in sorted(allowed_top):
+                src_f = book_src / top_name
+                if src_f.is_file():
+                    _copy_clean_text(src_f, audit_dir / top_name, scrub_fn)
+                    staged_files.append(top_name)
+            for sub_name in sorted(allowed_subdirs):
+                sub_src = book_src / sub_name
+                if sub_src.is_dir():
+                    for jf in sorted(sub_src.glob("*.json")):
+                        rel = f"{sub_name}/{jf.name}"
+                        _copy_clean_text(jf, audit_dir / rel, scrub_fn)
+                        staged_files.append(rel)
+
+    audit_readme = [
+        f"# Audit Trail & Proofreading Material — {title}",
+        "",
+        "This folder holds the open provenance, correction, and verification records used to compile this edition:",
+        "",
+        "- `book.toml` — Edition configuration, active extraction run ID, and archive identifier",
+        "- `dossier.md` — Editorial notes, structural peculiarities, and known typography quirks of this copy",
+        "- `scan_record.json` — Original scan SHA-256, leaf count, and Internet Archive provenance",
+    ]
+    if "chapter_map.json" in staged_files:
+        audit_readme.append("- `chapter_map.json` — Explicit chapter and appendix boundary map")
+    if "proof_ledger.json" in staged_files:
+        audit_readme.append("- `proof_ledger.json` — Page-by-page verification ledger and content hashes")
+    if any(f.startswith("corrections/") for f in staged_files):
+        audit_readme.append("- `corrections/` — Anchor-matched diplomatic text, block-type, and table-cell corrections")
+    if any(f.startswith("scan_checks/") for f in staged_files):
+        audit_readme.append("- `scan_checks/` — Dated 300-DPI scan verification records")
+    audit_readme.extend([
+        "",
+        "## How to Help Proofread or Propose a Correction",
+        "",
+        f"1. **Side-by-side in the browser (fastest):** Open [{CANONICAL_PROOFING_APP_URL}/#book/{bid}]({CANONICAL_PROOFING_APP_URL}/#book/{bid}) to inspect any page beside the original camera scan and flag misreadings without an account (or claim & verify pages as an invited volunteer).",
+        "2. **Via GitHub Pull Request:** Check `../PROOFING_BRIEFING.md` and `dossier.md` for open hotspots, verify against the original scan, and open a PR or issue referencing the printed folio and scan leaf.",
+    ])
+    (audit_dir / "README.md").write_text("\n".join(audit_readme) + "\n", encoding="utf-8")
+    return staged_files
+
+
+def _ensure_epub_redirects(redirects_path: Path, book_ids: list[str], repo: str = GITHUB_LIBRARY_REPO) -> None:
+    existing_text = redirects_path.read_text(encoding="utf-8") if redirects_path.is_file() else ""
+    existing_from = {
+        ln.split()[0]
+        for ln in existing_text.splitlines()
+        if ln.strip() and not ln.strip().startswith("#") and len(ln.split()) >= 2
+    }
+    to_add: list[str] = []
+    for bid in sorted(book_ids):
+        old_path = f"/downloads/{bid}/{bid}.epub"
+        if old_path not in existing_from:
+            target = f"https://github.com/{repo}/releases/download/edition-{bid}/{bid}.epub"
+            to_add.append(f"{old_path} {target} 301")
+    if to_add:
+        sep = "" if (not existing_text or existing_text.endswith("\n")) else "\n"
+        header = "# EPUB binary downloads served from GitHub Releases (edition-<book_id>)\n"
+        redirects_path.write_text(existing_text + sep + header + "\n".join(to_add) + "\n", encoding="utf-8")
+
+
 def _rewrite_atlas_reader_url(raw_url: str, chap_slug_map: dict[str, dict[str, str]]) -> str:
     m = re.match(r"^([^/]+)/web/chapters/([^/#]+)\.html(#.*)?$", raw_url.strip())
     if not m:
@@ -241,7 +394,9 @@ def _write_library_book_readme(
     archive_url: str,
     has_datasets: bool,
     fig_count: int,
+    repo: str = GITHUB_LIBRARY_REPO,
 ) -> None:
+    rel_base = f"https://github.com/{repo}/releases/download/edition-{bid}"
     lines = [
         f"# {title}",
         "",
@@ -250,14 +405,16 @@ def _write_library_book_readme(
         f"- **Imprint**: {imprint or 'Public Domain'}",
         f"- **Collection**: `{col}`",
         f"- **Edition Tier**: `{tier}` (**{score:.1f} / 100**)",
+        f"- **Read Online**: https://akshara.ink/books/{bid}/",
+        f"- **Proofreading Desk**: {CANONICAL_PROOFING_APP_URL}/#book/{bid}",
         f"- **Internet Archive Source**: {archive_url or 'N/A'}",
         "",
         "## Files in This Folder",
         "",
+        "- `audit/` — Raw proofreading & provenance trail (`book.toml`, `dossier.md`, `scan_record.json`, `proof_ledger.json`, `corrections/`, `scan_checks/`)",
         "- `EDITORIAL_NOTE.md` — Source scan provenance, what was normalized vs. preserved verbatim",
         "- `EDITION_REPORT.md` — Machine audit, spend telemetry, and validator summary",
         "- `PROOFING_BRIEFING.md` — Open verification notes and hotspots for proofreaders",
-        f"- `epub/{bid}.epub` — Typeset EPUB 3 edition",
         f"- `html/{bid}.html` — Single-page Gutenberg-style HTML edition",
         f"- `markdown/{bid}.md` — Complete Scholarly Markdown",
         f"- `tei/{bid}.tei.xml` — TEI P5 XML archival master",
@@ -268,9 +425,11 @@ def _write_library_book_readme(
         lines.append(f"- `figures/` — {fig_count} cropped archival plates/maps")
     lines.extend([
         "",
-        "## Binary Release Assets",
+        "## Binary Release Assets (`edition-" + bid + "`)",
         "",
-        f"Typeset Print PDF (`{bid}.pdf`) and the de-blotted original camera scan (`{bid}.originals.pdf`) are attached to GitHub Release `edition-{bid}`.",
+        f"- **EPUB 3**: [{bid}.epub]({rel_base}/{bid}.epub)",
+        f"- **Typeset Print PDF**: [{bid}.pdf]({rel_base}/{bid}.pdf)",
+        f"- **Original Camera Scan PDF**: [{bid}.originals.pdf]({rel_base}/{bid}.originals.pdf)",
     ])
     dst.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -286,6 +445,10 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Copy compiled Hugo/asset bundles into akshara_site_v2 and akshara_library")
     parser.add_argument("--pipeline-root", default=str(portable_root / "akshara_new"))
     parser.add_argument("--library-root", default=str(portable_root / "akshara_library"))
+    parser.add_argument("--include-unplated", action="store_true", help="Also sync pipeline books not yet listed in data/covers.toml")
+    parser.add_argument("--audit-and-links-only", action="store_true", help="Refresh audit/ folders, READMEs, EPUB release URLs, redirects, and release helper without overwriting edition text")
+    parser.add_argument("--audit-git-ref", help="Optional git ref in pipeline-root (e.g. 'main') from which to read clean books/<id>/ audit files")
+    parser.add_argument("--prune-library-epubs", action="store_true", help="Remove legacy collections/*/*/epub binaries once uploaded to GitHub Releases")
     args = parser.parse_args()
 
     pipeline_root = Path(args.pipeline_root).expanduser().resolve()
@@ -294,9 +457,111 @@ def main() -> None:
     if str(pipeline_src) not in sys.path:
         sys.path.insert(0, str(pipeline_src))
 
+    import tomllib
     import yaml  # type: ignore[import-untyped]
     from akshara.compiler.covers import generate_cover_assets
     from akshara.compiler.render_hugo import dump_hugo_frontmatter_md, scrub_local_paths
+
+    covers_toml_path = site_root / "data" / "covers.toml"
+    plated_book_ids: set[str] | None = (
+        set(tomllib.loads(covers_toml_path.read_text(encoding="utf-8")).keys())
+        if covers_toml_path.is_file() and not args.include_unplated
+        else None
+    )
+
+    if args.audit_and_links_only:
+        cat_path = library_root / "catalog.json"
+        catalog_doc = json.loads(cat_path.read_text(encoding="utf-8"))
+        catalog_books = list(catalog_doc["books"])
+        total_tables = int(catalog_doc.get("total_tables") or 0)
+        audited_count = 0
+        for b in catalog_books:
+            bid = str(b["book_id"])
+            col = str(b["collection"])
+            lib_book_dir = library_root / "collections" / col / bid
+            site_book_idx = site_root / "content" / "books" / bid / "_index.md"
+            idx_fm, idx_body = _parse_frontmatter(site_book_idx.read_text(encoding="utf-8"), yaml)
+            idx_fm["download_epub"] = f"https://github.com/{GITHUB_LIBRARY_REPO}/releases/download/edition-{bid}/{bid}.epub"
+            idx_fm["github_folder_url"] = f"https://github.com/{GITHUB_LIBRARY_REPO}/tree/main/collections/{col}/{bid}"
+            site_book_idx.write_text(dump_hugo_frontmatter_md(idx_fm, idx_body), encoding="utf-8")
+
+            old_site_epub = site_root / "static" / "downloads" / bid / f"{bid}.epub"
+            if old_site_epub.is_file():
+                old_site_epub.unlink()
+            if args.prune_library_epubs and (lib_book_dir / "epub").is_dir():
+                shutil.rmtree(lib_book_dir / "epub")
+
+            _stage_book_audit_trail(
+                pipeline_root,
+                bid,
+                str(b["title"]),
+                lib_book_dir,
+                scrub_local_paths,
+                audit_git_ref=args.audit_git_ref,
+            )
+            audited_count += 1
+            fig_count = sum(1 for p in (lib_book_dir / "figures").iterdir() if p.is_file()) if (lib_book_dir / "figures").is_dir() else 0
+            has_datasets = (lib_book_dir / "datasets" / "datapackage.json").is_file()
+            _write_library_book_readme(
+                lib_book_dir / "README.md",
+                bid=bid,
+                title=str(b["title"]),
+                author=", ".join(b.get("authors") or ["Public Domain"]),
+                year=b.get("publication_year"),
+                imprint=str(idx_fm.get("imprint") or ""),
+                col=col,
+                tier=str(b["edition_tier"]),
+                score=float(b["rubric_score"]),
+                archive_url=str(idx_fm.get("archive_url") or ""),
+                has_datasets=has_datasets,
+                fig_count=fig_count,
+            )
+
+        _ensure_epub_redirects(site_root / "static" / "_redirects", [str(b["book_id"]) for b in catalog_books])
+        readme_lines = [
+            "# Akshara Public-Domain Digital Library (`akshara-library`)",
+            "",
+            f"**{len(catalog_books)} full scholarly editions · {total_tables} structured CSV/JSON statistical tables · CC BY 4.0**",
+            "",
+            "Every edition in this repository is compiled from camera-original Archive.org JP2 scans with 100% diplomatic orthographic fidelity.",
+            "",
+            "## Per-Book Folder Structure",
+            "",
+            "```text",
+            "collections/<collection>/<book_id>/",
+            "  README.md              # Overview, proofing link & direct release links",
+            "  audit/                 # Raw proofreading & audit trail (dossier, corrections, scan_checks, proof_ledger)",
+            "  EDITORIAL_NOTE.md      # Source scan SHA-256 & normalization policy",
+            "  EDITION_REPORT.md      # 100-point rubric breakdown & validator telemetry",
+            "  PROOFING_BRIEFING.md   # Open items for community proofreaders",
+            "  edition_manifest.json  # Machine metadata & provenance tags",
+            "  cover.svg / cover.webp # Contextual series cover",
+            "  html/<book_id>.html    # Single-page Gutenberg-style HTML",
+            "  markdown/<book_id>.md  # Scholarly Markdown",
+            "  tei/<book_id>.tei.xml  # TEI P5 XML archival master",
+            "  figures/*.webp         # Cropped plates & maps",
+            "  datasets/              # Diplomatic 2D + Tidy CSV/JSON tables",
+            "```",
+            "",
+            "Typeset EPUB 3 (`<book_id>.epub`), Print PDF (`<book_id>.pdf`), and de-blotted `.originals.pdf` camera scan backups live under GitHub Releases (`edition-<book_id>`).",
+            "",
+            "## Complete Catalog",
+            "",
+            "| Title | Author(s) | Year | Tier | Rubric | Tables |",
+            "| :--- | :--- | :---: | :--- | ---: | ---: |",
+        ]
+        for b in sorted(catalog_books, key=lambda x: str(x["title"]).lower()):
+            readme_lines.append(
+                f"| [{b['title']}]({b['path']}/README.md) | {', '.join(b['authors'])} | {b['publication_year'] or 'PD'} | "
+                f"`{b['edition_tier']}` | {b['rubric_score']:.1f} | {b['tables_count']} |"
+            )
+        (library_root / "README.md").write_text("\n".join(readme_lines) + "\n", encoding="utf-8")
+        helper_path = library_root / "scripts" / "publish_github_releases.py"
+        helper_path.parent.mkdir(parents=True, exist_ok=True)
+        helper_path.write_text(_RELEASE_HELPER_TEMPLATE, encoding="utf-8")
+        os.chmod(helper_path, 0o755)
+        print(json.dumps({"mode": "audit_and_links_only", "books_updated": audited_count}, indent=2))
+        return
 
     library_root.mkdir(parents=True, exist_ok=True)
     (library_root / "collections").mkdir(parents=True, exist_ok=True)
@@ -331,6 +596,8 @@ def main() -> None:
 
         if manifest.get("blocked") or manifest.get("is_preview") or manifest.get("is_partial_pages"):
             continue
+        if plated_book_ids is not None and bid not in plated_book_ids:
+            continue
         if not (hm_path.is_file() and (hugo_src / "_index.md").is_file()):
             continue
 
@@ -346,11 +613,20 @@ def main() -> None:
             shutil.copy2(src_cov, site_root / "static" / "covers" / f"{bid}{Path(cov_name).suffix}")
             shutil.copy2(src_cov, lib_book_dir / cov_name)
 
-        # 2. Proofing/rubric reports, Markdown, TEI XML, Gutenberg HTML, EPUB 3
+        # 2. Proofing/rubric reports, raw audit trail, Markdown, TEI XML, Gutenberg HTML
         for doc_name in ("EDITORIAL_NOTE.md", "EDITION_REPORT.md", "PROOFING_BRIEFING.md", "edition_manifest.json", "rubric_score.json"):
             src_doc = ed_dir / doc_name
             if src_doc.is_file():
                 _copy_clean_text(src_doc, lib_book_dir / doc_name, scrub_local_paths)
+
+        _stage_book_audit_trail(
+            pipeline_root,
+            bid,
+            str(hm["title"]),
+            lib_book_dir,
+            scrub_local_paths,
+            audit_git_ref=args.audit_git_ref,
+        )
 
         site_dl_dir = site_root / "static" / "downloads" / bid
         site_dl_dir.mkdir(parents=True, exist_ok=True)
@@ -372,11 +648,12 @@ def main() -> None:
             site_html = raw_html.replace("src='../figures/", f"src='/figures/{bid}/").replace('src="../figures/', f'src="/figures/{bid}/')
             (site_dl_dir / f"{bid}.html").write_text(site_html, encoding="utf-8")
 
-        src_epub = ed_dir / "epub" / f"{bid}.epub"
-        if src_epub.is_file():
-            (lib_book_dir / "epub").mkdir(parents=True, exist_ok=True)
-            shutil.copy2(src_epub, lib_book_dir / "epub" / f"{bid}.epub")
-            shutil.copy2(src_epub, site_dl_dir / f"{bid}.epub")
+        # EPUBs are served from GitHub Releases (`edition-<bid>`), never duplicated onto Cloudflare static/downloads
+        old_site_epub = site_dl_dir / f"{bid}.epub"
+        if old_site_epub.is_file():
+            old_site_epub.unlink()
+        if args.prune_library_epubs and (lib_book_dir / "epub").is_dir():
+            shutil.rmtree(lib_book_dir / "epub")
 
         # 3. Figures & CSV/JSON Datasets
         fig_count = 0
@@ -406,6 +683,10 @@ def main() -> None:
 
         # 4. Copy compiled Hugo Markdown bundle & apply site author/redirect aliases
         dst_book = hugo_books_dir / bid
+        existing_date = None
+        if (dst_book / "_index.md").is_file():
+            prev_fm, _ = _parse_frontmatter((dst_book / "_index.md").read_text(encoding="utf-8"), yaml)
+            existing_date = prev_fm.get("date")
         if dst_book.exists():
             shutil.rmtree(dst_book)
         (dst_book / "chapters").mkdir(parents=True, exist_ok=True)
@@ -414,9 +695,13 @@ def main() -> None:
             LEGACY_PROOFING_APP_URL, CANONICAL_PROOFING_APP_URL
         )
         idx_fm, idx_body = _parse_frontmatter(raw_idx, yaml)
+        if existing_date:
+            idx_fm["date"] = existing_date
         aslug = str(hm.get("author_slug") or idx_fm.get("author_slug") or _slugify(str(hm.get("primary_author") or "")))
         aslug = AUTHOR_SLUG_ALIASES.get(aslug, aslug)
         idx_fm["author_slug"] = aslug
+        idx_fm["download_epub"] = f"https://github.com/{GITHUB_LIBRARY_REPO}/releases/download/edition-{bid}/{bid}.epub"
+        idx_fm["github_folder_url"] = f"https://github.com/{GITHUB_LIBRARY_REPO}/tree/main/collections/{col}/{bid}"
         if bid in LEGACY_REDIRECT_MAP:
             idx_fm["aliases"] = [LEGACY_REDIRECT_MAP[bid]]
         (dst_book / "_index.md").write_text(dump_hugo_frontmatter_md(idx_fm, idx_body), encoding="utf-8")
@@ -627,6 +912,7 @@ def main() -> None:
         json.dumps({"version": "akshara-library-v1", "book_count": len(catalog_books), "total_tables": total_tables, "books": catalog_books}, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
+    _ensure_epub_redirects(site_root / "static" / "_redirects", [str(b["book_id"]) for b in catalog_books])
     readme_lines = [
         "# Akshara Public-Domain Digital Library (`akshara-library`)",
         "",
@@ -638,13 +924,13 @@ def main() -> None:
         "",
         "```text",
         "collections/<collection>/<book_id>/",
-        "  README.md              # Overview & direct release links",
+        "  README.md              # Overview, proofing link & direct release links",
+        "  audit/                 # Raw proofreading & audit trail (dossier, corrections, scan_checks, proof_ledger)",
         "  EDITORIAL_NOTE.md      # Source scan SHA-256 & normalization policy",
         "  EDITION_REPORT.md      # 100-point rubric breakdown & validator telemetry",
         "  PROOFING_BRIEFING.md   # Open items for community proofreaders",
         "  edition_manifest.json  # Machine metadata & provenance tags",
         "  cover.svg / cover.webp # Contextual series cover",
-        "  epub/<book_id>.epub    # Typeset EPUB 3",
         "  html/<book_id>.html    # Single-page Gutenberg-style HTML",
         "  markdown/<book_id>.md  # Scholarly Markdown",
         "  tei/<book_id>.tei.xml  # TEI P5 XML archival master",
@@ -652,7 +938,7 @@ def main() -> None:
         "  datasets/              # Diplomatic 2D + Tidy CSV/JSON tables",
         "```",
         "",
-        "Heavy Print PDFs and de-blotted `.originals.pdf` camera scan backups live under GitHub Releases (`edition-<book_id>`).",
+        "Typeset EPUB 3 (`<book_id>.epub`), Print PDF (`<book_id>.pdf`), and de-blotted `.originals.pdf` camera scan backups live under GitHub Releases (`edition-<book_id>`).",
         "",
         "## Complete Catalog",
         "",

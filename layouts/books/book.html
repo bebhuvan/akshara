@@ -64,7 +64,7 @@ for those, the record's own period, places and subjects are shown as two plain l
       {{- end }}
       {{- /* the downloads as one sentence; each address is escaped by the template, never marked safe */}}
       {{- $forms := slice }}
-      {{- with $p.download_epub }}{{ $forms = $forms | append (dict "url" . "name" "EPUB" "dl" true) }}{{ end }}
+      {{- with $p.download_epub }}{{ $forms = $forms | append (dict "url" . "name" "EPUB" "dl" (not (hasPrefix . "http"))) }}{{ end }}
       {{- with $p.download_pdf }}{{ $forms = $forms | append (dict "url" . "name" "PDF") }}{{ end }}
       {{- with $p.download_html }}{{ $forms = $forms | append (dict "url" . "name" "a single web page" "dl" true) }}{{ end }}
       {{- if $forms }}{{ $last := sub (len $forms) 1 }}
@@ -205,13 +205,14 @@ for those, the record's own period, places and subjects are shown as two plain l
       <div class="ed-cols">
         <div>
           {{- $read := slice }}{{ $study := slice }}
-          {{- with $p.download_epub }}{{ $read = $read | append (dict "url" . "name" "EPUB" "what" "for e-readers and phones" "dl" true) }}{{ end }}
+          {{- with $p.download_epub }}{{ $read = $read | append (dict "url" . "name" "EPUB" "what" "for e-readers and phones" "dl" (not (hasPrefix . "http"))) }}{{ end }}
           {{- with $p.download_pdf }}{{ $read = $read | append (dict "url" . "name" "Print PDF" "what" "set for paper") }}{{ end }}
           {{- with $p.download_html }}{{ $read = $read | append (dict "url" . "name" "One page" "what" "the whole book as a single web page you can save and read offline" "dl" true) }}{{ end }}
           {{- with $p.download_source_pdf }}{{ $study = $study | append (dict "url" . "name" "The scan" "what" "the photographs of the copy, as a PDF") }}{{ end }}
           {{- with $p.download_datasets }}{{ $study = $study | append (dict "url" . "name" "Tables" "what" (printf "all %v, as CSV, with a data package" ($p.tables_count | default (len $p.tables_list)))) }}{{ end }}
           {{- with $p.download_md }}{{ $study = $study | append (dict "url" . "name" "Markdown" "what" "plain text" "dl" true) }}{{ end }}
           {{- with $p.download_tei }}{{ $study = $study | append (dict "url" . "name" "TEI XML" "what" "the archival master" "dl" true) }}{{ end }}
+          {{- with $p.github_folder_url }}{{ $study = $study | append (dict "url" . "name" "GitHub folder" "what" "raw files, corrections and audit trail") }}{{ end }}
           {{- if or $read $study }}
           {{- with $read }}
           <h3 class="ed-h">To read elsewhere</h3>

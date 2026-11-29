@@ -205,6 +205,18 @@ class TheOriginal(unittest.TestCase):
     def test_the_one_page_file_says_what_it_is(self):
         self.assertIn("a single web page you can save and read offline", self.html)
 
+    def test_every_v6_book_links_its_github_folder_and_serves_epub_from_github_releases(self):
+        self.assertEqual(list((PUBLIC / "downloads").rglob("*.epub")), [])
+        for record in (ROOT / "content/books").glob("*/_index.md"):
+            txt = record.read_text(encoding="utf-8")
+            if 'edition_tier: "v1_archive"' in txt:
+                continue
+            bid = record.parent.name
+            html_txt = (PUBLIC / "books" / bid / "index.html").read_text(encoding="utf-8")
+            self.assertIn(f"https://github.com/bebhuvan/akshara-library/tree/main/collections/", html_txt, bid)
+            self.assertIn("raw files, corrections and audit trail", html_txt, bid)
+            self.assertIn(f"https://github.com/bebhuvan/akshara-library/releases/download/edition-{bid}/{bid}.epub", html_txt, bid)
+
 
 class ReadingType(unittest.TestCase):
     """A face a reader has not chosen is never fetched: Clear and Plain are named only under [data-type] (D36)."""

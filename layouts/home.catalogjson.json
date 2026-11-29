@@ -34,6 +34,8 @@
     "subjects" ($p.subjects | default slice)
     "archive_id" ($p.archive_id | default "")
     "archive_url" ($p.archive_url | default "")
+    "github_folder_url" ($p.github_folder_url | default "")
+    "proofing_url" ($p.proofing_url | default "")
     "date_published_online" (cond (not .page.Date.IsZero) (.page.Date.Format "2006-01-02") "")
     "downloads" $dl
   -}}

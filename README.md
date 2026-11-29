@@ -74,14 +74,16 @@ git config core.hooksPath .githooks
 
 ## Add a book
 
-1. Make the edition in the pipeline, then copy it in with `scripts/sync_from_pipeline.py`.
+1. Make the edition in the pipeline (`../akshara_new`).
 2. Give it the next number in `data/series.toml`. The build stops until you do.
 3. Make sure its `archetype` is one of the eight shelves in `data/shelves.toml`. The build stops if not.
 4. Give it a cover in `data/covers.toml` (see `docs/VISUAL_GRAMMAR.md`, Covers). If it has a picture of its
    own, add the picture's source and crop to `data/plate_sources.toml` and make it with
    `uv run scripts/make_plates.py --only <key>`. The check stops the build if the cover is missing or its
    picture comes from another book.
-5. Run `./verify`.
+5. Run `python3 scripts/publish_and_verify_shelf.py --remote-d1` to copy the edition and its `audit/` trail into
+   `../akshara_library`, upload the EPUB, Print PDF and scan PDF to GitHub Releases (`edition-<id>`), seed the
+   book onto `proof.akshara.ink`, and run `./verify` across both repositories.
 
 ## Deploy
 

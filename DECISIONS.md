@@ -574,3 +574,21 @@ site (no reader needs them).
 
 **Open.** Picture covers show no author's name, as on the site; e-book covers usually do. The italic year line
 touches the picture on two *English Factories* volumes (1637–1641, 1651–1654), on the site as well.
+
+## D40: Per-book GitHub folders on every book page, and EPUBs served from GitHub Releases (2026-11-29)
+
+**Decision.** Every v6 book page links to its open folder in `bebhuvan/akshara-library` (`github_folder_url`, which now
+also carries `audit/` with `book.toml`, `dossier.md`, `scan_record.json`, `proof_ledger.json`, `corrections/` and
+`scan_checks/`), both in "How this text was read" beside the proofreading-desk invitation and under "This edition → For
+study". EPUB binaries (`<id>.epub`) move off `static/downloads/` onto GitHub Releases (`edition-<id>`, alongside the
+Print PDF and original scan PDF), with `301` redirects from `/downloads/<id>/<id>.epub` in `static/_redirects`.
+`scripts/check_limits.py` enforces 90% of Cloudflare's 25 MiB per-file static-asset limit.
+
+**Why.** `github_folder_url` was already written into every book's front matter by `sync_from_pipeline.py` without being
+shown to readers or proofreaders. Meanwhile `static/downloads/` carried 139 MB of duplicate EPUBs, one of them at
+24.5 MiB—within 500 KB of Cloudflare Workers Static Assets' hard 25 MiB per-file ceiling—while GitHub Releases already
+serves binary downloads up to 2 GB at zero cost.
+
+**Rejected.** Compressing scan or print PDFs under 25 MB to fit inside Git or Cloudflare (lossy compression degrades
+300-DPI fine print needed for proofreading). Duplicating binary e-books on Cloudflare when GitHub Releases already
+serves them with `Content-Disposition: attachment`.

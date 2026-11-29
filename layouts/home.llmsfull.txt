@@ -43,7 +43,7 @@
 {{- with $p.archive_url }}
 - **Source Scan (Internet Archive)**: {{ . }}
 {{- end }}
-- **Downloads**:{{ with $p.download_md }} Markdown: {{ $base }}{{ . }}{{ end }}{{ with $p.download_tei }} | TEI XML: {{ $base }}{{ . }}{{ end }}{{ with $p.download_epub }} | EPUB: {{ $base }}{{ . }}{{ end }}{{ with $p.download_pdf }} | PDF: {{ . }}{{ end }}{{ with $p.download_datasets }} | Data Package JSON: {{ $base }}{{ . }}{{ end }}
+- **Downloads**:{{ with $p.download_md }} Markdown: {{ cond (hasPrefix . "http") . (printf "%s%s" $base .) }}{{ end }}{{ with $p.download_tei }} | TEI XML: {{ cond (hasPrefix . "http") . (printf "%s%s" $base .) }}{{ end }}{{ with $p.download_epub }} | EPUB: {{ cond (hasPrefix . "http") . (printf "%s%s" $base .) }}{{ end }}{{ with $p.download_pdf }} | PDF: {{ . }}{{ end }}{{ with $p.download_datasets }} | Data Package JSON: {{ cond (hasPrefix . "http") . (printf "%s%s" $base .) }}{{ end }}{{ with $p.github_folder_url }} | GitHub Folder & Audit Trail: {{ . }}{{ end }}
 {{- if $chapters }}
 - **Chapters ({{ len $chapters }})**:
 {{- range $chapters }}{{ $cn := partial "chapter/name.html" . }}
