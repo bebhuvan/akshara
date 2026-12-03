@@ -15,7 +15,7 @@
     "value_numeric": null,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -33,7 +33,7 @@
     "value_numeric": null,
     "unit": "",
     "is_null_or_leader": true,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -51,7 +51,7 @@
     "value_numeric": 233.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -69,7 +69,7 @@
     "value_numeric": 262.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -87,7 +87,7 @@
     "value_numeric": 297.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -105,7 +105,7 @@
     "value_numeric": 314.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -123,7 +123,7 @@
     "value_numeric": null,
     "unit": "",
     "is_null_or_leader": true,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -141,7 +141,7 @@
     "value_numeric": null,
     "unit": "",
     "is_null_or_leader": true,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -159,7 +159,7 @@
     "value_numeric": 50.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -177,7 +177,7 @@
     "value_numeric": 77.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -195,7 +195,7 @@
     "value_numeric": 73.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -213,7 +213,7 @@
     "value_numeric": 81.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -231,7 +231,7 @@
     "value_numeric": null,
     "unit": "",
     "is_null_or_leader": true,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -249,7 +249,7 @@
     "value_numeric": null,
     "unit": "",
     "is_null_or_leader": true,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -267,7 +267,7 @@
     "value_numeric": 3.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -285,7 +285,7 @@
     "value_numeric": 4.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -303,7 +303,7 @@
     "value_numeric": 4.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -321,7 +321,7 @@
     "value_numeric": 5.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -339,7 +339,7 @@
     "value_numeric": null,
     "unit": "",
     "is_null_or_leader": true,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -357,7 +357,7 @@
     "value_numeric": null,
     "unit": "",
     "is_null_or_leader": true,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -375,7 +375,7 @@
     "value_numeric": 2.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -393,7 +393,7 @@
     "value_numeric": 6.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -411,7 +411,7 @@
     "value_numeric": 10.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -429,7 +429,7 @@
     "value_numeric": 12.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -447,7 +447,7 @@
     "value_numeric": 189.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -465,7 +465,7 @@
     "value_numeric": 193.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -483,7 +483,7 @@
     "value_numeric": 288.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -501,7 +501,7 @@
     "value_numeric": 349.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -519,7 +519,7 @@
     "value_numeric": 384.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -537,7 +537,7 @@
     "value_numeric": 412.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -555,7 +555,7 @@
     "value_numeric": 5.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -573,7 +573,7 @@
     "value_numeric": 11.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -591,7 +591,7 @@
     "value_numeric": 5.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -609,7 +609,7 @@
     "value_numeric": 6.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -627,7 +627,7 @@
     "value_numeric": 5.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -645,7 +645,7 @@
     "value_numeric": 7.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -663,7 +663,7 @@
     "value_numeric": 184.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -681,7 +681,7 @@
     "value_numeric": 182.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -699,7 +699,7 @@
     "value_numeric": 283.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -717,7 +717,7 @@
     "value_numeric": 343.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -735,7 +735,7 @@
     "value_numeric": 379.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-04-administrative",
@@ -753,6 +753,6 @@
     "value_numeric": 405.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   }
 ]

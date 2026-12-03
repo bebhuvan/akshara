@@ -1,5 +1,5 @@
 ---
-title: "VI. Book IX. The Advent of Siva"
+title: "Book IX. The Advent of Siva"
 chapter_number: "48"
 section_kind: "chapter"
 weight: 48

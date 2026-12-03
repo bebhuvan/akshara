@@ -193,7 +193,6 @@ The name of the unit for square measurement in India generally is the *bīgha*, 
 
 #### *II. Cultivation*
 
-- <span class="sc">PAGE</span>
 - Tillage implements . . . . . . . . 11
 - Ploughs . . . . . . . . . 12
 - Scarifiers . . . . . . . . 13
@@ -238,7 +237,6 @@ The name of the unit for square measurement in India generally is the *bīgha*, 
 - Rice-fields and their preparation . . . . . 27
 
 <!-- page: 17 | folio: xi -->
-- <span class="sc">page</span>
 - Methods of sowing . . . . . 27
 - Rice transplanted from seed-beds . . . . 28
 - Broadcast and drilled rice . . . . . 28
@@ -285,7 +283,6 @@ The name of the unit for square measurement in India generally is the *bīgha*, 
 - Early-ripening varieties . . . . . 43
 
 <!-- page: 18 | folio: xii -->
-- <span class="sc">Page</span>
 - Deterioration of Indian cotton . . . . . 44
 - Exotics . . . . . . . 44
 - Areas of production . . . . . . 45
@@ -332,7 +329,6 @@ The name of the unit for square measurement in India generally is the *bīgha*, 
 - Manuring . . . . . . . 61
 
 <!-- page: 19 | folio: xiii -->
-- <span class="sc">PAGE</span>
 - Tillage . . . . . . . . 61
 - Seed-selection . . . . . . . 61
 - Plucking . . . . . . . . 61
@@ -379,7 +375,6 @@ The name of the unit for square measurement in India generally is the *bīgha*, 
 - Trade . . . . . . . . 74
 
 <!-- page: 20 | folio: xiv -->
-- <span class="sc">page</span>
 - Vegetables . . . . . . . . 75
 - Fruits . . . . . . . . . 75
 - Mango and *mahuā* . . . . . . 76
@@ -426,7 +421,6 @@ The name of the unit for square measurement in India generally is the *bīgha*, 
 - Horse fairs . . . . . . . . 88
 
 <!-- page: 21 | folio: xv -->
-- <span class="sc">PAGE</span>
 - Mules and donkeys . . . . . . 88
 - Camels . . . . . . . . 89
 - Tabulated statistical figures . . . . . 89
@@ -472,7 +466,6 @@ carts, 1903–4 . . . . 101
 - Protection from man . . . . . . 113
 
 <!-- page: 22 | folio: xvi -->
-- <span class="sc">PAGE</span>
 - Protection from fire . . . . . . . 113
 - Protection from cattle . . . . . . . 115
 - Natural regeneration . . . . . . . 116
@@ -520,7 +513,6 @@ carts, 1903–4 . . . . 101
 - The Sātpurā group of fields . . . . . 134
 
 <!-- page: 23 | folio: xvii -->
-- <span class="sc">PAGE</span>
 - The Mohpāni field . . . . 135
 - The Godāvari belt of Gondwāna rocks . . . 135
 - The Warorā field . . . . . 135
@@ -567,7 +559,6 @@ carts, 1903–4 . . . . 101
 - Tungsten . . . . . . . 148
 
 <!-- page: 24 | folio: xviii -->
-- <span class="sc">PAGE</span>
 - Titanium and molybdenum . . . . . . . 148
 - Aluminium . . . . . . . . . 148
 - Building stone . . . . . . . . 148
@@ -614,7 +605,6 @@ carts, 1903–4 . . . . 101
 - Jadeite . . . . . . . . 163
 
 <!-- page: 25 | folio: xix -->
-- <span class="sc">page</span>
 - Labour . . . . . . . 163
 - Effect of coal-mining on the population . . . 163
 - Source of the colliers . . . . . 164
@@ -708,7 +698,6 @@ carts, 1903–4 . . . . 101
 - Bristles . . . . . . 193
 
 <!-- page: 27 | folio: xxi -->
-- <span class="sc">PAGE</span>
 - Feathers . . . . . . . . . 193
 - Coral . . . . . . . . . 193
 - Shell industries . . . . . . . 194
@@ -756,7 +745,6 @@ carts, 1903–4 . . . . 101
 - Centres of production . . . . . 213
 
 <!-- page: 28 | folio: xxii -->
-- <span class="sc">PAGE</span>
 - Manufactures and mills . . . . . 213
 - Pile carpets . . . . . . 214
 - Carpet-weaving in Northern India . . . . 215
@@ -849,7 +837,6 @@ Bengal . . . . . . 230
 - Stone-carving . . . . . 241
 
 <!-- page: 30 | folio: xxiv -->
-- <span class="sc">page</span>
 - Carving of small articles . . . . . 242
 - Lapidary work . . . . . . 242
 - Jade . . . . . . 242
@@ -899,7 +886,6 @@ Bengal . . . . . . 230
 - Improvements after 1858 . . . . 262
 
 <!-- page: 31 | folio: xxv -->
-- <span class="sc">PAGE</span>
 - Cost of transit to Europe . . . . . . 262
 - Fiscal system; sea customs . . . . . . 263
 - Internal duties . . . . . . . . 263
@@ -946,7 +932,6 @@ Bengal . . . . . . 230
 - Exports. Indian merchandise . . . . . 281
 
 <!-- page: 32 | folio: xxvi -->
-- <span class="sc">PAGE</span>
 - Manufactured goods . . . . . . 281
 - Cotton . . . . . . 281
 - Jute . . . . . . 282
@@ -996,7 +981,6 @@ Bengal . . . . . . 230
 - Countries with which trade is carried on . . . 299
 
 <!-- page: 33 | folio: xxvii -->
-- <span class="sc">PAGE</span>
 - Nature of external land trade . . . . . 299
 - Obstacles to development . . . . . 299
 - Kashmīr . . . . . . . 300
@@ -1041,7 +1025,6 @@ in 1899–1900 and 1904–5 . . . . 312
 1904–5 . . . . . . . 313
 
 <!-- page: 34 | folio: xxviii -->
-- PAGE
 - Table VII. Imports into British Provinces and Native States in 1899–1900 and 1904–5 . . 314
 - „ VIII. Trade of the Provincial blocks, 1903–4 . 314
 - „ IX. Trade of ports with the Provincial blocks, 1903–4 . . . . . 315
@@ -1084,7 +1067,6 @@ in 1899–1900 and 1904–5 . . . . 312
 - Madras Major works . . . . . . 338
 
 <!-- page: 35 | folio: xxix -->
-- <span class="sc">PAGE</span>
 - Minor works in Madras . . . . . . . 339
 - Scope for future extension . . . . . 339
 - Bengal . . . . . . . . 340
@@ -1180,7 +1162,6 @@ means of famine protection . . . . . 353
 - Difficulty of applying remedy in India . . . 383
 
 <!-- page: 37 | folio: xxxi -->
-- <span class="sc">PAGE</span>
 - Character of construction . . . . . . 383
 - Coaching stock . . . . . . . 384
 - Goods stock . . . . . . . 384
@@ -1229,7 +1210,6 @@ century . . . . . . . . 402
 
 ##### *Appendix*
 
-- <span class="sc">PAGE</span>
 - Table I. General results of working . . . . 411
 - „ II. Mileage open for traffic at different periods, with
 total outlay . . . . . 411
@@ -1273,7 +1253,6 @@ foreign countries . . . . . . 420
 - Embossed envelopes and postcards . . . . 424
 
 <!-- page: 39 | folio: xxxiii -->
-- <span class="sc">page</span>
 - Postal arrangements in Native States . . . . 424
 - Present organization of the department . . . . 425
 - District Post . . . . . . 426
@@ -1330,7 +1309,6 @@ foreign countries . . . . . . 420
 
 ##### *I. Rents*
 
-- <span class="sc">PAGE</span>
 - Origin and development of Indian rents . . . . 447
 - The Rent Act of 1859. ‘Occupancy’ and ‘non-occupancy’ tenants . . . . . . 448
 - Subsequent legislation in zamīndāri Provinces . . . 449
@@ -1375,7 +1353,6 @@ imports . . . . . . . . 462
 
 ##### *Wages*
 
-- <span class="sc">PAGE</span>
 - The official returns . . . . . 466
 - Payment of wages in kind . . . . 467
 - Difficulties in using the wages returns . . . 468
@@ -1431,7 +1408,6 @@ main causes of efficiency in famine relief . . 482
 
 ##### *III. History of the Chief Famines, and of Famine Relief*
 
-- PAGE
 - (1) Famine during the administration of the East India
 Company . . . . . . . 483
 - Prices and food-supply . . . . . 484

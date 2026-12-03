@@ -153,7 +153,6 @@ January, 1908.
 - Multiplicity of Hindu religions—Brahmanism—Buddhism—Profound hold of religion upon the Hindu mind—Hindu life dominated by religious institutions—The four stages of life—The institution of caste—Caste then and now—Symptoms of revulsion against caste—Other pernicious religious institutions—Continuity of India's religious history—Date of the conception of *ṛta*, or “cosmic order”—Close relationship of the religions of India and Persia— Slight connection between India and Persia in secular history—The Parsis in India—Close relation between Veda and Avesta—The Veda and the Indo-European period—The Veda as a whole—The date of the Veda—Its great uncertainty—Nature of Vedic tradition—The Çrotriyas, or “Oral Traditionalists”— Uncertain character of Vedic life and institutions— Origin of the Veda—Contents of Vedic literature as a whole—The four Vedas—The Rig-Veda—The books of the Rig-Veda—Theme and character of the Rig-Veda—A hymn to Goddess Dawn—The Yajur-Veda—Character of the *yajus*-formulas—The Sāma-Veda—Origin and purpose of the Sāma-Veda—The Atharva-Veda—Contents of the Atharva-Veda— Religious Quality of the Atharva-Veda — Two Atharvan hymns — The Brāhmaṇa Texts — Some legends of the Brāhmanas—The Āraṇyakas, or “Forest Treatises”—The Upanishads—Literary history
 
 <!-- page: 24 | folio: xii -->
-- <span class="sc">pages</span>
 - of the Upanishads—The Upanishads in the West
 —Critical estimate of the Upanishads............ 1-59
 
@@ -190,7 +189,6 @@ The Thunderer—The Vedic Açvins, or "Horsemen,"
 the two Sons of Heaven—The Dioscuri in Greek
 
 <!-- page: 25 | folio: xiii -->
-- <span class="sc">pages</span>
 - mythology—The Lettish myth of the two ‘‘Sons of God’’—Common kernel of the myth of the two ‘‘Sons of Heaven’’—The Aryan, or Indo-Iranian period—Important religious ideas common to the two peoples—The dual gods Varuna and Mitra—Ahura Mazda and Varuna—The conception of *ṛta*, or ‘‘cosmic order’’—The Ādityas—Aditi, the mother of the Ādityas—Mitra, a sun god—The sun, the moon, and the planets—The Ādityas and Amesha Spentas—Early ethical concepts among the Indo-Europeans—Varuna and Greek Ouranos (Uranus)—The origin of man—Sundry parents of man—‘‘Father Manu’’—Yama and Yamī, the ‘‘Twins’’—Interlacing of the myths of the first man—The human character of Manu and Yama—Yama, the god of the dead—Soma, the sacrificial drink of the gods—The myth of Soma and the Heavenly Eagle—Value of the preceding reconstructions . . . . . . . . 99–149
 
 #### LECTURE THE FOURTH.
@@ -201,7 +199,6 @@ the two Sons of Heaven—The Dioscuri in Greek
 - The transparent gods: their importance for the study of religion—Father Sky and Daughter Dawn—Sūrya, a god of the sun—Vāta and Vāyu, gods of wind—The most transparent god: Agni, Fire—Agni as the sacrifice fire—Prehistoric gods of fire—Birth and youth of Agni—Agni as god of the morning—New births of Agni—Agni on the altar, the agent of the gods—Priesthood and divinity of Agni—A hymn to Agni—Other myths of the Fire God—The translucent gods: definition of the term—God Vishnu—God Pūshan—God Indra, as an example of an opaque god—Traditional explanation of the myth of Indra and Vritra—Professor Hillebrandt's inter-
 
 <!-- page: 26 | folio: xiv -->
-- <span class="sc">PAGES</span>
 - pretation of the same myth—Renewed definition of
 the religion of the Rig-Veda—Renewed definition of
 Vedic practicalities—Conflicting prayers and sacrifices—The conception of faith—Faith related to
@@ -238,7 +235,6 @@ Defects of the earlier monotheistic and monistic
 attempts.................................... 208-248
 
 <!-- page: 27 | folio: xv -->
-- <span class="sc">pages</span>
 
 #### <span class="sc">lecture the sixth.</span>
 
@@ -1080,9 +1076,9 @@ I am mindful of the relative insecurity of prehistoric reconstructions : they mu
 [^sec-07-fn-043]: (3) Rig-Veda 1.96.2; 10.53.6.
 [^sec-07-fn-044]: (1) See Bergaigne, *La Religion Védique*, vol. i., p. 59 *ff.*
 [^sec-07-fn-045]: (2) Compare Tacitus, *Germania*, chapter 2: "They [the Germans] honor Tuisto, a god who has sprung from the earth, and his son Mannus, as the originators and founders of the race."
-[^sec-07-fn-046]: (1) *Journal of the American Oriental Society*, xv., 172 *ff*.
+- **(1)** *Journal of the American Oriental Society*, xv., 172 *ff*.
 [^sec-07-fn-047]: (1) *Cf.* the classical Pasiphaë myth.
-[^sec-07-fn-048]: (1) Atharva-Veda 18. 3. 13.
+- **(1)** Atharva-Veda 18. 3. 13.
 [^sec-07-fn-049]: (2) Rig-Veda 9. 113. 8.
 [^sec-07-fn-050]: (3) Atharva-Veda 3. 28. 5; 6. 120. 3.
 [^sec-07-fn-051]: (1) See the author in *Journal of the American Oriental Society*, xvi., 1 *ff.* For analogous conceptions in Greek mythology, see Usener in *Rheinisches Museum*, lx., 24 *ff.* For winged lightning see Jacobsthal, *Der Blitz in der Orientalischen und Griechischen Kunst*, p. 19, 25 *ff.*, 36 *ff.*, 42.
@@ -1569,7 +1565,7 @@ For the history of the human mind this last outcome, present in the ancient lite
 [^sec-08-fn-043]: (1) “ Like (a cow) her calf so do the poets lick (the gods) with their prayers,” says Rig-Veda 10. 123. 1.
 [^sec-08-fn-044]: (1) Rig-Veda 8. 21. 6 puts this baldly to god Indra : " We cite you hither with this prayer ; don't bethink yourself a minute. We have wishes, you have gifts. Here we are with our songs."
 [^sec-08-fn-045]: (2) See above p 86.
-[^sec-08-fn-046]: (1) Rig-Veda 8. 6. 11 ; *cf.* 8. 44. 12 ; 8. 76. 6.
+- **(1)** Rig-Veda 8. 6. 11 ; *cf.* 8. 44. 12 ; 8. 76. 6.
 [^sec-08-fn-047]: (2) Rig-Veda 8. 95. 5.
 [^sec-08-fn-048]: (1) Rig-Veda 10.66. 5.
 [^sec-08-fn-049]: (2) *Ibid.*, 1. 37. 4 ; 8. 32. 7.
@@ -1842,7 +1838,7 @@ All this is far from being the final form of the [p. 247] higher religion. When 
 [^sec-09-fn-018]: (1) Rig-Veda 1. 164 and 10. 129.
 [^sec-09-fn-019]: (1) Rig-Veda 7. 6. 3 and 5. 2. 3. ; 10. 48. 7.
 [^sec-09-fn-020]: (1) See above, p. 126.
-[^sec-09-fn-021]: (1) Rig-Veda 1. 164. 46.
+- **(1)** Rig-Veda 1. 164. 46.
 [^sec-09-fn-022]: (2) *Allgemeine Geschichte der Philosophie*, vol. i., part i, p. 106.
 [^sec-09-fn-023]: (1) *Proceedings of the American Oriental Society*, vol. xi., p. cxi.
 [^sec-09-fn-024]: (2) *History of Philosophy*, vol. i., part i, pp. 119 and 126.
@@ -1854,7 +1850,7 @@ All this is far from being the final form of the [p. 247] higher religion. When 
 [^sec-09-fn-030]: (2) 10\. 71. 1
 [^sec-09-fn-031]: (3) 10\. 125
 [^sec-09-fn-032]: (1) See the author, *Journal of the German Oriental Society*, vol. xlviii., p. 599.
-[^sec-09-fn-033]: (1) 19\. 53 and 54.
+- **(1)** 19\. 53 and 54.
 
 
 ## Lecture VI.—The Final Philosophy of the Veda

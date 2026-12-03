@@ -1,5 +1,5 @@
 ---
-title: "INTRODUCTORY NOTES"
+title: "Introductory Notes"
 chapter_number: "FRONTMATTER"
 section_kind: "frontmatter"
 weight: 3
@@ -12,7 +12,7 @@ footnotes_count: 0
 tables_count: 0
 book_id: "imperial-gazetteer-of-india-vol-04-administrative"
 archive_id: "imperialgazette04hunt"
-edition_tier: "community"
+edition_tier: "machine_checked"
 edition_generation: "v6"
 proofing_base_url: "https://proof.akshara.ink"
 proofing_url: "https://proof.akshara.ink/#desk/imperial-gazetteer-of-india-vol-04-administrative/13"

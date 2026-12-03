@@ -1,5 +1,5 @@
 ---
-title: "VI. Book X. The Boar Hunt"
+title: "Book X. The Boar Hunt"
 chapter_number: "49"
 section_kind: "chapter"
 weight: 49

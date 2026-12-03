@@ -1,5 +1,5 @@
 ---
-title: "ECONOMICS IN INDIA"
+title: "Economics in India"
 chapter_number: "01"
 section_kind: "chapter"
 weight: 1
@@ -19,7 +19,7 @@ proofing_url: "https://proof.akshara.ink/#desk/economics-in-india-inaugural-lect
 next: "/books/economics-in-india-inaugural-lecture-jevons-1915/chapters/02-economics-in-india/"
 ---
 
-<div class="page-rail-marker" id="page-3"><button type="button" class="folio-trigger" data-page="3" data-folio="3" data-scan="https://archive.org/download/economicsinindia00jevorich/page/n2_w1400.jpg" aria-label="Inspect scan for page 3">[p. 3]</button></div><h2 class="sec-h1">INAUGURAL LECTURE</h2><div class="prose-unit"><p class="prose-p">BY H. STANLEY JEVONS, M.A., F.S.S.</p></div><div class="prose-unit"><p class="prose-p"><em>University Professor of Economics</em></p></div><div class="prose-unit"><p class="imprint-line">PUBLISHED FOR
+<div class="page-rail-marker" id="page-3"><button type="button" class="folio-trigger" data-page="3" data-folio="3" data-scan="https://archive.org/download/economicsinindia00jevorich/page/n2_w1400.jpg" aria-label="Inspect scan for page 3">[p. 3]</button></div><h2 class="sec-h1">INAUGURAL LECTURE</h2><div class="prose-unit"><p class="prose-p prose-opening"><span class="sca">BY H</span>. STANLEY JEVONS, M.A., F.S.S.</p></div><div class="prose-unit"><p class="prose-p"><em>University Professor of Economics</em></p></div><div class="prose-unit"><p class="imprint-line">PUBLISHED FOR
 THE UNIVERSITY OF ALLAHABAD
 BY THE PIONEER PRESS, ALLAHABAD
 1915</p></div><div class="prose-unit"><p class="prose-p">[PRICE, 8 As.]</p></div><div class="page-rail-marker" id="page-5"><button type="button" class="folio-trigger" data-page="5" data-folio="5" data-scan="https://archive.org/download/economicsinindia00jevorich/page/n4_w1400.jpg" aria-label="Inspect scan for page 5">[p. 5]</button></div><div class="prose-unit"><p class="imprint-line"><em>Printed in India</em></p></div>

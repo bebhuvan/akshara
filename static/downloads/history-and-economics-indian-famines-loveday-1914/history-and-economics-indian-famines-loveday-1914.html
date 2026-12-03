@@ -13,7 +13,7 @@
 :root{--paper:#fdfcf9;--ink:#1d1b18;--ink2:#5d574f;--ink3:#8d857a;--rule:#dcd6ca;--accent:#6d2a2a;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--paper:#191816;--ink:#e6e1d8;--ink2:#b0a99d;--ink3:#857e73;--rule:#3a3631;--accent:#d9a3a3}}
 html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}
-body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Gujarati", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
+body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Gujarati", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
   font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal;hyphens:auto;hanging-punctuation:first allow-end}
 main,header.book{max-width:33em;margin:0 auto;padding:0 1.25rem;position:relative}
 a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:.18em}a:hover{text-decoration-color:var(--accent)}
@@ -42,7 +42,8 @@ h3{font-weight:400;font-size:1em;text-align:center;letter-spacing:.06em;margin:2
 main p{margin:0;text-align:left}
 main p+p{text-indent:1.15em}
 p.imprint{text-align:center;text-indent:0!important}
-.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.05em}
+.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.03em}
+.unclear{border-bottom:1px dashed var(--accent);background:rgba(110,36,43,.06)}
 b,strong{font-weight:700}
 blockquote{margin:1em 0 1em 1.4em;font-size:.95em}
 blockquote p{text-indent:0!important}
@@ -53,7 +54,15 @@ blockquote.epi{margin:0 0 2em;color:var(--ink2)}
 .stanza .sn{display:block;font-size:.78em;color:var(--ink3);margin-bottom:.35em;letter-spacing:.04em}
 .stanza+p,h3+p,blockquote+p,.table-wrap+p,figure+p{text-indent:0!important}
 p.li{padding-left:1.4em;text-indent:-1.4em!important;margin:.3em 0}
+p.glossary-entry{padding-left:1.4em;text-indent:-1.4em!important;margin:.22em 0;break-inside:avoid}
+.frontmatter-monument{padding-top:1.5em;text-align:center}
+.frontmatter-monument p,.frontmatter-monument h3{text-align:center;text-indent:0!important;margin:.45em 0}
 p.toc{padding-left:1.5em;text-indent:-1.5em!important;font-size:.92em;margin:.15em 0}
+p.toc-linked{display:flex;align-items:baseline;gap:.4em;padding-left:0;text-indent:0!important;font-size:.92em;margin:.2em 0}
+p.toc-linked .toc-leader{flex:1 1 1.4em;border-bottom:1px dotted var(--rule);margin:0 .15em;transform:translateY(-.2em)}
+p.toc-linked .toc-pg{flex:none;font-variant-numeric:lining-nums tabular-nums;text-decoration:none}
+p.toc-linked .toc-pg:hover{text-decoration:underline}
+p.toc-col-head{text-align:right;font-size:.76em;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);padding-left:0;text-indent:0!important}
 ul.index{list-style:none;padding:0;margin:0;font-size:.9em;columns:2 14em;column-gap:2em}
 ul.index li{padding-left:1.2em;text-indent:-1.2em;margin:0 0 .15em;break-inside:avoid}
 ul.index-sub{list-style:none;padding:0 0 0 1.1em;margin:.08em 0 .12em;text-indent:0}
@@ -94,7 +103,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 :target{scroll-margin-top:30vh}
 @media print{:root{--paper:#fff;--ink:#000;--ink2:#444;--ink3:#666;--rule:#ccc;--accent:#000}html,body{background:#fff;color:#000}
   body{font-size:11pt}header.book{break-after:page}.chapter{break-before:page;margin:0}nav.toc{break-after:page}
-  .pg::before{display:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
+  .pg::before{display:none}.unclear{background:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
 </style>
 </head>
 <body>
@@ -108,15 +117,12 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <p class="imp">London: G. Bell and Sons<br>1914</p>
 </header>
 <main>
-<section class="about" aria-label="About this edition"><h2>About Akshara</h2><p>Akshara is a library of India’s public-domain books, set again with care so that anyone may read, study and reuse them freely. Each book is read from photographs of a printed copy, checked against those photographs, and published as web pages, EPUB, PDF, plain text and data, with every page linked to its photograph.</p><p>The book itself is in the public domain. This edition is free to copy, share, adapt and reuse for any purpose, commercial included, as long as you credit Akshara: the transcription and its setting are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. More books, and a way to report an error or help check a page, are at <a href="https://akshara.ink">akshara.ink</a>.</p><h2>The source</h2><p>This text was read from photographs of the copy of the 1914 edition held by Robarts - University of Toronto, made available by the <a href="https://archive.org/">Internet Archive</a>, without whose care for old books this edition could not exist.</p><p>The book was scanned on 23 August 2007, at 500 pixels to the inch, with support from MSN. Turn its pages: <a href="https://archive.org/details/historyeconomics00loveuoft">archive.org/details/historyeconomics00loveuoft</a>.</p><p>Read by machine and checked against the photographs by program; some passages still wait for a reader to check them against the scan. The numbers in the margin are the pages of the printed book, for citing. This book online: <a href="https://akshara.ink/books/history-and-economics-indian-famines-loveday-1914/">akshara.ink/books/history-and-economics-indian-famines-loveday-1914</a>.</p><p>Our copy of the scan: SHA-256 df3c33665f208da14b4dcefd3fe8c578fe07f8f4feaec02ebe78e6664cb96c6f.</p></section>
-<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2><ol><li><span class="lb"></span><a href="#01-frontmatter">Frontmatter</a></li><li><span class="lb"></span><a href="#02-preface">Preface</a></li><li><span class="lb"></span><a href="#03-contents">Contents</a></li><li><span class="lb"></span><a href="#04-introduction">Introduction</a></li><li><span class="lb">CHAPTER I</span><a href="#05-chapter-i-calamities-previous-to-1770">Calamities Previous to 1770</a></li><li><span class="lb">CHAPTER II</span><a href="#06-chapter-ii-calamities-and-the-east-india-company">Calamities and the East India Company</a></li><li><span class="lb">CHAPTER III</span><a href="#07-chapter-iii-calamities-from-the-abolition-of-the-east-india-c">Calamities from the Abolition of the East India Company Until the Present Day</a></li><li><span class="lb">CHAPTER IV</span><a href="#08-chapter-iv-relief-organisation">Relief Organisation</a></li><li><span class="lb">CHAPTER V</span><a href="#09-chapter-v-protective-measures-and-wider-economic-problems">Protective Measures and Wider Economic Problems</a></li><li><span class="lb"></span><a href="#10-appendix-a-list-of-famines">Appendix A: List of Famines</a></li><li><span class="lb"></span><a href="#11-appendix-b-supplementary-notes-and-illustrations">Appendix B: Supplementary Notes and Illustrations</a></li><li><span class="lb"></span><a href="#12-appendix-c-list-of-references">Appendix C: List of References</a></li><li><span class="lb"></span><a href="#13-index">Index</a></li></ol></nav>
-<section class="chapter" id="01-frontmatter" aria-labelledby="01-frontmatter-h">
-<header>
-<h2 id="01-frontmatter-h">Frontmatter</h2></header>
-<hr class="orn">
+<section class="about" aria-label="About this edition"><h2>About Akshara</h2><p>Akshara is a library of India’s public-domain books, set again with care so that anyone may read, study and reuse them freely. Each book is read from photographs of a printed copy, checked against those photographs, and published as web pages, EPUB, PDF, plain text and data, with every page linked to its photograph.</p><p>The book itself is in the public domain. This edition is free to copy, share, adapt and reuse for any purpose, commercial included, as long as you credit Akshara: the transcription and its setting are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. More books, and a way to report an error or help check a page, are at <a href="https://akshara.ink">akshara.ink</a>.</p><h2>The source</h2><p>This text was read from photographs of the copy of the 1914 edition held by Robarts - University of Toronto, made available by the <a href="https://archive.org/">Internet Archive</a>, without whose care for old books this edition could not exist.</p><p>The book was scanned on 23 August 2007, at 500 pixels to the inch, with support from MSN. Turn its pages: <a href="https://archive.org/details/historyeconomics00loveuoft">archive.org/details/historyeconomics00loveuoft</a>.</p><p>Read by machine and checked against the photographs by program; not yet checked by a person, so it may still hold small errors. The numbers in the margin are the pages of the printed book, for citing. This book online: <a href="https://akshara.ink/books/history-and-economics-indian-famines-loveday-1914/">akshara.ink/books/history-and-economics-indian-famines-loveday-1914</a>.</p><p>Our copy of the scan: SHA-256 df3c33665f208da14b4dcefd3fe8c578fe07f8f4feaec02ebe78e6664cb96c6f.</p></section>
+<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2><ol><li><span class="lb"></span><a href="#01-frontmatter">Original Title Leaf</a></li><li><span class="lb"></span><a href="#02-preface">Preface</a></li><li><span class="lb"></span><a href="#03-contents">Contents</a></li><li><span class="lb"></span><a href="#04-introduction">Introduction</a></li><li><span class="lb">Chapter I</span><a href="#05-chapter-i-calamities-previous-to-1770">Calamities Previous to 1770</a></li><li><span class="lb">Chapter II</span><a href="#06-chapter-ii-calamities-and-the-east-india-company">Calamities and the East India Company</a></li><li><span class="lb">Chapter III</span><a href="#07-chapter-iii-calamities-from-the-abolition-of-the-east-india-c">Calamities from the Abolition of the East India Company Until the Present Day</a></li><li><span class="lb">Chapter IV</span><a href="#08-chapter-iv-relief-organisation">Relief Organisation</a></li><li><span class="lb">Chapter V</span><a href="#09-chapter-v-protective-measures-and-wider-economic-problems">Protective Measures and Wider Economic Problems</a></li><li><span class="lb"></span><a href="#10-appendix-a-list-of-famines">Appendix A: List of Famines</a></li><li><span class="lb"></span><a href="#11-appendix-b-supplementary-notes-and-illustrations">Appendix B: Supplementary Notes and Illustrations</a></li><li><span class="lb"></span><a href="#12-appendix-c-list-of-references">Appendix C: List of References</a></li><li><span class="lb"></span><a href="#13-index">Index</a></li></ol></nav>
+<section class="chapter frontmatter-monument" id="01-frontmatter" aria-label="Original Title Leaf">
 <h3><span id="page-5" class="pga"></span><span id="01-frontmatter-pi" class="pg pb" data-n="i" title="Page i of the printed book"></span>THE HISTORY AND ECONOMICS OF INDIAN FAMINES</h3>
 <h3><span id="page-7" class="pga"></span><span id="01-frontmatter-piii" class="pg pb" data-n="iii" title="Page iii of the printed book"></span>THE HISTORY &amp; ECONOMICS OF INDIAN FAMINES</h3>
-<p class="first"><span class="sca">BY A</span>. LOVEDAY, B.A. <span class="sc">Late Scholar of Peterhouse, Cambridge</span></p>
+<p>BY A. LOVEDAY, B.A. <span class="sc">Late Scholar of Peterhouse, Cambridge</span></p>
 <figure><img src="https://akshara.ink/figures/history-and-economics-indian-famines-loveday-1914/fig-001_p0007.webp" alt="Publisher&#x27;s printer mark: a bell tied to an anchor with decorative foliage." loading="lazy"></figure>
 <p class="imprint">LONDON<br>G. BELL AND SONS LTD.<br>1914</p>
 <h3><span id="page-9" class="pga"></span><span id="01-frontmatter-pv" class="pg pb" data-n="v" title="Page v of the printed book"></span>ESSAY</h3>
@@ -128,7 +134,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <header>
 <h2 id="02-preface-h">Preface</h2></header>
 <hr class="orn">
-<p class="first"><span id="page-11" class="pga"></span><span id="02-preface-pvii" class="pg pb" data-n="vii" title="Page vii of the printed book"></span><span class="sc">The</span> following attempt to sketch the history of past famines in India had its origin in an essay which was awarded the Le Bas Prize in 1913. But, with the permission of the adjudicators, I have made considerable alterations both in scope and method. In order to estimate in any way adequately the value of the work performed by the British and preceding governments in their struggles against those natural calamities to which India is periodically subject, it is necessary to consider not merely the actual details of relief organisation, or of works of protection against droughts, but also the economic evolution of that country, and the extent to which that evolution has influenced this work, or been modified by it. It has therefore been deemed advisable, after tracing the history of famines in the first four chapters, to extend the radius of the inquiry and outline some of the main features of the agricultural and industrial changes which have taken place in India within the last century. With this object in view Chapter V. has been completely reconstructed. It is in intent neither a criticism nor, strictly speaking, an historical account, but rather an attempt to discover and trace the growth of those forces which have modified the economic life <span id="page-12" class="pga"></span><span id="02-preface-pviii" class="pg" data-n="viii" title="Page viii of the printed book"></span> of India, and affected the treatment of her “calamities.” Comparatively slight use has been made of statistics, because the accuracy of older records and estimates becomes more and more questionable as history recedes into the dimmer light of the past; and it is scarcely possible to calculate at any given date the allowance which should be made for this element of doubt. On the other hand special care has been taken to verify any statements taken from works other than official publications, and when such verification has proved impossible the fact is made clear either in the text itself, or in footnotes. But the official publications themselves present certain peculiarities, which seem to demand a word of preliminary explanation. It is the inevitable result of every foreign dominion, however excellent in itself, that it should suffer violent and continual opposition. Only to a limited degree can it base its power on public opinion and consent. But tacit, qualified, and uninspiring as the sympathy of its subjects must be, it is as essential to success and more negatively powerful than the force of the sword itself. In a democratic government the opposition is constitutionalised; in a bureaucratic or despotic, it is revolutionary. Placed, as it is then, between the paramount necessity of winning such sympathy as it can on the one side, and of defending itself against the attacks of its critics on the other, it is inevitable that the government of India should mingle something of the spirit of a party pamphlet in certain of its official publications. To bear in mind when reading its reports that, in some instances, it has attempted to prove <span id="page-13" class="pga"></span><span id="02-preface-pix" class="pg" data-n="ix" title="Page ix of the printed book"></span> a case as well as to state facts is no reflection on the sterling honesty of that government.</p>
+<p><span id="page-11" class="pga"></span><span id="02-preface-pvii" class="pg pb" data-n="vii" title="Page vii of the printed book"></span><span class="sc">The</span> following attempt to sketch the history of past famines in India had its origin in an essay which was awarded the Le Bas Prize in 1913. But, with the permission of the adjudicators, I have made considerable alterations both in scope and method. In order to estimate in any way adequately the value of the work performed by the British and preceding governments in their struggles against those natural calamities to which India is periodically subject, it is necessary to consider not merely the actual details of relief organisation, or of works of protection against droughts, but also the economic evolution of that country, and the extent to which that evolution has influenced this work, or been modified by it. It has therefore been deemed advisable, after tracing the history of famines in the first four chapters, to extend the radius of the inquiry and outline some of the main features of the agricultural and industrial changes which have taken place in India within the last century. With this object in view Chapter V. has been completely reconstructed. It is in intent neither a criticism nor, strictly speaking, an historical account, but rather an attempt to discover and trace the growth of those forces which have modified the economic life <span id="page-12" class="pga"></span><span id="02-preface-pviii" class="pg" data-n="viii" title="Page viii of the printed book"></span> of India, and affected the treatment of her “calamities.” Comparatively slight use has been made of statistics, because the accuracy of older records and estimates becomes more and more questionable as history recedes into the dimmer light of the past; and it is scarcely possible to calculate at any given date the allowance which should be made for this element of doubt. On the other hand special care has been taken to verify any statements taken from works other than official publications, and when such verification has proved impossible the fact is made clear either in the text itself, or in footnotes. But the official publications themselves present certain peculiarities, which seem to demand a word of preliminary explanation. It is the inevitable result of every foreign dominion, however excellent in itself, that it should suffer violent and continual opposition. Only to a limited degree can it base its power on public opinion and consent. But tacit, qualified, and uninspiring as the sympathy of its subjects must be, it is as essential to success and more negatively powerful than the force of the sword itself. In a democratic government the opposition is constitutionalised; in a bureaucratic or despotic, it is revolutionary. Placed, as it is then, between the paramount necessity of winning such sympathy as it can on the one side, and of defending itself against the attacks of its critics on the other, it is inevitable that the government of India should mingle something of the spirit of a party pamphlet in certain of its official publications. To bear in mind when reading its reports that, in some instances, it has attempted to prove <span id="page-13" class="pga"></span><span id="02-preface-pix" class="pg" data-n="ix" title="Page ix of the printed book"></span> a case as well as to state facts is no reflection on the sterling honesty of that government.</p>
 <p>My sincerest thanks are due to Mr. W. C. Macpherson, C.S.I., for most kindly reading through the essay and giving me many invaluable criticisms. But while expressing my very real sense of obligation to him, I must add that he read the essay in a comparatively early stage of its development, and that he should in no way be held responsible either for the views expressed, or any errors which may have crept into it since. I have also to thank Mr. J. D. Anderson and Father C. Joppen, S.J., for various suggestions, and my brother and sister for reading through the manuscript.</p>
 <p><span class="sc">St. Peter’s College</span>, <span class="sc">Cambridge</span>, 1913.</p>
 </section>
@@ -136,17 +142,17 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <header>
 <h2 id="03-contents-h">Contents</h2></header>
 <hr class="orn">
-<p class="toc"><span id="page-15" class="pga"></span><span id="03-contents-pxi" class="pg pb" data-n="xi" title="Page xi of the printed book"></span><span class="sca">CHAP.</span> PAGE INTRODUCTION . . . . . 1</p>
-<p class="toc">I. CALAMITIES PREVIOUS TO 1770 . . . 9</p>
+<p class="toc toc-linked"><span id="page-15" class="pga"></span><span id="03-contents-pxi" class="pg pb" data-n="xi" title="Page xi of the printed book"></span><span class="toc-title"><span class="sca">CHAP.</span> PAGE INTRODUCTION</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-17">1</a></p>
+<p class="toc toc-linked"><span class="toc-title">I. CALAMITIES PREVIOUS TO 1770</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-25">9</a></p>
 <p class="toc">II. CALAMITIES AND THE EAST INDIA COMPANY . 29</p>
 <p class="toc">III. CALAMITIES FROM THE ABOLITION OF THE EAST INDIA COMPANY UNTIL THE PRESENT DAY . 44</p>
-<p class="toc">IV. RELIEF ORGANISATION . . . . 79</p>
-<p class="toc">V. PROTECTIVE MEASURES AND WIDER ECONOMIC PROBLEMS . . . . . 97</p>
+<p class="toc toc-linked"><span class="toc-title">IV. RELIEF ORGANISATION</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-95">79</a></p>
+<p class="toc toc-linked"><span class="toc-title">V. PROTECTIVE MEASURES AND WIDER ECONOMIC PROBLEMS</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-113">97</a></p>
 <h3><span class="sca">APPENDICES</span></h3>
-<p class="toc">A. LIST OF FAMINES . . . . 135</p>
+<p class="toc toc-linked"><span class="toc-title">A. LIST OF FAMINES</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-151">135</a></p>
 <p class="toc">B. SUPPLEMENTARY NOTES AND ILLUSTRATIONS . 139</p>
-<p class="toc">C. LIST OF REFERENCES . . . . 154</p>
-<p class="toc"><span class="sca">INDEX</span> . . . . . . 161</p>
+<p class="toc toc-linked"><span class="toc-title">C. LIST OF REFERENCES</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-170">154</a></p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sca">INDEX</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-177">161</a></p>
 </section>
 <section class="chapter" id="04-introduction" aria-labelledby="04-introduction-h">
 <header>
@@ -166,7 +172,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="05-chapter-i-calamities-previous-to-1770" aria-labelledby="05-chapter-i-calamities-previous-to-1770-h">
 <header>
-<p class="label">CHAPTER I</p>
+<p class="label">Chapter I</p>
 <h2 id="05-chapter-i-calamities-previous-to-1770-h">Calamities Previous to 1770</h2></header>
 <hr class="orn">
 <h3><span id="page-25" class="pga"></span><span id="05-chapter-i-calamities-previous-to-1770-p9" class="pg pb" data-n="9" title="Page 9 of the printed book"></span><span class="sc">Famines previous to the English Predominance</span></h3>
@@ -203,7 +209,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="06-chapter-ii-calamities-and-the-east-india-company" aria-labelledby="06-chapter-ii-calamities-and-the-east-india-company-h">
 <header>
-<p class="label">CHAPTER II</p>
+<p class="label">Chapter II</p>
 <h2 id="06-chapter-ii-calamities-and-the-east-india-company-h">Calamities and the East India Company</h2></header>
 <hr class="orn">
 <h3><span id="page-45" class="pga"></span><span id="06-chapter-ii-calamities-and-the-east-india-company-p29" class="pg pb" data-n="29" title="Page 29 of the printed book"></span><span class="sca">FAMINES AND THE EAST INDIA COMPANY</span></h3>
@@ -234,7 +240,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="07-chapter-iii-calamities-from-the-abolition-of-the-east-india-c" aria-labelledby="07-chapter-iii-calamities-from-the-abolition-of-the-east-india-c-h">
 <header>
-<p class="label">CHAPTER III</p>
+<p class="label">Chapter III</p>
 <h2 id="07-chapter-iii-calamities-from-the-abolition-of-the-east-india-c-h">Calamities from the Abolition of the East India Company Until the Present Day</h2></header>
 <hr class="orn">
 <h3><span id="page-60" class="pga"></span><span id="07-chapter-iii-calamities-from-the-abolition-of-the-east-india-c-p44" class="pg pb" data-n="44" title="Page 44 of the printed book"></span><span class="sc">Famines from the Abolition of the East India Company to the Present Day</span></h3>
@@ -289,7 +295,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="08-chapter-iv-relief-organisation" aria-labelledby="08-chapter-iv-relief-organisation-h">
 <header>
-<p class="label">CHAPTER IV</p>
+<p class="label">Chapter IV</p>
 <h2 id="08-chapter-iv-relief-organisation-h">Relief Organisation</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-95" class="pga"></span><span id="08-chapter-iv-relief-organisation-p79" class="pg pb" data-n="79" title="Page 79 of the printed book"></span><span class="sc">Viewed</span> from the standpoint of the economist, drought constitutes a reduction in the gross revenue ultimately derivable from the natural agents of production. That reduction no system of relief can hope to affect. Protective works may restrict the area, or partially mitigate the effects of deficient rainfall, but the actual work of relief is confined in its objects to preventing a concomitant decrease in the supply of labour and cattle, and, to a less extent, to spreading the economic burden over a greater length of time and width of space. Only to a limited degree, however, does this latter object of insurance come within the ideals of relief. It constitutes a modifying factor, restricting the amount of immediately expendable wealth, and influencing the nature of the work undertaken. In so far as the policy of the British Government has changed, or fluctuated since 1858, that change has been largely dependent upon the amount of importance laid upon it.</p>
@@ -325,7 +331,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="09-chapter-v-protective-measures-and-wider-economic-problems" aria-labelledby="09-chapter-v-protective-measures-and-wider-economic-problems-h">
 <header>
-<p class="label">CHAPTER V</p>
+<p class="label">Chapter V</p>
 <h2 id="09-chapter-v-protective-measures-and-wider-economic-problems-h">Protective Measures and Wider Economic Problems</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-113" class="pga"></span><span id="09-chapter-v-protective-measures-and-wider-economic-problems-p97" class="pg pb" data-n="97" title="Page 97 of the printed book"></span><span class="sc">No review of</span> the measures which have been adopted to mitigate the effects of drought would be complete without taking into consideration those wider economic problems, upon the correct solution of which the ultimate prosperity of India depends. The famine codes which the Government of India has drawn up for the various Presidencies presuppose a definite economic structure, and have varied as that structure has itself undergone alterations. If then the efficacy of the system of relief in the past is to be estimated, it is necessary to bear in mind the fact that the energies of the Government have not been restricted to a mere opportunist struggle with the horrors of famine when drought has already produced distress. Railways have been laid down to render relief possible; irrigation works have been constructed to render it unnecessary. Districts which were deserts have been converted into cornfields; districts which were inaccessible islands have been connected with grain markets. On what principles the one or the other of these two alternatives of protection of the people against famine or prevention of the possibility of <span id="page-114" class="pga"></span><span id="09-chapter-v-protective-measures-and-wider-economic-problems-p98" class="pg" data-n="98" title="Page 98 of the printed book"></span> drought has been adopted, and what have been the effects of those measures on the general economic position of India, it is in part the purpose of this chapter to discuss.</p>
@@ -552,7 +558,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <ul class="index">
 <li><span id="page-177" class="pga"></span><span id="13-index-p161" class="pg pb" data-n="161" title="Page 161 of the printed book"></span>Abul Hasan, <a class="index-folio-link" href="#page-43">27</a>.</li>
 <li>Afghan Empire, <a class="index-folio-link" href="#page-155">139</a>.</li>
-<li>Agra, 74 n.</li>
+<li>Agra, <a class="index-folio-link" href="#page-90">74</a> n.</li>
 <li>Agriculture, <a class="index-folio-link" href="#page-18">2</a>.</li>
 <li>Ahmed (Shah), <a class="index-folio-link" href="#page-29">13</a>.</li>
 <li>Ahmedabad, <a class="index-folio-link" href="#page-38">22</a>, <a class="index-folio-link" href="#page-163">147</a>.</li>
@@ -596,9 +602,9 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <li>Delhi, <a class="index-folio-link" href="#page-28">12</a>, <a class="index-folio-link" href="#page-31">15</a>, <a class="index-folio-link" href="#page-35">19</a>, <a class="index-folio-link" href="#page-38">22</a>.</li>
 <li>Desulpur, <a class="index-folio-link" href="#page-59">43</a>.</li>
 <li>Dewal Roy, <a class="index-folio-link" href="#page-29">13</a>.</li>
-<li>Digby (W.), 9 n.</li>
+<li>Digby (W.), <a class="index-folio-link" href="#page-25">9</a> n.</li>
 <li>Dion Chrysostom, <a class="index-folio-link" href="#page-41">25</a>.</li>
-<li>Dutt (R. C.), 9 n.</li>
+<li>Dutt (R. C.), <a class="index-folio-link" href="#page-25">9</a> n.</li>
 <li>East India Company, chap. iii.</li>
 <li>Elliott (Sir C. A. ), <a class="index-folio-link" href="#page-129">113</a>.</li>
 <li>Emigration, <a class="index-folio-link" href="#page-98">82</a>.</li>
@@ -609,15 +615,15 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <li><span id="page-178" class="pga"></span><span id="13-index-p162" class="pg pb" data-n="162" title="Page 162 of the printed book"></span>Famines—</li>
 <li>Year 1555, <a class="index-folio-link" href="#page-34">18</a>.<ul class="index-sub"><li>„ 1574, <a class="index-folio-link" href="#page-31">15</a>.</li><li>„ 1577, <a class="index-folio-link" href="#page-39">23</a>.</li><li>„ 1594, <a class="index-folio-link" href="#page-31">15</a>.</li><li>„ 1596, <a class="index-folio-link" href="#page-38">22</a>, <a class="index-folio-link" href="#page-42">26</a>, <a class="index-folio-link" href="#page-104">88</a>.</li><li>„ 1630, <a class="index-folio-link" href="#page-33">17</a>, <a class="index-folio-link" href="#page-35">19</a>, <a class="index-folio-link" href="#page-38">22</a>, <a class="index-folio-link" href="#page-39">23</a>, <a class="index-folio-link" href="#page-41">25</a>,<br>27, <a class="index-folio-link" href="#page-104">88</a>, <a class="index-folio-link" href="#page-109">93</a>.</li><li>„ 1660, <a class="index-folio-link" href="#page-33">17</a>, <a class="index-folio-link" href="#page-42">26</a>, <a class="index-folio-link" href="#page-43">27</a>, <a class="index-folio-link" href="#page-104">88</a>.</li><li>„ 1661, <a class="index-folio-link" href="#page-42">26</a>.</li><li>„ 1677, <a class="index-folio-link" href="#page-42">26</a>.</li><li>„ 1685, <a class="index-folio-link" href="#page-32">16</a>, <a class="index-folio-link" href="#page-43">27</a>.</li><li>„ 1709, <a class="index-folio-link" href="#page-43">27</a>.</li><li>„ 1746, <a class="index-folio-link" href="#page-39">23</a>.</li><li>„ 1747, <a class="index-folio-link" href="#page-41">25</a>, <a class="index-folio-link" href="#page-46">30</a>.</li><li>„ 1768, <a class="index-folio-link" href="#page-47">31</a>.</li><li>„ 1770, <a class="index-folio-link" href="#page-45">29</a>, <a class="index-folio-link" href="#page-47">31</a>, <a class="index-folio-link" href="#page-50">34</a>, <a class="index-folio-link" href="#page-58">42</a>.</li><li>„ 1783, <a class="index-folio-link" href="#page-45">29</a>, <a class="index-folio-link" href="#page-51">35</a>, <a class="index-folio-link" href="#page-52">36</a>, <a class="index-folio-link" href="#page-56">40</a>.</li><li>„ 1791–2, <a class="index-folio-link" href="#page-53">37</a>.</li><li>„ 1794, <a class="index-folio-link" href="#page-53">37</a>.</li><li>„ 1803, <a class="index-folio-link" href="#page-42">26</a>, <a class="index-folio-link" href="#page-50">34</a>, <a class="index-folio-link" href="#page-53">37</a>, <a class="index-folio-link" href="#page-59">43</a>.</li><li>„ 1812, <a class="index-folio-link" href="#page-55">39</a>, <a class="index-folio-link" href="#page-59">43</a>, <a class="index-folio-link" href="#page-100">84</a>.</li><li>„ 1823, <a class="index-folio-link" href="#page-55">39</a>.</li><li>„ 1824, <a class="index-folio-link" href="#page-58">42</a>.</li><li>„ 1832, <a class="index-folio-link" href="#page-46">30</a>, <a class="index-folio-link" href="#page-55">39</a>.</li><li>„ 1837, <a class="index-folio-link" href="#page-41">25</a>, <a class="index-folio-link" href="#page-46">30</a>, <a class="index-folio-link" href="#page-57">41</a>–<a class="index-folio-link" href="#page-58">2</a>, <a class="index-folio-link" href="#page-61">45</a>.</li><li>„ 1860, <a class="index-folio-link" href="#page-61">45</a>, <a class="index-folio-link" href="#page-63">47</a>, <a class="index-folio-link" href="#page-64">48</a>, <a class="index-folio-link" href="#page-67">51</a>,<br>60, <a class="index-folio-link" href="#page-97">81</a>, <a class="index-folio-link" href="#page-101">85</a>, <a class="index-folio-link" href="#page-105">89</a>, <a class="index-folio-link" href="#page-107">91</a>, <a class="index-folio-link" href="#page-109">93</a>.</li><li>„ 1866, <a class="index-folio-link" href="#page-61">45</a>, <a class="index-folio-link" href="#page-65">49</a>, <a class="index-folio-link" href="#page-67">51</a>, <a class="index-folio-link" href="#page-92">76</a>,<br>81, <a class="index-folio-link" href="#page-100">84</a>.</li><li>„ 1868–70, <a class="index-folio-link" href="#page-92">76</a>, <a class="index-folio-link" href="#page-97">81</a>, <a class="index-folio-link" href="#page-98">82</a>, <a class="index-folio-link" href="#page-105">89</a>.</li><li>„ 1873–4, <a class="index-folio-link" href="#page-71">55</a>, <a class="index-folio-link" href="#page-73">57</a>, <a class="index-folio-link" href="#page-77">61</a>, <a class="index-folio-link" href="#page-98">82</a>,<br>84, <a class="index-folio-link" href="#page-101">85</a>, <a class="index-folio-link" href="#page-103">87</a>, <a class="index-folio-link" href="#page-109">93</a>.</li><li>„ 1877, <a class="index-folio-link" href="#page-67">51</a>, <a class="index-folio-link" href="#page-72">56</a>, <a class="index-folio-link" href="#page-79">63</a>, <a class="index-folio-link" href="#page-80">64</a>,<br>77, <a class="index-folio-link" href="#page-98">82</a>, <a class="index-folio-link" href="#page-100">84</a>, <a class="index-folio-link" href="#page-101">85</a>, <a class="index-folio-link" href="#page-105">89</a>.</li><li>„ 1878, <a class="index-folio-link" href="#page-77">61</a>.</li><li>„ 1896–97, <a class="index-folio-link" href="#page-79">63</a>, <a class="index-folio-link" href="#page-82">66</a>, <a class="index-folio-link" href="#page-91">75</a>, <a class="index-folio-link" href="#page-93">77</a>,<br>82, <a class="index-folio-link" href="#page-106">90</a>.</li><li>„ 1894–1900, <a class="index-folio-link" href="#page-79">63</a>, <a class="index-folio-link" href="#page-88">72</a>, <a class="index-folio-link" href="#page-93">77</a>,<br>92, <a class="index-folio-link" href="#page-110">94</a>, <a class="index-folio-link" href="#page-116">100</a>.</li><li>„ 1896–1900, <a class="index-folio-link" href="#page-42">26</a>.</li><li>„ 1906–7, <a class="index-folio-link" href="#page-90">74</a>, <a class="index-folio-link" href="#page-100">84</a>, <a class="index-folio-link" href="#page-103">87</a>, <a class="index-folio-link" href="#page-109">93</a>.</li></ul></li>
 <li>Ferishta, <a class="index-folio-link" href="#page-39">23</a>.</li>
-<li>Floods and Famines, 4 n.</li>
+<li>Floods and Famines, <a class="index-folio-link" href="#page-20">4</a> n.</li>
 <li>Forbes (F.), <a class="index-folio-link" href="#page-54">38</a>.</li>
 <li>Frere (Sir Bartle), <a class="index-folio-link" href="#page-69">53</a>.</li>
-<li>Fuller (Sir B.), 7 n.</li>
+<li>Fuller (Sir B.), <a class="index-folio-link" href="#page-23">7</a> n.</li>
 <li>Gahrwal, <a class="index-folio-link" href="#page-125">109</a>.</li>
 <li>Ganges, <a class="index-folio-link" href="#page-56">40</a>.</li>
 <li>Ganjam, <a class="index-folio-link" href="#page-80">64</a>, <a class="index-folio-link" href="#page-159">143</a>, <a class="index-folio-link" href="#page-160">144</a>.</li>
 <li>Gaur, <a class="index-folio-link" href="#page-47">31</a>.</li>
-<li>Ghat, 4 n., <a class="index-folio-link" href="#page-65">49</a>.</li>
+<li>Ghat, <a class="index-folio-link" href="#page-20">4</a> n., <a class="index-folio-link" href="#page-65">49</a>.</li>
 <li>Girdlestone (C. E. R.), <a class="index-folio-link" href="#page-57">41</a>.</li>
 <li>Godavery, <a class="index-folio-link" href="#page-33">17</a>.</li>
 <li>Gujarat, <a class="index-folio-link" href="#page-31">15</a>, <a class="index-folio-link" href="#page-39">23</a>, <a class="index-folio-link" href="#page-53">37</a>, <a class="index-folio-link" href="#page-89">73</a>, <a class="index-folio-link" href="#page-116">100</a>.</li>
@@ -678,7 +684,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <li>Nuddea, <a class="index-folio-link" href="#page-52">36</a>.</li>
 <li>Nuru-l-Hakk, <a class="index-folio-link" href="#page-31">15</a>.</li>
 <li>Orissa, <a class="index-folio-link" href="#page-45">29</a>, <a class="index-folio-link" href="#page-62">46</a>, <a class="index-folio-link" href="#page-64">48</a>, <a class="index-folio-link" href="#page-65">49</a>, <a class="index-folio-link" href="#page-66">50</a>, <a class="index-folio-link" href="#page-69">53</a>, <a class="index-folio-link" href="#page-71">55</a>, <a class="index-folio-link" href="#page-121">105</a>, <a class="index-folio-link" href="#page-124">108</a>.</li>
-<li>Oudh, <a class="index-folio-link" href="#page-50">34</a>, <a class="index-folio-link" href="#page-54">38</a>, <a class="index-folio-link" href="#page-62">46</a>, <a class="index-folio-link" href="#page-72">56</a>, 74 n.</li>
+<li>Oudh, <a class="index-folio-link" href="#page-50">34</a>, <a class="index-folio-link" href="#page-54">38</a>, <a class="index-folio-link" href="#page-62">46</a>, <a class="index-folio-link" href="#page-72">56</a>, <a class="index-folio-link" href="#page-90">74</a> n.</li>
 <li>Paes, <a class="index-folio-link" href="#page-119">103</a>.</li>
 <li>Pahlunpoor, <a class="index-folio-link" href="#page-59">43</a>.</li>
 <li>Parda-nishin women, <a class="index-folio-link" href="#page-64">48</a>, <a class="index-folio-link" href="#page-105">89</a>.</li>
@@ -710,7 +716,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <li>Smirti, <a class="index-folio-link" href="#page-157">141</a>.</li>
 <li>Smith (Baird), <a class="index-folio-link" href="#page-61">45</a>, <a class="index-folio-link" href="#page-62">46</a>, <a class="index-folio-link" href="#page-101">85</a>.</li>
 <li>Smith (Lees), <a class="index-folio-link" href="#page-144">128</a>.</li>
-<li>Stein, <i>Translation of Rajatarangini</i>, 11 n.</li>
+<li>Stein, <i>Translation of Rajatarangini</i>, <a class="index-folio-link" href="#page-27">11</a> n.</li>
 <li>Stokes (W.), <i>Hindu Law Books</i>, <a class="index-folio-link" href="#page-157">141</a>.</li>
 <li>Strabo, <a class="index-folio-link" href="#page-40">24</a>.</li>
 <li>Strachey (Sir John), <a class="index-folio-link" href="#page-72">56</a>, <a class="index-folio-link" href="#page-118">102</a>.</li>
@@ -731,7 +737,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <li>Usury Laws, <a class="index-folio-link" href="#page-131">115</a>.</li>
 <li>Vijayanagara, <a class="index-folio-link" href="#page-34">18</a>.</li>
 <li>Vitasta (Jehlam), <a class="index-folio-link" href="#page-27">11</a>.</li>
-<li>Voelker (Dr.), 7 n.</li>
+<li>Voelker (Dr.), <a class="index-folio-link" href="#page-23">7</a> n.</li>
 <li>Wellesley (Marquis of), <a class="index-folio-link" href="#page-56">40</a>.</li>
 <li>Whyte (Dr.), <a class="index-folio-link" href="#page-32">16</a>.</li>
 <li>Yajnavalkya, <a class="index-folio-link" href="#page-157">141</a>.</li>

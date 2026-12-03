@@ -13,7 +13,7 @@
 :root{--paper:#fdfcf9;--ink:#1d1b18;--ink2:#5d574f;--ink3:#8d857a;--rule:#dcd6ca;--accent:#6d2a2a;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--paper:#191816;--ink:#e6e1d8;--ink2:#b0a99d;--ink3:#857e73;--rule:#3a3631;--accent:#d9a3a3}}
 html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}
-body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Gujarati", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
+body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Gujarati", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
   font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal;hyphens:auto;hanging-punctuation:first allow-end}
 main,header.book{max-width:33em;margin:0 auto;padding:0 1.25rem;position:relative}
 a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:.18em}a:hover{text-decoration-color:var(--accent)}
@@ -42,7 +42,8 @@ h3{font-weight:400;font-size:1em;text-align:center;letter-spacing:.06em;margin:2
 main p{margin:0;text-align:left}
 main p+p{text-indent:1.15em}
 p.imprint{text-align:center;text-indent:0!important}
-.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.05em}
+.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.03em}
+.unclear{border-bottom:1px dashed var(--accent);background:rgba(110,36,43,.06)}
 b,strong{font-weight:700}
 blockquote{margin:1em 0 1em 1.4em;font-size:.95em}
 blockquote p{text-indent:0!important}
@@ -53,7 +54,15 @@ blockquote.epi{margin:0 0 2em;color:var(--ink2)}
 .stanza .sn{display:block;font-size:.78em;color:var(--ink3);margin-bottom:.35em;letter-spacing:.04em}
 .stanza+p,h3+p,blockquote+p,.table-wrap+p,figure+p{text-indent:0!important}
 p.li{padding-left:1.4em;text-indent:-1.4em!important;margin:.3em 0}
+p.glossary-entry{padding-left:1.4em;text-indent:-1.4em!important;margin:.22em 0;break-inside:avoid}
+.frontmatter-monument{padding-top:1.5em;text-align:center}
+.frontmatter-monument p,.frontmatter-monument h3{text-align:center;text-indent:0!important;margin:.45em 0}
 p.toc{padding-left:1.5em;text-indent:-1.5em!important;font-size:.92em;margin:.15em 0}
+p.toc-linked{display:flex;align-items:baseline;gap:.4em;padding-left:0;text-indent:0!important;font-size:.92em;margin:.2em 0}
+p.toc-linked .toc-leader{flex:1 1 1.4em;border-bottom:1px dotted var(--rule);margin:0 .15em;transform:translateY(-.2em)}
+p.toc-linked .toc-pg{flex:none;font-variant-numeric:lining-nums tabular-nums;text-decoration:none}
+p.toc-linked .toc-pg:hover{text-decoration:underline}
+p.toc-col-head{text-align:right;font-size:.76em;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);padding-left:0;text-indent:0!important}
 ul.index{list-style:none;padding:0;margin:0;font-size:.9em;columns:2 14em;column-gap:2em}
 ul.index li{padding-left:1.2em;text-indent:-1.2em;margin:0 0 .15em;break-inside:avoid}
 ul.index-sub{list-style:none;padding:0 0 0 1.1em;margin:.08em 0 .12em;text-indent:0}
@@ -94,7 +103,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 :target{scroll-margin-top:30vh}
 @media print{:root{--paper:#fff;--ink:#000;--ink2:#444;--ink3:#666;--rule:#ccc;--accent:#000}html,body{background:#fff;color:#000}
   body{font-size:11pt}header.book{break-after:page}.chapter{break-before:page;margin:0}nav.toc{break-after:page}
-  .pg::before{display:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
+  .pg::before{display:none}.unclear{background:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
 </style>
 </head>
 <body>
@@ -109,11 +118,8 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </header>
 <main>
 <section class="about" aria-label="About this edition"><h2>About Akshara</h2><p>Akshara is a library of India’s public-domain books, set again with care so that anyone may read, study and reuse them freely. Each book is read from photographs of a printed copy, checked against those photographs, and published as web pages, EPUB, PDF, plain text and data, with every page linked to its photograph.</p><p>The book itself is in the public domain. This edition is free to copy, share, adapt and reuse for any purpose, commercial included, as long as you credit Akshara: the transcription and its setting are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. More books, and a way to report an error or help check a page, are at <a href="https://akshara.ink">akshara.ink</a>.</p><h2>The source</h2><p>This text was read from photographs of the copy of the 1899 edition held by University of California Libraries, made available by the <a href="https://archive.org/">Internet Archive</a>, without whose care for old books this edition could not exist.</p><p>The book was scanned on 27 August 2008, at 400 pixels to the inch, with support from MSN. Turn its pages: <a href="https://archive.org/details/whilesewingsanda00rausrich">archive.org/details/whilesewingsanda00rausrich</a>.</p><p>Read by machine and checked against the photographs by program; not yet checked by a person, so it may still hold small errors. The numbers in the margin are the pages of the printed book, for citing. This book online: <a href="https://akshara.ink/books/while-sewing-sandals/">akshara.ink/books/while-sewing-sandals</a>.</p><p>Our copy of the scan: SHA-256 60525be4d5c9091dd257c8bb70067e39cd650b5ddc938ea5aa0ab1a8f907a55e.</p></section>
-<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2><ol><li><span class="lb"></span><a href="#01-frontmatter">Frontmatter</a></li><li><span class="lb"></span><a href="#02-preface">Preface</a></li><li><span class="lb"></span><a href="#03-contents">Contents</a></li><li><span class="lb"></span><a href="#04-an-ancient-tribe">An Ancient Tribe</a></li><li><span class="lb"></span><a href="#05-traditions-of-a-tribal-head">Traditions of a Tribal Head</a></li><li><span class="lb"></span><a href="#06-the-king-of-the-matangas">The King of the Matangas</a></li><li><span class="lb"></span><a href="#07-scattered-and-in-servitude">Scattered and in Servitude</a></li><li><span class="lb"></span><a href="#08-transformed-into-a-buffalo">Transformed Into a Buffalo</a></li><li><span class="lb"></span><a href="#09-1-the-curse-of-arundhati">1 The Curse of Arundhati</a></li><li><span class="lb"></span><a href="#10-2-the-initiation-of-a-matangi">2 The Initiation of a Matangi</a></li><li><span class="lb"></span><a href="#11-3-the-matangi-in-legends-and-stories">3 The Matangi in Legends and Stories</a></li><li><span class="lb"></span><a href="#12-4-the-fiend-mahalakshmi">4 The Fiend Mahalakshmi</a></li><li><span class="lb"></span><a href="#13-5-secret-meetings-and-midnight-orgies">5 Secret Meetings and Midnight Orgies</a></li><li><span class="lb"></span><a href="#14-1-a-search-for-truth">1 A Search for Truth</a></li><li><span class="lb"></span><a href="#15-2-six-gurus-in-succession">2 Six Gurus in Succession</a></li><li><span class="lb"></span><a href="#16-3-the-silence-of-ramaswami">3 The Silence of Ramaswami</a></li><li><span class="lb"></span><a href="#17-1-nasriah-the-reformer">1 Nasriah the Reformer</a></li><li><span class="lb"></span><a href="#18-2-longing-to-see-god">2 Longing to See God</a></li><li><span class="lb"></span><a href="#19-3-his-mother-s-curse">3 His Mother&#x27;s Curse</a></li><li><span class="lb"></span><a href="#20-1-through-much-tribulation">1 Through much Tribulation</a></li><li><span class="lb"></span><a href="#21-2-not-peace-but-a-sword">2 Not Peace, but a Sword</a></li><li><span class="lb"></span><a href="#22-3-the-persecutor-and-his-end">3 The Persecutor and His End</a></li><li><span class="lb"></span><a href="#23-1-a-great-calamity">1 A Great Calamity</a></li><li><span class="lb"></span><a href="#24-2-a-modern-pentecost">2 A Modern Pentecost</a></li><li><span class="lb"></span><a href="#25-3-conclusion">3 Conclusion</a></li><li><span class="lb"></span><a href="#26-references">References</a></li><li><span class="lb"></span><a href="#27-index">Index</a></li><li><span class="lb"></span><a href="#28-publisher-s-advertisements">Publisher&#x27;s Advertisements</a></li></ol></nav>
-<section class="chapter" id="01-frontmatter" aria-labelledby="01-frontmatter-h">
-<header>
-<h2 id="01-frontmatter-h">Frontmatter</h2></header>
-<hr class="orn">
+<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2><ol><li><span class="lb"></span><a href="#01-frontmatter">Original Title Leaf</a></li><li><span class="lb"></span><a href="#02-preface">Preface</a></li><li><span class="lb"></span><a href="#03-contents">Contents</a></li><li><span class="lb"></span><a href="#04-an-ancient-tribe">An Ancient Tribe</a></li><li><span class="lb"></span><a href="#05-traditions-of-a-tribal-head">Traditions of a Tribal Head</a></li><li><span class="lb"></span><a href="#06-the-king-of-the-matangas">The King of the Matangas</a></li><li><span class="lb"></span><a href="#07-scattered-and-in-servitude">Scattered and in Servitude</a></li><li><span class="lb"></span><a href="#08-transformed-into-a-buffalo">Transformed Into a Buffalo</a></li><li><span class="lb"></span><a href="#09-1-the-curse-of-arundhati">1 The Curse of Arundhati</a></li><li><span class="lb"></span><a href="#10-2-the-initiation-of-a-matangi">2 The Initiation of a Matangi</a></li><li><span class="lb"></span><a href="#11-3-the-matangi-in-legends-and-stories">3 The Matangi in Legends and Stories</a></li><li><span class="lb"></span><a href="#12-4-the-fiend-mahalakshmi">4 The Fiend Mahalakshmi</a></li><li><span class="lb"></span><a href="#13-5-secret-meetings-and-midnight-orgies">5 Secret Meetings and Midnight Orgies</a></li><li><span class="lb"></span><a href="#14-1-a-search-for-truth">1 A Search for Truth</a></li><li><span class="lb"></span><a href="#15-2-six-gurus-in-succession">2 Six Gurus in Succession</a></li><li><span class="lb"></span><a href="#16-3-the-silence-of-ramaswami">3 The Silence of Ramaswami</a></li><li><span class="lb"></span><a href="#17-1-nasriah-the-reformer">1 Nasriah the Reformer</a></li><li><span class="lb"></span><a href="#18-2-longing-to-see-god">2 Longing to See God</a></li><li><span class="lb"></span><a href="#19-3-his-mother-s-curse">3 His Mother&#x27;s Curse</a></li><li><span class="lb"></span><a href="#20-1-through-much-tribulation">1 Through much Tribulation</a></li><li><span class="lb"></span><a href="#21-2-not-peace-but-a-sword">2 Not Peace, but a Sword</a></li><li><span class="lb"></span><a href="#22-3-the-persecutor-and-his-end">3 The Persecutor and His End</a></li><li><span class="lb"></span><a href="#23-1-a-great-calamity">1 A Great Calamity</a></li><li><span class="lb"></span><a href="#24-2-a-modern-pentecost">2 A Modern Pentecost</a></li><li><span class="lb"></span><a href="#25-3-conclusion">3 Conclusion</a></li><li><span class="lb"></span><a href="#26-references">References</a></li><li><span class="lb"></span><a href="#27-index">Index</a></li><li><span class="lb"></span><a href="#28-publisher-s-advertisements">Publisher&#x27;s Advertisements</a></li></ol></nav>
+<section class="chapter frontmatter-monument" id="01-frontmatter" aria-label="Original Title Leaf">
 <h3><span id="page-1" class="pga"></span><span id="01-frontmatter-p1" class="pg pb" data-n="1" title="Page 1 of the printed book"></span>While Sewing Sandals  Or Tales of a Telugu Pariah Tribe</h3>
 <h3><span id="page-5" class="pga"></span><span id="01-frontmatter-p5" class="pg pb" data-n="5" title="Page 5 of the printed book"></span>WHILE SEWING SANDALS . .</h3>
 <figure><span id="page-8" class="pga"></span><span id="01-frontmatter-pii" class="pg pb" data-n="ii" title="Page ii of the printed book"></span><img src="https://akshara.ink/figures/while-sewing-sandals/fig-001_p0008.webp" alt="madigas sewing sandals. — [Frontispiece." loading="lazy"><figcaption><span class="sc">madigas sewing sandals.</span> — [<i>Frontispiece.</i></figcaption></figure>
@@ -131,7 +137,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <header>
 <h2 id="02-preface-h">Preface</h2></header>
 <hr class="orn">
-<p class="first"><span id="page-13" class="pga"></span><span id="02-preface-pvii" class="pg pb" data-n="vii" title="Page vii of the printed book"></span><span class="sc">Many</span> a day I passed with a group of Madigas before me, listening to their legends, hearing about their cults. I received glimpses of life in the Indian village community, and I felt the heart-beat of the religious life of the common people of India.</p>
+<p><span id="page-13" class="pga"></span><span id="02-preface-pvii" class="pg pb" data-n="vii" title="Page vii of the printed book"></span><span class="sc">Many</span> a day I passed with a group of Madigas before me, listening to their legends, hearing about their cults. I received glimpses of life in the Indian village community, and I felt the heart-beat of the religious life of the common people of India.</p>
 <p>The Madigas are among the humblest and most despised of the Pariahs of Southern India. They are the leather workers in the Telugu country. For centuries they have tanned hides, sewed sandals, prepared leather buckets for the wells of the Sudras, and made trappings for their bullocks. And all their search for truth was carried on <i>while sewing sandals</i> with their hands.</p>
 <p>I have described what I heard from them. In some respects I found myself on untrodden ground. With regard to the Matangi cult, the Chermanishta sect, the cult called Perantalu, and the several Reform sects which came to my notice, I cannot quote the researches of others in corroboration of that which I found among the people.</p>
 <p><span id="page-14" class="pga"></span><span id="02-preface-pviii" class="pg pb" data-n="viii" title="Page viii of the printed book"></span>The story of the mass - movement toward Christianity has, I trust, retained in its English rendering some of the quaintness, the distinct originality, that was so fascinating to me, when I heard it from my Madiga friends. Many of them I had known for seventeen years. Memory carried me sufficiently far back to make their reminiscences seem very real and lifelike.</p>
@@ -145,45 +151,45 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <h2 id="03-contents-h">Contents</h2></header>
 <hr class="orn">
 <h3><span id="page-15" class="pga"></span><span id="03-contents-pix" class="pg pb" data-n="ix" title="Page ix of the printed book"></span>A HISTORY NOT WRITTEN IN BOOKS</h3>
-<p class="toc">1  <span class="sc">An Ancient Tribe</span> . . . . . . 1</p>
-<p class="toc">2  <span class="sc">Traditions of a Tribal Head</span> . . . 13</p>
-<p class="toc">3  <span class="sc">The King of the Matangas</span> . , . . 21</p>
-<p class="toc">4  <span class="sc">Scattered and in Servitude</span> . . . 31</p>
-<p class="toc">5  <span class="sc">Transformed into a Buffalo</span> . . . 45</p>
+<p class="toc toc-linked"><span class="toc-title">1  <span class="sc">An Ancient Tribe</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-1">1</a></p>
+<p class="toc toc-linked"><span class="toc-title">2  <span class="sc">Traditions of a Tribal Head</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-31">13</a></p>
+<p class="toc toc-linked"><span class="toc-title">3  <span class="sc">The King of the Matangas</span> . ,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-39">21</a></p>
+<p class="toc toc-linked"><span class="toc-title">4  <span class="sc">Scattered and in Servitude</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-49">31</a></p>
+<p class="toc toc-linked"><span class="toc-title">5  <span class="sc">Transformed into a Buffalo</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-63">45</a></p>
 <h3>ANCIENT MOTHER-WORSHIP</h3>
-<p class="toc">1  <span class="sc">The Curse of Arundhati</span> . . . . 53</p>
-<p class="toc">2  <span class="sc">The Initiation of a Matangi</span> . . . 62</p>
-<p class="toc">3  <span class="sc">The Matangi in Legends and Stories</span> . . 77</p>
-<p class="toc">4  <span class="sc">The Fiend Mahalakshmi</span> . . . . 90</p>
+<p class="toc toc-linked"><span class="toc-title">1  <span class="sc">The Curse of Arundhati</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-73">53</a></p>
+<p class="toc toc-linked"><span class="toc-title">2  <span class="sc">The Initiation of a Matangi</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-82">62</a></p>
+<p class="toc toc-linked"><span class="toc-title">3  <span class="sc">The Matangi in Legends and Stories</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-99">77</a></p>
+<p class="toc toc-linked"><span class="toc-title">4  <span class="sc">The Fiend Mahalakshmi</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-112">90</a></p>
 <p class="toc">5  <span class="sc">Secret Meetings and Midnight Orgies</span> . 103</p>
 <h3>CHRISTIANITY AND THE GURUS</h3>
-<p class="toc">1  <span class="sc">A Search for Truth</span> . . . . . 113</p>
-<p class="toc">2  <span class="sc">Six Gurus in Succession</span> . . . . 130</p>
-<p class="toc">3  <span class="sc">The Silence of Ramaswami</span> . . . 141</p>
+<p class="toc toc-linked"><span class="toc-title">1  <span class="sc">A Search for Truth</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-137">113</a></p>
+<p class="toc toc-linked"><span class="toc-title">2  <span class="sc">Six Gurus in Succession</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-154">130</a></p>
+<p class="toc toc-linked"><span class="toc-title">3  <span class="sc">The Silence of Ramaswami</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-165">141</a></p>
 <h3><span id="page-16" class="pga"></span><span id="03-contents-px" class="pg pb" data-n="x" title="Page x of the printed book"></span>FROM NASRIAH TO CHRIST</h3>
-<p class="toc">1 <span class="sc">Nasriah the Reformer</span> . . . . 157</p>
-<p class="toc">2 <span class="sc">Longing to See God</span> . . . . 167</p>
-<p class="toc">3 <span class="sc">His Mother’s Curse</span> . . . . 183</p>
+<p class="toc toc-linked"><span class="toc-title">1 <span class="sc">Nasriah the Reformer</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-183">157</a></p>
+<p class="toc toc-linked"><span class="toc-title">2 <span class="sc">Longing to See God</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-195">167</a></p>
+<p class="toc toc-linked"><span class="toc-title">3 <span class="sc">His Mother’s Curse</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-211">183</a></p>
 <h3>BATTLE-GROUND FOR TWO RELIGIONS</h3>
-<p class="toc">1 <span class="sc">Through much Tribulation</span> . . . 201</p>
-<p class="toc">2 <span class="sc">Not Peace, but a Sword</span> . . . 218</p>
-<p class="toc">3 <span class="sc">The Persecutor and His End</span> . . 247</p>
+<p class="toc toc-linked"><span class="toc-title">1 <span class="sc">Through much Tribulation</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-229">201</a></p>
+<p class="toc toc-linked"><span class="toc-title">2 <span class="sc">Not Peace, but a Sword</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-248">218</a></p>
+<p class="toc toc-linked"><span class="toc-title">3 <span class="sc">The Persecutor and His End</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-277">247</a></p>
 <h3>THE POWER OF CHRISTIANITY</h3>
-<p class="toc">1 <span class="sc">A Great Calamity</span> . . . . 271</p>
-<p class="toc">2 <span class="sc">A Modern Pentecost</span> . . . . 285</p>
-<p class="toc">3 <span class="sc">Conclusion</span> . . . . . 302</p>
-<p class="toc">REFERENCES . . . . . . . 311</p>
-<p class="toc">INDEX . . . . . . . . 315</p>
+<p class="toc toc-linked"><span class="toc-title">1 <span class="sc">A Great Calamity</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-303">271</a></p>
+<p class="toc toc-linked"><span class="toc-title">2 <span class="sc">A Modern Pentecost</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-319">285</a></p>
+<p class="toc toc-linked"><span class="toc-title">3 <span class="sc">Conclusion</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-336">302</a></p>
+<p class="toc toc-linked"><span class="toc-title">REFERENCES</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-345">311</a></p>
+<p class="toc toc-linked"><span class="toc-title">INDEX</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-349">315</a></p>
 <h3><span id="page-17" class="pga"></span><span id="03-contents-pxi" class="pg pb" data-n="xi" title="Page xi of the printed book"></span>LIST OF ILLUSTRATIONS</h3>
 <p class="toc"><span class="sc">Madigas Sewing Sandals</span> . . . . <i>Frontispiece</i></p>
-<p class="toc"><span class="sc">Buffaloes Bathing in a Tank</span> . . . . 49</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Buffaloes Bathing in a Tank</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-69">49</a></p>
 <p class="toc"><span class="sc">The Matangi, her Attendant, and the Bainundu</span> . 70</p>
-<p class="toc"><span class="sc">Mahalakshmi and her Attendants</span> . . . 91</p>
-<p class="toc"><span class="sc">A Hindu Guru</span> . . . . . . 144</p>
-<p class="toc"><span class="sc">Idol Worship</span> . . . . . . 164</p>
-<p class="toc"><span class="sc">Madigas with their Drums</span> . . . . 215</p>
-<p class="toc"><span class="sc">Poleramah and her Brother</span> . . . . 250</p>
-<p class="toc"><span class="sc">Famine-stricken Christians</span> . . . . 274</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Mahalakshmi and her Attendants</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-115">91</a></p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">A Hindu Guru</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-168">144</a></p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Idol Worship</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-190">164</a></p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Madigas with their Drums</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-245">215</a></p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Poleramah and her Brother</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-280">250</a></p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Famine-stricken Christians</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-306">274</a></p>
 <h3><span id="page-19" class="pga"></span><span id="03-contents-p1" class="pg pb" data-n="1" title="Page 1 of the printed book"></span>A HISTORY NOT WRITTEN IN BOOKS</h3>
 <h3><span class="sc">An Ancient Tribe Traditions of a Tribal Head The King of the Matangas Scattered and in Servitude Transformed into a Buffalo</span></h3>
 </section>

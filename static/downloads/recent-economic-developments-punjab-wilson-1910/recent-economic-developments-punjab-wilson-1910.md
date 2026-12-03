@@ -1,6 +1,6 @@
 # Recent Economic Developments in the Punjab
 *James Wilson* (1910)
-> Akshara Community Edition · Collection: `indian-economic-history`
+> Akshara Machine Checked Edition · Collection: `indian-economic-history`
 
 
 ## RECENT ECONOMIC DEVELOPMENTS IN THE PUNJAB

@@ -597,7 +597,7 @@ The royal pair (Dantakumaro and his wife) reached the port of Tamralipta, and fo
 [^sec-09-fn-007]: (1) सामान्यश्च विशेषश्च नौकाया लक्षणद्वयम् ।
 [^sec-09-fn-008]: (2) राजहस्तमितायामा तत्पादपरिणाहिनी । तावदेवोन्नता नौका क्षुद्रेति गदिता बुधैः ॥ अतः सार्द्धमितायामा तदर्द्धपरिणाहिनी । त्रिभागेणोत्थिता नौका मध्यमेति प्रचक्षते ॥ क्षुद्राथ मध्यमा भीमा चपला पटला भया । दीर्घा पत्रपुटाचैव गर्भरा मन्थरा तथा ॥ नौकादशकमित्युक्तं राजहस्तैरनुक्रमम् । एकैकवृद्धैः सार्द्धैश्च विजानीयाद् द्वयं द्वयम् । उन्नतिश्च प्रवीणा च हस्तादर्द्धांशलक्षिता ॥ अत्र भीमा भया चैव गर्भरा चाशुभप्रदा ।
 [^sec-09-fn-009]: (1) मन्थरापरतोयास्तु तासामेवाम्बुधौ गतिः ।
-[^sec-09-fn-010]: (2) दीर्घा चैवोन्नता चेति विशेषे द्विविधा भिदा ।
+- **(2)** दीर्घा चैवोन्नता चेति विशेषे द्विविधा भिदा ।
 [^sec-09-fn-011]: (3) राजहस्तद्वयायामा अष्टांशपरिणाहिनी । नौकेयं दीर्घिका नाम दशाङ्गेनोन्नतापि च ॥ दीर्घिका तरणिर्लोला गत्वरा गामिनी तरिः । जङ्घाला प्लाविनी चैव धारिणी वेगिनी तथा ॥ राजहस्तैकैकवृद्धा—नौकानामानि वै दश । उन्नतिः परिणाहश्च दशाष्टांशमितौ क्रमात् ॥
 [^sec-09-fn-012]: (1) अत्र लोला गामिनी च प्लाविनी दुःखदा भवेत् । लोलाया मानमारभ्य यावद्भवति गम्बरा । लोलायाः फलमाधत्ते एवं सर्वासु निर्णयः ॥
 [^sec-09-fn-013]: (2) राजहस्तद्वयमिता तावत्प्रसरणोन्नता । द्वयमूच्छाभिधा नौका क्षेमाय पृथिवीभुजाम् ॥ ऊर्द्धानूर्द्धाखर्णमुखी गर्भिणी मन्थरा तथा । राजहस्तैकैकवृद्ध्या नाम पञ्चत्रयं भवेत् ॥ अनूर्द्धा गर्भिणी च निन्दितं नामयुग्मकम् । मन्थरायाः परा यास्तु ताः शुभाय यथोद्भवम् ॥
@@ -646,7 +646,7 @@ There are several representations of ships and boats in old Indian art. The earl
 ![Engraving of a stone relief sculpture from the Sanchi Stupas depicting a boat on water with figures, a pavilion, and lotus flowers.](../figures/fig-003_p0067.webp)
 
 
-![SCULPTURES FROM THE SANCHI STUPAS.](../figures/fig-004_p0067.webp)
+![SCULPTURES FROM THE SANCHI STUPAS. — [To face p. 32.](../figures/fig-004_p0067.webp)
 
 In passing it may be noted that the grotesque [p. 35] and fanciful shapes given to the prow herein represented are not the invention or innovation of an ingenious sculptor trying his wit in original design ; they are strictly traditional, and conform to established standards,[^sec-10-fn-007] and are therefore identical with one or other of those possible forms of the prow of a ship which have been preserved for us in the slokas of the Sanskrit work *Yuktikalpataru* quoted and referred to above.
 
@@ -664,7 +664,7 @@ In the course of a journey I made through Orissa and South India I noticed among
 ![THE ROYAL BARGE ON THE JAGANNATH TEMPLE, PURI.](../figures/fig-005_p0073.webp)
 
 
-![VAITAL DEUL.](../figures/fig-006_p0073.webp)
+![VAITAL DEUL. — [To face p. 36.](../figures/fig-006_p0073.webp)
 
 In Bhubaneshwara there is an old temple on the west side of the tank of Vindusārovara which requires to be noticed in this connection. The temple is called *Vaitāl Deul* after the peculiar form of its roof resembling a ship or boat capsized, the word *vaitāra* denoting a ship. The roof is more in the style of some of the Dravidian temples of Southern India, notably the *raths* of Mahavellipore, than of Orissan architecture.
 
@@ -723,7 +723,7 @@ These ships will be found to present two types of vessels. To the first type bel
 ![INDIAN ADVENTURERS SAILING OUT TO COLONIZE JAVA. No. 1. (Reproduced from the Sculptures of Borobudur.)](../figures/fig-010_p0091.webp)
 
 
-![INDIAN ADVENTURERS SAILING OUT TO COLONIZE JAVA. No. 2. (Reproduced from the Sculptures of Borobudur.)](../figures/fig-011_p0091.webp)
+![INDIAN ADVENTURERS SAILING OUT TO COLONIZE JAVA. No. 2. (Reproduced from the Sculptures of Borobudur.) — [To face p. 46.](../figures/fig-011_p0091.webp)
 
 No. 1 has got two masts and one long sail. No. 3 has got square sails and one stay-sail in front. In No. 5 the crew appear to be setting sail or taking sail down. No. 6 has been interpreted by Mr. Havell as representing sailors “hastening to furl the sails and bring the ship to anchor,” but this suggestion seems to be contradicted by the sea-gulls or albatrosses of the sculpture flying around the vessel, which without doubt indicate that the ship is in mid-ocean, far away from land.
 
@@ -743,7 +743,7 @@ Some of the favourite devices of Indian sculpture to indicate water may be here 
 ![INDIAN ADVENTURERS SAILING OUT TO COLONIZE JAVA. No. 3. (Reproduced from the Sculptures of Borobudur.)](../figures/fig-012_p0095.webp)
 
 
-![INDIAN ADVENTURERS SAILING OUT TO COLONIZE JAVA. No. 4. (Reproduced from the Sculptures of Borobudur.)](../figures/fig-013_p0095.webp)
+![INDIAN ADVENTURERS SAILING OUT TO COLONIZE JAVA. No. 4. (Reproduced from the Sculptures of Borobudur.) — [To face p. 48.](../figures/fig-013_p0095.webp)
 
 
 <!-- page: 97 | folio: 47 -->
@@ -751,7 +751,7 @@ Some of the favourite devices of Indian sculpture to indicate water may be here 
 ![INDIAN ADVENTURERS SAILING OUT TO COLONIZE JAVA. No. 5. (Reproduced from the Sculptures of Borobudur.)](../figures/fig-014_p0097.webp)
 
 
-![INDIAN ADVENTURERS SAILING OUT TO COLONIZE JAVA. No. 6. (Reproduced from the Sculptures of Borobudur.)](../figures/fig-015_p0097.webp)
+![INDIAN ADVENTURERS SAILING OUT TO COLONIZE JAVA. No. 6. (Reproduced from the Sculptures of Borobudur.) — [To face p. 48.](../figures/fig-015_p0097.webp)
 
 
 <!-- page: 99 | folio: 49 -->
@@ -779,7 +779,7 @@ In his *South Indian Buddhist Antiquities*,[^sec-10-fn-025] Alexander Rea gives 
 ![No. 3.](../figures/fig-018_p0102.webp)
 
 
-![No. 4. — ANDHRA SHIP-COINS OF THE SECOND CENTURY A.D.](../figures/fig-019_p0102.webp)
+![No. 4. — ANDHRA SHIP-COINS OF THE SECOND CENTURY A.D. — [To face p. 51.](../figures/fig-019_p0102.webp)
 
 Besides these Andhra coins there have been discovered some Kurumbar or Pallava coins on the Coromandel coast, on the reverse of which there is a figure of a “two-masted ship like the modern coasting vessel or *d’honi*, steered by means of oars from the stern.” The Kurumbars were a pastoral tribe living in associated communities and inhabiting for some hundred years before the 7th century “the [p. 52] country from the base of the tableland to the Palar and Pennar Rivers. . . . They are stated to have been engaged in trade, and to have owned ships and carried on a considerable commerce by sea.”[^sec-10-fn-026]
 
@@ -1779,7 +1779,7 @@ Lastly, Bowrey gives an account of the various kinds of ships and boats that wer
 ![AN OLOAKO.](../figures/fig-021_p0288.webp)
 
 
-![A BUDGAROO.](../figures/fig-022_p0288.webp)
+![A BUDGAROO. — [To face p. 235.](../figures/fig-022_p0288.webp)
 
 
 <!-- page: 290 | folio: 236 -->
@@ -1796,7 +1796,7 @@ On the west coast also there were important [p. 237] shipping centres in Aurangz
 ![A BOORA.](../figures/fig-024_p0291.webp)
 
 
-![MAN-OF-WAR PROW.](../figures/fig-025_p0291.webp)
+![MAN-OF-WAR PROW. — [To face p. 236.](../figures/fig-025_p0291.webp)
 
 During the same period a great impetus to Indian shipping and maritime enterprise was given by the great Mahratta leader, S'ivaji,[^sec-24-fn-016] who liberally [p. 239] patronized the shipbuilding industry. The growth of the Mahratta power was accompanied by the formation of a formidable fleet. Several docks were built, such as those in the harbours of Vijayadoorga, Kolaba, Sindhuvarga, Ratnagiri, Anjanvela, and the like, where men-of-war were constructed.[^sec-24-fn-017] In 1698, Conajee Angria succeeded to the command of the Mahratta navy with the title of Darya-Saranga. The career of Angria was one long series of naval exploits and achievements rare in the annals of Indian maritime activity, but unfortunately “dismissed in a few words by our Indian historians.”[^sec-24-fn-018] Under him the Mahratta naval power reached its high-water mark. Bombay had to wage a long half-century of amateur warfare to subdue the Angrian power. It would be tedious to relate all the details of their long-continued conflict, but we may mention some of the more important events. In the name of the Satara chief, Angria was master of the whole [p. 240] coast from Bombay to Vingorla, and, with a fleet of armed vessels carrying thirty and forty guns apiece, he soon became a menace to the European trade of the west coast. In 1707 his ship attacked the *Bombay* frigate, which was blown up after a brief engagement. In 1710 he seized and fortified Kanhery, and his ships fought the *Godolphin* for two days. In 1712 he captured the Governor of Bombay’s armed yacht, and fought two East Indiamen bound for Bombay. In 1716 he made prize of four private ships from Mahim, an East Indiaman named *Success*, and a Bengal ship named *Otter*. Then followed, successively, expeditions against Gheriah, Kanhery, and Colaba, which all proved abortive and ineffectual against the power of the Angrian fleet. In 1729 Conajee Angria died, and was succeeded at Severndoorg by Sambhuji Angria, who carried on his predatory policy for nearly thirty years. In 1730 the Angrian squadron of four grabs and fifteen gallivats destroyed the galleys *Bombay* and *Bengal* off Colaba. In 1732, five grabs and three gallivats attacked the East Indiaman *Ockham*. In 1735 a valuable East Indiaman named the *Derby*, with a great cargo of naval stores, fell into Sambhuji’s hands. In 1738 a Dutch squadron of seven ships-of-war and seven sloops was repulsed from Gherriah. In 1740 some fifteen sail of Angria’s fleet gave battle to four ships returning from China. The same year Sambhuji [p. 241] attacked Colaba with his army and forty or fifty gallivats, but was opposed by the English. In 1743 Sambhuji died, leaving his predatory policy to be continued by his successor, Toolaji. His greatest success was achieved in 1749, when Toolaji’s fleet of five grabs and a swarm of gallivats surrounded and cannonaded the *Restoration*, the most efficient ship of the Bombay Marine. “Toolajee had now become very powerful. From Cutch to Cochin his vessels swept the coast in greater numbers than Conajee had ever shown. The superior sailing powers of the Mahratta vessels enabled them to keep out of range of the big guns, while they snatched prizes within sight of the men-of-war.” In 1754 the Dutch suffered a severe loss at Toolaji’s hands, losing a vessel loaded with ammunition, and two large ships. The next year the English and Peshwa formed an alliance against him, and jointly attacked Severndoorg, which was reduced after forty-eight hours’ fighting. Then followed the well-planned expedition led by Admiral Watson and Clive against Gherriah, resulting in the burning of the Angrian fleet, consisting of “three three-masted ships carrying twenty guns each, nine two-masted carrying from twelve to sixteen guns, thirteen gallivats carrying from six to ten guns, thirty others unclassed, two on the stocks, one of them pierced for forty guns.” The following is a very interesting description [p. 242] by an *eye-witness* of Angria’s fleet : “ His fleet consisted of grabs and gallivats. . . . The grabs have rarely more than two masts. . . . They are very broad in proportion to their length. . . . On the main deck under the forecastle are mounted two pieces of cannon of nine or twelve pounders, which point forwards through the portholes cut in the bulkhead and fire over the prow ; the cannon of the broadside are from six to nine pounders. The gallivats are large row-boats rarely exceeding seventy tons. The gallivats are covered with a spar deck, made for lightness of split bamboos, and these only carry pettera roes, which are fixed on swivels in the gunnel of the vessel : but those of the largest size have a fixed deck on which they mount six or eight pieces of cannon, from two to four pounders. They have forty or fifty stout oars, and may be rowed four miles an hour. Eight or ten grabs and forty or fifty gallivats, crowded with men, generally composed Angria’s principal fleet, destined to attack ships of force or burthen.”[^sec-24-fn-019] The fall of Gherriah meant the extinction of Mahratta naval power, which had been the terror of the coast for a whole half-century.
 

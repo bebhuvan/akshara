@@ -1,5 +1,5 @@
 ---
-title: "VI. Book VII. The Nymphs"
+title: "Book VII. The Nymphs"
 chapter_number: "46"
 section_kind: "chapter"
 weight: 46
@@ -20,7 +20,7 @@ prev: "/books/lays-of-ancient-india/chapters/46-vi-book-vi-arjuna-s-penance/"
 next: "/books/lays-of-ancient-india/chapters/48-vi-book-viii-the-advent-of-indra/"
 ---
 
-<div class="page-rail-marker" id="page-215"><button type="button" class="folio-trigger" data-page="215" data-folio="177" data-scan="https://archive.org/download/laysofancientind00dutt/page/n214_w1400.jpg" aria-label="Inspect scan for page 177">[p. 177]</button></div><h2 class="sec-h1">BOOK VII.</h2><h3 class="sec-h2"><em>THE NYMPHS.</em></h3><div class="prose-unit"><div class="verse-stanza"><span class="line">T<span class="sc">HE</span> beauteous nymphs then left the sky,</span><br>
+<div class="page-rail-marker" id="page-215"><button type="button" class="folio-trigger" data-page="215" data-folio="177" data-scan="https://archive.org/download/laysofancientind00dutt/page/n214_w1400.jpg" aria-label="Inspect scan for page 177">[p. 177]</button></div><h2 class="sec-h1">BOOK VII.</h2><h3 class="sec-h2"><em>THE NYMPHS.</em></h3><div class="prose-unit"><div class="verse-stanza"><span class="line">T<span class="sca">HE</span> beauteous nymphs then left the sky,</span><br>
 <span class="line">Attended by Gandharvas skilled,</span><br>
 <span class="line">And joyous notes of drum and shell</span><br>
 <span class="line">And sound of cars the blue vault filled.</span><br>

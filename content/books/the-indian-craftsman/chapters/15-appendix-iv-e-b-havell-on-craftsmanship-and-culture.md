@@ -1,5 +1,5 @@
 ---
-title: "Appendix IV: E. B. Havell on Craftsmanship and Culture."
+title: "Appendix IV: E. B. Havell on Craftsmanship and Culture"
 chapter_number: "APP. IV"
 section_kind: "appendix"
 weight: 15

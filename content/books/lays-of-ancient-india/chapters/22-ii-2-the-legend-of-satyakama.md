@@ -1,5 +1,5 @@
 ---
-title: "II.2. The Legend of Satyakâma"
+title: "The Legend of Satyakâma"
 chapter_number: "21"
 section_kind: "chapter"
 weight: 21

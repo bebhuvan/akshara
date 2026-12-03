@@ -210,7 +210,7 @@
     "column_index": 5,
     "column_header": "Pence and decimal parts.",
     "raw_text": "2,46933",
-    "value_numeric": 246933.0,
+    "value_numeric": 2.46933,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -354,7 +354,7 @@
     "column_index": 5,
     "column_header": "Pence and decimal parts.",
     "raw_text": "2,30825",
-    "value_numeric": 230825.0,
+    "value_numeric": 2.30825,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -426,7 +426,7 @@
     "column_index": 5,
     "column_header": "Pence and decimal parts.",
     "raw_text": "9,0465",
-    "value_numeric": 90465.0,
+    "value_numeric": 9.0465,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -570,7 +570,7 @@
     "column_index": 5,
     "column_header": "Pence and decimal parts.",
     "raw_text": "5,261425",
-    "value_numeric": 5261425.0,
+    "value_numeric": 5.261425,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -642,7 +642,7 @@
     "column_index": 5,
     "column_header": "Pence and decimal parts.",
     "raw_text": "2,56363",
-    "value_numeric": 256363.0,
+    "value_numeric": 2.56363,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -714,7 +714,7 @@
     "column_index": 5,
     "column_header": "Pence and decimal parts.",
     "raw_text": "6,46933",
-    "value_numeric": 646933.0,
+    "value_numeric": 6.46933,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -858,7 +858,7 @@
     "column_index": 5,
     "column_header": "Pence and decimal parts.",
     "raw_text": "11,67722",
-    "value_numeric": 1167722.0,
+    "value_numeric": 11.67722,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -930,7 +930,7 @@
     "column_index": 5,
     "column_header": "Pence and decimal parts.",
     "raw_text": "4,61425",
-    "value_numeric": 461425.0,
+    "value_numeric": 4.61425,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1002,7 +1002,7 @@
     "column_index": 5,
     "column_header": "Pence and decimal parts.",
     "raw_text": "9,0465",
-    "value_numeric": 90465.0,
+    "value_numeric": 9.0465,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1146,7 +1146,7 @@
     "column_index": 5,
     "column_header": "Pence and decimal parts.",
     "raw_text": "0,93866",
-    "value_numeric": 93866.0,
+    "value_numeric": 0.93866,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false

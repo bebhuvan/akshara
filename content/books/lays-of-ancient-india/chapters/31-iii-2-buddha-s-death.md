@@ -1,5 +1,5 @@
 ---
-title: "III.2. Buddha’s Death"
+title: "Buddha’s Death"
 chapter_number: "30"
 section_kind: "chapter"
 weight: 30

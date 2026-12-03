@@ -1,5 +1,5 @@
 ---
-title: "FOREWORD"
+title: "Foreword"
 chapter_number: "FRONTMATTER"
 section_kind: "frontmatter"
 weight: 2

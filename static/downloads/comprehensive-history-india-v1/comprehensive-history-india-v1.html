@@ -13,7 +13,7 @@
 :root{--paper:#fdfcf9;--ink:#1d1b18;--ink2:#5d574f;--ink3:#8d857a;--rule:#dcd6ca;--accent:#6d2a2a;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--paper:#191816;--ink:#e6e1d8;--ink2:#b0a99d;--ink3:#857e73;--rule:#3a3631;--accent:#d9a3a3}}
 html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}
-body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Gujarati", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
+body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Gujarati", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
   font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal;hyphens:auto;hanging-punctuation:first allow-end}
 main,header.book{max-width:33em;margin:0 auto;padding:0 1.25rem;position:relative}
 a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:.18em}a:hover{text-decoration-color:var(--accent)}
@@ -42,7 +42,8 @@ h3{font-weight:400;font-size:1em;text-align:center;letter-spacing:.06em;margin:2
 main p{margin:0;text-align:left}
 main p+p{text-indent:1.15em}
 p.imprint{text-align:center;text-indent:0!important}
-.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.05em}
+.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.03em}
+.unclear{border-bottom:1px dashed var(--accent);background:rgba(110,36,43,.06)}
 b,strong{font-weight:700}
 blockquote{margin:1em 0 1em 1.4em;font-size:.95em}
 blockquote p{text-indent:0!important}
@@ -53,7 +54,15 @@ blockquote.epi{margin:0 0 2em;color:var(--ink2)}
 .stanza .sn{display:block;font-size:.78em;color:var(--ink3);margin-bottom:.35em;letter-spacing:.04em}
 .stanza+p,h3+p,blockquote+p,.table-wrap+p,figure+p{text-indent:0!important}
 p.li{padding-left:1.4em;text-indent:-1.4em!important;margin:.3em 0}
+p.glossary-entry{padding-left:1.4em;text-indent:-1.4em!important;margin:.22em 0;break-inside:avoid}
+.frontmatter-monument{padding-top:1.5em;text-align:center}
+.frontmatter-monument p,.frontmatter-monument h3{text-align:center;text-indent:0!important;margin:.45em 0}
 p.toc{padding-left:1.5em;text-indent:-1.5em!important;font-size:.92em;margin:.15em 0}
+p.toc-linked{display:flex;align-items:baseline;gap:.4em;padding-left:0;text-indent:0!important;font-size:.92em;margin:.2em 0}
+p.toc-linked .toc-leader{flex:1 1 1.4em;border-bottom:1px dotted var(--rule);margin:0 .15em;transform:translateY(-.2em)}
+p.toc-linked .toc-pg{flex:none;font-variant-numeric:lining-nums tabular-nums;text-decoration:none}
+p.toc-linked .toc-pg:hover{text-decoration:underline}
+p.toc-col-head{text-align:right;font-size:.76em;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);padding-left:0;text-indent:0!important}
 ul.index{list-style:none;padding:0;margin:0;font-size:.9em;columns:2 14em;column-gap:2em}
 ul.index li{padding-left:1.2em;text-indent:-1.2em;margin:0 0 .15em;break-inside:avoid}
 ul.index-sub{list-style:none;padding:0 0 0 1.1em;margin:.08em 0 .12em;text-indent:0}
@@ -94,7 +103,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 :target{scroll-margin-top:30vh}
 @media print{:root{--paper:#fff;--ink:#000;--ink2:#444;--ink3:#666;--rule:#ccc;--accent:#000}html,body{background:#fff;color:#000}
   body{font-size:11pt}header.book{break-after:page}.chapter{break-before:page;margin:0}nav.toc{break-after:page}
-  .pg::before{display:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
+  .pg::before{display:none}.unclear{background:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
 </style>
 </head>
 <body>
@@ -145,61 +154,61 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <h2 id="03-contents-h">Contents</h2></header>
 <hr class="orn">
 <h3><span id="page-15" class="pga"></span><span id="03-contents-pvii" class="pg pb" data-n="vii" title="Page vii of the printed book"></span>VOL. I.</h3>
-<p class="toc"><span class="sc">Introduction</span>, . . . . . . . . . . . 1</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Introduction</span>,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-35">1</a></p>
 <h3>BOOK I.</h3>
 <h3>CHAPTER I.</h3>
-<p class="toc">Ancient India—The pre-historic period—Native sources of information—Other accounts—Invasion of India by Sesostris, Semiramis, Darius Hystaspes, Alexander the Great—Subsequent state of India, . . . . . . . 15</p>
+<p class="toc toc-linked"><span class="toc-title">Ancient India—The pre-historic period—Native sources of information—Other accounts—Invasion of India by Sesostris, Semiramis, Darius Hystaspes, Alexander the Great—Subsequent state of India,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-49">15</a></p>
 <h3>CHAPTER II.</h3>
-<p class="toc">Medieval India—Arab conquests—First appearance of Mahometans in India—Conquest of Scinde by Mahomed Casim—Expulsion of the Arabs—House of Ghuznee—Sebektegin—Sultan Mahmood, . . . . . . . 39</p>
+<p class="toc toc-linked"><span class="toc-title">Medieval India—Arab conquests—First appearance of Mahometans in India—Conquest of Scinde by Mahomed Casim—Expulsion of the Arabs—House of Ghuznee—Sebektegin—Sultan Mahmood,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-73">39</a></p>
 <h3>CHAPTER III.</h3>
-<p class="toc">Medieval India continued—The Slave Kings—Eibuk or Kutb-u-din—Altamsh—Sultana Rezia—Mogul irruptions into India—Gheias-u-din Bulbun—House of Khilji—Jelal-u-din—Proceedings in the Deccan—House of Toghlak—House of Lodi, . . 62</p>
+<p class="toc toc-linked"><span class="toc-title">Medieval India continued—The Slave Kings—Eibuk or Kutb-u-din—Altamsh—Sultana Rezia—Mogul irruptions into India—Gheias-u-din Bulbun—House of Khilji—Jelal-u-din—Proceedings in the Deccan—House of Toghlak—House of Lodi,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-96">62</a></p>
 <h3>CHAPTER IV.</h3>
-<p class="toc">Invasion of Timour or Tamerlane—Battle of Delhi—Sack of Delhi—Khizr Khan, Timour’s deputy—Independent kingdoms established on the ruins of the Delhi monarchy—Proceedings of Khizr Khan—His death—Moobarik, his son and successor—Syud Mahomed—Syud Ala-u-din—Afghan Lody dynasty—Bheilole Lody—Sikundur Lody—Ibrahim Lody—Extinction of the Lody Afghan dynasty, and renewal of that of the Moguls in the person of Baber, . . . . 94</p>
+<p class="toc toc-linked"><span class="toc-title">Invasion of Timour or Tamerlane—Battle of Delhi—Sack of Delhi—Khizr Khan, Timour’s deputy—Independent kingdoms established on the ruins of the Delhi monarchy—Proceedings of Khizr Khan—His death—Moobarik, his son and successor—Syud Mahomed—Syud Ala-u-din—Afghan Lody dynasty—Bheilole Lody—Sikundur Lody—Ibrahim Lody—Extinction of the Lody Afghan dynasty, and renewal of that of the Moguls in the person of Baber,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-128">94</a></p>
 <h3>CHAPTER V.</h3>
-<p class="toc">Mogul dynasty—Life and reign of Baber—Hoomayoon—His expulsion and return—State of India at his death, . . . . . . . . 105</p>
+<p class="toc toc-linked"><span class="toc-title">Mogul dynasty—Life and reign of Baber—Hoomayoon—His expulsion and return—State of India at his death,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-139">105</a></p>
 <h3>CHAPTER VI.</h3>
-<p class="toc">Reign of Akber, . . . . . . . . . . . . 121</p>
+<p class="toc toc-linked"><span class="toc-title">Reign of Akber,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-155">121</a></p>
 <h3>CHAPTER VII.</h3>
-<p class="toc">Modern India—Changes in the mode of intercourse with the East—Monopolies established by the Venetians, the Genoese, and other Italian republics—Doubling of the Cape of Good Hope—Portuguese progress in India. . . . . 144</p>
+<p class="toc toc-linked"><span class="toc-title">Modern India—Changes in the mode of intercourse with the East—Monopolies established by the Venetians, the Genoese, and other Italian republics—Doubling of the Cape of Good Hope—Portuguese progress in India</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-178">144</a></p>
 <h3><span id="page-16" class="pga"></span><span id="03-contents-pviii" class="pg pb" data-n="viii" title="Page viii of the printed book"></span>CHAPTER VIII.</h3>
 <p class="toc">Portuguese progress in the East—The viceroyships of Francisco Almeida and Alfonso Albuquerque, . . . . . . . . . 1 8</p>
 <h3>CHAPTER IX.</h3>
-<p class="toc">Attempts to reach India by other routes than that of the Cape—Their failure by the north-west and north-east—The south-west passage practicable, but circuitous—Superiority of the passage by the Cape generally recognized—First voyages of the English and Dutch by that route, . . . . . . . 195</p>
+<p class="toc toc-linked"><span class="toc-title">Attempts to reach India by other routes than that of the Cape—Their failure by the north-west and north-east—The south-west passage practicable, but circuitous—Superiority of the passage by the Cape generally recognized—First voyages of the English and Dutch by that route,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-229">195</a></p>
 <h3>CHAPTER X.</h3>
-<p class="toc">Association of merchant adventurers for a voyage to the East—Their proceedings—Their memorial—The first English East India charter, . . . . . 224</p>
+<p class="toc toc-linked"><span class="toc-title">Association of merchant adventurers for a voyage to the East—Their proceedings—Their memorial—The first English East India charter,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-258">224</a></p>
 <h3>BOOK II.</h3>
 <h3>CHAPTER I.</h3>
-<p class="toc">The first voyages of the Company—Localities selected—Opposition from the Dutch and the Portuguese—First English factory on the continent of India—Sir Thomas Roe’s embassy to the court of the Great Mogul—State of that court—Establishment of a trade with Persia, . . . . . . . . . 238</p>
+<p class="toc toc-linked"><span class="toc-title">The first voyages of the Company—Localities selected—Opposition from the Dutch and the Portuguese—First English factory on the continent of India—Sir Thomas Roe’s embassy to the court of the Great Mogul—State of that court—Establishment of a trade with Persia,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-272">238</a></p>
 <h3>CHAPTER II.</h3>
 <p class="toc">Progress of the Company’s trade—Proceedings in the Persian Gulf—New joint stock—Arrangement with the Dutch—The council of defence—The massacre of Amboyna, 258</p>
 <h3>CHAPTER III.</h3>
-<p class="toc">Truce with the Portuguese—Establishment of a rival company—Settlement with the Dutch—State of the Company under Cromwell, . . . . . . 267</p>
+<p class="toc toc-linked"><span class="toc-title">Truce with the Portuguese—Establishment of a rival company—Settlement with the Dutch—State of the Company under Cromwell,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-301">267</a></p>
 <h3>CHAPTER IV.</h3>
-<p class="toc">Reign of Shah Jehan—His deposition by Aurungzebe—Rise and progress of the Mahrattas—Reign of Aurungzebe, . . . . . . . . 281</p>
+<p class="toc toc-linked"><span class="toc-title">Reign of Shah Jehan—His deposition by Aurungzebe—Rise and progress of the Mahrattas—Reign of Aurungzebe,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-315">281</a></p>
 <h3>CHAPTER V.</h3>
-<p class="toc">Resumption of the history of the East India Company—New general charter by Charles II.—Constitutional question raised by the Company’s proceedings—Grant of the island of Bombay, . . . . . . . . . 309</p>
+<p class="toc toc-linked"><span class="toc-title">Resumption of the history of the East India Company—New general charter by Charles II.—Constitutional question raised by the Company’s proceedings—Grant of the island of Bombay,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-343">309</a></p>
 <h3>CHAPTER VI.</h3>
-<p class="toc">Administration and progress of Bombay—Difficulties—State of the other settlements of the Company, . . . . . . . . . . 324</p>
-<p class="toc"><span id="page-17" class="pga"></span><span id="03-contents-pix" class="pg pb" data-n="ix" title="Page ix of the printed book"></span>CHAPTER VII. Marked change in the Company’s policy on the accession of James II.—Hostile preparations—War with the Mogul—Disastrous results, . . . . . 340</p>
-<p class="toc">CHAPTER VIII. New crown charters—Hostile feeling of the House of Commons—Wholesale bribery and scandalous disclosures—Rival Company established by act of parliament, . . 351</p>
+<p class="toc toc-linked"><span class="toc-title">Administration and progress of Bombay—Difficulties—State of the other settlements of the Company,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-358">324</a></p>
+<p class="toc toc-linked"><span id="page-17" class="pga"></span><span id="03-contents-pix" class="pg pb" data-n="ix" title="Page ix of the printed book"></span><span class="toc-title">CHAPTER VII. Marked change in the Company’s policy on the accession of James II.—Hostile preparations—War with the Mogul—Disastrous results,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-374">340</a></p>
+<p class="toc toc-linked"><span class="toc-title">CHAPTER VIII. New crown charters—Hostile feeling of the House of Commons—Wholesale bribery and scandalous disclosures—Rival Company established by act of parliament,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-385">351</a></p>
 <h3>BOOK III.</h3>
-<p class="toc">CHAPTER I. Actual position of the United Company—Political state of India—The immediate successors of Aurungzebe—The Mahrattas and other native states—The invasion of Nadir Shah, . . . . . . . . . . . . 382</p>
-<p class="toc">CHAPTER II. The progress of the French in India—War between France and England—Naval and military operations—The capture of Madras, . . . . . . . 407</p>
-<p class="toc">CHAPTER III. Proceedings of the French at Madras—An attempt of the nabob upon it repulsed—The terms of capitulation shamefully violated—Unsuccessful attempts of the French upon Fort St. David—Proceedings of the English fleet under Admiral Boscawen— Siege of Pondicherry—The peace of Aix-la-Chapelle, . . . . . 418</p>
-<p class="toc">CHAPTER IV. The Carnatic—Its political state—Transactions in Tanjore—Early career of Clive— Siege of Trichinopoly, . . . . . . . . . . 429</p>
-<p class="toc">CHAPTER V. Intrigues of Mahomed Ali—Vacillating conduct of the Madras government—Siege of Trichinopoly—Capture of Arcot, . . . . . . . . . 453</p>
-<p class="toc">CHAPTER VI. Continuation of the Siege of Trichinopoly—Arrival of Major Lawrence with a reinforcement—Mahomed Ali’s tortuous proceedings—Discontent of his allies— Attempts of the French to recover their lost ground—Clive sails for England— Successes of Major Lawrence—New intrigues of Dupleix, . . . . 471</p>
-<p class="toc">CHAPTER VII. Proceedings of Salabut Jung and Bussy—Great accession of territory to the French— Attempts at negotiation—Dupleix superseded returns to France—New arrangements—Arrival of a British fleet—Return of Clive—Destruction of pirates at Gheriah, . . . . . . . . . . . . 501</p>
+<p class="toc toc-linked"><span class="toc-title">CHAPTER I. Actual position of the United Company—Political state of India—The immediate successors of Aurungzebe—The Mahrattas and other native states—The invasion of Nadir Shah,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-416">382</a></p>
+<p class="toc toc-linked"><span class="toc-title">CHAPTER II. The progress of the French in India—War between France and England—Naval and military operations—The capture of Madras,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-441">407</a></p>
+<p class="toc toc-linked"><span class="toc-title">CHAPTER III. Proceedings of the French at Madras—An attempt of the nabob upon it repulsed—The terms of capitulation shamefully violated—Unsuccessful attempts of the French upon Fort St. David—Proceedings of the English fleet under Admiral Boscawen— Siege of Pondicherry—The peace of Aix-la-Chapelle,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-452">418</a></p>
+<p class="toc toc-linked"><span class="toc-title">CHAPTER IV. The Carnatic—Its political state—Transactions in Tanjore—Early career of Clive— Siege of Trichinopoly,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-463">429</a></p>
+<p class="toc toc-linked"><span class="toc-title">CHAPTER V. Intrigues of Mahomed Ali—Vacillating conduct of the Madras government—Siege of Trichinopoly—Capture of Arcot,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-487">453</a></p>
+<p class="toc toc-linked"><span class="toc-title">CHAPTER VI. Continuation of the Siege of Trichinopoly—Arrival of Major Lawrence with a reinforcement—Mahomed Ali’s tortuous proceedings—Discontent of his allies— Attempts of the French to recover their lost ground—Clive sails for England— Successes of Major Lawrence—New intrigues of Dupleix,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-505">471</a></p>
+<p class="toc toc-linked"><span class="toc-title">CHAPTER VII. Proceedings of Salabut Jung and Bussy—Great accession of territory to the French— Attempts at negotiation—Dupleix superseded returns to France—New arrangements—Arrival of a British fleet—Return of Clive—Destruction of pirates at Gheriah,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-535">501</a></p>
 <h3><span id="page-18" class="pga"></span><span id="03-contents-px" class="pg pb" data-n="x" title="Page x of the printed book"></span>CHAPTER VIII.</h3>
-<p class="toc">State of Bengal—Administration of Jaffier Khan, Shujah-u-din Khan, Serferaz Khan, and Ali Verdy Khan, . . . . . . . . . . 516</p>
+<p class="toc toc-linked"><span class="toc-title">State of Bengal—Administration of Jaffier Khan, Shujah-u-din Khan, Serferaz Khan, and Ali Verdy Khan,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-550">516</a></p>
 <h3>CHAPTER IX.</h3>
-<p class="toc">Surajah Dowlah, Nabob of Bengal—His early career—First acts of his government—A rival claimant—His expedition against Purneah—His suspicion and hatred of the East India Company—The factory of Cossimbazar seized and plundered—Calcutta besieged and taken—The horrors of the Black Hole, . . . . . . 530</p>
+<p class="toc toc-linked"><span class="toc-title">Surajah Dowlah, Nabob of Bengal—His early career—First acts of his government—A rival claimant—His expedition against Purneah—His suspicion and hatred of the East India Company—The factory of Cossimbazar seized and plundered—Calcutta besieged and taken—The horrors of the Black Hole,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-564">530</a></p>
 <h3>CHAPTER X.</h3>
-<p class="toc">Deliberations at Madras—Armament sails for Bengal—Recapture of Calcutta—Naval and military operations—Treaty of peace with the nabob—Capture of the French factory at Chandernagore—Recommencement of hostilities—Conspiracy to depose the nabob—The battle of Plassey, . . . . . . . . . 547</p>
+<p class="toc toc-linked"><span class="toc-title">Deliberations at Madras—Armament sails for Bengal—Recapture of Calcutta—Naval and military operations—Treaty of peace with the nabob—Capture of the French factory at Chandernagore—Recommencement of hostilities—Conspiracy to depose the nabob—The battle of Plassey,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-581">547</a></p>
 <h3>CHAPTER XI.</h3>
-<p class="toc">Position of affairs in the Carnatic—Desultory warfare—Arrival of a French squadron—Lally, commander-in-chief of French forces—Naval action—Siege and capture of Fort St. David—Siege of Tanjore—Siege of Madras—French reverses—Forde in the Northern Circars—Battle of Wandiwash—Siege and capture of Pondicherry—Destruction of French interests in the Deccan, . . . . . . 594</p>
+<p class="toc toc-linked"><span class="toc-title">Position of affairs in the Carnatic—Desultory warfare—Arrival of a French squadron—Lally, commander-in-chief of French forces—Naval action—Siege and capture of Fort St. David—Siege of Tanjore—Siege of Madras—French reverses—Forde in the Northern Circars—Battle of Wandiwash—Siege and capture of Pondicherry—Destruction of French interests in the Deccan,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-628">594</a></p>
 <h3>CHAPTER XII.</h3>
-<p class="toc">Meer Jaffier nabob, and Clive governor of Bengal—Attempt upon it by the Mogul’s son—Hostilities with the Dutch—Departure of Clive—His successors, Holwell and Vansittart—Meer Jaffier deposed, and Meer Cossim appointed nabob—Meer Cossim deposed, and Meer Jaffier reinstated—Nugum-ud-Dowlah titular nabob—Clive’s second government—Dewannee of Bengal, Behar, and Orissa granted to the Company, . . . . . . . . . . 645</p>
+<p class="toc toc-linked"><span class="toc-title">Meer Jaffier nabob, and Clive governor of Bengal—Attempt upon it by the Mogul’s son—Hostilities with the Dutch—Departure of Clive—His successors, Holwell and Vansittart—Meer Jaffier deposed, and Meer Cossim appointed nabob—Meer Cossim deposed, and Meer Jaffier reinstated—Nugum-ud-Dowlah titular nabob—Clive’s second government—Dewannee of Bengal, Behar, and Orissa granted to the Company,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-679">645</a></p>
 </section>
 <section class="chapter" id="04-list-of-illustrations-maps" aria-labelledby="04-list-of-illustrations-maps-h">
 <header>
@@ -252,7 +261,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <p class="toc">White Marble Mosque at the Tomb of Emperor Baber, Cabool, 113</p>
 <p class="toc">Chunarghur, near Benares, 114</p>
 <p class="toc">Bihistee, or Water Carrier of Bengal, 115</p>
-<p class="toc">Sheer Shah’s Mausoleum at Sasseram, near Benares 117</p>
+<p class="toc toc-linked"><span class="toc-title">Sheer Shah’s Mausoleum at Sasseram, near Benares</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-151">117</a></p>
 <p class="toc">Distant View of Cabool, 121</p>
 <p class="toc">Sheikh Selim’s Tomb at Futtipoor Sikra, 131</p>
 <p class="toc">Ruins of Goor, the old capital of Bengal, 133</p>
@@ -285,109 +294,109 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <p class="toc">Jewel presented to Drake by Queen Elizabeth, in possession of Sir T. T. Elliott Fulke Drake, Bart., 209</p>
 <p class="toc">Portrait of Thomas Cavendish, 209</p>
 <p class="toc">Cape Comorin, from near Calcad, 217</p>
-<p class="toc">Portuguese Residents at Bantam, circ. A.D. 1600 219</p>
+<p class="toc toc-linked"><span class="toc-title">Portuguese Residents at Bantam, circ. A.D. 1600</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-253">219</a></p>
 <p class="toc">Bird’s-eye View of Bantam, circ. A.D. 1600, 219</p>
-<p class="toc">Governor of Bantam and Attendants, circ. A.D. 1600 221</p>
+<p class="toc toc-linked"><span class="toc-title">Governor of Bantam and Attendants, circ. A.D. 1600</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-255">221</a></p>
 <p class="toc">Portrait of George, third Earl of Cumberland, 232</p>
 <p class="toc">Manché of Calicut (Native Boat), 237</p>
 <p class="toc">General View of Woolwich in 1662, 239</p>
-<p class="toc"><span id="page-20" class="pga"></span><span id="04-list-of-illustrations-maps-pxii" class="pg pb" data-n="xii" title="Page xii of the printed book"></span>General View of Amboyna, . . . . . 242</p>
-<p class="toc">The Town and Volcano of Ternate, in 1665, . . 243</p>
-<p class="toc">Java Junk, circa 1600, . . . . . . 245</p>
-<p class="toc">Mocha, from the North, . . . . . 251</p>
-<p class="toc">View of Point-de-Galle, . . . . . 253</p>
-<p class="toc">Tomb of the Emperor Jehangir at Lahore, . . 257</p>
+<p class="toc toc-linked"><span id="page-20" class="pga"></span><span id="04-list-of-illustrations-maps-pxii" class="pg pb" data-n="xii" title="Page xii of the printed book"></span><span class="toc-title">General View of Amboyna,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-276">242</a></p>
+<p class="toc toc-linked"><span class="toc-title">The Town and Volcano of Ternate, in 1665,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-277">243</a></p>
+<p class="toc toc-linked"><span class="toc-title">Java Junk, circa 1600,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-279">245</a></p>
+<p class="toc toc-linked"><span class="toc-title">Mocha, from the North,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-285">251</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of Point-de-Galle,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-287">253</a></p>
+<p class="toc toc-linked"><span class="toc-title">Tomb of the Emperor Jehangir at Lahore,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-291">257</a></p>
 <p class="toc">Arms of East India Company, circ. 1600–50, 259</p>
-<p class="toc">Castle of Amboyna, . . . . . . 261</p>
-<p class="toc">General View of Masulipatam, . . . . 266</p>
+<p class="toc toc-linked"><span class="toc-title">Castle of Amboyna,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-295">261</a></p>
+<p class="toc toc-linked"><span class="toc-title">General View of Masulipatam,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-300">266</a></p>
 <p class="toc">Seal used by Sir William Courteen’s Association, 269</p>
-<p class="toc">Gateway to the Fort of Agra, . . . . 282</p>
-<p class="toc">Ruins of Old Delhi, . . . . . . 284</p>
-<p class="toc">Interior of the Taje Mahal at Agra, . . . 289</p>
+<p class="toc toc-linked"><span class="toc-title">Gateway to the Fort of Agra,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-316">282</a></p>
+<p class="toc toc-linked"><span class="toc-title">Ruins of Old Delhi,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-318">284</a></p>
+<p class="toc toc-linked"><span class="toc-title">Interior of the Taje Mahal at Agra,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-323">289</a></p>
 <p class="toc">Tomb of Emperor Shah Jehan in the Taje Mahal, 290</p>
-<p class="toc">Sevajee, Founder of the Mahratta Empire, on Horseback, with Attendants, . . . . 294</p>
-<p class="toc">Wagnuck, or Tiger’s Claws, . . . . 295</p>
-<p class="toc">Tower of Victory, Chittoor, . . . . 300</p>
-<p class="toc">Tombs of the Kings, Golconda, . . . . 304</p>
-<p class="toc">Aurungzebe’s Burial-place at Rozah, . . . 308</p>
-<p class="toc">View of the Island of St. Helena, . . . 310</p>
-<p class="toc">Map of Bombay and the Adjacent Coast, . . 314</p>
-<p class="toc">General View of Surat, . . . . . 317</p>
-<p class="toc">The English Fort, Bombay, circa 1672, . . 325</p>
-<p class="toc">Bird’s-eye View of Trincomalee, . . . 327</p>
-<p class="toc">General View of Canton, . . . . . 335</p>
-<p class="toc">Fort of Raje Ghur, Gingee, . . . . 338</p>
-<p class="toc">Patna, on the Ganges, . . . . . 343</p>
-<p class="toc">Street of the Fountains, Bejapoor, . . . 347</p>
+<p class="toc toc-linked"><span class="toc-title">Sevajee, Founder of the Mahratta Empire, on Horseback, with Attendants,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-328">294</a></p>
+<p class="toc toc-linked"><span class="toc-title">Wagnuck, or Tiger’s Claws,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-329">295</a></p>
+<p class="toc toc-linked"><span class="toc-title">Tower of Victory, Chittoor,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-334">300</a></p>
+<p class="toc toc-linked"><span class="toc-title">Tombs of the Kings, Golconda,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-338">304</a></p>
+<p class="toc toc-linked"><span class="toc-title">Aurungzebe’s Burial-place at Rozah,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-342">308</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of the Island of St. Helena,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-344">310</a></p>
+<p class="toc toc-linked"><span class="toc-title">Map of Bombay and the Adjacent Coast,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-348">314</a></p>
+<p class="toc toc-linked"><span class="toc-title">General View of Surat,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-351">317</a></p>
+<p class="toc toc-linked"><span class="toc-title">The English Fort, Bombay, circa 1672,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-359">325</a></p>
+<p class="toc toc-linked"><span class="toc-title">Bird’s-eye View of Trincomalee,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-361">327</a></p>
+<p class="toc toc-linked"><span class="toc-title">General View of Canton,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-369">335</a></p>
+<p class="toc toc-linked"><span class="toc-title">Fort of Raje Ghur, Gingee,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-372">338</a></p>
+<p class="toc toc-linked"><span class="toc-title">Patna, on the Ganges,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-377">343</a></p>
+<p class="toc toc-linked"><span class="toc-title">Street of the Fountains, Bejapoor,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-381">347</a></p>
 <p class="toc">The Old East India House, circa A.D. 1650, . 352</p>
 <p class="toc">Portrait of Thomas Osborne, first Duke of Leeds, 364</p>
-<p class="toc">View of Gombroon, or Bender-Abbaz, A.D. 1676 379</p>
+<p class="toc toc-linked"><span class="toc-title">View of Gombroon, or Bender-Abbaz, A.D. 1676</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-413">379</a></p>
 <p class="toc">Portrait of Sidney, first Earl of Godolphin, . 380</p>
-<p class="toc">Garookuh, a Boat of the Persian Gulf, . . 381</p>
-<p class="toc">Rajpoots on Foot and on Horseback, . . 386</p>
-<p class="toc">Mahrattas on Horseback, . . . . . 390</p>
-<p class="toc">Jhalledar—Palanquin used by Rajahs, . . 393</p>
-<p class="toc">View of Boorhanpoor, in the Deccan, . . 395</p>
-<p class="toc">View of Joodpoor, . . . . . . 395</p>
+<p class="toc toc-linked"><span class="toc-title">Garookuh, a Boat of the Persian Gulf,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-415">381</a></p>
+<p class="toc toc-linked"><span class="toc-title">Rajpoots on Foot and on Horseback,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-420">386</a></p>
+<p class="toc toc-linked"><span class="toc-title">Mahrattas on Horseback,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-424">390</a></p>
+<p class="toc toc-linked"><span class="toc-title">Jhalledar—Palanquin used by Rajahs,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-427">393</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of Boorhanpoor, in the Deccan,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-429">395</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of Joodpoor,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-429">395</a></p>
 <p class="toc">Portrait of Nadir Shah, Emperor of Persia, . 398</p>
-<p class="toc">View at Sattarah, . . . . . . 401</p>
+<p class="toc toc-linked"><span class="toc-title">View at Sattarah,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-435">401</a></p>
 <p class="toc">Dooranees—Afghans Mounted and on Foot, . 405</p>
-<p class="toc">Portrait of Labourdonnais, . . . . 409</p>
-<p class="toc">Fort St. George, Madras, A.D. 1754, . . . 415</p>
-<p class="toc">Peons of Mysore, . . . . . . 421</p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Labourdonnais,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-443">409</a></p>
+<p class="toc toc-linked"><span class="toc-title">Fort St. George, Madras, A.D. 1754,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-449">415</a></p>
+<p class="toc toc-linked"><span class="toc-title">Peons of Mysore,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-455">421</a></p>
 <p class="toc">Portrait of Major-General Stringer Lawrence, . 423</p>
-<p class="toc">Portrait of Robert, Lord Clive, . . . 440</p>
-<p class="toc">The Hill-fort of Amboor, in Mysore, . . 444</p>
-<p class="toc">Plan of the Fort of Gingee, . . . . 446</p>
-<p class="toc">Caparisoned Elephant with Howdah, . . 451</p>
-<p class="toc">View in the Fort of Madura, . . . . 455</p>
-<p class="toc">Rock and Temple of Trichinopoly, . . . 459</p>
-<p class="toc">Pagoda at Conjeveram, . . . . . 462</p>
-<p class="toc">A Polygar completely Armed, . . . . 472</p>
-<p class="toc">Gateway of Pagoda at Seringham, . . . 479</p>
-<p class="toc">View of Aurungabad, . . . . . 481</p>
-<p class="toc">View of the Fort of Chingleput, . . . 485</p>
-<p class="toc">Map of the Environs of Trichinopoly, . . 489</p>
-<p class="toc">The Great Pagoda, Tanjore, . . . . 500</p>
-<p class="toc">The Fort of Dowletabad, . . . . . 503</p>
-<p class="toc">A Grab—a Vessel of Bombay, . . . 510</p>
-<p class="toc">Hackerey, or Bullock Cart of Bengal, . . 518</p>
-<p class="toc">The Jumma Musjid at Cuttack, . . . 523</p>
-<p class="toc">Najar Nuttoo Sing’s Mhoot at Dacca, on the Ganges, . . . . . . . 531</p>
-<p class="toc">Ruins of the Rajah’s Palace, Rajmahal, on the Ganges, . . . . . . . 535</p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Robert, Lord Clive,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-474">440</a></p>
+<p class="toc toc-linked"><span class="toc-title">The Hill-fort of Amboor, in Mysore,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-478">444</a></p>
+<p class="toc toc-linked"><span class="toc-title">Plan of the Fort of Gingee,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-480">446</a></p>
+<p class="toc toc-linked"><span class="toc-title">Caparisoned Elephant with Howdah,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-485">451</a></p>
+<p class="toc toc-linked"><span class="toc-title">View in the Fort of Madura,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-489">455</a></p>
+<p class="toc toc-linked"><span class="toc-title">Rock and Temple of Trichinopoly,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-493">459</a></p>
+<p class="toc toc-linked"><span class="toc-title">Pagoda at Conjeveram,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-496">462</a></p>
+<p class="toc toc-linked"><span class="toc-title">A Polygar completely Armed,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-506">472</a></p>
+<p class="toc toc-linked"><span class="toc-title">Gateway of Pagoda at Seringham,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-513">479</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of Aurungabad,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-515">481</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of the Fort of Chingleput,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-519">485</a></p>
+<p class="toc toc-linked"><span class="toc-title">Map of the Environs of Trichinopoly,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-523">489</a></p>
+<p class="toc toc-linked"><span class="toc-title">The Great Pagoda, Tanjore,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-534">500</a></p>
+<p class="toc toc-linked"><span class="toc-title">The Fort of Dowletabad,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-537">503</a></p>
+<p class="toc toc-linked"><span class="toc-title">A Grab—a Vessel of Bombay,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-544">510</a></p>
+<p class="toc toc-linked"><span class="toc-title">Hackerey, or Bullock Cart of Bengal,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-552">518</a></p>
+<p class="toc toc-linked"><span class="toc-title">The Jumma Musjid at Cuttack,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-557">523</a></p>
+<p class="toc toc-linked"><span class="toc-title">Najar Nuttoo Sing’s Mhoot at Dacca, on the Ganges,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-565">531</a></p>
+<p class="toc toc-linked"><span class="toc-title">Ruins of the Rajah’s Palace, Rajmahal, on the Ganges,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-569">535</a></p>
 <p class="toc">Map of the Territory of Calcutta, A.D. 1757, . 538</p>
 <p class="toc">View of Fort William, Calcutta, A.D. 1754, . 543</p>
-<p class="toc">Monument to those who perished in the Black Hole, Calcutta, . . . . . . 545</p>
-<p class="toc">Portrait of Admiral Watson, . . . . 548</p>
-<p class="toc">Ghaut at Moorshedabad, on the Ganges, . . 574</p>
-<p class="toc">Ghaut at Cutwah, on the Ganges, . . . 576</p>
+<p class="toc toc-linked"><span class="toc-title">Monument to those who perished in the Black Hole, Calcutta,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-579">545</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Admiral Watson,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-582">548</a></p>
+<p class="toc toc-linked"><span class="toc-title">Ghaut at Moorshedabad, on the Ganges,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-608">574</a></p>
+<p class="toc toc-linked"><span class="toc-title">Ghaut at Cutwah, on the Ganges,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-610">576</a></p>
 <p class="toc">Portrait of Lieutenant-General Sir Eyre Coote, 577</p>
-<p class="toc">Gateway at Rajmahal, on the Ganges, . . 587</p>
-<p class="toc">The Fort of Monghir, on the Ganges, . . 589</p>
+<p class="toc toc-linked"><span class="toc-title">Gateway at Rajmahal, on the Ganges,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-621">587</a></p>
+<p class="toc toc-linked"><span class="toc-title">The Fort of Monghir, on the Ganges,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-623">589</a></p>
 <p class="toc">Portrait of Thomas Arthur, Comte de Lally, . 596</p>
-<p class="toc">Plan of Fort St. David, near Cuddalore, . . 598</p>
-<p class="toc">View of Mount St. Thomé, near Madras, . . 606</p>
-<p class="toc">View of the Black Town, Madras, . . . 607</p>
-<p class="toc">Peer Musjid, and Hill near the Dolphins, Vizagapatam, . . . . . . . 611</p>
+<p class="toc toc-linked"><span class="toc-title">Plan of Fort St. David, near Cuddalore,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-632">598</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of Mount St. Thomé, near Madras,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-640">606</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of the Black Town, Madras,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-641">607</a></p>
+<p class="toc toc-linked"><span class="toc-title">Peer Musjid, and Hill near the Dolphins, Vizagapatam,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-645">611</a></p>
 <p class="toc">Plan of the Fort of Masulipatam, A.D. 1759, . 614</p>
-<p class="toc">Portrait of Admiral Sir George Pococke, . . 619</p>
-<p class="toc">Plan of the Fort of Wandiwash in 1759, . . 622</p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Admiral Sir George Pococke,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-653">619</a></p>
+<p class="toc toc-linked"><span class="toc-title">Plan of the Fort of Wandiwash in 1759,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-656">622</a></p>
 <p class="toc">View of Conjeveram, near the Great Pagoda, . 625</p>
-<p class="toc">Sepoys of the Bengal Army, . . . . 631</p>
+<p class="toc toc-linked"><span class="toc-title">Sepoys of the Bengal Army,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-665">631</a></p>
 <p class="toc">Plan of Pondicherry and its Environs, A.D. 1760, 639</p>
-<p class="toc">Masula Boat of the Coromandel Coast, . . 644</p>
+<p class="toc toc-linked"><span class="toc-title">Masula Boat of the Coromandel Coast,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-678">644</a></p>
 <p class="toc">The Chouk and Husseinee Delaun at Dacca, . 647</p>
-<p class="toc">Part of the City of Moorshedabad, . . . 649</p>
+<p class="toc toc-linked"><span class="toc-title">Part of the City of Moorshedabad,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-683">649</a></p>
 <p class="toc">Feal Charra, or Elephant’s-head State Boat, . 654</p>
 <p class="toc">Moor Punkee, or Peacock’s-head Pleasure Boat, 654</p>
-<p class="toc">Wolacks—Grain Boats of Calcutta, . . . 662</p>
-<p class="toc">View of Chinsurah, on the Hooghly, . . 663</p>
-<p class="toc">Portrait of the Emperor Shah Alum, . . 671</p>
-<p class="toc">Fort of Chunarghur, near Benares, . . . 681</p>
-<p class="toc">The Palace, Allahabad, . . . . . 692</p>
-<p class="toc">Portrait of Sujah Dowlah, . . . . 693</p>
-<p class="toc">Fort of Allahabad, . . . . . . 702</p>
-<p class="toc">Patile—Boat of the Ganges, . . . . 707</p>
+<p class="toc toc-linked"><span class="toc-title">Wolacks—Grain Boats of Calcutta,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-696">662</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of Chinsurah, on the Hooghly,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-697">663</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of the Emperor Shah Alum,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-705">671</a></p>
+<p class="toc toc-linked"><span class="toc-title">Fort of Chunarghur, near Benares,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-715">681</a></p>
+<p class="toc toc-linked"><span class="toc-title">The Palace, Allahabad,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-726">692</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Sujah Dowlah,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-727">693</a></p>
+<p class="toc toc-linked"><span class="toc-title">Fort of Allahabad,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-736">702</a></p>
+<p class="toc toc-linked"><span class="toc-title">Patile—Boat of the Ganges,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-741">707</a></p>
 <figure><span id="page-22" class="pga"></span><span id="04-list-of-illustrations-maps-pxiv" class="pg pb" data-n="xiv" title="Page xiv of the printed book"></span><img src="https://akshara.ink/figures/comprehensive-history-india-v1/fig-005_p0022.webp" alt="SKETCH MAP OF INDIA ILLUSTRATING THE HISTORY FROM THE EARLIEST PERIOD, TO THE BATTLE OF PLASSY." loading="lazy"><figcaption>SKETCH MAP OF INDIA ILLUSTRATING THE HISTORY FROM THE EARLIEST PERIOD, TO THE BATTLE OF PLASSY.</figcaption></figure>
 <figure><span id="page-23" class="pga"></span><span id="04-list-of-illustrations-maps-pxv" class="pg pb" data-n="xv" title="Page xv of the printed book"></span><img src="https://akshara.ink/figures/comprehensive-history-india-v1/fig-006_p0023.webp" alt="Map of Southern India and Ceylon, with an inset map of &#x27;PART OF THE CARNATIC on an enlarged scale.&#x27; — W. Hughes, London. — BLACKIE &amp; SON: GLASGOW, EDINBURGH &amp; LONDON." loading="lazy"><figcaption>W. Hughes, London. — BLACKIE &amp; SON: GLASGOW, EDINBURGH &amp; LONDON.</figcaption></figure>
 <figure><span id="page-25" class="pga"></span><span id="04-list-of-illustrations-maps-pxvii" class="pg pb" data-n="xvii" title="Page xvii of the printed book"></span><img src="https://akshara.ink/figures/comprehensive-history-india-v1/fig-007_p0025.webp" alt="Map to illustrate the Wars in Coromandel, 1744–1780, showing Southern India from Hyderabad and the Godavery River to Cape Comorin and Ceylon, with scale in British Miles. — Drawn by E. Weller, F.R.G.S. — Engraved by E. Weller, London. — BLACKIE &amp; SON, GLASGOW, EDINBURGH &amp; LONDON." loading="lazy"><figcaption>Drawn by E. Weller, F.R.G.S. — Engraved by E. Weller, London. — BLACKIE &amp; SON, GLASGOW, EDINBURGH &amp; LONDON.</figcaption></figure>

@@ -1,5 +1,5 @@
 ---
-title: "Appendix X: Municipal Institutions in Ancient India."
+title: "Appendix X: Municipal Institutions in Ancient India"
 chapter_number: "APP. X"
 section_kind: "appendix"
 weight: 21

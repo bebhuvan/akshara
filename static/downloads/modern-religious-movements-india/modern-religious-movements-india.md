@@ -852,7 +852,7 @@ The more earnest men, however, held by their convictions and watched with great 
 
 <!-- page: 103 | folio: 77 -->
 
-![Mr. Justice Ranade](../figures/fig-005_p0103.webp)
+![PLATE IV — Mr. Justice Ranade](../figures/fig-005_p0103.webp)
 
 
 ![Sir N. G. Chandavarkar](../figures/fig-006_p0103.webp)
@@ -1119,15 +1119,15 @@ It is probably true, as the Right Hon. Syed Amir Ali said to me, that there are 
 [^sec-05-fn-052]: (1) He must have spoken in the same way in South India.  *Madras Decennial Miss. Conf. Report*, 310.
 [^sec-05-fn-053]: (1) A recent book calls him “God-man Keshub” and “Lord and Master.”
 [^sec-05-fn-054]: (1) P. 383, below.
-[^sec-05-fn-055]: (1) *ERE.*, II, 816.
-[^sec-05-fn-056]: (1) From the Report for 1910.
+- **(1)** *ERE.*, II, 816.
+- **(1)** From the Report for 1910.
 [^sec-05-fn-057]: (2) Published in the *World and New Dispensation*, of July 27, 1910.
 [^sec-05-fn-058]: (1) P. 84, below.
 [^sec-05-fn-059]: (2) Richter, 338 n.
 [^sec-05-fn-060]: (3) Amongst them were Moroba Vinoba and Baba Padmanji, who became a Christian at a later date.
 [^sec-05-fn-061]: (4) Amongst its members were N. M. Paramanand and B. Mangesh Wagle. It is interesting to note that a secret society was formed in Calcutta by Hindus “for instructing their young daughters and other female relatives.” Richter, 337.
 [^sec-05-fn-062]: (1) P. 109, below.
-[^sec-05-fn-063]: (1) *Essays*, 251–3.
+- **(1)** *Essays*, 251–3.
 [^sec-05-fn-064]: (1) *Essays*, p. 250.
 [^sec-05-fn-065]: (1) I owe this quotation to Shinde, *Theistic Directory*, 33.
 [^sec-05-fn-066]: (2) Vol. XX, 317.
@@ -1226,7 +1226,7 @@ Consequently, he determined to appeal to the people themselves, both by lectures
 ![Dayānanda Sarasvatī As a sannyāsī](../figures/fig-009_p0138.webp)
 
 
-![Dayānanda Sarasvatī After his visit to Calcutta](../figures/fig-010_p0138.webp)
+![Dayānanda Sarasvatī After his visit to Calcutta — PLATE V](../figures/fig-010_p0138.webp)
 
 In the end of 1872 he went down to Calcutta, and spent four months there, lecturing, speaking and discussing. He had been above all things anxious to meet Keshab Chandra Sen ; and it is clear that Keshab and the Samāj exercised a very wonderful influence over him. Two changes in his method date from this time. He began to wear regular clothes ; and a picture which still survives shows that he must have copied the Brāhma leaders, whose dress was a modification of missionary costume. Secondly, he realized, from the great influence exercised by Keshab and the other Brāhma leaders through their addresses in Bengali, that he ought to give up using Sanskrit in his public lectures and speak in Hindī instead.
 
@@ -1777,7 +1777,7 @@ The guru belonged to a Vaishṇava family, as we have already seen. His connecti
 
 <!-- page: 200 | folio: 166 -->
 
-![RĀDHĀ Wife of the first guru](../figures/fig-012_p0200.webp)
+![PLATE VII — RĀDHĀ Wife of the first guru](../figures/fig-012_p0200.webp)
 
 
 ![SOĀMI The first guru](../figures/fig-013_p0200.webp)
@@ -2109,7 +2109,7 @@ According to his most famous disciple, Narendra Nath Dutt, [p. 195] usually call
 
 <!-- page: 232 | folio: 194 -->
 
-![Rāmakrishṇa Paramahaṁsa](../figures/fig-017_p0232.webp)
+![PLATE IX — Rāmakrishṇa Paramahaṁsa](../figures/fig-017_p0232.webp)
 
 
 ![Svāmī Vivekānanda](../figures/fig-018_p0232.webp)
@@ -3884,7 +3884,7 @@ Only University graduates or men who have done successful public service are adm
 ![The Hon'ble G. K. Gokhale, C. I. E.](../figures/fig-025_p0417.webp)
 
 
-![Rabindra Nath Tagore](../figures/fig-026_p0417.webp)
+![Rabindra Nath Tagore — PLATE XI](../figures/fig-026_p0417.webp)
 
 The society is open to young men of any race or religion ; and there is a keen desire on the part of the leaders to get members other than Hindus. One Muḥammadan is already a member. There is no attempt made to bind the men together religiously. There are no common prayers in the Home. Each man is left to order his own devotions as he thinks best. Yet Mr. Gokhale holds that the aims in view, and the serious renunciation which membership imposes, are in themselves deeply religious. No demand is made that a student should give up caste ; yet brotherly feeling in the Home is so rich and deep that no caste distinctions are kept. Members are not asked to become celibates ; but life in the Home during the four months of training is monastic. The students are completely under the guidance of the First Member, Mr. Gokhale. During the five years of their training they are not allowed to deliver public addresses or to write to the magazines, without first submitting the matter to the First Member.
 

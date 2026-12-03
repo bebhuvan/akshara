@@ -1,5 +1,5 @@
 ---
-title: "LIST OF CHIEF AUTHORITIES QUOTED"
+title: "List of Chief Authorities Quoted"
 chapter_number: "04"
 section_kind: "chapter"
 weight: 4

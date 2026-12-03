@@ -13,7 +13,7 @@
 :root{--paper:#fdfcf9;--ink:#1d1b18;--ink2:#5d574f;--ink3:#8d857a;--rule:#dcd6ca;--accent:#6d2a2a;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--paper:#191816;--ink:#e6e1d8;--ink2:#b0a99d;--ink3:#857e73;--rule:#3a3631;--accent:#d9a3a3}}
 html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}
-body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Gujarati", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
+body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Gujarati", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
   font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal;hyphens:auto;hanging-punctuation:first allow-end}
 main,header.book{max-width:33em;margin:0 auto;padding:0 1.25rem;position:relative}
 a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:.18em}a:hover{text-decoration-color:var(--accent)}
@@ -42,7 +42,8 @@ h3{font-weight:400;font-size:1em;text-align:center;letter-spacing:.06em;margin:2
 main p{margin:0;text-align:left}
 main p+p{text-indent:1.15em}
 p.imprint{text-align:center;text-indent:0!important}
-.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.05em}
+.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.03em}
+.unclear{border-bottom:1px dashed var(--accent);background:rgba(110,36,43,.06)}
 b,strong{font-weight:700}
 blockquote{margin:1em 0 1em 1.4em;font-size:.95em}
 blockquote p{text-indent:0!important}
@@ -53,7 +54,15 @@ blockquote.epi{margin:0 0 2em;color:var(--ink2)}
 .stanza .sn{display:block;font-size:.78em;color:var(--ink3);margin-bottom:.35em;letter-spacing:.04em}
 .stanza+p,h3+p,blockquote+p,.table-wrap+p,figure+p{text-indent:0!important}
 p.li{padding-left:1.4em;text-indent:-1.4em!important;margin:.3em 0}
+p.glossary-entry{padding-left:1.4em;text-indent:-1.4em!important;margin:.22em 0;break-inside:avoid}
+.frontmatter-monument{padding-top:1.5em;text-align:center}
+.frontmatter-monument p,.frontmatter-monument h3{text-align:center;text-indent:0!important;margin:.45em 0}
 p.toc{padding-left:1.5em;text-indent:-1.5em!important;font-size:.92em;margin:.15em 0}
+p.toc-linked{display:flex;align-items:baseline;gap:.4em;padding-left:0;text-indent:0!important;font-size:.92em;margin:.2em 0}
+p.toc-linked .toc-leader{flex:1 1 1.4em;border-bottom:1px dotted var(--rule);margin:0 .15em;transform:translateY(-.2em)}
+p.toc-linked .toc-pg{flex:none;font-variant-numeric:lining-nums tabular-nums;text-decoration:none}
+p.toc-linked .toc-pg:hover{text-decoration:underline}
+p.toc-col-head{text-align:right;font-size:.76em;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);padding-left:0;text-indent:0!important}
 ul.index{list-style:none;padding:0;margin:0;font-size:.9em;columns:2 14em;column-gap:2em}
 ul.index li{padding-left:1.2em;text-indent:-1.2em;margin:0 0 .15em;break-inside:avoid}
 ul.index-sub{list-style:none;padding:0 0 0 1.1em;margin:.08em 0 .12em;text-indent:0}
@@ -94,7 +103,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 :target{scroll-margin-top:30vh}
 @media print{:root{--paper:#fff;--ink:#000;--ink2:#444;--ink3:#666;--rule:#ccc;--accent:#000}html,body{background:#fff;color:#000}
   body{font-size:11pt}header.book{break-after:page}.chapter{break-before:page;margin:0}nav.toc{break-after:page}
-  .pg::before{display:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
+  .pg::before{display:none}.unclear{background:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
 </style>
 </head>
 <body>
@@ -109,11 +118,8 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </header>
 <main>
 <section class="about" aria-label="About this edition"><h2>About Akshara</h2><p>Akshara is a library of India’s public-domain books, set again with care so that anyone may read, study and reuse them freely. Each book is read from photographs of a printed copy, checked against those photographs, and published as web pages, EPUB, PDF, plain text and data, with every page linked to its photograph.</p><p>The book itself is in the public domain. This edition is free to copy, share, adapt and reuse for any purpose, commercial included, as long as you credit Akshara: the transcription and its setting are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. More books, and a way to report an error or help check a page, are at <a href="https://akshara.ink">akshara.ink</a>.</p><h2>The source</h2><p>This text was read from photographs of the copy of the 1906 edition held by Robarts - University of Toronto, made available by the <a href="https://archive.org/">Internet Archive</a>, without whose care for old books this edition could not exist.</p><p>The book was scanned on 2 December 2010, at 400 pixels to the inch, with support from University of Toronto. Turn its pages: <a href="https://archive.org/details/ed2economichisto00dutt">archive.org/details/ed2economichisto00dutt</a>.</p><p>Read by machine and checked against the photographs by program; some passages still wait for a reader to check them against the scan. The numbers in the margin are the pages of the printed book, for citing. This book online: <a href="https://akshara.ink/books/economic-history-india-early-british-dutt/">akshara.ink/books/economic-history-india-early-british-dutt</a>.</p><p>Our copy of the scan: SHA-256 e3a005b2c1b1c34c0956eccf4c67320e79a25513207608cc14e8c4f0d71c6f80.</p></section>
-<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2><ol><li><span class="lb"></span><a href="#01-frontmatter">Frontmatter</a></li><li><span class="lb"></span><a href="#02-preface">Preface</a></li><li><span class="lb"></span><a href="#03-contents">Contents</a></li><li><span class="lb"></span><a href="#04-chap-i-growth-of-the-empire">Chap. I. Growth of the Empire</a></li><li><span class="lb">CHAPTER II</span><a href="#05-chapter-ii-inland-trade-of-bengal-1757-65">Inland Trade of Bengal, 1757–65</a></li><li><span class="lb">CHAPTER III</span><a href="#06-chapter-iii-lord-clive-and-his-successors-in-bengal-1765-72">Lord Clive and His Successors in Bengal, 1765–72</a></li><li><span class="lb">CHAPTER IV</span><a href="#07-chapter-iv-warren-hastings-in-bengal-1772-85">Warren Hastings in Bengal, 1772–85</a></li><li><span class="lb">CHAPTER V</span><a href="#08-chapter-v-lord-cornwallis-and-the-zemindari-settlement-in-ben">Lord Cornwallis and the Zemindari Settlement in Bengal, 1785–93</a></li><li><span class="lb">CHAPTER VI</span><a href="#09-chapter-vi-farming-of-revenues-in-madras-1763-85">Farming of Revenues in Madras, 1763–85</a></li><li><span class="lb">CHAPTER VII</span><a href="#10-chapter-vii-old-and-new-possessions-in-madras-1785-1807">Old and New Possessions in Madras, 1785–1807</a></li><li><span class="lb">CHAPTER VIII</span><a href="#11-chapter-viii-village-communities-or-individual-tenants-a-deba">Village Communities or Individual Tenants? A Debate in Madras, 1807–20</a></li><li><span class="lb">CHAPTER IX</span><a href="#12-chapter-ix-munro-and-the-ryotwari-settlement-in-madras-1820-2">Munro and the Ryotwari Settlement in Madras, 1820–27</a></li><li><span class="lb">CHAPTER X</span><a href="#13-chapter-x-lord-wellesley-and-conquests-in-northern-india-1795">Lord Wellesley and Conquests in Northern India, 1795–1815</a></li><li><span class="lb">CHAPTER XI</span><a href="#14-chapter-xi-lord-hastings-and-the-mahalwari-settlement-in-nort">Lord Hastings and the Mahalwari Settlement in Northern India, 1815–22</a></li><li><span class="lb">CHAPTER XII</span><a href="#15-chapter-xii-economic-condition-of-southern-india-1800">Economic Condition of Southern India, 1800</a></li><li><span class="lb">CHAPTER XIII</span><a href="#16-chapter-xiii-economic-condition-of-northern-india-1808-15">Economic Condition of Northern India, 1808–15</a></li><li><span class="lb">CHAPTER XIV</span><a href="#17-chapter-xiv-decline-of-industries-1793-1813">Decline of Industries, 1793–1813</a></li><li><span class="lb">CHAPTER XV</span><a href="#18-chapter-xv-state-of-industries-1813-35">State of Industries, 1813–35</a></li><li><span class="lb">CHAPTER XVI</span><a href="#19-chapter-xvi-external-trade-1813-35">External Trade, 1813–35</a></li><li><span class="lb">CHAPTER XVII</span><a href="#20-chapter-xvii-internal-trade-canals-and-railroads-1813-35">Internal Trade, Canals and Railroads, 1813–35</a></li><li><span class="lb">CHAPTER XVIII</span><a href="#21-chapter-xviii-administrative-failures-1793-1815">Administrative Failures, 1793–1815</a></li><li><span class="lb">CHAPTER XIX</span><a href="#22-chapter-xix-administrative-reforms-and-lord-william-bentinck-">Administrative Reforms and Lord William Bentinck, 1815–35</a></li><li><span class="lb">CHAPTER XX</span><a href="#23-chapter-xx-elphinstone-in-bombay-1817-27">Elphinstone in Bombay, 1817–27</a></li><li><span class="lb">CHAPTER XXI</span><a href="#24-chapter-xxi-wingate-and-the-ryotwari-settlement-in-bombay-182">Wingate and the Ryotwari Settlement in Bombay, 1827–35</a></li><li><span class="lb">CHAPTER XXII</span><a href="#25-chapter-xxii-bird-and-the-new-settlement-in-northern-india-18">Bird and the New Settlement in Northern India, 1822–35</a></li><li><span class="lb">CHAPTER XXIII</span><a href="#26-chapter-xxiii-finance-and-the-economic-drain-1793-1837">Finance and the Economic Drain, 1793–1837</a></li><li><span class="lb">CHAPTER XXIV</span><a href="#27-chapter-xxiv-accession-of-queen-victoria-famine-of-1837">Accession of Queen Victoria—famine of 1837</a></li><li><span class="lb"></span><a href="#28-index">Index</a></li></ol></nav>
-<section class="chapter" id="01-frontmatter" aria-labelledby="01-frontmatter-h">
-<header>
-<h2 id="01-frontmatter-h">Frontmatter</h2></header>
-<hr class="orn">
+<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2><ol><li><span class="lb"></span><a href="#01-frontmatter">Original Title Leaf</a></li><li><span class="lb"></span><a href="#02-preface">Preface</a></li><li><span class="lb"></span><a href="#03-contents">Contents</a></li><li><span class="lb"></span><a href="#04-chap-i-growth-of-the-empire">Chap. I. Growth of the Empire</a></li><li><span class="lb">Chapter II</span><a href="#05-chapter-ii-inland-trade-of-bengal-1757-65">Inland Trade of Bengal, 1757–65</a></li><li><span class="lb">Chapter III</span><a href="#06-chapter-iii-lord-clive-and-his-successors-in-bengal-1765-72">Lord Clive and His Successors in Bengal, 1765–72</a></li><li><span class="lb">Chapter IV</span><a href="#07-chapter-iv-warren-hastings-in-bengal-1772-85">Warren Hastings in Bengal, 1772–85</a></li><li><span class="lb">Chapter V</span><a href="#08-chapter-v-lord-cornwallis-and-the-zemindari-settlement-in-ben">Lord Cornwallis and the Zemindari Settlement in Bengal, 1785–93</a></li><li><span class="lb">Chapter VI</span><a href="#09-chapter-vi-farming-of-revenues-in-madras-1763-85">Farming of Revenues in Madras, 1763–85</a></li><li><span class="lb">Chapter VII</span><a href="#10-chapter-vii-old-and-new-possessions-in-madras-1785-1807">Old and New Possessions in Madras, 1785–1807</a></li><li><span class="lb">Chapter VIII</span><a href="#11-chapter-viii-village-communities-or-individual-tenants-a-deba">Village Communities or Individual Tenants? A Debate in Madras, 1807–20</a></li><li><span class="lb">Chapter IX</span><a href="#12-chapter-ix-munro-and-the-ryotwari-settlement-in-madras-1820-2">Munro and the Ryotwari Settlement in Madras, 1820–27</a></li><li><span class="lb">Chapter X</span><a href="#13-chapter-x-lord-wellesley-and-conquests-in-northern-india-1795">Lord Wellesley and Conquests in Northern India, 1795–1815</a></li><li><span class="lb">Chapter XI</span><a href="#14-chapter-xi-lord-hastings-and-the-mahalwari-settlement-in-nort">Lord Hastings and the Mahalwari Settlement in Northern India, 1815–22</a></li><li><span class="lb">Chapter XII</span><a href="#15-chapter-xii-economic-condition-of-southern-india-1800">Economic Condition of Southern India, 1800</a></li><li><span class="lb">Chapter XIII</span><a href="#16-chapter-xiii-economic-condition-of-northern-india-1808-15">Economic Condition of Northern India, 1808–15</a></li><li><span class="lb">Chapter XIV</span><a href="#17-chapter-xiv-decline-of-industries-1793-1813">Decline of Industries, 1793–1813</a></li><li><span class="lb">Chapter XV</span><a href="#18-chapter-xv-state-of-industries-1813-35">State of Industries, 1813–35</a></li><li><span class="lb">Chapter XVI</span><a href="#19-chapter-xvi-external-trade-1813-35">External Trade, 1813–35</a></li><li><span class="lb">Chapter XVII</span><a href="#20-chapter-xvii-internal-trade-canals-and-railroads-1813-35">Internal Trade, Canals and Railroads, 1813–35</a></li><li><span class="lb">Chapter XVIII</span><a href="#21-chapter-xviii-administrative-failures-1793-1815">Administrative Failures, 1793–1815</a></li><li><span class="lb">Chapter XIX</span><a href="#22-chapter-xix-administrative-reforms-and-lord-william-bentinck-">Administrative Reforms and Lord William Bentinck, 1815–35</a></li><li><span class="lb">Chapter XX</span><a href="#23-chapter-xx-elphinstone-in-bombay-1817-27">Elphinstone in Bombay, 1817–27</a></li><li><span class="lb">Chapter XXI</span><a href="#24-chapter-xxi-wingate-and-the-ryotwari-settlement-in-bombay-182">Wingate and the Ryotwari Settlement in Bombay, 1827–35</a></li><li><span class="lb">Chapter XXII</span><a href="#25-chapter-xxii-bird-and-the-new-settlement-in-northern-india-18">Bird and the New Settlement in Northern India, 1822–35</a></li><li><span class="lb">Chapter XXIII</span><a href="#26-chapter-xxiii-finance-and-the-economic-drain-1793-1837">Finance and the Economic Drain, 1793–1837</a></li><li><span class="lb">Chapter XXIV</span><a href="#27-chapter-xxiv-accession-of-queen-victoria-famine-of-1837">Accession of Queen Victoria—famine of 1837</a></li><li><span class="lb"></span><a href="#28-index">Index</a></li></ol></nav>
+<section class="chapter frontmatter-monument" id="01-frontmatter" aria-label="Original Title Leaf">
 <h3><span id="page-5" class="pga"></span><span id="01-frontmatter-pi" class="pg pb" data-n="i" title="Page i of the printed book"></span>INDIA <span class="sc">Under</span> EARLY BRITISH RULE</h3>
 <h3><span id="page-7" class="pga"></span><span id="01-frontmatter-piii" class="pg pb" data-n="iii" title="Page iii of the printed book"></span>THE</h3>
 <h3>ECONOMIC HISTORY</h3>
@@ -121,7 +127,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <h3>INDIA</h3>
 <h3>UNDER EARLY BRITISH RULE</h3>
 <h3><i>FROM THE RISE OF THE BRITISH POWER IN 1757 TO THE ACCESSION OF QUEEN VICTORIA IN 1837</i></h3>
-<p class="first"><span class="sca">BY ROMESH DUTT</span>, C.I.E. <span class="sc">Lecturer in Indian History at University College, London Late Commissioner of Orissa and Member of the Bengal Legislative Council</span></p>
+<p>BY ROMESH DUTT, C.I.E. <span class="sc">Lecturer in Indian History at University College, London Late Commissioner of Orissa and Member of the Bengal Legislative Council</span></p>
 <p>SECOND EDITION</p>
 <p class="imprint">LONDON<br>KEGAN PAUL, TRENCH, TRÜBNER &amp; CO. L<span class="sc"><sup>td</sup></span><br>DRYDEN HOUSE, GERRARD STREET, W.<br>1906</p>
 <p><span id="page-8" class="pga"></span><span id="01-frontmatter-piv" class="pg pb" data-n="iv" title="Page iv of the printed book"></span><i>The rights of translation and of reproduction are reserved.</i></p>
@@ -131,7 +137,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <header>
 <h2 id="02-preface-h">Preface</h2></header>
 <hr class="orn">
-<p class="first"><span id="page-9" class="pga"></span><span id="02-preface-pv" class="pg pb" data-n="v" title="Page v of the printed book"></span><span class="sc">Excellent</span> works on the military and political transactions of the British in India have been written by eminent historians. No history of the people of India, of their trades, industries, and agriculture, and of their economic condition under British administration, has yet been compiled.</p>
+<p><span id="page-9" class="pga"></span><span id="02-preface-pv" class="pg pb" data-n="v" title="Page v of the printed book"></span><span class="sc">Excellent</span> works on the military and political transactions of the British in India have been written by eminent historians. No history of the people of India, of their trades, industries, and agriculture, and of their economic condition under British administration, has yet been compiled.</p>
 <p>Recent famines in India have attracted attention to this very important subject, and there is a general and widespread desire to understand the condition of the Indian people—the sources of their wealth and the causes of their poverty. A brief Economic History of British India is therefore needed at the present time.</p>
 <p>Englishmen can look back on their work in India, if not with unalloyed satisfaction, at least with some legitimate pride. They have conferred on the people of India what is the greatest human blessing—Peace. They have introduced Western Education, bringing an ancient and civilised nation in touch with modern thought, modern sciences, modern institutions and life. They have built up an Administration which, though it requires reform with the progress of the times, is yet strong and efficacious. They have framed wise laws, and have established Courts of Justice, the purity of which is as absolute as in any country on the face of the earth. These are results which no honest critic of British work in India regards without high admiration.</p>
 <p>On the other hand, no open-minded Englishman contemplates the material condition of the people of <span id="page-10" class="pga"></span><span id="02-preface-pvi" class="pg" data-n="vi" title="Page vi of the printed book"></span> India under British rule with equal satisfaction. The poverty of the Indian population at the present day is unparalleled in any civilised country; the famines which have desolated India within the last quarter of the nineteenth century are unexampled in their extent and intensity in the history of ancient or modern times. By a moderate calculation, the famines of 1877 and 1878, of 1889 and 1892, of 1897 and 1900, have carried off fifteen millions of people. The population of a faired-sized European country has been swept away from India within twenty-five years. A population equal to half of that of England has perished in India within a period which men and women, still in middle age, can remember.</p>
@@ -172,32 +178,32 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <h2 id="03-contents-h">Contents</h2></header>
 <hr class="orn">
 <p class="toc"><span id="page-27" class="pga"></span><span id="03-contents-pxxiii" class="pg pb" data-n="xxiii" title="Page xxiii of the printed book"></span><span class="sca">PAGE</span> v</p>
-<p class="toc"><span class="sc">Preface</span> . . . . . . . v</p>
-<p class="toc"><span class="sc">Chap.</span> I. <span class="sc">Growth of the Empire</span> . . . . . 1</p>
-<p class="toc">II. <span class="sc">Inland Trade of Bengal, 1757–65</span> . . . 18</p>
-<p class="toc">III. <span class="sc">Lord Clive and His Successors in Bengal, 1765–72</span> . . . . . . 35</p>
-<p class="toc">IV. <span class="sc">Warren Hastings in Bengal, 1772–85</span> . . 54</p>
-<p class="toc">V. <span class="sc">Lord Cornwallis and the Zemindari Settlement in Bengal, 1785–93</span> . . . . 81</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Preface</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-9">v</a></p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Chap.</span> I. <span class="sc">Growth of the Empire</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-29">1</a></p>
+<p class="toc toc-linked"><span class="toc-title">II. <span class="sc">Inland Trade of Bengal, 1757–65</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-46">18</a></p>
+<p class="toc toc-linked"><span class="toc-title">III. <span class="sc">Lord Clive and His Successors in Bengal, 1765–72</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-63">35</a></p>
+<p class="toc toc-linked"><span class="toc-title">IV. <span class="sc">Warren Hastings in Bengal, 1772–85</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-82">54</a></p>
+<p class="toc toc-linked"><span class="toc-title">V. <span class="sc">Lord Cornwallis and the Zemindari Settlement in Bengal, 1785–93</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-109">81</a></p>
 <p class="toc">VI. <span class="sc">Farming of Revenues in Madras, 1763–85</span> . 97</p>
-<p class="toc">VII. <span class="sc">Old and New Possessions in Madras, 1785–1807</span> 116</p>
-<p class="toc">VIII. <span class="sc">Village Communities or Individual Tenants? A Debate in Madras, 1807–20</span>. . . . 135</p>
-<p class="toc">IX. <span class="sc">Munro and the Ryotwari Settlement in Madras, 1820–27</span> . . . . . . 153</p>
-<p class="toc">X. <span class="sc">Lord Wellesley and Conquests in Northern India, 1795–1815</span>. . . . . 172</p>
-<p class="toc">XI. <span class="sc">Lord Hastings and the Mahalwari Settlement in Northern India, 1815–22</span> . . . 185</p>
+<p class="toc toc-linked"><span class="toc-title">VII. <span class="sc">Old and New Possessions in Madras, 1785–1807</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-144">116</a></p>
+<p class="toc toc-linked"><span class="toc-title">VIII. <span class="sc">Village Communities or Individual Tenants? A Debate in Madras, 1807–20</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-163">135</a></p>
+<p class="toc toc-linked"><span class="toc-title">IX. <span class="sc">Munro and the Ryotwari Settlement in Madras, 1820–27</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-181">153</a></p>
+<p class="toc toc-linked"><span class="toc-title">X. <span class="sc">Lord Wellesley and Conquests in Northern India, 1795–1815</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-200">172</a></p>
+<p class="toc toc-linked"><span class="toc-title">XI. <span class="sc">Lord Hastings and the Mahalwari Settlement in Northern India, 1815–22</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-213">185</a></p>
 <p class="toc">XII. <span class="sc">Economic Condition of Southern India, 1800</span> . 195</p>
-<p class="toc">XIII. <span class="sc">Economic Condition of Northern India, 1808–15</span> 232</p>
-<p class="toc">XIV. <span class="sc">Decline of Industries, 1793–1813</span> . . . 256</p>
-<p class="toc">XV. <span class="sc">State of Industries, 1813–35</span> . . . . 270</p>
-<p class="toc">XVI. <span class="sc">External Trade, 1813–35</span> . . . . 291</p>
-<p class="toc"><span id="page-28" class="pga"></span><span id="03-contents-pxxiv" class="pg pb" data-n="xxiv" title="Page xxiv of the printed book"></span>XVII. INTERNAL TRADE, CANALS AND RAILROADS, 1813–35 . . . . . . . 303</p>
-<p class="toc">XVIII. ADMINISTRATIVE FAILURES, 1793–1815 . . 313</p>
-<p class="toc">XIX. ADMINISTRATIVE REFORMS AND LORD WILLIAM BENTINCK, 1815–35 . . . . . 326</p>
-<p class="toc">XX. ELPHINSTONE IN BOMBAY, 1817–27 . . . 344</p>
-<p class="toc">XXI. WINGATE AND THE RYOTWARI SETTLEMENT IN BOMBAY, 1827–35 . . . . 368</p>
-<p class="toc">XXII. BIRD AND THE NEW SETTLEMENT IN NORTHERN INDIA, 1822–35 . . . . . 384</p>
+<p class="toc toc-linked"><span class="toc-title">XIII. <span class="sc">Economic Condition of Northern India, 1808–15</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-260">232</a></p>
+<p class="toc toc-linked"><span class="toc-title">XIV. <span class="sc">Decline of Industries, 1793–1813</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-284">256</a></p>
+<p class="toc toc-linked"><span class="toc-title">XV. <span class="sc">State of Industries, 1813–35</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-298">270</a></p>
+<p class="toc toc-linked"><span class="toc-title">XVI. <span class="sc">External Trade, 1813–35</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-319">291</a></p>
+<p class="toc toc-linked"><span id="page-28" class="pga"></span><span id="03-contents-pxxiv" class="pg pb" data-n="xxiv" title="Page xxiv of the printed book"></span><span class="toc-title">XVII. INTERNAL TRADE, CANALS AND RAILROADS, 1813–35</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-331">303</a></p>
+<p class="toc toc-linked"><span class="toc-title">XVIII. ADMINISTRATIVE FAILURES, 1793–1815</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-341">313</a></p>
+<p class="toc toc-linked"><span class="toc-title">XIX. ADMINISTRATIVE REFORMS AND LORD WILLIAM BENTINCK, 1815–35</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-354">326</a></p>
+<p class="toc toc-linked"><span class="toc-title">XX. ELPHINSTONE IN BOMBAY, 1817–27</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-372">344</a></p>
+<p class="toc toc-linked"><span class="toc-title">XXI. WINGATE AND THE RYOTWARI SETTLEMENT IN BOMBAY, 1827–35</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-396">368</a></p>
+<p class="toc toc-linked"><span class="toc-title">XXII. BIRD AND THE NEW SETTLEMENT IN NORTHERN INDIA, 1822–35</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-412">384</a></p>
 <p class="toc">XXIII. FINANCE AND THE ECONOMIC DRAIN, 1793–1837 . 398</p>
-<p class="toc">XXIV. ACCESSION OF QUEEN VICTORIA—FAMINE OF 1837 421</p>
-<p class="toc">INDEX . . . . . . . . 433</p>
+<p class="toc toc-linked"><span class="toc-title">XXIV. ACCESSION OF QUEEN VICTORIA—FAMINE OF 1837</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-449">421</a></p>
+<p class="toc toc-linked"><span class="toc-title">INDEX</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-461">433</a></p>
 </section>
 <section class="chapter" id="04-chap-i-growth-of-the-empire" aria-labelledby="04-chap-i-growth-of-the-empire-h">
 <header>
@@ -255,7 +261,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="05-chapter-ii-inland-trade-of-bengal-1757-65" aria-labelledby="05-chapter-ii-inland-trade-of-bengal-1757-65-h">
 <header>
-<p class="label">CHAPTER II</p>
+<p class="label">Chapter II</p>
 <h2 id="05-chapter-ii-inland-trade-of-bengal-1757-65-h">Inland Trade of Bengal, 1757–65</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-46" class="pga"></span><span id="05-chapter-ii-inland-trade-of-bengal-1757-65-p18" class="pg pb" data-n="18" title="Page 18 of the printed book"></span><span class="sc">In</span> the eighteenth century, the transit of goods by roads and navigable rivers was subject to inland duties in India, as in other parts of the world. The East India Company had, however, obtained a Firman, or royal order, exempting their export and import trade from these payments. The goods which the Company imported from Europe, and those which they purchased in India for export to Europe, were thus permitted to pass through the country without duties. A Dustuck, or certificate, signed by the English President or by chiefs of English factories, was shown at the toll-houses, and protected the Company’s merchandise from all duties.</p>
@@ -309,7 +315,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="06-chapter-iii-lord-clive-and-his-successors-in-bengal-1765-72" aria-labelledby="06-chapter-iii-lord-clive-and-his-successors-in-bengal-1765-72-h">
 <header>
-<p class="label">CHAPTER III</p>
+<p class="label">Chapter III</p>
 <h2 id="06-chapter-iii-lord-clive-and-his-successors-in-bengal-1765-72-h">Lord Clive and His Successors in Bengal, 1765–72</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-63" class="pga"></span><span id="06-chapter-iii-lord-clive-and-his-successors-in-bengal-1765-72-p35" class="pg pb" data-n="35" title="Page 35 of the printed book"></span><span class="sc">The</span> year 1765 marks a new epoch in the history of British India.</p>
@@ -365,7 +371,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="07-chapter-iv-warren-hastings-in-bengal-1772-85" aria-labelledby="07-chapter-iv-warren-hastings-in-bengal-1772-85-h">
 <header>
-<p class="label">CHAPTER IV</p>
+<p class="label">Chapter IV</p>
 <h2 id="07-chapter-iv-warren-hastings-in-bengal-1772-85-h">Warren Hastings in Bengal, 1772–85</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-82" class="pga"></span><span id="07-chapter-iv-warren-hastings-in-bengal-1772-85-p54" class="pg pb" data-n="54" title="Page 54 of the printed book"></span><span class="sc">The</span> British Parliament passed the Regulating Act in 1773. Warren Hastings, who had succeeded as Governor of Bengal in 1772, became the first Governor-General in 1774 under the new Act. Three members of his Council, including Philip Francis, were appointed from England, and two other members were chosen from among the servants of the Company. A Supreme Court was established in Calcutta. It was hoped that the administration of India would be improved under these new arrangements.</p>
@@ -447,7 +453,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="08-chapter-v-lord-cornwallis-and-the-zemindari-settlement-in-ben" aria-labelledby="08-chapter-v-lord-cornwallis-and-the-zemindari-settlement-in-ben-h">
 <header>
-<p class="label">CHAPTER V</p>
+<p class="label">Chapter V</p>
 <h2 id="08-chapter-v-lord-cornwallis-and-the-zemindari-settlement-in-ben-h">Lord Cornwallis and the Zemindari Settlement in Bengal, 1785–93</h2></header>
 <hr class="orn">
 <h3><span id="page-109" class="pga"></span><span id="08-chapter-v-lord-cornwallis-and-the-zemindari-settlement-in-ben-p81" class="pg pb" data-n="81" title="Page 81 of the printed book"></span>LORD CORNWALLIS AND ZEMINDARI SETTLEMENT IN BENGAL (1785–1793)</h3>
@@ -516,7 +522,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="09-chapter-vi-farming-of-revenues-in-madras-1763-85" aria-labelledby="09-chapter-vi-farming-of-revenues-in-madras-1763-85-h">
 <header>
-<p class="label">CHAPTER VI</p>
+<p class="label">Chapter VI</p>
 <h2 id="09-chapter-vi-farming-of-revenues-in-madras-1763-85-h">Farming of Revenues in Madras, 1763–85</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-125" class="pga"></span><span id="09-chapter-vi-farming-of-revenues-in-madras-1763-85-p97" class="pg pb" data-n="97" title="Page 97 of the printed book"></span><span class="sc">In</span> the preceding chapters we have narrated the economic history of Bengal from 1757 to 1793; and we must now turn to the state of things in Madras, where the long wars between the British and the French were at last concluded by the Peace of Paris in 1763.</p>
@@ -573,7 +579,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="10-chapter-vii-old-and-new-possessions-in-madras-1785-1807" aria-labelledby="10-chapter-vii-old-and-new-possessions-in-madras-1785-1807-h">
 <header>
-<p class="label">CHAPTER VII</p>
+<p class="label">Chapter VII</p>
 <h2 id="10-chapter-vii-old-and-new-possessions-in-madras-1785-1807-h">Old and New Possessions in Madras, 1785–1807</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-144" class="pga"></span><span id="10-chapter-vii-old-and-new-possessions-in-madras-1785-1807-p116" class="pg pb" data-n="116" title="Page 116 of the printed book"></span><span class="sc">Pitt’s</span> India Bill became law in 1784, as has been stated before. The immediate possessions of the East India Company in the Province of Madras down to that date consisted of a small tract of country round the town of Madras, and the long strip of country along the sea known as the Northern Circars. The first land settlements in Madras were therefore made in these Circars or States.</p>
@@ -626,7 +632,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="11-chapter-viii-village-communities-or-individual-tenants-a-deba" aria-labelledby="11-chapter-viii-village-communities-or-individual-tenants-a-deba-h">
 <header>
-<p class="label">CHAPTER VIII</p>
+<p class="label">Chapter VIII</p>
 <h2 id="11-chapter-viii-village-communities-or-individual-tenants-a-deba-h">Village Communities or Individual Tenants? A Debate in Madras, 1807–20</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-163" class="pga"></span><span id="11-chapter-viii-village-communities-or-individual-tenants-a-deba-p135" class="pg pb" data-n="135" title="Page 135 of the printed book"></span><span class="sc">The</span> table given at the close of the last chapter shows the districts in Madras which were permanently settled, and those which had not been so settled in 1807. The question was then discussed, what durable arrangements should be made with regard to these last.</p>
@@ -693,7 +699,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="12-chapter-ix-munro-and-the-ryotwari-settlement-in-madras-1820-2" aria-labelledby="12-chapter-ix-munro-and-the-ryotwari-settlement-in-madras-1820-2-h">
 <header>
-<p class="label">CHAPTER IX</p>
+<p class="label">Chapter IX</p>
 <h2 id="12-chapter-ix-munro-and-the-ryotwari-settlement-in-madras-1820-2-h">Munro and the Ryotwari Settlement in Madras, 1820–27</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-181" class="pga"></span><span id="12-chapter-ix-munro-and-the-ryotwari-settlement-in-madras-1820-2-p153" class="pg pb" data-n="153" title="Page 153 of the printed book"></span><span class="sc">Sir Thomas Munro</span> came to Madras as Governor of that Province in May 1820, and the Ryotwari system was declared to be generally introduced in the same month. Every possible opportunity was taken of getting back, on occasions of lapses or by means of purchase, the Zemindaris and Mootahs, and all other tenures into which the Ryotwari system was now to be introduced, and village leases were rapidly got rid of. Collectors were encouraged to break up jointtenure wherever it existed, and to enter into engagements with tenants separately. The high rate of assessment, by which the State demand was fixed at 45 per cent., or 50 or 55 per cent. of the field produce, caused endless oppression; and was generally reduced under the considerate administration of Sir Thomas Munro.</p>
@@ -762,7 +768,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="13-chapter-x-lord-wellesley-and-conquests-in-northern-india-1795" aria-labelledby="13-chapter-x-lord-wellesley-and-conquests-in-northern-india-1795-h">
 <header>
-<p class="label">CHAPTER X</p>
+<p class="label">Chapter X</p>
 <h2 id="13-chapter-x-lord-wellesley-and-conquests-in-northern-india-1795-h">Lord Wellesley and Conquests in Northern India, 1795–1815</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-200" class="pga"></span><span id="13-chapter-x-lord-wellesley-and-conquests-in-northern-india-1795-p172" class="pg pb" data-n="172" title="Page 172 of the printed book"></span><span class="sc">The Province</span> of India now called the <i>North-Western Provinces and Oudh</i>, came under British rule at different dates. Benares and some adjoining districts were annexed by Warren Hastings on the death of the Nawab of Oudh in 1775 by a treaty with his successor. Allahabad and some other districts were ceded by the Nawab of Oudh to the British, under pressure from Lord Wellesley, in 1801. Agra and the basin of the Ganges and the Jumna were conquered by Lord Lake in the Mahratta war of 1803. And the remaining portion of Oudh was annexed by Lord Dalhousie in 1856.</p>
@@ -814,7 +820,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="14-chapter-xi-lord-hastings-and-the-mahalwari-settlement-in-nort" aria-labelledby="14-chapter-xi-lord-hastings-and-the-mahalwari-settlement-in-nort-h">
 <header>
-<p class="label">CHAPTER XI</p>
+<p class="label">Chapter XI</p>
 <h2 id="14-chapter-xi-lord-hastings-and-the-mahalwari-settlement-in-nort-h">Lord Hastings and the Mahalwari Settlement in Northern India, 1815–22</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-213" class="pga"></span><span id="14-chapter-xi-lord-hastings-and-the-mahalwari-settlement-in-nort-p185" class="pg pb" data-n="185" title="Page 185 of the printed book"></span><span class="sc">The</span> last Mahratta war was over, and the last of the Peshwas was captured in 1818; and Lord Hastings was forced to face the problem of a proper land administration in India, far more difficult to deal with than swarms of the Pindaries or armies of the Mahrattas. The task of conquests and annexations was easy enough, when disciplined troops faced undisciplined hordes in the field of battle. But the story of such conquests is not the history of India; the story of the administration, and of the condition of the people under the new rule, is the true history of the country.</p>
@@ -853,7 +859,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="15-chapter-xii-economic-condition-of-southern-india-1800" aria-labelledby="15-chapter-xii-economic-condition-of-southern-india-1800-h">
 <header>
-<p class="label">CHAPTER XII</p>
+<p class="label">Chapter XII</p>
 <h2 id="15-chapter-xii-economic-condition-of-southern-india-1800-h">Economic Condition of Southern India, 1800</h2></header>
 <hr class="orn">
 <h3><span id="page-223" class="pga"></span><span id="15-chapter-xii-economic-condition-of-southern-india-1800-p195" class="pg pb" data-n="195" title="Page 195 of the printed book"></span>ECONOMIC HISTORY OF SOUTHERN INDIA (1800)</h3>
@@ -975,7 +981,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="16-chapter-xiii-economic-condition-of-northern-india-1808-15" aria-labelledby="16-chapter-xiii-economic-condition-of-northern-india-1808-15-h">
 <header>
-<p class="label">CHAPTER XIII</p>
+<p class="label">Chapter XIII</p>
 <h2 id="16-chapter-xiii-economic-condition-of-northern-india-1808-15-h">Economic Condition of Northern India, 1808–15</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-260" class="pga"></span><span id="16-chapter-xiii-economic-condition-of-northern-india-1808-15-p232" class="pg pb" data-n="232" title="Page 232 of the printed book"></span><span class="sc">The Court of Directors</span> recognised the value of Dr. Francis Buchanan’s economic inquiries in Southern India, and desired that similar inquiries should be made by the same eminent authority in Northern India. Dr. Buchanan was accordingly directed in 1807 to make a statistical survey of some of the districts of Bengal and Northern India. The inquiry was carefully conducted for seven years, at a cost of £30,000.</p>
@@ -1083,7 +1089,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="17-chapter-xiv-decline-of-industries-1793-1813" aria-labelledby="17-chapter-xiv-decline-of-industries-1793-1813-h">
 <header>
-<p class="label">CHAPTER XIV</p>
+<p class="label">Chapter XIV</p>
 <h2 id="17-chapter-xiv-decline-of-industries-1793-1813-h">Decline of Industries, 1793–1813</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-284" class="pga"></span><span id="17-chapter-xiv-decline-of-industries-1793-1813-p256" class="pg pb" data-n="256" title="Page 256 of the printed book"></span><span class="sc">It</span> will appear from the facts stated in the last two chapters, that large portions of the Indian population were engaged in various industries down to the first decade of the nineteenth century. Weaving was still the national industry of the people; millions of women eked out the family income by their earnings from spinning; and dyeing, tanning, and working in metals also gave employment to millions.</p>
@@ -1110,7 +1116,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <p>While such was the policy pursued in England to discourage Indian manufactures, the system pursued in India did not tend to improve them. The revenues of the country were spent on the Company’s Investments, <i>i.e.</i> on the purchase of Indian goods for exportation and sale in Europe without any commercial return. How much of the country’s revenues was applied in this manner will appear from the following list<a class="nref" id="17-chapter-xiv-decline-of-industries-1793-1813-r12" href="#17-chapter-xiv-decline-of-industries-1793-1813-n12" role="doc-noteref">2</a>:</p>
 <div class="table-wrap" role="region" aria-label="Table" tabindex="0"><table><thead><tr><th>Year.</th><th>Prime Cost of Investment, India.</th><th>Year.</th><th>Prime Cost of Investment, India.</th></tr></thead><tbody><tr><td>1793–4</td><td class="num">£1,220,106</td><td>1803–4</td><td>1,187, 07</td></tr><tr><td>1794–5</td><td class="num">1,288,059</td><td>1804–5</td><td class="num">1,088,700</td></tr><tr><td>1795–6</td><td class="num">1,821,512</td><td>1805–6</td><td class="num">1,335,460</td></tr><tr><td>1796–7</td><td class="num">1,708,379</td><td>1806–7</td><td class="num">986,310</td></tr><tr><td>1797–8</td><td class="num">1,025,204</td><td>1807–8</td><td class="num">887,119</td></tr><tr><td>1798–9</td><td class="num">2,019,265</td><td>1808–9</td><td class="num">1,013,740</td></tr><tr><td>1799–1800</td><td class="num">1,665,689</td><td>1809–10</td><td class="num">1,240,315</td></tr><tr><td>1800–1</td><td class="num">2,013,975</td><td>1810–11</td><td class="num">963,429</td></tr><tr><td>1801–2</td><td class="num">1,425,168</td><td>1811–12</td><td class="num">1,110,909</td></tr><tr><td>1802–3</td><td class="num">1,133,526</td><td></td><td></td></tr><tr class="total"><td colspan="3">Total of nineteen years</td><td class="num">25,134,672</td></tr><tr class="subtotal"><td colspan="3">Annual average</td><td class="num">1,322,877</td></tr></tbody></table></div>
 <p><span id="page-292" class="pga"></span><span id="17-chapter-xiv-decline-of-industries-1793-1813-p264" class="pg pb" data-n="264" title="Page 264 of the printed book"></span>The method pursued in supplying these Investments was this. On being informed of the amount required by the Directors, the Board of Trade in India forwarded a copy of the order to the several factories where the goods were produced. The Commercial Residents at the factories divided the order among the several subordinate factories, and required the weavers to attend on a specified day to receive advances. Each weaver was debited for the advance made to him, and credited for the deliveries he made. If the weavers objected to the rate, the Board of Trade decided the matter according to its own judgment.<a class="nref" id="17-chapter-xiv-decline-of-industries-1793-1813-r13" href="#17-chapter-xiv-decline-of-industries-1793-1813-n13" role="doc-noteref">1</a></p>
-<p>How this system was frequently abused appears from the evidence of many witnesses examined by the Commons Committee in 1813. Thomas Munro deposed that in the Baramahal the Company’s servants assembled the principal weavers and placed a guard over them until they entered into engagements to supply the Company only.<a class="nref" id="17-chapter-xiv-decline-of-industries-1793-1813-r14" href="#17-chapter-xiv-decline-of-industries-1793-1813-n14" role="doc-noteref">2</a> When once a weaver accepted an advance he seldom got out of his liability. A peon was placed over him to quicken his deliveries if he delayed, and he was liable to be prosecuted in the courts of justice. The sending of a peon meant a fine of one anna (about 1<span class="sca">½</span>d.) a day on the weaver, and the peon was armed with a rattan, which was not unoften used to good purpose. Fine was sometimes imposed on the weavers, and their brass utensils were seized for its recovery.<a class="nref" id="17-chapter-xiv-decline-of-industries-1793-1813-r15" href="#17-chapter-xiv-decline-of-industries-1793-1813-n15" role="doc-noteref">3</a> The whole weaving population of villages were thus held in subjection to the Company’s factories; and Mr. Cox deposed that 1500 weavers, not including their families and connections, were under his authority in the factory over which he presided.</p>
+<p>How this system was frequently abused appears from the evidence of many witnesses examined by the Commons Committee in 1813. Thomas Munro deposed that in the Baramahal the Company’s servants assembled the principal weavers and placed a guard over them until they entered into engagements to supply the Company only.<a class="nref" id="17-chapter-xiv-decline-of-industries-1793-1813-r14" href="#17-chapter-xiv-decline-of-industries-1793-1813-n14" role="doc-noteref">2</a> When once a weaver accepted an advance he seldom got out of his liability. A peon was placed over him to quicken his deliveries if he delayed, and he was liable to be prosecuted in the courts of justice. The sending of a peon meant a fine of one anna (about 1<span class="sc">½</span>d.) a day on the weaver, and the peon was armed with a rattan, which was not unoften used to good purpose. Fine was sometimes imposed on the weavers, and their brass utensils were seized for its recovery.<a class="nref" id="17-chapter-xiv-decline-of-industries-1793-1813-r15" href="#17-chapter-xiv-decline-of-industries-1793-1813-n15" role="doc-noteref">3</a> The whole weaving population of villages were thus held in subjection to the Company’s factories; and Mr. Cox deposed that 1500 weavers, not including their families and connections, were under his authority in the factory over which he presided.</p>
 <p><span id="page-293" class="pga"></span><span id="17-chapter-xiv-decline-of-industries-1793-1813-p265" class="pg pb" data-n="265" title="Page 265 of the printed book"></span>The control under which the weaver population was held was not merely a matter of practice, but was legalised by Regulations. It was provided that a weaver who had received advances from the Company “shall on no account give to any other persons whatever, European or Native, either the labour or the produce engaged to the Company;” that on his failing to deliver the stipulated cloths, “the Commercial Resident shall be at liberty to place peons upon him in order to quicken his deliveries;” that on his selling his cloths to others the weaver “shall be liable to be prosecuted in the Dewani Adalat;” that “weavers possessed of more than one loom, and entertaining one or more workmen, shall be subject to a penalty of 35 per cent. on the stipulated price of every piece of cloth that they may fail to deliver according to the written agreement;” that landlords and tenants “are enjoined not to hinder the Commercial Residents or their officers from access to weavers;” and that they “are strictly prohibited from behaving with disrepect to the Commercial Residents” of the Company.<a class="nref" id="17-chapter-xiv-decline-of-industries-1793-1813-r16" href="#17-chapter-xiv-decline-of-industries-1793-1813-n16" role="doc-noteref">1</a></p>
 <p>Manufactures do not flourish when manufacturers are held under any sort of thraldom. But the worst result of this system was that, while the Company’s servants assumed such power and authority over the manufacturers of India, other Europeans often assumed larger powers and used them with less restraint.</p>
 <p>“The Englishman,” said Warren Hastings, “is quite a different character in India; the name of an Englishman is both his protection and a sanction for offences which he would not dare to commit at home.”</p>
@@ -1134,7 +1140,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="18-chapter-xv-state-of-industries-1813-35" aria-labelledby="18-chapter-xv-state-of-industries-1813-35-h">
 <header>
-<p class="label">CHAPTER XV</p>
+<p class="label">Chapter XV</p>
 <h2 id="18-chapter-xv-state-of-industries-1813-35-h">State of Industries, 1813–35</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-298" class="pga"></span><span id="18-chapter-xv-state-of-industries-1813-35-p270" class="pg pb" data-n="270" title="Page 270 of the printed book"></span><span class="sc">It</span> was thus that the monopoly of the East India Company in the Eastern trade was first abolished, when their Charter was renewed in 1813. Private trade, being once admitted, increased in volume, while the Company’s trade declined. And when the time approached for renewing the Charter once more in 1833, the question arose whether the East India Company’s trade should not be abolished altogether. Public opinion in England was strong in favour of the view that trade between England and India should be left altogether in the hands of private traders without the unfair competition of a Company with territorial possessions in India, and that the duties of traders were not consistent with the duties of the rulers of an empire. This last argument was urged with increasing vehemence by the traders of London and the other large commercial centres of England, who were jealous of the unfair advantages possessed by the Company in India, and who hoped to increase their own trade if the Company could be stopped from carrying on trade at all.</p>
@@ -1206,7 +1212,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="19-chapter-xvi-external-trade-1813-35" aria-labelledby="19-chapter-xvi-external-trade-1813-35-h">
 <header>
-<p class="label">CHAPTER XVI</p>
+<p class="label">Chapter XVI</p>
 <h2 id="19-chapter-xvi-external-trade-1813-35-h">External Trade, 1813–35</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-319" class="pga"></span><span id="19-chapter-xvi-external-trade-1813-35-p291" class="pg pb" data-n="291" title="Page 291 of the printed book"></span><span class="sc">An Act</span> was passed in 1813 which directed a separation of the East India Company’s Territorial Accounts from Commercial Accounts. It was directed that the Territorial Revenues should be applied (1) to Military Expenditure; (2) to Civil and Commercial Establishments; and (3) to the payment of Interest on the Indian Debt. And the Commercial Profits were to be applied (1) to the payment of Bills of Exchange and the current payment of other debts; (2) to the payment of Dividends; and (3) to the reduction of the Indian Debt or Home Bond debt.<a class="nref" id="19-chapter-xvi-external-trade-1813-35-r1" href="#19-chapter-xvi-external-trade-1813-35-n1" role="doc-noteref">1</a></p>
@@ -1243,7 +1249,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="20-chapter-xvii-internal-trade-canals-and-railroads-1813-35" aria-labelledby="20-chapter-xvii-internal-trade-canals-and-railroads-1813-35-h">
 <header>
-<p class="label">CHAPTER XVII</p>
+<p class="label">Chapter XVII</p>
 <h2 id="20-chapter-xvii-internal-trade-canals-and-railroads-1813-35-h">Internal Trade, Canals and Railroads, 1813–35</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-331" class="pga"></span><span id="20-chapter-xvii-internal-trade-canals-and-railroads-1813-35-p303" class="pg pb" data-n="303" title="Page 303 of the printed book"></span><span class="sc">The</span> internal trade of India still languished under the obnoxious transit duties which had been handed down from the preceding century. It will be remembered that the East India Company first obtained their footing in the country by an exemption of their export and import trade from those transit duties, to which the internal trade of the country was subjected. And it will also be remembered that when the servants of the Company claimed this exemption for their own private trade, Nawab Mir Kasim in a fit of noble generosity abolished all transit duties in Bengal, and that generosity cost him his throne. When at last the East India Company became the undisputed masters of Bengal in 1765, the time came for them to follow the example set by Mir Kasim, and to relieve the internal trade of India from those duties which repressed it. But the duties brought a revenue, however small, and the East India Company were slow to part with any portion of their revenues.</p>
@@ -1280,7 +1286,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="21-chapter-xviii-administrative-failures-1793-1815" aria-labelledby="21-chapter-xviii-administrative-failures-1793-1815-h">
 <header>
-<p class="label">CHAPTER XVIII</p>
+<p class="label">Chapter XVIII</p>
 <h2 id="21-chapter-xviii-administrative-failures-1793-1815-h">Administrative Failures, 1793–1815</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-341" class="pga"></span><span id="21-chapter-xviii-administrative-failures-1793-1815-p313" class="pg pb" data-n="313" title="Page 313 of the printed book"></span><span class="sc">The</span> measures organised first by Warren Hastings, and then by Lord Cornwallis, for the civil and judicial administration of the Company’s dominions in India have been briefly described in previous chapters. With much that was good and beneficial in those measures, they had some fatal defects which became more and more conspicuous with the lapse of time. In the first place, the judicial machinery set up was wholly inadequate for the requirements of a vast country, with a population which nearly amounted to a hundred millions in the tracts included in the Company’s dominions at the time of the death of Cornwallis. And in the second place, a plan of administering justice, and giving protection to life and property to this great and civilised population, without accepting the help and co-operation of the people themselves, was doomed to failure.</p>
@@ -1329,7 +1335,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="22-chapter-xix-administrative-reforms-and-lord-william-bentinck-" aria-labelledby="22-chapter-xix-administrative-reforms-and-lord-william-bentinck--h">
 <header>
-<p class="label">CHAPTER XIX</p>
+<p class="label">Chapter XIX</p>
 <h2 id="22-chapter-xix-administrative-reforms-and-lord-william-bentinck--h">Administrative Reforms and Lord William Bentinck, 1815–35</h2></header>
 <hr class="orn">
 <h3><span id="page-354" class="pga"></span><span id="22-chapter-xix-administrative-reforms-and-lord-william-bentinck--p326" class="pg pb" data-n="326" title="Page 326 of the printed book"></span>ADMINISTRATIVE REFORMS AND LORD W. BENTINCK (1815–1835)</h3>
@@ -1389,7 +1395,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="23-chapter-xx-elphinstone-in-bombay-1817-27" aria-labelledby="23-chapter-xx-elphinstone-in-bombay-1817-27-h">
 <header>
-<p class="label">CHAPTER XX</p>
+<p class="label">Chapter XX</p>
 <h2 id="23-chapter-xx-elphinstone-in-bombay-1817-27-h">Elphinstone in Bombay, 1817–27</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-373" class="pga"></span><span id="23-chapter-xx-elphinstone-in-bombay-1817-27-p345" class="pg pb" data-n="345" title="Page 345 of the printed book"></span><span class="sc">The</span> dominions of Baji Rao, the last of the Mahratta Peshwas, were annexed in 1817, and he himself was captured, after a long pursuit, in the following year. He retired on a pension, and his extensive territory now forms the most important portion of the Province of Bombay.</p>
@@ -1475,7 +1481,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="24-chapter-xxi-wingate-and-the-ryotwari-settlement-in-bombay-182" aria-labelledby="24-chapter-xxi-wingate-and-the-ryotwari-settlement-in-bombay-182-h">
 <header>
-<p class="label">CHAPTER XXI</p>
+<p class="label">Chapter XXI</p>
 <h2 id="24-chapter-xxi-wingate-and-the-ryotwari-settlement-in-bombay-182-h">Wingate and the Ryotwari Settlement in Bombay, 1827–35</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-396" class="pga"></span><span id="24-chapter-xxi-wingate-and-the-ryotwari-settlement-in-bombay-182-p368" class="pg pb" data-n="368" title="Page 368 of the printed book"></span><span class="sc">We</span> have brought our narration to the year of the departure of Mountstuart Elphinstone from India. The land assessment in every Province of India was felt at that time to be excessive, not only by the people, but also by the Company’s servants and revenue officers. In Madras, the revenue officers had told Dr. Francis Buchanan, as we have seen in Chapter XII., that the heavy Land-Tax impeded agriculture and the prosperity of the people, and Sir Thomas Munro gradually reduced the rate from one-half to one-third the gross produce, which last was still an excessive tax. In Northern India, Sir Edward Colebrooke and successive Governor-Generals had implored the Court of Directors, in vain, to redeem the pledge given by the British Government, and to permanently settle the Land-Tax, so as to make it possible for the people to accumulate wealth and improve their own condition. And in Bombay, Elphinstone had viewed with concern the rapid growth of revenue in several Districts, and Chaplin’s decision to fix it at one-third the gross produce was calculated to give little relief. Throughout the continent of India, except where the Land-Tax had been permanently fixed, the people groaned under the assessments of the new rulers of the country. The Directors were deaf to representations, and the servants of the Company, who felt the injustice done to the people, <span id="page-397" class="pga"></span><span id="24-chapter-xxi-wingate-and-the-ryotwari-settlement-in-bombay-182-p369" class="pg" data-n="369" title="Page 369 of the printed book"></span> expressed their opinions with bated breath, and were powerless to afford relief.</p>
@@ -1531,7 +1537,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="25-chapter-xxii-bird-and-the-new-settlement-in-northern-india-18" aria-labelledby="25-chapter-xxii-bird-and-the-new-settlement-in-northern-india-18-h">
 <header>
-<p class="label">CHAPTER XXII</p>
+<p class="label">Chapter XXII</p>
 <h2 id="25-chapter-xxii-bird-and-the-new-settlement-in-northern-india-18-h">Bird and the New Settlement in Northern India, 1822–35</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-412" class="pga"></span><span id="25-chapter-xxii-bird-and-the-new-settlement-in-northern-india-18-p384" class="pg pb" data-n="384" title="Page 384 of the printed book"></span><span class="sc">The</span> Settlement of Northern India, commenced in 1822, and described in Chapter XI. of this work, was a failure. Inquiries needed for the preparation of a Record of Rights made no progress. Minute investigations relating to the produce of fields proved vexatious and futile. The Government demand of over 80 per cent. of the rent was severe and impracticable. The system broke down through its own harshness. A reform was needed, and a true reformer appeared on the scene.</p>
@@ -1572,7 +1578,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="26-chapter-xxiii-finance-and-the-economic-drain-1793-1837" aria-labelledby="26-chapter-xxiii-finance-and-the-economic-drain-1793-1837-h">
 <header>
-<p class="label">CHAPTER XXIII</p>
+<p class="label">Chapter XXIII</p>
 <h2 id="26-chapter-xxiii-finance-and-the-economic-drain-1793-1837-h">Finance and the Economic Drain, 1793–1837</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-426" class="pga"></span><span id="26-chapter-xxiii-finance-and-the-economic-drain-1793-1837-p398" class="pg pb" data-n="398" title="Page 398 of the printed book"></span><span class="sc">The</span> East India Company’s Charter was renewed in 1833 for twenty years, dating from April 1834. The financial arrangements which were effected by this Act deserve our attention in the present chapter.</p>
@@ -1632,7 +1638,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="27-chapter-xxiv-accession-of-queen-victoria-famine-of-1837" aria-labelledby="27-chapter-xxiv-accession-of-queen-victoria-famine-of-1837-h">
 <header>
-<p class="label">CHAPTER XXIV</p>
+<p class="label">Chapter XXIV</p>
 <h2 id="27-chapter-xxiv-accession-of-queen-victoria-famine-of-1837-h">Accession of Queen Victoria—famine of 1837</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-449" class="pga"></span><span id="27-chapter-xxiv-accession-of-queen-victoria-famine-of-1837-p421" class="pg pb" data-n="421" title="Page 421 of the printed book"></span><span class="sc">The</span> financial arrangements made at the time of the renewal of the East India Company’s charter in 1833 have been described in the last chapter; but other important provisions were made by the same Act which also deserve our attention.</p>

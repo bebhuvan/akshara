@@ -44,7 +44,6 @@ SUPERINTENDENT, GOVERNMENT PRINTING, BIHAR AND ORISSA.
 
 #### LECTURE I.
 
-- <span class="sc">Pages</span>
 - <span class="sc">The Government : its Character and Aims</span> ... ... 1—12
 - Previous studies of Mughal administration, 1—subjects of these six lectures, 2—Mughal administrative system influences Hindu and British governments, 2—aims of Mughal State, 3—foreign elements in Mughal administration, 4—military nature of the government, 5—State factories, 7—excess of records, 8—law and justice, 8—Muslim law in India, 10—no socialistic activity, 11—people left alone, 12.
 

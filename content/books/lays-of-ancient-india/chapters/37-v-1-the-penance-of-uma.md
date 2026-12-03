@@ -1,5 +1,5 @@
 ---
-title: "V.1. The Penance of Umâ"
+title: "The Penance of Umâ"
 chapter_number: "36"
 section_kind: "chapter"
 weight: 36
@@ -20,7 +20,7 @@ prev: "/books/lays-of-ancient-india/chapters/36-part-v-kavya-poetry-introduction
 next: "/books/lays-of-ancient-india/chapters/38-v-2-the-conquests-of-raghu/"
 ---
 
-<div class="page-rail-marker" id="page-143"><button type="button" class="folio-trigger" data-page="143" data-folio="105" data-scan="https://archive.org/download/laysofancientind00dutt/page/n142_w1400.jpg" aria-label="Inspect scan for page 105">[p. 105]</button></div><div class="prose-unit"><p class="prose-p">Umâ, in the extract given before from the Kena Upanishad, is divine intelligence, explaining to the celestial powers the nature of Brahman or God. In later times, however, she acquired a more distinct personality, and was considered to be the daughter of the god of the Himâlayas, and the consort of Siva or Sambhu, one of the Hindu Trinity. Her marriage with Siva is the subject of the beautiful poem of Kâlidâsa from which the following portion has been translated.</p></div><div class="prose-unit"><div class="verse-stanza"><span class="stanza-no">I.</span><br>
+<div class="page-rail-marker" id="page-143"><button type="button" class="folio-trigger" data-page="143" data-folio="105" data-scan="https://archive.org/download/laysofancientind00dutt/page/n142_w1400.jpg" aria-label="Inspect scan for page 105">[p. 105]</button></div><div class="prose-unit"><p class="prose-p prose-opening"><span class="sc">Umâ</span>, in the extract given before from the Kena Upanishad, is divine intelligence, explaining to the celestial powers the nature of Brahman or God. In later times, however, she acquired a more distinct personality, and was considered to be the daughter of the god of the Himâlayas, and the consort of Siva or Sambhu, one of the Hindu Trinity. Her marriage with Siva is the subject of the beautiful poem of Kâlidâsa from which the following portion has been translated.</p></div><div class="prose-unit"><div class="verse-stanza"><span class="stanza-no">I.</span><br>
 <span class="line"><span class="sc">Long</span> through sultry Summer evenings</span><br>
 <span class="line">Did her mighty penance last,</span><br>
 <span class="line">Long through Rains and through the Autumn,</span><br>

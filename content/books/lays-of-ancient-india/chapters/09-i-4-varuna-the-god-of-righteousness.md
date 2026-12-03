@@ -1,5 +1,5 @@
 ---
-title: "I.4. Varuna, the God of Righteousness"
+title: "Varuna, the God of Righteousness"
 chapter_number: "08"
 section_kind: "chapter"
 weight: 8

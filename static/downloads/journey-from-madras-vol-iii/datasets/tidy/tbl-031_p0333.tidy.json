@@ -30,7 +30,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Of one Acre. :: Value. :: Gross. :: Bush. dec.",
     "raw_text": "0,3689",
-    "value_numeric": 3689.0,
+    "value_numeric": 0.3689,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -48,7 +48,7 @@
     "column_index": 4,
     "column_header": "Seed. :: Of one Acre. :: Value. :: Gross. :: Pence dec.",
     "raw_text": "4,7347",
-    "value_numeric": 47347.0,
+    "value_numeric": 4.7347,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -192,7 +192,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Of one Acre. :: Value. :: Gross. :: Bush. dec.",
     "raw_text": "0,12296",
-    "value_numeric": 12296.0,
+    "value_numeric": 0.12296,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -282,7 +282,7 @@
     "column_index": 8,
     "column_header": "Produce. :: Of an Acre. :: Value. :: Deducting seed and rent. :: Bush. dec.",
     "raw_text": "1,8445",
-    "value_numeric": 18445.0,
+    "value_numeric": 1.8445,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -354,7 +354,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Of one Acre. :: Value. :: Gross. :: Bush. dec.",
     "raw_text": "0,489186",
-    "value_numeric": 489186.0,
+    "value_numeric": 0.489186,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -444,7 +444,7 @@
     "column_index": 8,
     "column_header": "Produce. :: Of an Acre. :: Value. :: Deducting seed and rent. :: Bush. dec.",
     "raw_text": "9,2225",
-    "value_numeric": 92225.0,
+    "value_numeric": 9.2225,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -516,7 +516,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Of one Acre. :: Value. :: Gross. :: Bush. dec.",
     "raw_text": "0,3689",
-    "value_numeric": 3689.0,
+    "value_numeric": 0.3689,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -534,7 +534,7 @@
     "column_index": 4,
     "column_header": "Seed. :: Of one Acre. :: Value. :: Gross. :: Pence dec.",
     "raw_text": "4,7347",
-    "value_numeric": 47347.0,
+    "value_numeric": 4.7347,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -678,7 +678,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Of one Acre. :: Value. :: Gross. :: Bush. dec.",
     "raw_text": "0,3689",
-    "value_numeric": 3689.0,
+    "value_numeric": 0.3689,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -696,7 +696,7 @@
     "column_index": 4,
     "column_header": "Seed. :: Of one Acre. :: Value. :: Gross. :: Pence dec.",
     "raw_text": "7,5755",
-    "value_numeric": 75755.0,
+    "value_numeric": 7.5755,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -768,7 +768,7 @@
     "column_index": 8,
     "column_header": "Produce. :: Of an Acre. :: Value. :: Deducting seed and rent. :: Bush. dec.",
     "raw_text": "1,8445",
-    "value_numeric": 18445.0,
+    "value_numeric": 1.8445,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -786,7 +786,7 @@
     "column_index": 9,
     "column_header": "Produce. :: Of an Acre. :: Value. :: Deducting seed and rent. :: Pence dec.",
     "raw_text": "37,8775",
-    "value_numeric": 378775.0,
+    "value_numeric": 37.8775,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -840,7 +840,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Of one Acre. :: Value. :: Gross. :: Bush. dec.",
     "raw_text": "0,7378",
-    "value_numeric": 7378.0,
+    "value_numeric": 0.7378,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -858,7 +858,7 @@
     "column_index": 4,
     "column_header": "Seed. :: Of one Acre. :: Value. :: Gross. :: Pence dec.",
     "raw_text": "12,3292",
-    "value_numeric": 123292.0,
+    "value_numeric": 12.3292,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -930,7 +930,7 @@
     "column_index": 8,
     "column_header": "Produce. :: Of an Acre. :: Value. :: Deducting seed and rent. :: Bush. dec.",
     "raw_text": "9,2225",
-    "value_numeric": 92225.0,
+    "value_numeric": 9.2225,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -948,7 +948,7 @@
     "column_index": 9,
     "column_header": "Produce. :: Of an Acre. :: Value. :: Deducting seed and rent. :: Pence dec.",
     "raw_text": "132,5715",
-    "value_numeric": 1325715.0,
+    "value_numeric": 132.5715,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -966,7 +966,7 @@
     "column_index": 10,
     "column_header": "Produce. :: Of an Acre. :: Value. :: Deducting seed and rent. :: Pence dec.",
     "raw_text": "82,3673",
-    "value_numeric": 823673.0,
+    "value_numeric": 82.3673,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1002,7 +1002,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Of one Acre. :: Value. :: Gross. :: Bush. dec.",
     "raw_text": "0,18445",
-    "value_numeric": 18445.0,
+    "value_numeric": 0.18445,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1020,7 +1020,7 @@
     "column_index": 4,
     "column_header": "Seed. :: Of one Acre. :: Value. :: Gross. :: Pence dec.",
     "raw_text": "2,8408",
-    "value_numeric": 28408.0,
+    "value_numeric": 2.8408,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1092,7 +1092,7 @@
     "column_index": 8,
     "column_header": "Produce. :: Of an Acre. :: Value. :: Deducting seed and rent. :: Bush. dec.",
     "raw_text": "3,7505",
-    "value_numeric": 37505.0,
+    "value_numeric": 3.7505,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1164,7 +1164,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Of one Acre. :: Value. :: Gross. :: Bush. dec.",
     "raw_text": "0,1537",
-    "value_numeric": 1537.0,
+    "value_numeric": 0.1537,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1182,7 +1182,7 @@
     "column_index": 4,
     "column_header": "Seed. :: Of one Acre. :: Value. :: Gross. :: Pence dec.",
     "raw_text": "2,3671",
-    "value_numeric": 23671.0,
+    "value_numeric": 2.3671,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1254,7 +1254,7 @@
     "column_index": 8,
     "column_header": "Produce. :: Of an Acre. :: Value. :: Deducting seed and rent. :: Bush. dec.",
     "raw_text": "1,9675",
-    "value_numeric": 19675.0,
+    "value_numeric": 1.9675,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1326,7 +1326,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Of one Acre. :: Value. :: Gross. :: Bush. dec.",
     "raw_text": "0,33815",
-    "value_numeric": 33815.0,
+    "value_numeric": 0.33815,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1344,7 +1344,7 @@
     "column_index": 4,
     "column_header": "Seed. :: Of one Acre. :: Value. :: Gross. :: Pence dec.",
     "raw_text": "5,2079",
-    "value_numeric": 52079.0,
+    "value_numeric": 5.2079,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1452,7 +1452,7 @@
     "column_index": 10,
     "column_header": "Produce. :: Of an Acre. :: Value. :: Deducting seed and rent. :: Pence dec.",
     "raw_text": "44,9801",
-    "value_numeric": 449801.0,
+    "value_numeric": 44.9801,
     "unit": "GBP",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1488,7 +1488,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Of one Acre. :: Value. :: Gross. :: Bush. dec.",
     "raw_text": "0,7378",
-    "value_numeric": 7378.0,
+    "value_numeric": 0.7378,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false

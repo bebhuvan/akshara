@@ -1,5 +1,5 @@
 ---
-title: "GENERAL INDEX."
+title: "General Index"
 chapter_number: "INDEX"
 section_kind: "index"
 weight: 11

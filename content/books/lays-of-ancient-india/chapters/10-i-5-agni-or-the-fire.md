@@ -1,5 +1,5 @@
 ---
-title: "I.5. Agni, or the Fire"
+title: "Agni, or the Fire"
 chapter_number: "09"
 section_kind: "chapter"
 weight: 9
@@ -24,8 +24,8 @@ next: "/books/lays-of-ancient-india/chapters/11-i-6-ushas-or-the-dawn/"
 Sclavonians.”—Muir’s <em>Sanscrit Texts</em>,</p></blockquote></div><div class="prose-unit"><blockquote class="epigraph-block"><p>“All the names of the Fire and the Fire-gods were carried away by<br>
 the Western Aryans; and we have Prometheus answering to Pramantha,<br>
 Phoronus to Bharanyu, and the Latin Vulcanus to the Sanscrit Ulka.”<br>
-—Cox’s <em>Mythology of Aryan Nations</em>.</p></blockquote></div><div class="prose-unit"><p class="prose-p">The hymn translated below is one of peculiar interest, because it is said to have been composed by a pious lady, Visvavârâ.</p></div><div class="prose-unit"><div class="verse-stanza"><span class="stanza-no">I.</span><br>
-<span class="line"><span class="sc">LIGHTED</span> Agni flames forth high,</span><br>
+—Cox’s <em>Mythology of Aryan Nations</em>.</p></blockquote></div><div class="prose-unit"><p class="prose-p prose-opening"><span class="sc">The hymn translated</span> below is one of peculiar interest, because it is said to have been composed by a pious lady, Visvavârâ.</p></div><div class="prose-unit"><div class="verse-stanza"><span class="stanza-no">I.</span><br>
+<span class="line"><span class="sca">LIGHTED</span> Agni flames forth high,</span><br>
 <span class="line">Flings a radiance on the sky,</span><br>
 <span class="line">And his lustre, glorious, bright,</span><br>
 <span class="line">Mingles with the morning light.</span><br>

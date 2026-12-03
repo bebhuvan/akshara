@@ -1,5 +1,5 @@
 ---
-title: "II.1. Brahman, or the Universal Soul"
+title: "Brahman, or the Universal Soul"
 chapter_number: "20"
 section_kind: "chapter"
 weight: 20
@@ -20,7 +20,7 @@ prev: "/books/lays-of-ancient-india/chapters/20-part-ii-passages-from-the-upanis
 next: "/books/lays-of-ancient-india/chapters/22-ii-2-the-legend-of-satyakama/"
 ---
 
-<div class="page-rail-marker" id="page-93"><button type="button" class="folio-trigger" data-page="93" data-folio="55" data-scan="https://archive.org/download/laysofancientind00dutt/page/n92_w1400.jpg" aria-label="Inspect scan for page 55">[p. 55]</button></div><h2 class="sec-h1"><em>BRAHMAN,<sup class="fn-ref"><a id="ref-sec-21-fn-001" href="#sec-21-fn-001" data-fn-target="sec-21-fn-001" role="doc-noteref">*</a></sup> OR THE UNIVERSAL SOUL.</em></h2><div class="prose-unit"><blockquote class="epigraph-block"><p>“The monotheism of the Upanishads, which has been the monotheism of the Hindu religion ever since, recognises God as the Universal Being; all things else have emanated from Him, are a part of<br>
+<p class="sec-title-note"><sup class="fn-ref"><a id="ref-sec-21-fn-001" href="#sec-21-fn-001" data-fn-target="sec-21-fn-001" role="doc-noteref">*</a></sup></p><div class="page-rail-marker" id="page-93"><button type="button" class="folio-trigger" data-page="93" data-folio="55" data-scan="https://archive.org/download/laysofancientind00dutt/page/n92_w1400.jpg" aria-label="Inspect scan for page 55">[p. 55]</button></div><div class="prose-unit"><blockquote class="epigraph-block"><p>“The monotheism of the Upanishads, which has been the monotheism of the Hindu religion ever since, recognises God as the Universal Being; all things else have emanated from Him, are a part of<br>
 Him, and will mingle with Him.”—<em>Civilisation in Ancient India</em>,<br>
 vol. i. p. 191.</p></blockquote></div><div class="prose-unit"><div class="verse-stanza"><span class="stanza-no">1.</span><br>
 <span class="line"><span class="sc">This</span> Universe is Brahman’s Self!</span><br>

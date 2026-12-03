@@ -440,8 +440,8 @@
       "column_count": 4,
       "row_count": 6,
       "tidy_observation_count": 18,
-      "arithmetic_verified": false,
-      "arithmetic_status": "flagged_for_review"
+      "arithmetic_verified": true,
+      "arithmetic_status": "verified_total"
     },
     {
       "table_id": "tbl-024",

@@ -47,7 +47,7 @@ taxonomy_provenance:
   - "Source: Camera JP2 Originals"
   - "Scan-Triaged: 118 fixes · 40 pp. checked"
   - "Human Proofed: 0% (Machine + Scan-Crop Only)"
-  - "Tables: 71/73 Arithmetic-Checked"
+  - "Tables: 70/73 Arithmetic-Checked"
 taxonomy_diplomatic:
   - "Diplomatic Orthography"
   - "Script: Latin"
@@ -362,12 +362,12 @@ editorial_note_markdown: |-
 
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
-  - **44 finding(s) across 24 leaf(s)** (pp. 73, 74, 77, 173, 179, 188, 196, 198, 199, 203 (+14 more)): table compositor arithmetic variant.
   - **31 finding(s) across 22 leaf(s)** (pp. 73, 74, 173, 179, 184, 189, 193, 200, 206, 298 (+12 more)): table blind total confirmed.
+  - **31 finding(s) across 16 leaf(s)** (pp. 73, 173, 179, 188, 199, 203, 205, 206, 207, 295 (+6 more)): table compositor arithmetic variant.
   - **9 finding(s) across 7 leaf(s)** (pp. 167, 175, 177, 301, 361, 413, 511): faded or blotted `<unclear>` passages awaiting human scan inspection.
   - **8 finding(s) across 6 leaf(s)** (pp. 32, 402, 427, 440, 470, 606): rare character.
   - **2 finding(s) across 2 leaf(s)** (pp. 76, 451): table total rows where the isolated 450-DPI strip check differed from full-page reading.
-  - **1 finding(s) across 1 leaf(s)** (pp. 77): table collapsed rows.
+  - **1 finding(s) across 1 leaf(s)** (pp. 77): tables where multiple printed rows appear jammed into a single extracted row.
   - **1 finding(s) across 1 leaf(s)** (pp. 237): pages where a footnote marker and note body could not be paired automatically.
   - **1 finding(s) across 1 leaf(s)** (pp. 601): tables where one or more rows have inconsistent column width relative to the header.
   - **1 finding(s) across 1 leaf(s)** (pp. 30): attested compositor spelling variants preserved diplomatically from the scan.

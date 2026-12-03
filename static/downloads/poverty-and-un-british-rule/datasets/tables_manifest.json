@@ -307,8 +307,8 @@
       "column_count": 5,
       "row_count": 15,
       "tidy_observation_count": 60,
-      "arithmetic_verified": false,
-      "arithmetic_status": "compositor_variant"
+      "arithmetic_verified": true,
+      "arithmetic_status": "verified_total"
     },
     {
       "table_id": "tbl-017",
@@ -782,8 +782,8 @@
       "column_count": 12,
       "row_count": 7,
       "tidy_observation_count": 77,
-      "arithmetic_verified": false,
-      "arithmetic_status": "compositor_variant"
+      "arithmetic_verified": true,
+      "arithmetic_status": "verified_total"
     },
     {
       "table_id": "tbl-042",
@@ -877,8 +877,8 @@
       "column_count": 12,
       "row_count": 7,
       "tidy_observation_count": 77,
-      "arithmetic_verified": false,
-      "arithmetic_status": "compositor_variant"
+      "arithmetic_verified": true,
+      "arithmetic_status": "verified_total"
     },
     {
       "table_id": "tbl-047",
@@ -1637,8 +1637,8 @@
       "column_count": 5,
       "row_count": 10,
       "tidy_observation_count": 40,
-      "arithmetic_verified": false,
-      "arithmetic_status": "compositor_variant"
+      "arithmetic_verified": true,
+      "arithmetic_status": "verified_total"
     },
     {
       "table_id": "tbl-087",
@@ -1808,8 +1808,8 @@
       "column_count": 6,
       "row_count": 35,
       "tidy_observation_count": 175,
-      "arithmetic_verified": true,
-      "arithmetic_status": "verified_total"
+      "arithmetic_verified": false,
+      "arithmetic_status": "compositor_variant"
     },
     {
       "table_id": "tbl-096",
@@ -2853,8 +2853,8 @@
       "column_count": 4,
       "row_count": 7,
       "tidy_observation_count": 21,
-      "arithmetic_verified": false,
-      "arithmetic_status": "compositor_variant"
+      "arithmetic_verified": true,
+      "arithmetic_status": "verified_total"
     },
     {
       "table_id": "tbl-151",
@@ -3100,8 +3100,8 @@
       "column_count": 3,
       "row_count": 8,
       "tidy_observation_count": 14,
-      "arithmetic_verified": false,
-      "arithmetic_status": "compositor_variant"
+      "arithmetic_verified": true,
+      "arithmetic_status": "verified_total"
     },
     {
       "table_id": "tbl-164",

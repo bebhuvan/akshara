@@ -1,5 +1,5 @@
 ---
-title: "II.8. Hymn of the Dying Man"
+title: "Hymn of the Dying Man"
 chapter_number: "27"
 section_kind: "chapter"
 weight: 27
@@ -20,7 +20,7 @@ prev: "/books/lays-of-ancient-india/chapters/27-ii-7-the-legend-of-balaki/"
 next: "/books/lays-of-ancient-india/chapters/29-part-iii-passages-from-buddhist-scriptures-introduction/"
 ---
 
-<div class="page-rail-marker" id="page-119"><button type="button" class="folio-trigger" data-page="119" data-folio="81" data-scan="https://archive.org/download/laysofancientind00dutt/page/n118_w1400.jpg" aria-label="Inspect scan for page 81">[p. 81]</button></div><div class="prose-unit"><p class="prose-p">The following remarkable verses are to be uttered on the death-bed. They are the last three verses of the Upanishad from which they are translated.</p></div><div class="prose-unit"><div class="verse-stanza"><span class="stanza-no">1.</span><br>
+<div class="page-rail-marker" id="page-119"><button type="button" class="folio-trigger" data-page="119" data-folio="81" data-scan="https://archive.org/download/laysofancientind00dutt/page/n118_w1400.jpg" aria-label="Inspect scan for page 81">[p. 81]</button></div><div class="prose-unit"><p class="prose-p prose-opening"><span class="sc">The following remarkable</span> verses are to be uttered on the death-bed. They are the last three verses of the Upanishad from which they are translated.</p></div><div class="prose-unit"><div class="verse-stanza"><span class="stanza-no">1.</span><br>
 <span class="line"><span class="sc">Sole</span> Rishi! Pushan! glorious Yama!<sup class="fn-ref"><a id="ref-sec-28-fn-001" href="#sec-28-fn-001" data-fn-target="sec-28-fn-001" role="doc-noteref">*</a></sup></span><br>
 <span class="line">God of day! withdraw thy rays,</span><br>
 <span class="line">And let me once more view thy splendour,—</span><br>

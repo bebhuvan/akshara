@@ -1,5 +1,5 @@
 ---
-title: "APPENDIX F"
+title: "Appendix F"
 chapter_number: "APP. F"
 section_kind: "appendix"
 weight: 9

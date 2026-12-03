@@ -1,5 +1,5 @@
 ---
-title: "Part II. Passages from the Upanishads — Introduction"
+title: "Passages from the Upanishads — Introduction"
 chapter_number: "19"
 section_kind: "chapter"
 weight: 19

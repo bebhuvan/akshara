@@ -534,7 +534,7 @@
     "column_index": 3,
     "column_header": "Acres irrigated.",
     "raw_text": "84,3000",
-    "value_numeric": 843000.0,
+    "value_numeric": 84.3,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false

@@ -66,7 +66,7 @@
     "column_index": 5,
     "column_header": "Seed. :: Quantity according to the report of the Cultivators. :: Reduced to English measures. :: Bush. dec.",
     "raw_text": "5,9145",
-    "value_numeric": 59145.0,
+    "value_numeric": 5.9145,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -102,7 +102,7 @@
     "column_index": 7,
     "column_header": "Seed. :: Proportion. :: One Acre requires, :: Bush. dec.",
     "raw_text": "1,2936",
-    "value_numeric": 12936.0,
+    "value_numeric": 1.2936,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -462,7 +462,7 @@
     "column_index": 5,
     "column_header": "Seed. :: Quantity according to the report of the Cultivators. :: Reduced to English measures. :: Bush. dec.",
     "raw_text": "2,95725",
-    "value_numeric": 295725.0,
+    "value_numeric": 2.95725,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -858,7 +858,7 @@
     "column_index": 5,
     "column_header": "Seed. :: Quantity according to the report of the Cultivators. :: Reduced to English measures. :: Bush. dec.",
     "raw_text": "7,8134",
-    "value_numeric": 78134.0,
+    "value_numeric": 7.8134,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -894,7 +894,7 @@
     "column_index": 7,
     "column_header": "Seed. :: Proportion. :: One Acre requires, :: Bush. dec.",
     "raw_text": "1,4928",
-    "value_numeric": 14928.0,
+    "value_numeric": 1.4928,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1254,7 +1254,7 @@
     "column_index": 5,
     "column_header": "Seed. :: Quantity according to the report of the Cultivators. :: Reduced to English measures. :: Bush. dec.",
     "raw_text": "16,68515",
-    "value_numeric": 1668515.0,
+    "value_numeric": 16.68515,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1290,7 +1290,7 @@
     "column_index": 7,
     "column_header": "Seed. :: Proportion. :: One Acre requires, :: Bush. dec.",
     "raw_text": "1,6731",
-    "value_numeric": 16731.0,
+    "value_numeric": 1.6731,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1650,7 +1650,7 @@
     "column_index": 5,
     "column_header": "Seed. :: Quantity according to the report of the Cultivators. :: Reduced to English measures. :: Bush. dec.",
     "raw_text": "5,371625",
-    "value_numeric": 5371625.0,
+    "value_numeric": 5.371625,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2046,7 +2046,7 @@
     "column_index": 5,
     "column_header": "Seed. :: Quantity according to the report of the Cultivators. :: Reduced to English measures. :: Bush. dec.",
     "raw_text": "10,2551",
-    "value_numeric": 102551.0,
+    "value_numeric": 10.2551,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2442,7 +2442,7 @@
     "column_index": 5,
     "column_header": "Seed. :: Quantity according to the report of the Cultivators. :: Reduced to English measures. :: Bush. dec.",
     "raw_text": "15,626725",
-    "value_numeric": 15626725.0,
+    "value_numeric": 15.626725,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2478,7 +2478,7 @@
     "column_index": 7,
     "column_header": "Seed. :: Proportion. :: One Acre requires, :: Bush. dec.",
     "raw_text": "1,0465",
-    "value_numeric": 10465.0,
+    "value_numeric": 1.0465,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2838,7 +2838,7 @@
     "column_index": 5,
     "column_header": "Seed. :: Quantity according to the report of the Cultivators. :: Reduced to English measures. :: Bush. dec.",
     "raw_text": "32,311875",
-    "value_numeric": 32311875.0,
+    "value_numeric": 32.311875,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false

@@ -13,7 +13,7 @@
 :root{--paper:#fdfcf9;--ink:#1d1b18;--ink2:#5d574f;--ink3:#8d857a;--rule:#dcd6ca;--accent:#6d2a2a;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--paper:#191816;--ink:#e6e1d8;--ink2:#b0a99d;--ink3:#857e73;--rule:#3a3631;--accent:#d9a3a3}}
 html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}
-body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Gujarati", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
+body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Gujarati", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
   font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal;hyphens:auto;hanging-punctuation:first allow-end}
 main,header.book{max-width:33em;margin:0 auto;padding:0 1.25rem;position:relative}
 a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:.18em}a:hover{text-decoration-color:var(--accent)}
@@ -42,7 +42,8 @@ h3{font-weight:400;font-size:1em;text-align:center;letter-spacing:.06em;margin:2
 main p{margin:0;text-align:left}
 main p+p{text-indent:1.15em}
 p.imprint{text-align:center;text-indent:0!important}
-.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.05em}
+.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.03em}
+.unclear{border-bottom:1px dashed var(--accent);background:rgba(110,36,43,.06)}
 b,strong{font-weight:700}
 blockquote{margin:1em 0 1em 1.4em;font-size:.95em}
 blockquote p{text-indent:0!important}
@@ -53,7 +54,15 @@ blockquote.epi{margin:0 0 2em;color:var(--ink2)}
 .stanza .sn{display:block;font-size:.78em;color:var(--ink3);margin-bottom:.35em;letter-spacing:.04em}
 .stanza+p,h3+p,blockquote+p,.table-wrap+p,figure+p{text-indent:0!important}
 p.li{padding-left:1.4em;text-indent:-1.4em!important;margin:.3em 0}
+p.glossary-entry{padding-left:1.4em;text-indent:-1.4em!important;margin:.22em 0;break-inside:avoid}
+.frontmatter-monument{padding-top:1.5em;text-align:center}
+.frontmatter-monument p,.frontmatter-monument h3{text-align:center;text-indent:0!important;margin:.45em 0}
 p.toc{padding-left:1.5em;text-indent:-1.5em!important;font-size:.92em;margin:.15em 0}
+p.toc-linked{display:flex;align-items:baseline;gap:.4em;padding-left:0;text-indent:0!important;font-size:.92em;margin:.2em 0}
+p.toc-linked .toc-leader{flex:1 1 1.4em;border-bottom:1px dotted var(--rule);margin:0 .15em;transform:translateY(-.2em)}
+p.toc-linked .toc-pg{flex:none;font-variant-numeric:lining-nums tabular-nums;text-decoration:none}
+p.toc-linked .toc-pg:hover{text-decoration:underline}
+p.toc-col-head{text-align:right;font-size:.76em;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);padding-left:0;text-indent:0!important}
 ul.index{list-style:none;padding:0;margin:0;font-size:.9em;columns:2 14em;column-gap:2em}
 ul.index li{padding-left:1.2em;text-indent:-1.2em;margin:0 0 .15em;break-inside:avoid}
 ul.index-sub{list-style:none;padding:0 0 0 1.1em;margin:.08em 0 .12em;text-indent:0}
@@ -94,7 +103,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 :target{scroll-margin-top:30vh}
 @media print{:root{--paper:#fff;--ink:#000;--ink2:#444;--ink3:#666;--rule:#ccc;--accent:#000}html,body{background:#fff;color:#000}
   body{font-size:11pt}header.book{break-after:page}.chapter{break-before:page;margin:0}nav.toc{break-after:page}
-  .pg::before{display:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
+  .pg::before{display:none}.unclear{background:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
 </style>
 </head>
 <body>
@@ -109,16 +118,13 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </header>
 <main>
 <section class="about" aria-label="About this edition"><h2>About Akshara</h2><p>Akshara is a library of India’s public-domain books, set again with care so that anyone may read, study and reuse them freely. Each book is read from photographs of a printed copy, checked against those photographs, and published as web pages, EPUB, PDF, plain text and data, with every page linked to its photograph.</p><p>The book itself is in the public domain. This edition is free to copy, share, adapt and reuse for any purpose, commercial included, as long as you credit Akshara: the transcription and its setting are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. More books, and a way to report an error or help check a page, are at <a href="https://akshara.ink">akshara.ink</a>.</p><h2>The source</h2><p>This text was read from photographs of the copy of the 1920 edition held by Robarts - University of Toronto, made available by the <a href="https://archive.org/">Internet Archive</a>, without whose care for old books this edition could not exist.</p><p>The book was scanned on 4 October 2007, at 400 pixels to the inch, with support from MSN. Turn its pages: <a href="https://archive.org/details/indiaatdeathofak00moreuoft">archive.org/details/indiaatdeathofak00moreuoft</a>.</p><p>Read by machine and checked against the photographs by program; not yet checked by a person, so it may still hold small errors. The numbers in the margin are the pages of the printed book, for citing. This book online: <a href="https://akshara.ink/books/india-at-the-death-of-akbar/">akshara.ink/books/india-at-the-death-of-akbar</a>.</p><p>Our copy of the scan: SHA-256 f55b316da7cfa4e1473e1f354d6a22ddf47202aff3d13989f4cdb5bb1887f7ba.</p></section>
-<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2><ol><li><span class="lb"></span><a href="#01-frontmatter">Frontmatter</a></li><li><span class="lb"></span><a href="#02-preface">Preface</a></li><li><span class="lb"></span><a href="#03-contents">Contents</a></li><li><span class="lb">CHAPTER I</span><a href="#04-chapter-i-the-country-and-people">The Country and People</a></li><li><span class="lb">CHAPTER II</span><a href="#05-chapter-ii-the-administration">The Administration</a></li><li><span class="lb">CHAPTER III</span><a href="#06-chapter-iii-the-consuming-classes">The Consuming Classes</a></li><li><span class="lb">CHAPTER IV</span><a href="#07-chapter-iv-agricultural-production">Agricultural Production</a></li><li><span class="lb">CHAPTER V</span><a href="#08-chapter-v-non-agricultural-production">Non-Agricultural Production</a></li><li><span class="lb">CHAPTER VI</span><a href="#09-chapter-vi-commerce">Commerce</a></li><li><span class="lb">CHAPTER VII</span><a href="#10-chapter-vii-the-standard-of-life">The Standard of Life</a></li><li><span class="lb">CHAPTER VIII</span><a href="#11-chapter-viii-the-wealth-of-india">The Wealth of India</a></li><li><span class="lb"></span><a href="#12-appendix-a-the-crops-grown-in-india-in-the-sixteenth-century">APPENDIX A: The Crops grown in India in the Sixteenth Century</a></li><li><span class="lb"></span><a href="#13-appendix-b-indian-corn-in-vijayanagar">APPENDIX B: “Indian Corn” in Vijayanagar</a></li><li><span class="lb"></span><a href="#14-appendix-c-the-seaports-of-bengal">APPENDIX C: The Seaports of Bengal</a></li><li><span class="lb"></span><a href="#15-appendix-d-the-shipping-ton">APPENDIX D: The Shipping Ton</a></li><li><span class="lb"></span><a href="#16-appendix-e-list-of-authorities">APPENDIX E: List of Authorities</a></li><li><span class="lb"></span><a href="#17-index">Index</a></li><li><span class="lb"></span><a href="#18-publisher-s-advertisements">Publisher&#x27;s Advertisements</a></li></ol></nav>
-<section class="chapter" id="01-frontmatter" aria-labelledby="01-frontmatter-h">
-<header>
-<h2 id="01-frontmatter-h">Frontmatter</h2></header>
-<hr class="orn">
+<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2><ol><li><span class="lb"></span><a href="#01-frontmatter">Original Title Leaf</a></li><li><span class="lb"></span><a href="#02-preface">Preface</a></li><li><span class="lb"></span><a href="#03-contents">Contents</a></li><li><span class="lb">Chapter I</span><a href="#04-chapter-i-the-country-and-people">The Country and People</a></li><li><span class="lb">Chapter II</span><a href="#05-chapter-ii-the-administration">The Administration</a></li><li><span class="lb">Chapter III</span><a href="#06-chapter-iii-the-consuming-classes">The Consuming Classes</a></li><li><span class="lb">Chapter IV</span><a href="#07-chapter-iv-agricultural-production">Agricultural Production</a></li><li><span class="lb">Chapter V</span><a href="#08-chapter-v-non-agricultural-production">Non-Agricultural Production</a></li><li><span class="lb">Chapter VI</span><a href="#09-chapter-vi-commerce">Commerce</a></li><li><span class="lb">Chapter VII</span><a href="#10-chapter-vii-the-standard-of-life">The Standard of Life</a></li><li><span class="lb">Chapter VIII</span><a href="#11-chapter-viii-the-wealth-of-india">The Wealth of India</a></li><li><span class="lb"></span><a href="#12-appendix-a-the-crops-grown-in-india-in-the-sixteenth-century">APPENDIX A: The Crops grown in India in the Sixteenth Century</a></li><li><span class="lb"></span><a href="#13-appendix-b-indian-corn-in-vijayanagar">APPENDIX B: “Indian Corn” in Vijayanagar</a></li><li><span class="lb"></span><a href="#14-appendix-c-the-seaports-of-bengal">APPENDIX C: The Seaports of Bengal</a></li><li><span class="lb"></span><a href="#15-appendix-d-the-shipping-ton">APPENDIX D: The Shipping Ton</a></li><li><span class="lb"></span><a href="#16-appendix-e-list-of-authorities">APPENDIX E: List of Authorities</a></li><li><span class="lb"></span><a href="#17-index">Index</a></li><li><span class="lb"></span><a href="#18-publisher-s-advertisements">Publisher&#x27;s Advertisements</a></li></ol></nav>
+<section class="chapter frontmatter-monument" id="01-frontmatter" aria-label="Original Title Leaf">
 <h3><span id="page-5" class="pga"></span><span id="01-frontmatter-pi" class="pg pb" data-n="i" title="Page i of the printed book"></span>INDIA AT THE DEATH OF AKBAR</h3>
 <p class="imprint"><span id="page-6" class="pga"></span><span id="01-frontmatter-pii" class="pg pb" data-n="ii" title="Page ii of the printed book"></span>MACMILLAN AND CO., <span class="sc">Limited<br>London</span> · <span class="sc">Bombay</span> · <span class="sc">Calcutta</span> · <span class="sc">Madras<br>Melbourne</span><br><br>THE MACMILLAN COMPANY<br><span class="sc">New York</span> · <span class="sc">Boston</span> · <span class="sc">Chicago<br>Dallas</span> · <span class="sc">San Francisco</span><br><br>THE MACMILLAN CO. OF CANADA, <span class="sc">Ltd.<br>Toronto</span></p>
 <h3><span id="page-7" class="pga"></span><span id="01-frontmatter-piii" class="pg pb" data-n="iii" title="Page iii of the printed book"></span>INDIA AT THE DEATH OF AKBAR</h3>
 <h3>AN ECONOMIC STUDY</h3>
-<p class="first"><span class="sca">BY W</span>. H. MORELAND C.S.I., C.I.E. LATE OF THE INDIAN CIVIL SERVICE AUTHOR OF “THE AGRICULTURE OF THE UNITED PROVINCES,” “THE REVENUE ADMINISTRATION OF THE UNITED PROVINCES,” AND “AN INTRODUCTION TO ECONOMICS FOR INDIAN STUDENTS”</p>
+<p>BY W. H. MORELAND C.S.I., C.I.E. LATE OF THE INDIAN CIVIL SERVICE AUTHOR OF “THE AGRICULTURE OF THE UNITED PROVINCES,” “THE REVENUE ADMINISTRATION OF THE UNITED PROVINCES,” AND “AN INTRODUCTION TO ECONOMICS FOR INDIAN STUDENTS”</p>
 <p class="imprint">MACMILLAN AND CO., LIMITED<br>ST. MARTIN’S STREET, LONDON<br>1920</p>
 <h3><span id="page-8" class="pga"></span><span id="01-frontmatter-piv" class="pg pb" data-n="iv" title="Page iv of the printed book"></span>COPYRIGHT</h3>
 </section>
@@ -126,7 +132,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <header>
 <h2 id="02-preface-h">Preface</h2></header>
 <hr class="orn">
-<p class="first"><span id="page-9" class="pga"></span><span id="02-preface-pv" class="pg pb" data-n="v" title="Page v of the printed book"></span><span class="sc">The</span> aim of this book is to present a sketch of the economic life of India at the opening of the seventeenth century, that is to say, at the period immediately antecedent to the first appearance of those new forces which were destined to exercise an increasing and eventually predominant influence on the development of the country. If it be permissible to assign a precise date to what is essentially a gradual transition, we may say that the medieval history of India ended, and the modern history began, in the year 1608, when the English ship <i>Hector</i> reached Surat. Starting from this date, it is possible to trace the economic story of the next three centuries, first in the narratives of travellers and the early Letter-Books of the East India Company, and then in the more copious official records and publications of later times, so that a well-defined period for study is within the reach of our schools and universities, provided that a suitable beginning can be made. This book attempts to supply such a beginning, by furnishing an account of the economic position at the close of Akbar’s reign; there is, I fear, little prospect that adequate materials for a similar study of earlier periods will ever become available, but our knowledge of the closing years of the sixteenth century appears to be sufficient to justify the attempt which I have made.</p>
+<p><span id="page-9" class="pga"></span><span id="02-preface-pv" class="pg pb" data-n="v" title="Page v of the printed book"></span><span class="sc">The</span> aim of this book is to present a sketch of the economic life of India at the opening of the seventeenth century, that is to say, at the period immediately antecedent to the first appearance of those new forces which were destined to exercise an increasing and eventually predominant influence on the development of the country. If it be permissible to assign a precise date to what is essentially a gradual transition, we may say that the medieval history of India ended, and the modern history began, in the year 1608, when the English ship <i>Hector</i> reached Surat. Starting from this date, it is possible to trace the economic story of the next three centuries, first in the narratives of travellers and the early Letter-Books of the East India Company, and then in the more copious official records and publications of later times, so that a well-defined period for study is within the reach of our schools and universities, provided that a suitable beginning can be made. This book attempts to supply such a beginning, by furnishing an account of the economic position at the close of Akbar’s reign; there is, I fear, little prospect that adequate materials for a similar study of earlier periods will ever become available, but our knowledge of the closing years of the sixteenth century appears to be sufficient to justify the attempt which I have made.</p>
 <p>Whether the attempt is successful is a question for the reader. The materials which I have used seem to me to provide the basis for a coherent and consistent account of the main currents of the economic life of India, but I cannot claim that the account now offered is definitive. It is a sketch <span id="page-10" class="pga"></span><span id="02-preface-pvi" class="pg" data-n="vi" title="Page vi of the printed book"></span> rather than a finished picture; there is room for more intensive study of some of the authorities, and there is a reasonable prospect of the discovery of additional facts among sources to which I have not at present access, such as the records of the Portuguese administration and of the Jesuit missionaries, or the vernacular literature of the East and South and West. The period thus offers opportunities for further research, much of it of a kind well suited to the schools of economics now growing up in the Indian Universities, and while there are obvious arguments for deferring publication until the sources have been more fully explored, it seems to me that the balance of advantage lies in offering the sketch for use until the schools have got to work; it will serve at the least as a frame-work on which additional results can be arranged, and as an index to the topics on which further information is required.</p>
 <p>A few words are necessary regarding the point of view. I have tried to write from the standpoint of readers who have a general knowledge of recent conditions in India, and to state the past in terms of the more familiar present, or, to speak more precisely, in terms of the years between 1910 and 1914, before the occurrence of the sudden economic disturbances resulting from the war. Comparisons are, however, difficult to draw when the earlier period is described in superlatives; the wonderful capacities of India could not fail to stir the imagination of visitors from the West, and the exuberant language of the sixteenth century may give a very misleading impression if the adjectives are taken at their modern value. The only possible corrective is to fix the attention on quantities, and I have attempted throughout to arrive at numerical estimates, actual or relative as the available data permit, of the various factors which composed the stream of economic life. The dangers attendant on this form of political arithmetic can best be realised by those who have practised it, and I am not so sanguine as to hope that I have escaped them all; the justification for offering such estimates is that they may assist the reader to see the past more nearly in its true perspective, and while <span id="page-11" class="pga"></span><span id="02-preface-pvii" class="pg" data-n="vii" title="Page vii of the printed book"></span> they may be at variance with the facts, they will usually indicate the order of magnitude of the quantities under consideration, and will at any rate direct attention to an aspect of the subject which is almost wholly neglected by popular writers on the period. I ask only that these estimates should be regarded as first approximations, and that readers to whom they may appear to be improbable should test them in the light of the original authorities.</p>
 <p>It would be unfair, however, not to add a word of warning for the benefit of any one who may accept this invitation. One of the difficulties surrounding this period is the diversity of language employed by the authorities. I have worked on them in English, French, Latin, Persian and Portuguese, and I have found that translations (where they exist) must be used with caution; they may be sufficiently accurate for all ordinary purposes, and yet miss the technical sense of words in which economists are specially concerned, while even standard dictionaries may fail to indicate the precise shade of meaning intended by a writer of the sixteenth century. It is advisable, therefore, to go to the original text wherever possible, and if I have myself failed to do this in the case of the Italian, Spanish and Russian travellers, I can offer only the plea that I am ignorant of those languages. What I have said regarding translations applies particularly to the English versions of the <i>Ain-i Akbari</i>, in which the technical force of many expressions is lost, and I fear that some knowledge of Persian must be regarded, for the present at least, as indispensable for the detailed study of this particular period.</p>
@@ -137,85 +143,84 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <h2 id="03-contents-h">Contents</h2></header>
 <hr class="orn">
 <h3><span id="page-13" class="pga"></span><span id="03-contents-pix" class="pg pb" data-n="ix" title="Page ix of the printed book"></span>CHAPTER I</h3>
-<p class="toc"><span class="sca">PAGE</span></p>
-<p class="toc"><span class="sc">The Country and People</span> . . . . . 1</p>
-<p class="toc">1. The Country . . . . . . 1</p>
-<p class="toc">2. The Numbers of the People . . . . 9</p>
-<p class="toc">3. The Classes of the Population . . . . 23</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">The Country and People</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-17">1</a></p>
+<p class="toc toc-linked"><span class="toc-title">1. The Country</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-17">1</a></p>
+<p class="toc toc-linked"><span class="toc-title">2. The Numbers of the People</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-25">9</a></p>
+<p class="toc toc-linked"><span class="toc-title">3. The Classes of the Population</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-39">23</a></p>
 <h3>CHAPTER II</h3>
-<p class="toc"><span class="sc">The Administration</span> . . . . . 31</p>
-<p class="toc">1. The Form of Administration . . . . 31</p>
-<p class="toc">2. The Course of Justice . . . . . 35</p>
-<p class="toc">3. Security in the Cities . . . . . 37</p>
-<p class="toc">4. Security in the Country . . . . . 41</p>
-<p class="toc">5. Customs and Transit-Dues . . . . 46</p>
-<p class="toc">6. Effect on Trade and Industry . . . . 50</p>
-<p class="toc">7. Weights, Measures, and Currency . . . 52</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">The Administration</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-47">31</a></p>
+<p class="toc toc-linked"><span class="toc-title">1. The Form of Administration</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-47">31</a></p>
+<p class="toc toc-linked"><span class="toc-title">2. The Course of Justice</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-51">35</a></p>
+<p class="toc toc-linked"><span class="toc-title">3. Security in the Cities</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-53">37</a></p>
+<p class="toc toc-linked"><span class="toc-title">4. Security in the Country</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-57">41</a></p>
+<p class="toc toc-linked"><span class="toc-title">5. Customs and Transit-Dues</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-62">46</a></p>
+<p class="toc toc-linked"><span class="toc-title">6. Effect on Trade and Industry</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-66">50</a></p>
+<p class="toc toc-linked"><span class="toc-title">7. Weights, Measures, and Currency</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-68">52</a></p>
 <h3>CHAPTER III</h3>
-<p class="toc"><span class="sc">The Consuming Classes</span> . . . . . 63</p>
-<p class="toc">1. The Court and the Imperial Service . . . 63</p>
-<p class="toc">2. Other Forms of State Employment . . . 73</p>
-<p class="toc">3. The Professional and Religious Classes . . 83</p>
-<p class="toc">4. Servants and Slaves . . . . . 87</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">The Consuming Classes</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-79">63</a></p>
+<p class="toc toc-linked"><span class="toc-title">1. The Court and the Imperial Service</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-79">63</a></p>
+<p class="toc toc-linked"><span class="toc-title">2. Other Forms of State Employment</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-89">73</a></p>
+<p class="toc toc-linked"><span class="toc-title">3. The Professional and Religious Classes</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-99">83</a></p>
+<p class="toc toc-linked"><span class="toc-title">4. Servants and Slaves</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-103">87</a></p>
 <h3>CHAPTER IV</h3>
-<p class="toc"><span class="sc">Agricultural Production</span> . . . . . 96</p>
-<p class="toc">1. Land Tenures . . . . . . 96</p>
-<p class="toc">2. The System of Agriculture . . . . 100</p>
-<p class="toc">3. Peasants and Labourers . . . . 109</p>
-<p class="toc">4. Agriculture in its Local Aspects . . . 118</p>
-<p class="toc">5. The Environment as affecting Agriculture . . 124</p>
-<p class="toc">6. The Conditions of Life in the Villages . . 136</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Agricultural Production</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-112">96</a></p>
+<p class="toc toc-linked"><span class="toc-title">1. Land Tenures</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-112">96</a></p>
+<p class="toc toc-linked"><span class="toc-title">2. The System of Agriculture</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-116">100</a></p>
+<p class="toc toc-linked"><span class="toc-title">3. Peasants and Labourers</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-125">109</a></p>
+<p class="toc toc-linked"><span class="toc-title">4. Agriculture in its Local Aspects</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-134">118</a></p>
+<p class="toc toc-linked"><span class="toc-title">5. The Environment as affecting Agriculture</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-140">124</a></p>
+<p class="toc toc-linked"><span class="toc-title">6. The Conditions of Life in the Villages</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-152">136</a></p>
 <h3><span id="page-14" class="pga"></span><span id="03-contents-px" class="pg pb" data-n="x" title="Page x of the printed book"></span>CHAPTER V</h3>
-<p class="toc"><span class="sc">Non-Agricultural Production</span> . . . . 141</p>
-<p class="toc">1. The General Position . . . . 141</p>
-<p class="toc">2. Forests and Fisheries . . . . 143</p>
-<p class="toc">3. Mines and Minerals . . . . 146</p>
-<p class="toc">4. Agricultural Manufactures . . . 155</p>
-<p class="toc">5. Handicrafts in General . . . 160</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Non-Agricultural Production</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-157">141</a></p>
+<p class="toc toc-linked"><span class="toc-title">1. The General Position</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-157">141</a></p>
+<p class="toc toc-linked"><span class="toc-title">2. Forests and Fisheries</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-159">143</a></p>
+<p class="toc toc-linked"><span class="toc-title">3. Mines and Minerals</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-162">146</a></p>
+<p class="toc toc-linked"><span class="toc-title">4. Agricultural Manufactures</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-171">155</a></p>
+<p class="toc toc-linked"><span class="toc-title">5. Handicrafts in General</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-176">160</a></p>
 <p class="toc">6. Production of Means of Transport . 166</p>
 <p class="toc">7. Textile Manufactures—Silk, Wool, and Hair . 171</p>
 <p class="toc">8. Textile Manufactures—Hemp, Jute, and Cotton . 178</p>
-<p class="toc">9. Industrial Organisation . . 184</p>
-<p class="toc">10. Urban Wages . . . 189</p>
+<p class="toc toc-linked"><span class="toc-title">9. Industrial Organisation</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-200">184</a></p>
+<p class="toc toc-linked"><span class="toc-title">10. Urban Wages</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-205">189</a></p>
 <h3>CHAPTER VI</h3>
-<p class="toc"><span class="sc">Commerce</span> . . . . . 196</p>
-<p class="toc">1. General Features . . . 196</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Commerce</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-212">196</a></p>
+<p class="toc toc-linked"><span class="toc-title">1. General Features</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-212">196</a></p>
 <p class="toc">2. The Principal Indian Seaports . 203</p>
-<p class="toc">3. The Principal Foreign Ports in the Indian Seas 212</p>
-<p class="toc">4. Trade Routes on the Land Frontier 218</p>
-<p class="toc">5. The Direct Trade with Europe 221</p>
-<p class="toc">6. The Volume of Foreign Commerce 227</p>
+<p class="toc toc-linked"><span class="toc-title">3. The Principal Foreign Ports in the Indian Seas</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-230">212</a></p>
+<p class="toc toc-linked"><span class="toc-title">4. Trade Routes on the Land Frontier</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-236">218</a></p>
+<p class="toc toc-linked"><span class="toc-title">5. The Direct Trade with Europe</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-239">221</a></p>
+<p class="toc toc-linked"><span class="toc-title">6. The Volume of Foreign Commerce</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-245">227</a></p>
 <p class="toc">7. Coasting and Internal Trade . 240</p>
-<p class="toc">8. The Organisation of Indian Commerce 245</p>
+<p class="toc toc-linked"><span class="toc-title">8. The Organisation of Indian Commerce</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-263">245</a></p>
 <h3>CHAPTER VII</h3>
-<p class="toc"><span class="sc">The Standard of Life</span> . . . . 253</p>
-<p class="toc">1. Introductory . . 253</p>
-<p class="toc">2. The Upper Classes 256</p>
-<p class="toc">3. The Middle Classes 263</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">The Standard of Life</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-271">253</a></p>
+<p class="toc toc-linked"><span class="toc-title">1. Introductory</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-271">253</a></p>
+<p class="toc toc-linked"><span class="toc-title">2. The Upper Classes</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-274">256</a></p>
+<p class="toc toc-linked"><span class="toc-title">3. The Middle Classes</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-281">263</a></p>
 <p class="toc">4. The Economic Position of the Lower Classes . 265</p>
-<p class="toc">5. Food, Clothing, and other Details . . 270</p>
+<p class="toc toc-linked"><span class="toc-title">5. Food, Clothing, and other Details</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-288">270</a></p>
 <h3>CHAPTER VIII</h3>
-<p class="toc"><span class="sc">The Wealth of India</span> . . . . 282</p>
-<p class="toc">1. Contemporary Ideas . . . 282</p>
-<p class="toc">2. Modern Ideas . . 286</p>
-<p class="toc">3. Distribution . . . 294</p>
-<p class="toc">4. Conclusion . . 299</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">The Wealth of India</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-300">282</a></p>
+<p class="toc toc-linked"><span class="toc-title">1. Contemporary Ideas</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-300">282</a></p>
+<p class="toc toc-linked"><span class="toc-title">2. Modern Ideas</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-304">286</a></p>
+<p class="toc toc-linked"><span class="toc-title">3. Distribution</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-312">294</a></p>
+<p class="toc toc-linked"><span class="toc-title">4. Conclusion</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-317">299</a></p>
 <h3><span id="page-15" class="pga"></span><span id="03-contents-pxi" class="pg pb" data-n="xi" title="Page xi of the printed book"></span>APPENDICES</h3>
-<p class="toc">A. <span class="sc">The Crops grown in India in the Sixteenth Century</span> 303</p>
-<p class="toc">B. “<span class="sc">Indian Corn</span>” <span class="sc">in Vijayanagar</span> . . . 305</p>
-<p class="toc">C. <span class="sc">The Seaports of Bengal</span> . . 307</p>
-<p class="toc">D. <span class="sc">The Shipping Ton</span> . . . . 310</p>
-<p class="toc">E. <span class="sc">List of Authorities</span> . . . . 313</p>
-<p class="toc"><span class="sc">Index</span>. . . . . . . 319</p>
+<p class="toc toc-linked"><span class="toc-title">A. <span class="sc">The Crops grown in India in the Sixteenth Century</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-321">303</a></p>
+<p class="toc toc-linked"><span class="toc-title">B. “<span class="sc">Indian Corn</span>” <span class="sc">in Vijayanagar</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-323">305</a></p>
+<p class="toc toc-linked"><span class="toc-title">C. <span class="sc">The Seaports of Bengal</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-325">307</a></p>
+<p class="toc toc-linked"><span class="toc-title">D. <span class="sc">The Shipping Ton</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-328">310</a></p>
+<p class="toc toc-linked"><span class="toc-title">E. <span class="sc">List of Authorities</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-331">313</a></p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Index</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-337">319</a></p>
 <h3>MAPS</h3>
 <h3><span class="sc">to face page</span></h3>
-<p class="toc"><span class="sc">Map of India</span> . . . . . . 1</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Map of India</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-17">1</a></p>
 <p class="toc"><span class="sc">Sketch Map showing Foreign Seaports</span> . 203.</p>
 <figure><span id="page-16" class="pga"></span><span id="03-contents-pxii" class="pg pb" data-n="xii" title="Page xii of the printed book"></span><img src="https://akshara.ink/figures/india-at-the-death-of-akbar/fig-001_p0016.webp" alt="Map of India at the death of Akbar showing Mughal provinces (Ajmir, Lahore, Multan, Delhi, Agra, Oudh, Allahabad, Bihar, Bengal, Orissa, Berar, Khandesh, Gujarat, Tatta, Kabul, Kashmir), other kingdoms (Bidar, Bijapur, Golconda, Vijayanagar, Kuch), seaports of 1600 (Lahari Bandar, Diu, Daman, Bassein, Chaul, Dabul, Goa, Baitkul, Bhatkal, Mangalore, Calicut, Cochin, Quilon, Colombo, Negapatam, St. Thomé, Pulicat, Masulipatam, Hooghly, Sripur, Chittagong), and modern seaports. — INDIA at the death of Akbar" loading="lazy"><figcaption>INDIA at the death of Akbar</figcaption></figure>
 </section>
 <section class="chapter" id="04-chapter-i-the-country-and-people" aria-labelledby="04-chapter-i-the-country-and-people-h">
 <header>
-<p class="label">CHAPTER I</p>
+<p class="label">Chapter I</p>
 <h2 id="04-chapter-i-the-country-and-people-h">The Country and People</h2></header>
 <hr class="orn">
 <h3><span id="page-17" class="pga"></span><span id="04-chapter-i-the-country-and-people-p1" class="pg pb" data-n="1" title="Page 1 of the printed book"></span>I. <span class="sc">The Country</span></h3>
@@ -276,7 +281,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="05-chapter-ii-the-administration" aria-labelledby="05-chapter-ii-the-administration-h">
 <header>
-<p class="label">CHAPTER II</p>
+<p class="label">Chapter II</p>
 <h2 id="05-chapter-ii-the-administration-h">The Administration</h2></header>
 <hr class="orn">
 <h3><span id="page-47" class="pga"></span><span id="05-chapter-ii-the-administration-p31" class="pg pb" data-n="31" title="Page 31 of the printed book"></span>I. <span class="sc">The Form of Administration</span></h3>
@@ -344,7 +349,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="06-chapter-iii-the-consuming-classes" aria-labelledby="06-chapter-iii-the-consuming-classes-h">
 <header>
-<p class="label">CHAPTER III</p>
+<p class="label">Chapter III</p>
 <h2 id="06-chapter-iii-the-consuming-classes-h">The Consuming Classes</h2></header>
 <hr class="orn">
 <h3><span id="page-79" class="pga"></span><span id="06-chapter-iii-the-consuming-classes-p63" class="pg pb" data-n="63" title="Page 63 of the printed book"></span>I. <span class="sc">The Court and the Imperial Service</span></h3>
@@ -400,7 +405,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="07-chapter-iv-agricultural-production" aria-labelledby="07-chapter-iv-agricultural-production-h">
 <header>
-<p class="label">CHAPTER IV</p>
+<p class="label">Chapter IV</p>
 <h2 id="07-chapter-iv-agricultural-production-h">Agricultural Production</h2></header>
 <hr class="orn">
 <h3><span id="page-112" class="pga"></span><span id="07-chapter-iv-agricultural-production-p96" class="pg pb" data-n="96" title="Page 96 of the printed book"></span>I. <span class="sc">Land Tenures</span></h3>
@@ -468,7 +473,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="08-chapter-v-non-agricultural-production" aria-labelledby="08-chapter-v-non-agricultural-production-h">
 <header>
-<p class="label">CHAPTER V</p>
+<p class="label">Chapter V</p>
 <h2 id="08-chapter-v-non-agricultural-production-h">Non-Agricultural Production</h2></header>
 <hr class="orn">
 <h3><span id="page-157" class="pga"></span><span id="08-chapter-v-non-agricultural-production-p141" class="pg pb" data-n="141" title="Page 141 of the printed book"></span>I. <span class="sc">The General Position</span></h3>
@@ -572,7 +577,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="09-chapter-vi-commerce" aria-labelledby="09-chapter-vi-commerce-h">
 <header>
-<p class="label">CHAPTER VI</p>
+<p class="label">Chapter VI</p>
 <h2 id="09-chapter-vi-commerce-h">Commerce</h2></header>
 <hr class="orn">
 <h3><span id="page-212" class="pga"></span><span id="09-chapter-vi-commerce-p196" class="pg pb" data-n="196" title="Page 196 of the printed book"></span>I. GENERAL FEATURES</h3>
@@ -676,7 +681,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="10-chapter-vii-the-standard-of-life" aria-labelledby="10-chapter-vii-the-standard-of-life-h">
 <header>
-<p class="label">CHAPTER VII</p>
+<p class="label">Chapter VII</p>
 <h2 id="10-chapter-vii-the-standard-of-life-h">The Standard of Life</h2></header>
 <hr class="orn">
 <h3><span id="page-271" class="pga"></span><span id="10-chapter-vii-the-standard-of-life-p253" class="pg pb" data-n="253" title="Page 253 of the printed book"></span>I. <span class="sc">Introductory</span></h3>
@@ -729,7 +734,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="11-chapter-viii-the-wealth-of-india" aria-labelledby="11-chapter-viii-the-wealth-of-india-h">
 <header>
-<p class="label">CHAPTER VIII</p>
+<p class="label">Chapter VIII</p>
 <h2 id="11-chapter-viii-the-wealth-of-india-h">The Wealth of India</h2></header>
 <hr class="orn">
 <h3><span id="page-300" class="pga"></span><span id="11-chapter-viii-the-wealth-of-india-p282" class="pg pb" data-n="282" title="Page 282 of the printed book"></span>I. <span class="sc">Contemporary Ideas</span></h3>

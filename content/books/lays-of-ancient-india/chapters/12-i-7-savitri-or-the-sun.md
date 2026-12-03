@@ -1,5 +1,5 @@
 ---
-title: "I.7. Savitri, or the Sun"
+title: "Savitri, or the Sun"
 chapter_number: "11"
 section_kind: "chapter"
 weight: 11
@@ -20,7 +20,7 @@ prev: "/books/lays-of-ancient-india/chapters/11-i-6-ushas-or-the-dawn/"
 next: "/books/lays-of-ancient-india/chapters/13-i-8-the-gods-of-agriculture/"
 ---
 
-<div class="page-rail-marker" id="page-67"><button type="button" class="folio-trigger" data-page="67" data-folio="29" data-scan="https://archive.org/download/laysofancientind00dutt/page/n66_w1400.jpg" aria-label="Inspect scan for page 29">[p. 29]</button></div><div class="prose-unit"><p class="prose-p">“Sûrya and Savitri are the most common names of the sun in the Rig Veda, the former word answering to the Greek Helios, the Latin Sol, and the Iranian Khorshed. Commentators draw a distinction between Savitri, the rising or the unrisen sun, and Sûrya, the bright sun of the day.”—<em>Civilisation in Ancient India</em>, vol. i. p. 84.</p></div><div class="prose-unit"><p class="prose-p">The following three verses are taken from a somewhat long hymn. The first of these verses is the famous <em>Gayatrî</em>, the morning prayer of the Brâhmans. It has a deep significance, and pious worshippers in invoking the sun invoke the Higher Power whose radiance and glory are outwardly manifested in the sun.</p></div><div class="prose-unit"><div class="verse-stanza"><span class="stanza-no">1.</span><br>
+<div class="page-rail-marker" id="page-67"><button type="button" class="folio-trigger" data-page="67" data-folio="29" data-scan="https://archive.org/download/laysofancientind00dutt/page/n66_w1400.jpg" aria-label="Inspect scan for page 29">[p. 29]</button></div><div class="prose-unit"><p class="prose-p prose-opening">“<span class="sc">Sûrya and Savitri</span> are the most common names of the sun in the Rig Veda, the former word answering to the Greek Helios, the Latin Sol, and the Iranian Khorshed. Commentators draw a distinction between Savitri, the rising or the unrisen sun, and Sûrya, the bright sun of the day.”—<em>Civilisation in Ancient India</em>, vol. i. p. 84.</p></div><div class="prose-unit"><p class="prose-p">The following three verses are taken from a somewhat long hymn. The first of these verses is the famous <em>Gayatrî</em>, the morning prayer of the Brâhmans. It has a deep significance, and pious worshippers in invoking the sun invoke the Higher Power whose radiance and glory are outwardly manifested in the sun.</p></div><div class="prose-unit"><div class="verse-stanza"><span class="stanza-no">1.</span><br>
 <span class="line"><span class="sc">Savitri</span>! effulgent, bright!</span><br>
 <span class="line">Who fosters every pious rite,</span><br>
 <span class="line">Savitri! whose ruddy rays</span><br>

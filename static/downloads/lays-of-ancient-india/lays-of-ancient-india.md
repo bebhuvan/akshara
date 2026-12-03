@@ -1015,7 +1015,6 @@ R. C. DUTT.
 
 #### I. VEDIC HYMNS.
 
-- PAGE
 - 1. INDRA, THE RAIN-GIVER . . . . . . . 3
 - 2. INDRA, THE SUPREME DEITY . . . . . . 8
 - 3. VARUNA, THE GOD OF SKY . . . . . . . 13
@@ -1037,7 +1036,6 @@ R. C. DUTT.
 - 2. THE LEGEND OF SATYAKÂMA . . . . . . 57
 
 <!-- page: 36 | folio: xiv -->
-- PAGE
 - 3. <span class="sc">THE LEGEND OF GÂRGÎ</span> . . . . . . . 61
 - 4. <span class="sc">THE LEGEND OF MAITREYÎ</span> . . . . . . 66
 - 5. <span class="sc">THE LEGEND OF UMÂ</span> . . . . . . . 70
@@ -1066,7 +1064,6 @@ R. C. DUTT.
 
 ### VI. THE HUNTER AND THE HERO.
 
-- PAGE
 - BOOK I. DRAUPADÎ'S REMONSTRANCE . . . . . . 131
 - II. YUDHISHTHIRA'S REPLY . . . . . . 138
 - III. VYÂSA'S INSTRUCTIONS . . . . . . 147

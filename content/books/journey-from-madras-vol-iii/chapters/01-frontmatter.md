@@ -1,5 +1,5 @@
 ---
-title: "Frontmatter"
+title: "Prefatory Matter"
 chapter_number: "FRONTMATTER"
 section_kind: "frontmatter"
 weight: 1

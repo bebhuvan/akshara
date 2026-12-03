@@ -15,7 +15,7 @@
     "value_numeric": 910995000.0,
     "unit": "GBP",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "essays-speeches-addresses-writings-naoroji-1887",
@@ -33,7 +33,7 @@
     "value_numeric": 136649250.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "essays-speeches-addresses-writings-naoroji-1887",
@@ -51,7 +51,7 @@
     "value_numeric": 1047644250.0,
     "unit": "GBP",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "essays-speeches-addresses-writings-naoroji-1887",
@@ -69,7 +69,7 @@
     "value_numeric": 764310000.0,
     "unit": "GBP",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "essays-speeches-addresses-writings-naoroji-1887",
@@ -87,7 +87,7 @@
     "value_numeric": 140000000.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "essays-speeches-addresses-writings-naoroji-1887",
@@ -105,7 +105,7 @@
     "value_numeric": 624310000.0,
     "unit": "GBP",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "essays-speeches-addresses-writings-naoroji-1887",
@@ -123,7 +123,7 @@
     "value_numeric": 423334250.0,
     "unit": "GBP",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "essays-speeches-addresses-writings-naoroji-1887",
@@ -141,7 +141,7 @@
     "value_numeric": 51133987.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "essays-speeches-addresses-writings-naoroji-1887",
@@ -159,7 +159,7 @@
     "value_numeric": 372200263.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "essays-speeches-addresses-writings-naoroji-1887",
@@ -177,7 +177,7 @@
     "value_numeric": 108156107.0,
     "unit": "GBP",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "essays-speeches-addresses-writings-naoroji-1887",
@@ -195,7 +195,7 @@
     "value_numeric": 136649250.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "essays-speeches-addresses-writings-naoroji-1887",
@@ -213,6 +213,6 @@
     "value_numeric": 127394906.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   }
 ]

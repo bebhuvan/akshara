@@ -120,8 +120,8 @@ editorial_note_markdown: |-
 
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
-  - **9 finding(s) across 9 leaf(s)** (pp. 63, 140, 229, 250, 263, 268, 288, 308, 350): attested compositor spelling variants preserved diplomatically from the scan.
   - **8 finding(s) across 8 leaf(s)** (pp. 13, 171, 227, 237, 244, 246, 383, 397): rare character.
+  - **7 finding(s) across 7 leaf(s)** (pp. 63, 140, 229, 263, 268, 288, 350): attested compositor spelling variants preserved diplomatically from the scan.
   - **1 finding(s) across 1 leaf(s)** (pp. 334): attested compositor footnote callout/note variants preserved diplomatically from the scan.
 
   If you spot an error, the scan identified above is the final authority. We would rather be corrected than merely trusted.

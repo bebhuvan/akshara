@@ -276,7 +276,6 @@ May 25, 1917, New York City.
 
 #### PART I
 
-- <span class="sc">CHAPTER</span> . . . . . . . . . <span class="sc">PAGE</span>
 - I. <span class="sc">A Historical Retrospect</span> . . . . . . . . 3
 - India Once Was Rich . . . . . . . . 3
 - Thornton's "Description of Ancient India" . . . . 4
@@ -424,7 +423,6 @@ Mining Operations</span> . . . . . . 173
 - Mr. Digby's Table of Famines . . . . 264
 
 <!-- page: 39 | folio: xxix -->
-- <span class="sc">chapter page</span>
 - Famines in the Twentieth Century . . . . 267
 - Famines During the British Period . . . . 268
 - Causes of Famines . . . . . . . 269
@@ -461,7 +459,6 @@ Mining Operations</span> . . . . . . 173
 - Abstract of Revenue and Expenditure . . . . 314
 
 <!-- page: 40 | folio: xxx -->
-- CHAPTER PAGE
 - Ingenious Way of Calculating the Burden of Taxation . . . . . . . . . . 315
 - The Growth of Army Expenditure . . . . 316
 - The Growth of Expenditure on Education . . . 317

@@ -1,5 +1,5 @@
 ---
-title: "INDIAN COMMERCE AND INDUSTRY"
+title: "Indian Commerce and Industry"
 chapter_number: "01"
 section_kind: "chapter"
 weight: 1
@@ -19,4 +19,4 @@ proofing_url: "https://proof.akshara.ink/#desk/some-aspects-indian-commerce-indu
 next: "/books/some-aspects-indian-commerce-industry-shirras-1911/chapters/02-some-aspects-of-indian-commerce-and-industry/"
 ---
 
-<div class="page-rail-marker" id="page-1"><button type="button" class="folio-trigger" data-page="1" data-folio="1" data-scan="https://archive.org/download/someaspectsofind00shiruoft/page/n0_w1400.jpg" aria-label="Inspect scan for page 1">[p. 1]</button></div><div class="prose-unit"><p class="prose-p">SHIRRAS</p></div>
+<div class="page-rail-marker" id="page-1"><button type="button" class="folio-trigger" data-page="1" data-folio="1" data-scan="https://archive.org/download/someaspectsofind00shiruoft/page/n0_w1400.jpg" aria-label="Inspect scan for page 1">[p. 1]</button></div><div class="prose-unit"><p class="prose-p prose-opening"><span class="sca">SHIRRAS</span></p></div>

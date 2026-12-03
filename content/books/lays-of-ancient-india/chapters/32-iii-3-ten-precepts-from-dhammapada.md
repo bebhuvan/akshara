@@ -1,5 +1,5 @@
 ---
-title: "III.3. Ten Precepts from Dhammapada"
+title: "Ten Precepts from Dhammapada"
 chapter_number: "31"
 section_kind: "chapter"
 weight: 31

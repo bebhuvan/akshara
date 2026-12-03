@@ -212,13 +212,13 @@ The late collector, Mr. Place, although he augmented the revenue considerably, b
 
 <!-- page: 27 | folio: 5 -->
 
-![Vol.I.p. 4. — Transverse section of the bank of a Reservoir at the Cody.](../figures/fig-003_p0027.webp)
+![PLATE I. — Vol.I.p. 4. — Transverse section of the bank of a Reservoir at the Cody.](../figures/fig-003_p0027.webp)
 
 
 ![Transverse section of the bank and sluice of an Eray, or Reservoir](../figures/fig-004_p0027.webp)
 
 
-![View of the Cody of a reservoir. — Slope secured by stones.](../figures/fig-005_p0027.webp)
+![View of the Cody of a reservoir. — Slope secured by stones. — Warner sc.](../figures/fig-005_p0027.webp)
 
 > _[Margin: Appearance of the country.]_
 
@@ -664,7 +664,7 @@ The town is badly supplied with water. The reservoir is dry, and the few wells a
 
 <!-- page: 64 | folio: 38 -->
 
-![Fig. 1. Vertical section of the Mysore still, with lettered parts a, b, c, d, e, f, g.](../figures/fig-006_p0064.webp)
+![PLATE II. — Vol. I. p. 39.](../figures/fig-006_p0064.webp)
 
 
 ![Fig. 3. Col Kudali of Seringapatam, an agricultural implement.](../figures/fig-007_p0064.webp)
@@ -682,7 +682,7 @@ The town is badly supplied with water. The reservoir is dry, and the few wells a
 ![Fig. 2. Gudagu or Reaping-hook.](../figures/fig-011_p0064.webp)
 
 
-![Field of Sugar cane.](../figures/fig-012_p0064.webp)
+![Field of Sugar cane. — Warner sc.](../figures/fig-012_p0064.webp)
 
 > _[Margin: Distilled spirits.]_
 
@@ -1634,10 +1634,10 @@ The long-legged-goat, called *Maycay* in the *Canarese* language, is a very diff
 
 <!-- page: 153 | folio: 121 -->
 
-![Cart of Mysore. — Fig 11. — The long legged goat called Maykay in Karnata. — Fig 10.](../figures/fig-016_p0153.webp)
+![Vol. I. p. 120. — PLATE V. — Cart of Mysore. — Fig 11.](../figures/fig-016_p0153.webp)
 
 
-![Height at the shoulder 3 feet 5 inches. Length from the nose to the root of the tail 4 feet 11 inches.](../figures/fig-017_p0153.webp)
+![The long legged goat called Maykay in Karnata. — Fig 10. — Height at the shoulder 3 feet 5 inches. Length from the nose to the root of the tail 4 feet 11 inches. — Warner sc.](../figures/fig-017_p0153.webp)
 
 > _[Margin: Swine.]_
 
@@ -2005,7 +2005,7 @@ This is the charge for one crucible.
 
 <!-- page: 183 | folio: 149 -->
 
-![Fig 12. — Front view of three glaſs furnaces.](../figures/fig-019_p0183.webp)
+![PLATE VI. — Fig 12. — Front view of three glaſs furnaces.](../figures/fig-019_p0183.webp)
 
 
 ![Fig 13. — Transverse section of a glaſs furnace.](../figures/fig-020_p0183.webp)
@@ -2017,7 +2017,7 @@ This is the charge for one crucible.
 ![Fig 15. — Ground plan of a sugar house.](../figures/fig-022_p0183.webp)
 
 
-![Fig 16. — Vertical section of the furnace and boiler.](../figures/fig-023_p0183.webp)
+![Fig 16. — Vertical section of the furnace and boiler. — Warner sc](../figures/fig-023_p0183.webp)
 
 
 <!-- page: 185 | folio: 149 -->
@@ -2301,7 +2301,7 @@ On my way I examined some iron forges, of which there are many in this hilly tra
 
 <!-- page: 210 | folio: 170 -->
 
-![Longitudinal section of the smelting apparatus.](../figures/fig-025_p0210.webp)
+![Vol. I. p. 171. — PLATE VIII. — Longitudinal section of the smelting apparatus.](../figures/fig-025_p0210.webp)
 
 
 ![Front view of the smelting furnace.](../figures/fig-026_p0210.webp)
@@ -4504,7 +4504,7 @@ The sugar-candy made here is equal to the Chinese, and the clayed sugar is very 
 
 <!-- page: 388 | folio: 340 -->
 
-![First form. — Fig 31.](../figures/fig-034_p0388.webp)
+![Vol. I. p. 341. — PLATE XII. — First form. — Fig 31.](../figures/fig-034_p0388.webp)
 
 
 ![Fig 32. — Second form.](../figures/fig-035_p0388.webp)
@@ -4516,7 +4516,7 @@ The sugar-candy made here is equal to the Chinese, and the clayed sugar is very 
 ![Fig 35.](../figures/fig-037_p0388.webp)
 
 
-![Fig 34. — Sugar Mill at Chica Ballapura.](../figures/fig-038_p0388.webp)
+![Fig 34. — Sugar Mill at Chica Ballapura. — Warner sc.](../figures/fig-038_p0388.webp)
 
 
 <!-- page: 389 | folio: 341 -->

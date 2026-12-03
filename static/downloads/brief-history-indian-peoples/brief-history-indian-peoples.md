@@ -132,7 +132,6 @@ Early Greek references to India, 85; Alexander the Great’s campaign in the Pun
 
 ### CHAPTER VII.
 
-- PAGE
 - <span class="sc">Scythic Inroads</span> (about 100 B. C. to 500 A. D.) . . . 90-93
 The Scythians in Central Asia, 90; Scythic kingdoms in Northern India, 90, 91; Scythic races still in India, 91; wars of Vikramáditya against the Scythians (57 B. C.), and of Sáliváhana (78 A. D.), 91, 92; later opponents of the Scythians, the Sáh, Gupta, and Valabhí dynasties, 92, 93; materials for reference, 93.
 

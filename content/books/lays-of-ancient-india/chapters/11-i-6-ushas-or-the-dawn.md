@@ -1,5 +1,5 @@
 ---
-title: "I.6. Ushas, or the Dawn"
+title: "Ushas, or the Dawn"
 chapter_number: "10"
 section_kind: "chapter"
 weight: 10

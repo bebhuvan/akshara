@@ -66,7 +66,7 @@
     "column_index": 5,
     "column_header": "Produce. :: On an Acre. :: W. Bushels.",
     "raw_text": "8,88435",
-    "value_numeric": 888435.0,
+    "value_numeric": 8.88435,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -174,7 +174,7 @@
     "column_index": 11,
     "column_header": "On an Acre.",
     "raw_text": "35,541777",
-    "value_numeric": 35541777.0,
+    "value_numeric": 35.541777,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -246,7 +246,7 @@
     "column_index": 5,
     "column_header": "Produce. :: On an Acre. :: W. Bushels.",
     "raw_text": "8,88435",
-    "value_numeric": 888435.0,
+    "value_numeric": 8.88435,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -354,7 +354,7 @@
     "column_index": 11,
     "column_header": "On an Acre.",
     "raw_text": "35,541777",
-    "value_numeric": 35541777.0,
+    "value_numeric": 35.541777,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -426,7 +426,7 @@
     "column_index": 5,
     "column_header": "Produce. :: On an Acre. :: W. Bushels.",
     "raw_text": "8,88435",
-    "value_numeric": 888435.0,
+    "value_numeric": 8.88435,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -534,7 +534,7 @@
     "column_index": 11,
     "column_header": "On an Acre.",
     "raw_text": "35,541777",
-    "value_numeric": 35541777.0,
+    "value_numeric": 35.541777,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -606,7 +606,7 @@
     "column_index": 5,
     "column_header": "Produce. :: On an Acre. :: W. Bushels.",
     "raw_text": "8,515333",
-    "value_numeric": 8515333.0,
+    "value_numeric": 8.515333,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -660,7 +660,7 @@
     "column_index": 8,
     "column_header": "Increase folds. :: Bushels.",
     "raw_text": "48,869934",
-    "value_numeric": 48869934.0,
+    "value_numeric": 48.869934,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -786,7 +786,7 @@
     "column_index": 5,
     "column_header": "Produce. :: On an Acre. :: W. Bushels.",
     "raw_text": "8,515333",
-    "value_numeric": 8515333.0,
+    "value_numeric": 8.515333,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -840,7 +840,7 @@
     "column_index": 8,
     "column_header": "Increase folds. :: Bushels.",
     "raw_text": "28,877333",
-    "value_numeric": 28877333.0,
+    "value_numeric": 28.877333,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1020,7 +1020,7 @@
     "column_index": 8,
     "column_header": "Increase folds. :: Bushels.",
     "raw_text": "55,533684",
-    "value_numeric": 55533684.0,
+    "value_numeric": 55.533684,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1074,7 +1074,7 @@
     "column_index": 11,
     "column_header": "On an Acre.",
     "raw_text": "39,984554",
-    "value_numeric": 39984554.0,
+    "value_numeric": 39.984554,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1200,7 +1200,7 @@
     "column_index": 8,
     "column_header": "Increase folds. :: Bushels.",
     "raw_text": "66,635342",
-    "value_numeric": 66635342.0,
+    "value_numeric": 66.635342,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1434,7 +1434,7 @@
     "column_index": 11,
     "column_header": "On an Acre.",
     "raw_text": "22,213684",
-    "value_numeric": 22213684.0,
+    "value_numeric": 22.213684,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1560,7 +1560,7 @@
     "column_index": 8,
     "column_header": "Increase folds. :: Bushels.",
     "raw_text": "35,541777",
-    "value_numeric": 35541777.0,
+    "value_numeric": 35.541777,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1614,7 +1614,7 @@
     "column_index": 11,
     "column_header": "On an Acre.",
     "raw_text": "22,213684",
-    "value_numeric": 22213684.0,
+    "value_numeric": 22.213684,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1686,7 +1686,7 @@
     "column_index": 5,
     "column_header": "Produce. :: On an Acre. :: W. Bushels.",
     "raw_text": "0,694183",
-    "value_numeric": 694183.0,
+    "value_numeric": 0.694183,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1740,7 +1740,7 @@
     "column_index": 8,
     "column_header": "Increase folds. :: Bushels.",
     "raw_text": "39,984554",
-    "value_numeric": 39984554.0,
+    "value_numeric": 39.984554,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1866,7 +1866,7 @@
     "column_index": 5,
     "column_header": "Produce. :: On an Acre. :: W. Bushels.",
     "raw_text": "0,694183",
-    "value_numeric": 694183.0,
+    "value_numeric": 0.694183,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1920,7 +1920,7 @@
     "column_index": 8,
     "column_header": "Increase folds. :: Bushels.",
     "raw_text": "26,65625",
-    "value_numeric": 2665625.0,
+    "value_numeric": 26.65625,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2046,7 +2046,7 @@
     "column_index": 5,
     "column_header": "Produce. :: On an Acre. :: W. Bushels.",
     "raw_text": "0,694183",
-    "value_numeric": 694183.0,
+    "value_numeric": 0.694183,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2100,7 +2100,7 @@
     "column_index": 8,
     "column_header": "Increase folds. :: Bushels.",
     "raw_text": "17,770909",
-    "value_numeric": 17770909.0,
+    "value_numeric": 17.770909,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2226,7 +2226,7 @@
     "column_index": 5,
     "column_header": "Produce. :: On an Acre. :: W. Bushels.",
     "raw_text": "0,694183",
-    "value_numeric": 694183.0,
+    "value_numeric": 0.694183,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2280,7 +2280,7 @@
     "column_index": 8,
     "column_header": "Increase folds. :: Bushels.",
     "raw_text": "17,770909",
-    "value_numeric": 17770909.0,
+    "value_numeric": 17.770909,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2406,7 +2406,7 @@
     "column_index": 5,
     "column_header": "Produce. :: On an Acre. :: W. Bushels.",
     "raw_text": "0,694183",
-    "value_numeric": 694183.0,
+    "value_numeric": 0.694183,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2460,7 +2460,7 @@
     "column_index": 8,
     "column_header": "Increase folds. :: Bushels.",
     "raw_text": "13,328125",
-    "value_numeric": 13328125.0,
+    "value_numeric": 13.328125,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2586,7 +2586,7 @@
     "column_index": 5,
     "column_header": "Produce. :: On an Acre. :: W. Bushels.",
     "raw_text": "0,833",
-    "value_numeric": 833.0,
+    "value_numeric": 0.833,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2640,7 +2640,7 @@
     "column_index": 8,
     "column_header": "Increase folds. :: Bushels.",
     "raw_text": "17,770909",
-    "value_numeric": 17770909.0,
+    "value_numeric": 17.770909,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2766,7 +2766,7 @@
     "column_index": 5,
     "column_header": "Produce. :: On an Acre. :: W. Bushels.",
     "raw_text": "0,833",
-    "value_numeric": 833.0,
+    "value_numeric": 0.833,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2820,7 +2820,7 @@
     "column_index": 8,
     "column_header": "Increase folds. :: Bushels.",
     "raw_text": "11,106842",
-    "value_numeric": 11106842.0,
+    "value_numeric": 11.106842,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2946,7 +2946,7 @@
     "column_index": 5,
     "column_header": "Produce. :: On an Acre. :: W. Bushels.",
     "raw_text": "2,221368",
-    "value_numeric": 2221368.0,
+    "value_numeric": 2.221368,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -3000,7 +3000,7 @@
     "column_index": 8,
     "column_header": "Increase folds. :: Bushels.",
     "raw_text": "13,328125",
-    "value_numeric": 13328125.0,
+    "value_numeric": 13.328125,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -3126,7 +3126,7 @@
     "column_index": 5,
     "column_header": "Produce. :: On an Acre. :: W. Bushels.",
     "raw_text": "0,555342",
-    "value_numeric": 555342.0,
+    "value_numeric": 0.555342,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -3180,7 +3180,7 @@
     "column_index": 8,
     "column_header": "Increase folds. :: Bushels.",
     "raw_text": "8,885454",
-    "value_numeric": 8885454.0,
+    "value_numeric": 8.885454,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -3306,7 +3306,7 @@
     "column_index": 5,
     "column_header": "Produce. :: On an Acre. :: W. Bushels.",
     "raw_text": "2,221368",
-    "value_numeric": 2221368.0,
+    "value_numeric": 2.221368,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -3360,7 +3360,7 @@
     "column_index": 8,
     "column_header": "Increase folds. :: Bushels.",
     "raw_text": "26,65625",
-    "value_numeric": 2665625.0,
+    "value_numeric": 26.65625,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -3486,7 +3486,7 @@
     "column_index": 5,
     "column_header": "Produce. :: On an Acre. :: W. Bushels.",
     "raw_text": "2,221368",
-    "value_numeric": 2221368.0,
+    "value_numeric": 2.221368,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -3540,7 +3540,7 @@
     "column_index": 8,
     "column_header": "Increase folds. :: Bushels.",
     "raw_text": "13,328125",
-    "value_numeric": 13328125.0,
+    "value_numeric": 13.328125,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -3720,7 +3720,7 @@
     "column_index": 8,
     "column_header": "Increase folds. :: Bushels.",
     "raw_text": "11,106842",
-    "value_numeric": 11106842.0,
+    "value_numeric": 11.106842,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -3846,7 +3846,7 @@
     "column_index": 5,
     "column_header": "Produce. :: On an Acre. :: W. Bushels.",
     "raw_text": "2,221368",
-    "value_numeric": 2221368.0,
+    "value_numeric": 2.221368,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false

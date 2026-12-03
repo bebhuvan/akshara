@@ -1,5 +1,5 @@
 ---
-title: "GENERAL PREFACE"
+title: "General Preface"
 chapter_number: "FRONTMATTER"
 section_kind: "frontmatter"
 weight: 2

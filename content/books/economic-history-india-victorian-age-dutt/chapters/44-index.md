@@ -1,5 +1,5 @@
 ---
-title: "INDEX"
+title: "Index"
 chapter_number: "INDEX"
 section_kind: "index"
 weight: 44

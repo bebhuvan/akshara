@@ -1,5 +1,5 @@
 ---
-title: "II.5. The Legend of Umâ"
+title: "The Legend of Umâ"
 chapter_number: "24"
 section_kind: "chapter"
 weight: 24

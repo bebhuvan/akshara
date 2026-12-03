@@ -991,8 +991,8 @@
       "column_count": 5,
       "row_count": 47,
       "tidy_observation_count": 152,
-      "arithmetic_verified": false,
-      "arithmetic_status": "compositor_variant"
+      "arithmetic_verified": true,
+      "arithmetic_status": "verified_total"
     },
     {
       "table_id": "tbl-053",

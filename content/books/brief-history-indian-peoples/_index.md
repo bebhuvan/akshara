@@ -142,7 +142,7 @@ editorial_note_markdown: |-
 
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
-  - **18 finding(s) across 10 leaf(s)** (pp. 110, 111, 112, 157, 201, 225, 226, 227, 244, 259): attested compositor spelling variants preserved diplomatically from the scan.
+  - **17 finding(s) across 9 leaf(s)** (pp. 110, 111, 112, 157, 201, 225, 226, 227, 244): attested compositor spelling variants preserved diplomatically from the scan.
   - **3 finding(s) across 3 leaf(s)** (pp. 110, 169, 233): rare character.
   - **2 finding(s) across 1 leaf(s)** (pp. 36): table compositor arithmetic variant.
 

@@ -1,5 +1,5 @@
 ---
-title: "VI. Book IV. Autumn Fields"
+title: "Book IV. Autumn Fields"
 chapter_number: "43"
 section_kind: "chapter"
 weight: 43

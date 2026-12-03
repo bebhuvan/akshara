@@ -174,7 +174,7 @@
     "column_index": 11,
     "column_header": "Produce :: In an indifferent crop. :: On an Acre. Bushels.",
     "raw_text": "28,877333",
-    "value_numeric": 28877333.0,
+    "value_numeric": 28.877333,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -246,7 +246,7 @@
     "column_index": 5,
     "column_header": "Seed. :: On an Acre. :: Pecks.",
     "raw_text": "8,8854",
-    "value_numeric": 88854.0,
+    "value_numeric": 8.8854,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -354,7 +354,7 @@
     "column_index": 11,
     "column_header": "Produce :: In an indifferent crop. :: On an Acre. Bushels.",
     "raw_text": "28,877333",
-    "value_numeric": 28877333.0,
+    "value_numeric": 28.877333,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -480,7 +480,7 @@
     "column_index": 8,
     "column_header": "Produce :: In a good crop. :: On an Acre. W. Bushels.",
     "raw_text": "35,541777",
-    "value_numeric": 35541777.0,
+    "value_numeric": 35.541777,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -660,7 +660,7 @@
     "column_index": 8,
     "column_header": "Produce :: In a good crop. :: On an Acre. W. Bushels.",
     "raw_text": "35,541777",
-    "value_numeric": 35541777.0,
+    "value_numeric": 35.541777,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -840,7 +840,7 @@
     "column_index": 8,
     "column_header": "Produce :: In a good crop. :: On an Acre. W. Bushels.",
     "raw_text": "22,213684",
-    "value_numeric": 22213684.0,
+    "value_numeric": 22.213684,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1020,7 +1020,7 @@
     "column_index": 8,
     "column_header": "Produce :: In a good crop. :: On an Acre. W. Bushels.",
     "raw_text": "26,65625",
-    "value_numeric": 2665625.0,
+    "value_numeric": 26.65625,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1074,7 +1074,7 @@
     "column_index": 11,
     "column_header": "Produce :: In an indifferent crop. :: On an Acre. Bushels.",
     "raw_text": "17,770909",
-    "value_numeric": 17770909.0,
+    "value_numeric": 17.770909,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1380,7 +1380,7 @@
     "column_index": 8,
     "column_header": "Produce :: In a good crop. :: On an Acre. W. Bushels.",
     "raw_text": "26,65625",
-    "value_numeric": 2665625.0,
+    "value_numeric": 26.65625,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1434,7 +1434,7 @@
     "column_index": 11,
     "column_header": "Produce :: In an indifferent crop. :: On an Acre. Bushels.",
     "raw_text": "17,770909",
-    "value_numeric": 17770909.0,
+    "value_numeric": 17.770909,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1560,7 +1560,7 @@
     "column_index": 8,
     "column_header": "Produce :: In a good crop. :: On an Acre. W. Bushels.",
     "raw_text": "17,770909",
-    "value_numeric": 17770909.0,
+    "value_numeric": 17.770909,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1614,7 +1614,7 @@
     "column_index": 11,
     "column_header": "Produce :: In an indifferent crop. :: On an Acre. Bushels.",
     "raw_text": "13,328125",
-    "value_numeric": 13328125.0,
+    "value_numeric": 13.328125,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1686,7 +1686,7 @@
     "column_index": 5,
     "column_header": "Seed. :: On an Acre. :: Pecks.",
     "raw_text": "1,110684",
-    "value_numeric": 1110684.0,
+    "value_numeric": 1.110684,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1740,7 +1740,7 @@
     "column_index": 8,
     "column_header": "Produce :: In a good crop. :: On an Acre. W. Bushels.",
     "raw_text": "22,213684",
-    "value_numeric": 22213684.0,
+    "value_numeric": 22.213684,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1866,7 +1866,7 @@
     "column_index": 5,
     "column_header": "Seed. :: On an Acre. :: Pecks.",
     "raw_text": "1,110684",
-    "value_numeric": 1110684.0,
+    "value_numeric": 1.110684,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2046,7 +2046,7 @@
     "column_index": 5,
     "column_header": "Seed. :: On an Acre. :: Pecks.",
     "raw_text": "1,110684",
-    "value_numeric": 1110684.0,
+    "value_numeric": 1.110684,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2100,7 +2100,7 @@
     "column_index": 8,
     "column_header": "Produce :: In a good crop. :: On an Acre. W. Bushels.",
     "raw_text": "17,770909",
-    "value_numeric": 17770909.0,
+    "value_numeric": 17.770909,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2226,7 +2226,7 @@
     "column_index": 5,
     "column_header": "Seed. :: On an Acre. :: Pecks.",
     "raw_text": "1,110684",
-    "value_numeric": 1110684.0,
+    "value_numeric": 1.110684,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2280,7 +2280,7 @@
     "column_index": 8,
     "column_header": "Produce :: In a good crop. :: On an Acre. W. Bushels.",
     "raw_text": "8,8854",
-    "value_numeric": 88854.0,
+    "value_numeric": 8.8854,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2406,7 +2406,7 @@
     "column_index": 5,
     "column_header": "Seed. :: On an Acre. :: Pecks.",
     "raw_text": "1,110684",
-    "value_numeric": 1110684.0,
+    "value_numeric": 1.110684,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2460,7 +2460,7 @@
     "column_index": 8,
     "column_header": "Produce :: In a good crop. :: On an Acre. W. Bushels.",
     "raw_text": "13,328125",
-    "value_numeric": 13328125.0,
+    "value_numeric": 13.328125,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2586,7 +2586,7 @@
     "column_index": 5,
     "column_header": "Seed. :: On an Acre. :: Pecks.",
     "raw_text": "2,221368",
-    "value_numeric": 2221368.0,
+    "value_numeric": 2.221368,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2640,7 +2640,7 @@
     "column_index": 8,
     "column_header": "Produce :: In a good crop. :: On an Acre. W. Bushels.",
     "raw_text": "11,106842",
-    "value_numeric": 11106842.0,
+    "value_numeric": 11.106842,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2766,7 +2766,7 @@
     "column_index": 5,
     "column_header": "Seed. :: On an Acre. :: Pecks.",
     "raw_text": "8,8854",
-    "value_numeric": 88854.0,
+    "value_numeric": 8.8854,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2820,7 +2820,7 @@
     "column_index": 8,
     "column_header": "Produce :: In a good crop. :: On an Acre. W. Bushels.",
     "raw_text": "22,213684",
-    "value_numeric": 22213684.0,
+    "value_numeric": 22.213684,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2946,7 +2946,7 @@
     "column_index": 5,
     "column_header": "Seed. :: On an Acre. :: Pecks.",
     "raw_text": "4,4427",
-    "value_numeric": 44427.0,
+    "value_numeric": 4.4427,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -3000,7 +3000,7 @@
     "column_index": 8,
     "column_header": "Produce :: In a good crop. :: On an Acre. W. Bushels.",
     "raw_text": "11,106842",
-    "value_numeric": 11106842.0,
+    "value_numeric": 11.106842,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false

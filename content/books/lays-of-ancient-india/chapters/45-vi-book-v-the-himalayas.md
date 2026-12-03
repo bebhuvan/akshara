@@ -1,5 +1,5 @@
 ---
-title: "VI. Book V. The Himalayas"
+title: "Book V. The Himalayas"
 chapter_number: "44"
 section_kind: "chapter"
 weight: 44

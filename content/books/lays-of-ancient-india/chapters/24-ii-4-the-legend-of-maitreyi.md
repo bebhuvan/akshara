@@ -1,5 +1,5 @@
 ---
-title: "II.4. The Legend of Maitreyî"
+title: "The Legend of Maitreyî"
 chapter_number: "23"
 section_kind: "chapter"
 weight: 23

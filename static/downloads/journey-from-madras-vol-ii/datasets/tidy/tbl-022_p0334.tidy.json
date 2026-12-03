@@ -30,7 +30,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Per Acre. :: Dec. of Bush.",
     "raw_text": "0,2144",
-    "value_numeric": 2144.0,
+    "value_numeric": 0.2144,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -102,7 +102,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Per Acre. :: Dec. of Bush.",
     "raw_text": "0,0402",
-    "value_numeric": 402.0,
+    "value_numeric": 0.0402,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -174,7 +174,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Per Acre. :: Dec. of Bush.",
     "raw_text": "0,2546",
-    "value_numeric": 2546.0,
+    "value_numeric": 0.2546,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -246,7 +246,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Per Acre. :: Dec. of Bush.",
     "raw_text": "0,2144",
-    "value_numeric": 2144.0,
+    "value_numeric": 0.2144,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -318,7 +318,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Per Acre. :: Dec. of Bush.",
     "raw_text": "0,0402",
-    "value_numeric": 402.0,
+    "value_numeric": 0.0402,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -390,7 +390,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Per Acre. :: Dec. of Bush.",
     "raw_text": "0,2546",
-    "value_numeric": 2546.0,
+    "value_numeric": 0.2546,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -462,7 +462,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Per Acre. :: Dec. of Bush.",
     "raw_text": "0,2144",
-    "value_numeric": 2144.0,
+    "value_numeric": 0.2144,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -534,7 +534,7 @@
     "column_index": 3,
     "column_header": "Seed. :: Per Acre. :: Dec. of Bush.",
     "raw_text": "0,2681",
-    "value_numeric": 2681.0,
+    "value_numeric": 0.2681,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false

@@ -15,7 +15,7 @@
     "value_numeric": 31902.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -33,7 +33,7 @@
     "value_numeric": 28711800.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -51,7 +51,7 @@
     "value_numeric": 14.0,
     "unit": "lbs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -69,7 +69,7 @@
     "value_numeric": 2050843.0,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -87,7 +87,7 @@
     "value_numeric": 51443.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -105,7 +105,7 @@
     "value_numeric": 46298700.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -123,7 +123,7 @@
     "value_numeric": 12.2,
     "unit": "lbs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -141,7 +141,7 @@
     "value_numeric": 3794975.0,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -159,7 +159,7 @@
     "value_numeric": 108348.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -177,7 +177,7 @@
     "value_numeric": 97513200.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -195,7 +195,7 @@
     "value_numeric": 11.27,
     "unit": "lbs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -213,7 +213,7 @@
     "value_numeric": 8652458.0,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -231,7 +231,7 @@
     "value_numeric": 12081.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -249,7 +249,7 @@
     "value_numeric": 10872900.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -267,7 +267,7 @@
     "value_numeric": 20.1,
     "unit": "lbs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -285,7 +285,7 @@
     "value_numeric": 540940.0,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -303,7 +303,7 @@
     "value_numeric": 468499.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -321,7 +321,7 @@
     "value_numeric": 421649100.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -339,7 +339,7 @@
     "value_numeric": 20.1,
     "unit": "lbs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -357,7 +357,7 @@
     "value_numeric": 20977567.0,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -375,7 +375,7 @@
     "value_numeric": 672273.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -393,7 +393,7 @@
     "value_numeric": 605045700.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -411,7 +411,7 @@
     "value_numeric": null,
     "unit": "lbs",
     "is_null_or_leader": true,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -429,7 +429,7 @@
     "value_numeric": 36016783.0,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -447,7 +447,7 @@
     "value_numeric": null,
     "unit": "acres",
     "is_null_or_leader": true,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -465,7 +465,7 @@
     "value_numeric": null,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -483,7 +483,7 @@
     "value_numeric": null,
     "unit": "lbs",
     "is_null_or_leader": true,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -501,7 +501,7 @@
     "value_numeric": null,
     "unit": "Rs",
     "is_null_or_leader": true,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -519,7 +519,7 @@
     "value_numeric": 108643.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -537,7 +537,7 @@
     "value_numeric": 92346550.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -555,7 +555,7 @@
     "value_numeric": 22.2,
     "unit": "lbs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -573,7 +573,7 @@
     "value_numeric": 4159754.0,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -591,7 +591,7 @@
     "value_numeric": 28922.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -609,7 +609,7 @@
     "value_numeric": 24583700.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -627,7 +627,7 @@
     "value_numeric": 12.3,
     "unit": "lbs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -645,7 +645,7 @@
     "value_numeric": 1998674.0,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -663,7 +663,7 @@
     "value_numeric": 5496.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -681,7 +681,7 @@
     "value_numeric": 4671600.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -699,7 +699,7 @@
     "value_numeric": 20.9,
     "unit": "lbs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -717,7 +717,7 @@
     "value_numeric": 223521.0,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -735,7 +735,7 @@
     "value_numeric": 130403.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -753,7 +753,7 @@
     "value_numeric": null,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -771,7 +771,7 @@
     "value_numeric": 27.0,
     "unit": "lbs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -789,7 +789,7 @@
     "value_numeric": 8210559.0,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -807,7 +807,7 @@
     "value_numeric": 70889.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -825,7 +825,7 @@
     "value_numeric": 60255650.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -843,7 +843,7 @@
     "value_numeric": 29.0,
     "unit": "lbs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -861,7 +861,7 @@
     "value_numeric": 2077781.0,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -879,7 +879,7 @@
     "value_numeric": 91840.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -897,7 +897,7 @@
     "value_numeric": 78064000.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -915,7 +915,7 @@
     "value_numeric": 27.1,
     "unit": "lbs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -933,7 +933,7 @@
     "value_numeric": 2880590.0,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -951,7 +951,7 @@
     "value_numeric": 67820.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -969,7 +969,7 @@
     "value_numeric": 57647000.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -987,7 +987,7 @@
     "value_numeric": 22.4,
     "unit": "lbs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -1005,7 +1005,7 @@
     "value_numeric": 2573527.0,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -1023,7 +1023,7 @@
     "value_numeric": 504013.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -1041,7 +1041,7 @@
     "value_numeric": 539253600.0,
     "unit": "acres",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -1059,7 +1059,7 @@
     "value_numeric": null,
     "unit": "lbs",
     "is_null_or_leader": true,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "poverty-and-un-british-rule",
@@ -1077,6 +1077,6 @@
     "value_numeric": 22124406.0,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   }
 ]

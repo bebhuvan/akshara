@@ -71,7 +71,6 @@ The subject which I have treated is extensive, and has involved a certain amount
 
 ### CHAPTER I
 
-- <span class="sc">PAGE</span>
 - <span class="sc">The Country and People</span> . . . . . 1
 - 1. The Country . . . . . . 1
 - 2. The Numbers of the People . . . . 9

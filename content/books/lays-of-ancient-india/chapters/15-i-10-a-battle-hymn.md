@@ -1,5 +1,5 @@
 ---
-title: "I.10. A Battle Hymn"
+title: "A Battle Hymn"
 chapter_number: "14"
 section_kind: "chapter"
 weight: 14

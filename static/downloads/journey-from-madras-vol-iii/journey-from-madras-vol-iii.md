@@ -1730,7 +1730,7 @@ Among the *Jain* there are two kinds of temples; one covered with a roof, and ca
 
 <!-- page: 100 | folio: 82 -->
 
-![Fig 65. — Image at Carculla in Canara.](../figures/fig-002_p0100.webp)
+![Vol. III. p. 83. — PLATE XXIII. — Fig 65. — Image at Carculla in Canara.](../figures/fig-002_p0100.webp)
 
 
 ![Fig 66.](../figures/fig-003_p0100.webp)
@@ -4570,7 +4570,7 @@ The merchants here give the following as the average rate at which the produce o
 ![Small mill for cleaning cotton at Hari-hara. — Fig. 74.](../figures/fig-008_p0344.webp)
 
 
-![Fig. 83.](../figures/fig-009_p0344.webp)
+![Fig. 83. — Warner sc.](../figures/fig-009_p0344.webp)
 
 
 <!-- page: 345 | folio: 317 -->
@@ -5158,13 +5158,13 @@ The furnaces are constructed in a high terrace, which is built against the insid
 
 <!-- page: 409 | folio: 371 -->
 
-![Fig 81. — Vertical section of a glaſs furnace at Muteodu. — Fig 82. — Fig 85.](../figures/fig-015_p0409.webp)
+![PLATE XXXIII. — Fig 81. — Vertical section of a glaſs furnace at Muteodu. — Fig 85.](../figures/fig-015_p0409.webp)
 
 
-![Disposition of the layers of ore within the matrix at Doda Rashy Mine.](../figures/fig-016_p0409.webp)
+![Fig 82. — Disposition of the layers of ore within the matrix at Doda Rashy Mine.](../figures/fig-016_p0409.webp)
 
 
-![Plan of the channels in a sugar field. at Kellamungulum.](../figures/fig-017_p0409.webp)
+![Plan of the channels in a sugar field. at Kellamungulum. — Warner sc.](../figures/fig-017_p0409.webp)
 
 > _[Margin: *Frit*, or *Bilizu.*]_
 

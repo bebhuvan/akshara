@@ -35,13 +35,13 @@ rubric_pillars:
   - name: "Tabular & Numeric Accuracy"
     score: 8.0
     max: 25.0
-    notes: "-5.0: 1 Blind Totals Strip disagreement(s); -12.0: 23 column total arithmetic mismatch(es)"
+    notes: "-5.0: 1 Blind Totals Strip disagreement(s); -12.0: 19 column total arithmetic mismatch(es)"
   - name: "Orthography & Diacritics"
     score: 17.6
     max: 25.0
     notes: "-6.0: 2 script/codepoint anomaly(ies); -1.4: 7 `<unclear>` ink span(s) awaiting scan check"
 reader_model: "Gemini 4 Hydrogen"
-provenance_statement: "Automated reading (33 open review items); 24 of 584 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+provenance_statement: "Automated reading (29 open review items); 24 of 584 pages had flagged passages re-read against the scan; no pages yet checked by a person."
 taxonomy_provenance:
   - "Read: Gemini 4 Hydrogen"
   - "Source: Camera JP2 Originals"
@@ -359,16 +359,16 @@ editorial_note_markdown: |-
 
   - **Models**: `gemini-4-hydrogen` (584 pp.).
   - **Reader**: Read by gemini-4-hydrogen on 584 of 584 pages. Declared reader profile: transliteration (new readings use gemini-4-hydrogen).
-  - **Human Proofing**: 17 replayed correction(s). Automated reading (33 open review items); 24 of 584 pages had flagged passages re-read against the scan; no pages yet checked by a person.
+  - **Human Proofing**: 17 replayed correction(s). Automated reading (29 open review items); 24 of 584 pages had flagged passages re-read against the scan; no pages yet checked by a person.
 
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
-  - **23 finding(s) across 11 leaf(s)** (pp. 156, 334, 344, 345, 381, 428, 466, 468, 504, 506 (+1 more)): statistical table columns whose printed total disagrees with the sum of extracted cells above.
   - **23 finding(s) across 10 leaf(s)** (pp. 68, 202, 286, 289, 326, 339, 345, 398, 413, 552): rare character.
-  - **15 finding(s) across 14 leaf(s)** (pp. 7, 8, 41, 42, 61, 129, 201, 226, 230, 325 (+4 more)): attested compositor spelling variants preserved diplomatically from the scan.
+  - **19 finding(s) across 10 leaf(s)** (pp. 156, 344, 345, 381, 428, 466, 468, 504, 506, 537): statistical table columns whose printed total disagrees with the sum of extracted cells above.
+  - **13 finding(s) across 13 leaf(s)** (pp. 8, 41, 42, 61, 129, 201, 226, 230, 325, 379 (+3 more)): attested compositor spelling variants preserved diplomatically from the scan.
   - **7 finding(s) across 6 leaf(s)** (pp. 371, 405, 443, 474, 524, 589): faded or blotted `<unclear>` passages awaiting human scan inspection.
-  - **3 finding(s) across 2 leaf(s)** (pp. 53, 510): table compositor arithmetic variant.
   - **2 finding(s) across 2 leaf(s)** (pp. 339, 345): script anomaly.
+  - **2 finding(s) across 2 leaf(s)** (pp. 53, 510): table compositor arithmetic variant.
   - **1 finding(s) across 1 leaf(s)** (pp. 454): table total rows where the isolated 450-DPI strip check differed from full-page reading.
 
   If you spot an error, the scan identified above is the final authority. We would rather be corrected than merely trusted.

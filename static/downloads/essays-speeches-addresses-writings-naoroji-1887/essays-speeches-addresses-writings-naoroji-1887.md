@@ -296,13 +296,11 @@ It is often said by those who criticise the intellectual faults of the educated 
 
 #### <span class="sc">WRITINGS</span>—(*continued*).
 
-- Page
 - III.—Admission of Educated Natives into the Indian Civil Service (a memorandum on) ... ... ... 490
 - IV.—Indian Civil Service ... 500
 - V.—Indian Exchanges ... 505
 - VI.—Bi-metallism ... 517
 - VII.—The Indian Services ... 521
-- Page
 - VIII.—Replies to Questions put by the Public Service Commission ... ... ... 534
 
 #### <span class="sc">CHAPTER VII</span>.

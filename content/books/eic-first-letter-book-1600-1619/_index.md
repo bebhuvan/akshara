@@ -14,7 +14,7 @@ human_verified_pages: 0
 chapters: 11
 footnotes_count: 869
 tables_count: 18
-figures_count: 29
+figures_count: 13
 reading_time: "~20 hrs"
 type: "books"
 layout: "book"
@@ -45,7 +45,7 @@ provenance_statement: "Automated reading (2 open review items); 13 of 622 pages 
 taxonomy_provenance:
   - "Read: Gemini 3.8 Flash"
   - "Source: Camera JP2 Originals"
-  - "Scan-Triaged: 187 fixes · 13 pp. checked"
+  - "Scan-Triaged: 193 fixes · 13 pp. checked"
   - "Human Proofed: 0% (Machine + Scan-Crop Only)"
   - "Tables: 4/4 Arithmetic-Checked"
 taxonomy_diplomatic:
@@ -254,7 +254,7 @@ editorial_note_markdown: |-
 
   ## 2. Editorial Policy: Presentation vs. Historical Text
 
-  - **Modernized (Presentation Only)**: Running heads and institutional library stamps (168 flyleaf/stamp block(s)) are excluded from reading prose; **347** paragraphs running across page breaks were rejoined (preserving `[p. N]` folio markers); **28** cross-page split footnotes and **5** multi-page tables were stitched; and **780** end-of-line hyphens were resolved against intra-book attestation.
+  - **Modernized (Presentation Only)**: Running heads and institutional library stamps (168 flyleaf/stamp block(s)) are excluded from reading prose; **346** paragraphs running across page breaks were rejoined (preserving `[p. N]` folio markers); **28** cross-page split footnotes and **5** multi-page tables were stitched; and **780** end-of-line hyphens were resolved against intra-book attestation.
   - **Preserved Verbatim**: Period spellings, nineteenth-century romanization and diacritics (187 distinct non-ASCII characters across 488 leaves), and printed statistical figures (`Rs. a. p.`, `£ s. d.`, lakhs/crores). We never alter printed totals to force column arithmetic.
   - **Reading Editions Only**: In the web chapters, the one-page edition, the EPUB and the PDF, the space the compositor set before `! ? ; :` and inside quotation marks is closed up (**647** places); **1614** straight quotation marks and apostrophes are set as curly ones. The TEI XML and Markdown keep the page exactly as printed.
 
@@ -262,7 +262,7 @@ editorial_note_markdown: |-
 
   - **Models**: `gemini-3.8-flash` (622 pp.).
   - **Reader**: Read by gemini-3.8-flash on 622 of 622 pages. Declared reader profile: english_prose (new readings use gemini-3.8-flash, with the book spelling note on prose pages).
-  - **Human Proofing**: 187 replayed correction(s). Automated reading (2 open review items); 13 of 622 pages had flagged passages re-read against the scan; no pages yet checked by a person.
+  - **Human Proofing**: 193 replayed correction(s). Automated reading (2 open review items); 13 of 622 pages had flagged passages re-read against the scan; no pages yet checked by a person.
 
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
@@ -270,7 +270,7 @@ editorial_note_markdown: |-
   - **5 finding(s) across 5 leaf(s)** (pp. 172, 208, 411, 447, 569): attested compositor spelling variants preserved diplomatically from the scan.
   - **3 finding(s) across 3 leaf(s)** (pp. 206, 237, 345): attested compositor footnote callout/note variants preserved diplomatically from the scan.
   - **2 finding(s) across 1 leaf(s)** (pp. 187): table compositor arithmetic variant.
-  - **1 finding(s) across 1 leaf(s)** (pp. 75): control characters removed.
+  - **1 finding(s) across 1 leaf(s)** (pp. 75): pages where invisible control characters in the model output were stripped during normalization.
   - **1 finding(s) across 1 leaf(s)** (pp. 290): faded or blotted `<unclear>` passages awaiting human scan inspection.
   - **1 finding(s) across 1 leaf(s)** (pp. 188): table blind total confirmed.
   - **1 finding(s) across 1 leaf(s)** (pp. 194): long multi-sentence heading blocks normalized or flagged for structural review.

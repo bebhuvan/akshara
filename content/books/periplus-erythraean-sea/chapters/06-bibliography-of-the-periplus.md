@@ -1,5 +1,5 @@
 ---
-title: "BIBLIOGRAPHY OF THE PERIPLUS"
+title: "Bibliography of the Periplus"
 chapter_number: "FRONTMATTER"
 section_kind: "frontmatter"
 weight: 6

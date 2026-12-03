@@ -1,5 +1,5 @@
 ---
-title: "I.1. Indra, the Rain-Giver"
+title: "Indra, the Rain-Giver"
 chapter_number: "05"
 section_kind: "chapter"
 weight: 5
@@ -20,8 +20,8 @@ prev: "/books/lays-of-ancient-india/chapters/05-part-i-vedic-hymns-introduction/
 next: "/books/lays-of-ancient-india/chapters/07-i-2-indra-the-supreme-deity/"
 ---
 
-<div class="page-rail-marker" id="page-41"><button type="button" class="folio-trigger" data-page="41" data-folio="3" data-scan="https://archive.org/download/laysofancientind00dutt/page/n40_w1400.jpg" aria-label="Inspect scan for page 3">[p. 3]</button></div><div class="prose-unit"><p class="prose-p">“Vritra is supposed to confine the waters, and will not let them descend until the sky-god or rain-god, Indra, strikes the monster with his thunderbolt. The captive waters then descend in copious showers, rivers rise almost instantaneously, and gods and men rejoice over the changed face of nature.”—<em>Civilisation in Ancient India</em>, vol. i. p. 79.</p></div><div class="prose-unit"><div class="verse-stanza"><span class="stanza-no">1.</span><br>
-<span class="line">I <span class="sc">SING</span> the lay, our fathers knew,—</span><br>
+<div class="page-rail-marker" id="page-41"><button type="button" class="folio-trigger" data-page="41" data-folio="3" data-scan="https://archive.org/download/laysofancientind00dutt/page/n40_w1400.jpg" aria-label="Inspect scan for page 3">[p. 3]</button></div><div class="prose-unit"><p class="prose-p prose-opening">“<span class="sc">Vritra is supposed</span> to confine the waters, and will not let them descend until the sky-god or rain-god, Indra, strikes the monster with his thunderbolt. The captive waters then descend in copious showers, rivers rise almost instantaneously, and gods and men rejoice over the changed face of nature.”—<em>Civilisation in Ancient India</em>, vol. i. p. 79.</p></div><div class="prose-unit"><div class="verse-stanza"><span class="stanza-no">1.</span><br>
+<span class="line">I <span class="sca">SING</span> the lay, our fathers knew,—</span><br>
 <span class="line">How Indra mighty Vritra slew!</span><br>
 <span class="line">He pierced the rain-cloud in his might,</span><br>
 <span class="line">And gave us water, copious, bright!</span><br>

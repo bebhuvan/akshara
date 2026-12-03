@@ -1,5 +1,5 @@
 ---
-title: "I.9. The God of Pasture"
+title: "The God of Pasture"
 chapter_number: "13"
 section_kind: "chapter"
 weight: 13

@@ -84,7 +84,7 @@
     "column_index": 2,
     "column_header": "Produce. Bushels. :: s.",
     "raw_text": "0,6619",
-    "value_numeric": 6619.0,
+    "value_numeric": 0.6619,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -156,7 +156,7 @@
     "column_index": 2,
     "column_header": "Produce. Bushels. :: s.",
     "raw_text": "4,8639",
-    "value_numeric": 48639.0,
+    "value_numeric": 4.8639,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -228,7 +228,7 @@
     "column_index": 2,
     "column_header": "Produce. Bushels. :: s.",
     "raw_text": "4,8639",
-    "value_numeric": 48639.0,
+    "value_numeric": 4.8639,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -300,7 +300,7 @@
     "column_index": 2,
     "column_header": "Produce. Bushels. :: s.",
     "raw_text": "0,9928",
-    "value_numeric": 9928.0,
+    "value_numeric": 0.9928,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -372,7 +372,7 @@
     "column_index": 2,
     "column_header": "Produce. Bushels. :: s.",
     "raw_text": "0,5516",
-    "value_numeric": 5516.0,
+    "value_numeric": 0.5516,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -444,7 +444,7 @@
     "column_index": 2,
     "column_header": "Produce. Bushels. :: s.",
     "raw_text": "3,9713",
-    "value_numeric": 39713.0,
+    "value_numeric": 3.9713,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false

@@ -35,19 +35,19 @@ rubric_pillars:
   - name: "Tabular & Numeric Accuracy"
     score: 8.0
     max: 25.0
-    notes: "-5.0: 1 Blind Totals Strip disagreement(s); -12.0: 12 column total arithmetic mismatch(es)"
+    notes: "-5.0: 1 Blind Totals Strip disagreement(s); -12.0: 8 column total arithmetic mismatch(es)"
   - name: "Orthography & Diacritics"
     score: 23.8
     max: 25.0
     notes: "-1.2: 6 `<unclear>` ink span(s) awaiting scan check"
 reader_model: "Gemini 4 Hydrogen"
-provenance_statement: "Automated reading (19 open review items); 22 of 457 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+provenance_statement: "Automated reading (15 open review items); 22 of 457 pages had flagged passages re-read against the scan; no pages yet checked by a person."
 taxonomy_provenance:
   - "Read: Gemini 4 Hydrogen"
   - "Source: Camera JP2 Originals"
   - "Scan-Triaged: 9 fixes · 22 pp. checked"
   - "Human Proofed: 0% (Machine + Scan-Crop Only)"
-  - "Tables: 5/16 Arithmetic-Checked"
+  - "Tables: 8/16 Arithmetic-Checked"
 taxonomy_diplomatic:
   - "Diplomatic Orthography"
   - "Script: Latin"
@@ -356,12 +356,12 @@ editorial_note_markdown: |-
 
   - **Models**: `gemini-4-hydrogen` (457 pp.).
   - **Reader**: Read by gemini-4-hydrogen on 457 of 457 pages. Declared reader profile: transliteration (new readings use gemini-4-hydrogen).
-  - **Human Proofing**: 9 replayed correction(s). Automated reading (19 open review items); 22 of 457 pages had flagged passages re-read against the scan; no pages yet checked by a person.
+  - **Human Proofing**: 9 replayed correction(s). Automated reading (15 open review items); 22 of 457 pages had flagged passages re-read against the scan; no pages yet checked by a person.
 
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
   - **26 finding(s) across 22 leaf(s)** (pp. 47, 49, 82, 103, 107, 117, 158, 274, 286, 290 (+12 more)): attested compositor spelling variants preserved diplomatically from the scan.
-  - **12 finding(s) across 8 leaf(s)** (pp. 182, 185, 216, 217, 310, 424, 425, 430): statistical table columns whose printed total disagrees with the sum of extracted cells above.
+  - **8 finding(s) across 5 leaf(s)** (pp. 182, 185, 217, 310, 425): statistical table columns whose printed total disagrees with the sum of extracted cells above.
   - **6 finding(s) across 4 leaf(s)** (pp. 21, 94, 162, 280): faded or blotted `<unclear>` passages awaiting human scan inspection.
   - **4 finding(s) across 3 leaf(s)** (pp. 167, 178, 350): rare character.
   - **1 finding(s) across 1 leaf(s)** (pp. 345): table total rows where the isolated 450-DPI strip check differed from full-page reading.

@@ -1,5 +1,5 @@
 ---
-title: "VI. Book VI. Arjuna’s Penance"
+title: "Book VI. Arjuna’s Penance"
 chapter_number: "45"
 section_kind: "chapter"
 weight: 45

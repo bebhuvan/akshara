@@ -15,7 +15,7 @@
     "value_numeric": 1.0,
     "unit": "GBP",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-iii",
@@ -33,7 +33,7 @@
     "value_numeric": 2.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-iii",
@@ -51,7 +51,7 @@
     "value_numeric": 0.5,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-iii",
@@ -69,7 +69,7 @@
     "value_numeric": 0.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-iii",
@@ -87,7 +87,7 @@
     "value_numeric": 4.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-iii",
@@ -105,7 +105,7 @@
     "value_numeric": 0.25,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-iii",
@@ -123,7 +123,7 @@
     "value_numeric": 0.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-iii",
@@ -141,7 +141,7 @@
     "value_numeric": 8.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-iii",
@@ -159,7 +159,7 @@
     "value_numeric": 0.75,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-iii",
@@ -177,7 +177,7 @@
     "value_numeric": 0.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-iii",
@@ -195,7 +195,7 @@
     "value_numeric": 14.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-iii",
@@ -213,7 +213,7 @@
     "value_numeric": 6.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-iii",
@@ -231,7 +231,7 @@
     "value_numeric": 2.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-iii",
@@ -249,7 +249,7 @@
     "value_numeric": 8.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-iii",
@@ -267,7 +267,7 @@
     "value_numeric": 7.5,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-iii",
@@ -285,7 +285,7 @@
     "value_numeric": 0.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-iii",
@@ -303,7 +303,7 @@
     "value_numeric": 8.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-iii",
@@ -321,6 +321,6 @@
     "value_numeric": 1.0,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   }
 ]

@@ -1,5 +1,5 @@
 ---
-title: "I.13. The Golden Child"
+title: "The Golden Child"
 chapter_number: "17"
 section_kind: "chapter"
 weight: 17
@@ -20,7 +20,7 @@ prev: "/books/lays-of-ancient-india/chapters/17-i-12-a-funeral-hymn/"
 next: "/books/lays-of-ancient-india/chapters/19-i-14-the-creator/"
 ---
 
-<div class="page-rail-marker" id="page-85"><button type="button" class="folio-trigger" data-page="85" data-folio="47" data-scan="https://archive.org/download/laysofancientind00dutt/page/n84_w1400.jpg" aria-label="Inspect scan for page 47">[p. 47]</button></div><div class="prose-unit"><p class="prose-p">The following is one of the hymns of the Rig Veda which show that the mind of the ancient Hindu worshipper travelled “from Nature up to Nature’s God.”</p></div><div class="prose-unit"><div class="verse-stanza"><span class="stanza-no">1.</span><br>
+<div class="page-rail-marker" id="page-85"><button type="button" class="folio-trigger" data-page="85" data-folio="47" data-scan="https://archive.org/download/laysofancientind00dutt/page/n84_w1400.jpg" aria-label="Inspect scan for page 47">[p. 47]</button></div><div class="prose-unit"><p class="prose-p prose-opening"><span class="sc">The following is</span> one of the hymns of the Rig Veda which show that the mind of the ancient Hindu worshipper travelled “from Nature up to Nature’s God.”</p></div><div class="prose-unit"><div class="verse-stanza"><span class="stanza-no">1.</span><br>
 <span class="line">To whom in earth or sky or air</span><br>
 <span class="line">Shall we offer gifts and prayer?</span><br>
 <span class="line">To Him, the Golden Child, the One,</span><br>

@@ -3367,7 +3367,7 @@ Acknowledge the receipt of their letter and of the present for Rustam Khān. He 
 [^sec-07-fn-021]: (4) Hind. *band-i-mudat*, ‘term for settlement.’
 [^sec-07-fn-022]: (5) Charge (Pers. *amal*, ‘management,’ ‘authority’).
 [^sec-07-fn-023]: (1) George Strachan, concerning whom see an article by Sir Henry Yule ('Some Little Known Travellers in the East') in the *Asiatic Quarterly Review* for April, 1888.
-[^sec-07-fn-024]: (1) It will be noticed that the members record their opinions in order of juniority, the idea being that the younger merchants would speak their minds more freely than they would if their seniors had already expressed their views. This practice is still observed in the Governor-General’s Council, which is of course only a development of the Factory Council of former days.
+- **(1)** It will be noticed that the members record their opinions in order of juniority, the idea being that the younger merchants would speak their minds more freely than they would if their seniors had already expressed their views. This practice is still observed in the Governor-General’s Council, which is of course only a development of the Factory Council of former days.
 [^sec-07-fn-025]: (1) Now master of the *Hart* (see p. 225).
 [^sec-07-fn-026]: (2) A letter from Van den Broecke (*Hague Transcripts*, Series I, vol. iv. No. 163) refers briefly to the dispute. He represents himself as taking the side of the English.
 [^sec-07-fn-027]: (1) One of the factors in Persia (*see* p. 143), who had been dismissed by the Agent, Edward Monnox, on a charge of treason, and sent a prisoner to Surat, where he was restored to the service.

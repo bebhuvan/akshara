@@ -1,5 +1,5 @@
 ---
-title: "Appendix VII: Lafcadio Hearn on Craft Guilds in Japan."
+title: "Appendix VII: Lafcadio Hearn on Craft Guilds in Japan"
 chapter_number: "APP. VII"
 section_kind: "appendix"
 weight: 18

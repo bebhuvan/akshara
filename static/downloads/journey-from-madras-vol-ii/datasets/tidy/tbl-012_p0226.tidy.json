@@ -84,7 +84,7 @@
     "column_index": 2,
     "column_header": "Gold Coins.",
     "raw_text": "0,2335",
-    "value_numeric": 2335.0,
+    "value_numeric": 0.2335,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -102,7 +102,7 @@
     "column_index": 2,
     "column_header": "Gold Coins.",
     "raw_text": "0,2222",
-    "value_numeric": 2222.0,
+    "value_numeric": 0.2222,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -120,7 +120,7 @@
     "column_index": 2,
     "column_header": "Gold Coins.",
     "raw_text": "0,125",
-    "value_numeric": 125.0,
+    "value_numeric": 0.125,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -174,7 +174,7 @@
     "column_index": 2,
     "column_header": "Gold Coins.",
     "raw_text": "0,9062",
-    "value_numeric": 9062.0,
+    "value_numeric": 0.9062,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -192,7 +192,7 @@
     "column_index": 2,
     "column_header": "Gold Coins.",
     "raw_text": "0,875",
-    "value_numeric": 875.0,
+    "value_numeric": 0.875,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -210,7 +210,7 @@
     "column_index": 2,
     "column_header": "Gold Coins.",
     "raw_text": "0,1481",
-    "value_numeric": 1481.0,
+    "value_numeric": 0.1481,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -228,7 +228,7 @@
     "column_index": 2,
     "column_header": "Gold Coins.",
     "raw_text": "0,0740",
-    "value_numeric": 740.0,
+    "value_numeric": 0.074,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -246,7 +246,7 @@
     "column_index": 2,
     "column_header": "Gold Coins.",
     "raw_text": "0,0146",
-    "value_numeric": 146.0,
+    "value_numeric": 0.0146,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -264,7 +264,7 @@
     "column_index": 2,
     "column_header": "Gold Coins.",
     "raw_text": "0,0029",
-    "value_numeric": 29.0,
+    "value_numeric": 0.0029,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false

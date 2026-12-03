@@ -1,5 +1,5 @@
 ---
-title: "APPENDIX III: Trade of the Punjab, Including the Native States and the North-west Frontier Province."
+title: "APPENDIX III: Trade of the Punjab, Including the Native States and the North-west Frontier Province"
 chapter_number: "APP. III"
 section_kind: "appendix"
 weight: 5
@@ -12,7 +12,7 @@ footnotes_count: 0
 tables_count: 4
 book_id: "recent-economic-developments-punjab-wilson-1910"
 archive_id: "recenteconomicde00wilsrich"
-edition_tier: "community"
+edition_tier: "machine_checked"
 edition_generation: "v6"
 proofing_base_url: "https://proof.akshara.ink"
 proofing_url: "https://proof.akshara.ink/#desk/recent-economic-developments-punjab-wilson-1910/51"

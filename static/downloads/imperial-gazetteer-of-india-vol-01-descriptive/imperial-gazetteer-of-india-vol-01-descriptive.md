@@ -174,7 +174,6 @@ The name of the unit for square measurement in India generally is the *bīgha*, 
 
 #### GENERAL PLAN
 
-- PAGES
 - Physical Aspects . . . . . . . 1–49
 - Geology . . . . . . . . 50–103
 - Meteorology . . . . . . . 104–156
@@ -192,7 +191,6 @@ The name of the unit for square measurement in India generally is the *bīgha*, 
 
 #### PHYSICAL ASPECTS
 
-- PAGE
 - Extreme variety of physical aspects . . . . . 1
 - India in ancient geological times . . . . . 1
 - India in historical times . . . . . . 4
@@ -312,7 +310,6 @@ of India . . . . . . . . . 57
 - Palaeozoic of the Central Himālayas . . . . . 65
 
 <!-- page: 22 | folio: xvi -->
-- <span class="sc">page</span>
 - The Vaikritas and Haimantas (Upper Cambrian) . . . 65
 - Gothlandian (Silurian) . . . . . 66
 - Conformable succession to the Carboniferous system . . 66
@@ -405,7 +402,6 @@ animals . . . . . . . . 86
 - Tipam sandstones of Assam . . . . . 97
 
 <!-- page: 24 | folio: xviii -->
-- <span class="sc">page</span>
 - Post-Tertiary development . . . . . 97
 - Recent volcanic action . . . . . 98
 - Earthquakes . . . . . . 98

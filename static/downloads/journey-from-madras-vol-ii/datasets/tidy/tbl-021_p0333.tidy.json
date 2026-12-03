@@ -1236,7 +1236,7 @@
     "column_index": 10,
     "column_header": "Seed per acre. :: Bush.",
     "raw_text": "0,118",
-    "value_numeric": 118.0,
+    "value_numeric": 0.118,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false

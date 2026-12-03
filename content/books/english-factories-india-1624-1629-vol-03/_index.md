@@ -128,10 +128,10 @@ editorial_note_markdown: |-
 
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
-  - **13 finding(s) across 11 leaf(s)** (pp. 76, 147, 150, 230, 286, 296, 327, 329, 382, 397 (+1 more)): attested compositor spelling variants preserved diplomatically from the scan.
+  - **8 finding(s) across 8 leaf(s)** (pp. 76, 150, 230, 286, 296, 327, 382, 397): attested compositor spelling variants preserved diplomatically from the scan.
   - **5 finding(s) across 5 leaf(s)** (pp. 100, 405, 421, 433, 440): rare character.
   - **3 finding(s) across 3 leaf(s)** (pp. 152, 328, 331): long multi-sentence heading blocks normalized or flagged for structural review.
-  - **1 finding(s) across 1 leaf(s)** (pp. 64): control characters removed.
+  - **1 finding(s) across 1 leaf(s)** (pp. 64): pages where invisible control characters in the model output were stripped during normalization.
   - **1 finding(s) across 1 leaf(s)** (pp. 210): attested compositor footnote callout/note variants preserved diplomatically from the scan.
 
   If you spot an error, the scan identified above is the final authority. We would rather be corrected than merely trusted.

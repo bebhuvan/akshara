@@ -338,8 +338,8 @@ editorial_note_markdown: |-
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
   - **8 finding(s) across 6 leaf(s)** (pp. 178, 273, 366, 371, 373, 381): rare character.
-  - **2 finding(s) across 2 leaf(s)** (pp. 218, 221): attested compositor spelling variants preserved diplomatically from the scan.
   - **1 finding(s) across 1 leaf(s)** (pp. 151): statistical table columns whose printed total disagrees with the sum of extracted cells above.
+  - **1 finding(s) across 1 leaf(s)** (pp. 221): attested compositor spelling variants preserved diplomatically from the scan.
 
   If you spot an error, the scan identified above is the final authority. We would rather be corrected than merely trusted.
 ---

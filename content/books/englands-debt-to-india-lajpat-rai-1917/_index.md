@@ -369,7 +369,7 @@ editorial_note_markdown: |-
   - **4 finding(s) across 4 leaf(s)** (pp. 12, 364, 366, 368): rare character.
   - **4 finding(s) across 3 leaf(s)** (pp. 223, 346, 355): table compositor arithmetic variant.
   - **3 finding(s) across 3 leaf(s)** (pp. 134, 315, 346): table blind total confirmed.
-  - **1 finding(s) across 1 leaf(s)** (pp. 168): control characters removed.
+  - **1 finding(s) across 1 leaf(s)** (pp. 168): pages where invisible control characters in the model output were stripped during normalization.
 
   If you spot an error, the scan identified above is the final authority. We would rather be corrected than merely trusted.
 aliases:

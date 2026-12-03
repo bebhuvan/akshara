@@ -1,5 +1,5 @@
 ---
-title: "Frontmatter"
+title: "Original Title Leaf"
 chapter_number: "FRONTMATTER"
 section_kind: "frontmatter"
 weight: 1
@@ -12,7 +12,7 @@ footnotes_count: 0
 tables_count: 0
 book_id: "history-and-economics-indian-famines-loveday-1914"
 archive_id: "historyeconomics00loveuoft"
-edition_tier: "community"
+edition_tier: "machine_checked"
 edition_generation: "v6"
 proofing_base_url: "https://proof.akshara.ink"
 proofing_url: "https://proof.akshara.ink/#desk/history-and-economics-indian-famines-loveday-1914/5"

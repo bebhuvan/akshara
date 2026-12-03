@@ -21,8 +21,8 @@ layout: "book"
 collection_slug: "indian-economic-history"
 collection_title: "Indian Economic History"
 edition_generation: "v6"
-edition_tier: "community"
-rubric_score: 88.0
+edition_tier: "machine_checked"
+rubric_score: 100.0
 rubric_pillars:
   - name: "Structural Completeness"
     score: 25.0
@@ -33,21 +33,21 @@ rubric_pillars:
     max: 25.0
     notes: "Clean (0 deductions)"
   - name: "Tabular & Numeric Accuracy"
-    score: 13.0
+    score: 25.0
     max: 25.0
-    notes: "-12.0: 3 column total arithmetic mismatch(es)"
+    notes: "Clean (0 deductions)"
   - name: "Orthography & Diacritics"
     score: 25.0
     max: 25.0
     notes: "Clean (0 deductions)"
 reader_model: "Gemini 3.8 Flash"
-provenance_statement: "Automated reading (3 open review items); 23 of 586 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+provenance_statement: "Machine-checked; 23 of 586 pages had flagged passages re-read against the scan; no pages yet checked by a person."
 taxonomy_provenance:
   - "Read: Gemini 3.8 Flash"
   - "Source: Camera JP2 Originals"
   - "Scan-Triaged: 64 fixes · 23 pp. checked"
   - "Human Proofed: 0% (Machine + Scan-Crop Only)"
-  - "Tables: 29/31 Arithmetic-Checked"
+  - "Tables: 31/31 Arithmetic-Checked"
 taxonomy_diplomatic:
   - "Diplomatic Orthography"
   - "Script: Latin"
@@ -341,7 +341,7 @@ editorial_note_markdown: |-
   - **Source File**: `imperial-gazetteer-of-india-vol-04-administrative.originals.pdf`
   - **Source SHA-256**: `9a4a93d688638ef49dd81a94fd74728342a4e5e488ee00733bb267de0ee35956`
   - **Leaf Accounting**: 594 PDF leaves — **586** content leaves transcribed, **8** blank/tissue leaves (`2, 4, 5, 6, 7, 12, 591, 592`), **0** failed leaves.
-  - **Edition Status**: `community` (**88.0 / 100** Rubric Score)
+  - **Edition Status**: `machine_checked` (**100.0 / 100** Rubric Score)
 
   ## 2. Editorial Policy: Presentation vs. Historical Text
 
@@ -353,15 +353,14 @@ editorial_note_markdown: |-
 
   - **Models**: `gemini-3.6-flash` (2 pp.), `gemini-3.8-flash` (584 pp.).
   - **Reader**: Read by gemini-3.8-flash on 584 of 586 pages, gemini-3.6-flash on 2 of 586 pages. Declared reader profile: english_prose (new readings use gemini-3.8-flash, with the book spelling note on prose pages).
-  - **Human Proofing**: 64 replayed correction(s). Automated reading (3 open review items); 23 of 586 pages had flagged passages re-read against the scan; no pages yet checked by a person.
+  - **Human Proofing**: 64 replayed correction(s). Machine-checked; 23 of 586 pages had flagged passages re-read against the scan; no pages yet checked by a person.
 
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
-  - **50 finding(s) across 11 leaf(s)** (pp. 141, 196, 238, 239, 240, 241, 315, 344, 376, 387 (+1 more)): table compositor arithmetic variant.
+  - **29 finding(s) across 7 leaf(s)** (pp. 141, 196, 240, 241, 376, 387, 518): table compositor arithmetic variant.
   - **8 finding(s) across 7 leaf(s)** (pp. 14, 83, 139, 148, 358, 364, 524): rare character.
   - **8 finding(s) across 8 leaf(s)** (pp. 131, 133, 134, 137, 139, 140, 141, 238): table blind total confirmed.
-  - **7 finding(s) across 7 leaf(s)** (pp. 133, 188, 276, 387, 493, 564, 580): attested compositor spelling variants preserved diplomatically from the scan.
-  - **3 finding(s) across 1 leaf(s)** (pp. 344): statistical table columns whose printed total disagrees with the sum of extracted cells above.
+  - **6 finding(s) across 6 leaf(s)** (pp. 133, 188, 276, 387, 493, 564): attested compositor spelling variants preserved diplomatically from the scan.
   - **1 finding(s) across 1 leaf(s)** (pp. 322): attested compositor footnote callout/note variants preserved diplomatically from the scan.
 
   If you spot an error, the scan identified above is the final authority. We would rather be corrected than merely trusted.
@@ -369,4 +368,4 @@ editorial_note_markdown: |-
 
 New Edition, Published under the Authority of His Majesty's Secretary of State for India in Council. Archival scope: spanning 1881-1908; covering All-India; focusing on administration, public finance, land revenue, taxation opium salt, public works. Original imprint: Oxford: Clarendon Press (1907).
 
-Digitized from Internet Archive copy [`imperialgazette04hunt`](https://archive.org/details/imperialgazette04hunt) using Akshara's v6 archival compiler (Gemini 3.8 Flash; Rubric score **88.0/100**, `community`). Historical orthography, nineteenth-century diacritics, footnotes (218), and statistical tables (60) are preserved faithfully from the source camera scans.
+Digitized from Internet Archive copy [`imperialgazette04hunt`](https://archive.org/details/imperialgazette04hunt) using Akshara's v6 archival compiler (Gemini 3.8 Flash; Rubric score **100.0/100**, `machine_checked`). Historical orthography, nineteenth-century diacritics, footnotes (218), and statistical tables (60) are preserved faithfully from the source camera scans.

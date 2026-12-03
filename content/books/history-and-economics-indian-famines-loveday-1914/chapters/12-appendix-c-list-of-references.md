@@ -1,5 +1,5 @@
 ---
-title: "APPENDIX C: LIST OF REFERENCES"
+title: "Appendix C: List of References"
 chapter_number: "APP. C"
 section_kind: "appendix"
 weight: 12
@@ -12,7 +12,7 @@ footnotes_count: 1
 tables_count: 5
 book_id: "history-and-economics-indian-famines-loveday-1914"
 archive_id: "historyeconomics00loveuoft"
-edition_tier: "community"
+edition_tier: "machine_checked"
 edition_generation: "v6"
 proofing_base_url: "https://proof.akshara.ink"
 proofing_url: "https://proof.akshara.ink/#desk/history-and-economics-indian-famines-loveday-1914/170"

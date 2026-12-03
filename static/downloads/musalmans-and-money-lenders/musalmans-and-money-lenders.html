@@ -13,7 +13,7 @@
 :root{--paper:#fdfcf9;--ink:#1d1b18;--ink2:#5d574f;--ink3:#8d857a;--rule:#dcd6ca;--accent:#6d2a2a;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--paper:#191816;--ink:#e6e1d8;--ink2:#b0a99d;--ink3:#857e73;--rule:#3a3631;--accent:#d9a3a3}}
 html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}
-body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Gujarati", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
+body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Gujarati", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
   font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal;hyphens:auto;hanging-punctuation:first allow-end}
 main,header.book{max-width:33em;margin:0 auto;padding:0 1.25rem;position:relative}
 a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:.18em}a:hover{text-decoration-color:var(--accent)}
@@ -42,7 +42,7 @@ h3{font-weight:400;font-size:1em;text-align:center;letter-spacing:.06em;margin:2
 main p{margin:0;text-align:left}
 main p+p{text-indent:1.15em}
 p.imprint{text-align:center;text-indent:0!important}
-.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.05em}
+.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.03em}
 .unclear{border-bottom:1px dashed var(--accent);background:rgba(110,36,43,.06)}
 b,strong{font-weight:700}
 blockquote{margin:1em 0 1em 1.4em;font-size:.95em}
@@ -54,7 +54,15 @@ blockquote.epi{margin:0 0 2em;color:var(--ink2)}
 .stanza .sn{display:block;font-size:.78em;color:var(--ink3);margin-bottom:.35em;letter-spacing:.04em}
 .stanza+p,h3+p,blockquote+p,.table-wrap+p,figure+p{text-indent:0!important}
 p.li{padding-left:1.4em;text-indent:-1.4em!important;margin:.3em 0}
+p.glossary-entry{padding-left:1.4em;text-indent:-1.4em!important;margin:.22em 0;break-inside:avoid}
+.frontmatter-monument{padding-top:1.5em;text-align:center}
+.frontmatter-monument p,.frontmatter-monument h3{text-align:center;text-indent:0!important;margin:.45em 0}
 p.toc{padding-left:1.5em;text-indent:-1.5em!important;font-size:.92em;margin:.15em 0}
+p.toc-linked{display:flex;align-items:baseline;gap:.4em;padding-left:0;text-indent:0!important;font-size:.92em;margin:.2em 0}
+p.toc-linked .toc-leader{flex:1 1 1.4em;border-bottom:1px dotted var(--rule);margin:0 .15em;transform:translateY(-.2em)}
+p.toc-linked .toc-pg{flex:none;font-variant-numeric:lining-nums tabular-nums;text-decoration:none}
+p.toc-linked .toc-pg:hover{text-decoration:underline}
+p.toc-col-head{text-align:right;font-size:.76em;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);padding-left:0;text-indent:0!important}
 ul.index{list-style:none;padding:0;margin:0;font-size:.9em;columns:2 14em;column-gap:2em}
 ul.index li{padding-left:1.2em;text-indent:-1.2em;margin:0 0 .15em;break-inside:avoid}
 ul.index-sub{list-style:none;padding:0 0 0 1.1em;margin:.08em 0 .12em;text-indent:0}
@@ -110,7 +118,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </header>
 <main>
 <section class="about" aria-label="About this edition"><h2>About Akshara</h2><p>Akshara is a library of India’s public-domain books, set again with care so that anyone may read, study and reuse them freely. Each book is read from photographs of a printed copy, checked against those photographs, and published as web pages, EPUB, PDF, plain text and data, with every page linked to its photograph.</p><p>The book itself is in the public domain. This edition is free to copy, share, adapt and reuse for any purpose, commercial included, as long as you credit Akshara: the transcription and its setting are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. More books, and a way to report an error or help check a page, are at <a href="https://akshara.ink">akshara.ink</a>.</p><h2>The source</h2><p>This text was read from photographs of the copy of the 1886 edition held by Cornell University Library, made available by the <a href="https://archive.org/">Internet Archive</a>, without whose care for old books this edition could not exist.</p><p>The book was scanned on 7 May 2008, at 300 pixels to the inch, with support from MSN. Turn its pages: <a href="https://archive.org/details/cu31924013743848">archive.org/details/cu31924013743848</a>.</p><p>Read by machine and checked against the photographs by program; some passages still wait for a reader to check them against the scan. The numbers in the margin are the pages of the printed book, for citing. This book online: <a href="https://akshara.ink/books/musalmans-and-money-lenders/">akshara.ink/books/musalmans-and-money-lenders</a>.</p><p>Our copy of the scan: SHA-256 791a2265304f982d994bd806308ede576db21c115b3b0273e61abb5a387ea7c0.</p></section>
-<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2><ol><li><span class="lb"></span><a href="#01-index-to-contents">Index to Contents</a></li><li><span class="lb">CHAPTER I</span><a href="#02-chapter-i-a-general-description-of-the-punjab">A General Description of the Punjab</a></li><li><span class="lb">CHAPTER II</span><a href="#03-chapter-ii-historical-and-fiscal-retrospect">Historical and Fiscal Retrospect</a></li><li><span class="lb">CHAPTER III</span><a href="#04-chapter-iii-the-people">The People</a></li><li><span class="lb">CHAPTER IV</span><a href="#05-chapter-iv-the-musalman-tribes-of-the-western-punjab">the musalman tribes of the western punjab </a></li><li><span class="lb">CHAPTER V</span><a href="#06-chapter-v-hindus-and-sikhs-of-the-western-division-and-their-">Hindus and Sikhs of the Western Division, and Their Occupations</a></li><li><span class="lb">CHAPTER VI</span><a href="#07-chapter-vi-the-revenue-system-in-the-punjab-before-and-since-">The Revenue System in the Punjab Before and Since Annexation Contrasted</a></li><li><span class="lb">CHAPTER VII</span><a href="#08-chapter-vii-agricultural-indebtedness-throughout-india-and-re">Agricultural Indebtedness Throughout India and Relief Acts</a></li><li><span class="lb">CHAPTER VIII</span><a href="#09-chapter-viii-present-condition-of-the-musalman-agriculturists">present condition of the musalman agriculturists of the western punjab</a></li><li><span class="lb">CHAPTER IX</span><a href="#10-chapter-ix-restriction-on-free-trade-in-land-necessary">Restriction on Free Trade in Land Necessary</a></li><li><span class="lb">CHAPTER X</span><a href="#11-chapter-x-restrictions-on-the-free-transfer-of-land">restrictions on the free transfer of land</a></li><li><span class="lb">CHAPTER XI</span><a href="#12-chapter-xi-reform-in-our-land-revenue-system-in-rainless-trac">Reform in Our Land Revenue System in Rainless Tracts</a></li><li><span class="lb">CHAPTER XII</span><a href="#13-chapter-xii-civil-justice-for-agriculturists">Civil Justice for Agriculturists</a></li><li><span class="lb">CHAPTER XIII</span><a href="#14-chapter-xiii-reforms-in-civil-law-and-procedure">Reforms in Civil Law and Procedure</a></li><li><span class="lb"></span><a href="#15-appendix-a-present-condition-of-the-peasantry-in-the-eight-di">Appendix A: Present Condition of the Peasantry in the Eight Districts of the South-western Plain</a></li><li><span class="lb"></span><a href="#16-appendix-b-present-condition-of-the-peasantry-in-the-six-dist">APPENDIX B: Present Condition of the Peasantry in the Six Districts of the Northern Table-Land and in the Adjoining District of</a></li><li><span class="lb"></span><a href="#17-appendix-c">Appendix C.</a></li><li><span class="lb"></span><a href="#18-appendix-d-the-famine-commission-on-relative-advantages-of-fi">Appendix D: the Famine Commission on Relative Advantages of Fixity and Elasticity of Demand</a></li><li><span class="lb"></span><a href="#19-appendix-e-extracts-from-mr-a-p-howell-s-paper-legislation-in">Appendix E: Extracts from MR. A. P. Howell’s Paper “Legislation in India,” in the “Calcutta Review” of April, 1886</a></li><li><span class="lb"></span><a href="#20-appendix-f-extract-from-a-judgment-by-the-high-court-n-w-p-wi">Appendix F: Extract from a Judgment by the High Court, N.-W. P., with Comments Thereon in an Editorial Note in the &quot;Pioneer,&quot;</a></li><li><span class="lb"></span><a href="#21-appendix-g-suggestions-for-an-insolvency-law-for-rural-india">Appendix G: Suggestions for an Insolvency Law for Rural India</a></li><li><span class="lb"></span><a href="#22-appendix-h-rules-in-the-matter-of-attachment-of-agricultural-">Appendix H: Rules in the Matter of Attachment of Agricultural Produce in Decrees for Debt in the Kapurthala State</a></li></ol></nav>
+<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2><ol><li><span class="lb"></span><a href="#01-index-to-contents">Index to Contents</a></li><li><span class="lb">Chapter I</span><a href="#02-chapter-i-a-general-description-of-the-punjab">A General Description of the Punjab</a></li><li><span class="lb">Chapter II</span><a href="#03-chapter-ii-historical-and-fiscal-retrospect">Historical and Fiscal Retrospect</a></li><li><span class="lb">Chapter III</span><a href="#04-chapter-iii-the-people">The People</a></li><li><span class="lb">Chapter IV</span><a href="#05-chapter-iv-the-musalman-tribes-of-the-western-punjab">the musalman tribes of the western punjab </a></li><li><span class="lb">Chapter V</span><a href="#06-chapter-v-hindus-and-sikhs-of-the-western-division-and-their-">Hindus and Sikhs of the Western Division, and Their Occupations</a></li><li><span class="lb">Chapter VI</span><a href="#07-chapter-vi-the-revenue-system-in-the-punjab-before-and-since-">The Revenue System in the Punjab Before and Since Annexation Contrasted</a></li><li><span class="lb">Chapter VII</span><a href="#08-chapter-vii-agricultural-indebtedness-throughout-india-and-re">Agricultural Indebtedness Throughout India and Relief Acts</a></li><li><span class="lb">Chapter VIII</span><a href="#09-chapter-viii-present-condition-of-the-musalman-agriculturists">present condition of the musalman agriculturists of the western punjab</a></li><li><span class="lb">Chapter IX</span><a href="#10-chapter-ix-restriction-on-free-trade-in-land-necessary">Restriction on Free Trade in Land Necessary</a></li><li><span class="lb">Chapter X</span><a href="#11-chapter-x-restrictions-on-the-free-transfer-of-land">restrictions on the free transfer of land</a></li><li><span class="lb">Chapter XI</span><a href="#12-chapter-xi-reform-in-our-land-revenue-system-in-rainless-trac">Reform in Our Land Revenue System in Rainless Tracts</a></li><li><span class="lb">Chapter XII</span><a href="#13-chapter-xii-civil-justice-for-agriculturists">Civil Justice for Agriculturists</a></li><li><span class="lb">Chapter XIII</span><a href="#14-chapter-xiii-reforms-in-civil-law-and-procedure">Reforms in Civil Law and Procedure</a></li><li><span class="lb"></span><a href="#15-appendix-a-present-condition-of-the-peasantry-in-the-eight-di">Appendix A: Present Condition of the Peasantry in the Eight Districts of the South-western Plain</a></li><li><span class="lb"></span><a href="#16-appendix-b-present-condition-of-the-peasantry-in-the-six-dist">APPENDIX B: Present Condition of the Peasantry in the Six Districts of the Northern Table-Land and in the Adjoining District of</a></li><li><span class="lb"></span><a href="#17-appendix-c">Appendix C.</a></li><li><span class="lb"></span><a href="#18-appendix-d-the-famine-commission-on-relative-advantages-of-fi">Appendix D: the Famine Commission on Relative Advantages of Fixity and Elasticity of Demand</a></li><li><span class="lb"></span><a href="#19-appendix-e-extracts-from-mr-a-p-howell-s-paper-legislation-in">Appendix E: Extracts from MR. A. P. Howell’s Paper “Legislation in India,” in the “Calcutta Review” of April, 1886</a></li><li><span class="lb"></span><a href="#20-appendix-f-extract-from-a-judgment-by-the-high-court-n-w-p-wi">Appendix F: Extract from a Judgment by the High Court, N.-W. P., with Comments Thereon in an Editorial Note in the &quot;Pioneer,&quot;</a></li><li><span class="lb"></span><a href="#21-appendix-g-suggestions-for-an-insolvency-law-for-rural-india">Appendix G: Suggestions for an Insolvency Law for Rural India</a></li><li><span class="lb"></span><a href="#22-appendix-h-rules-in-the-matter-of-attachment-of-agricultural-">Appendix H: Rules in the Matter of Attachment of Agricultural Produce in Decrees for Debt in the Kapurthala State</a></li></ol></nav>
 <section class="chapter" id="01-index-to-contents" aria-labelledby="01-index-to-contents-h">
 <header>
 <h2 id="01-index-to-contents-h">Index to Contents</h2></header>
@@ -126,41 +134,40 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <p class="imprint">MDCCCLXXXVI.</p>
 <p class="imprint"><span id="page-6" class="pga"></span><span id="01-index-to-contents-p6" class="pg pb" data-n="6" title="Page 6 of the printed book"></span><span class="sca">PRINTED AT THE PIONEER PRESS, ALLAHABAD.</span></p>
 <h3><span id="page-7" class="pga"></span><span id="01-index-to-contents-pi" class="pg pb" data-n="i" title="Page i of the printed book"></span>INDEX TO CONTENTS.</h3>
-<p class="toc"><i>Page.</i></p>
-<p class="toc">Accounts—improvements in ... ... ... ... 149</p>
-<p class="toc">Advances to agriculturists ... ... ... ... 101</p>
-<p class="toc">Agriculturists—condition of Musalman ... ... ... 73–92</p>
-<p class="toc">„ —in Bombay ... ... ... ... 58–64</p>
-<p class="toc">Arains—particulars about ... ... ... ... 32</p>
-<p class="toc">Attachment and sale—rules of, in Kapurthala ... ... 198–199</p>
-<p class="toc">Arbitration ... ... ... ... 77</p>
-<p class="toc">„ —changes proposed in ... ... ... 142</p>
-<p class="toc">Awans—particulars about ... ... ... ... 29</p>
-<p class="toc">Area and population statement ... ... ... 13</p>
-<p class="toc">Bannu district ... ... ... ... 86, 163</p>
-<p class="toc">Biluches—particulars of ... ... ... 22, 23</p>
-<p class="toc">Brahmans— „ „ ... ... ... ... 34</p>
-<p class="toc">Bunniahs— „ „ ... ... ... ... 35–39</p>
-<p class="toc">“Calcutta Review” on Indian legislation ... ... ... 184–190</p>
-<p class="toc">Chief Court on effect of infant marriage ... ... ... 120–121</p>
-<p class="toc">„ „ „ misconception of powers ... ... ... 122</p>
-<p class="toc">„ „ „ presumption of ignorance... ... ... 126--129</p>
-<p class="toc">Census of 1881—figures of ... ... ... 13</p>
-<p class="toc">Central Punjab ... ... ... ... 2</p>
-<p class="toc">„ „ —people of the ... ... ... 14</p>
-<p class="toc">Civil Procedure Code—effect of “may” and “shall” in ... 141</p>
-<p class="toc">„ „ „ —changes wanted in ... ... 139–153</p>
-<p class="toc">Class legislation ... ... ... ... 57</p>
-<p class="toc">Conversion of Hindus to Islam ... ... ... 3, 8</p>
-<p class="toc">Cyclical system ... ... ... ... 110</p>
-<p class="toc">Debt—imprisonment for ... ... ... ... 145, 146</p>
-<p class="toc">Decrees and executions ... ... ... ... 142, 143</p>
-<p class="toc">Dehra-Ghazi-Khan ... ... ... ... 86, 163</p>
-<p class="toc">Dehra-Ismail-Khan ... ... ... ... 86, 164</p>
-<p class="toc">Deccan—agrarian rising in the ... ... ... 69</p>
-<p class="toc">Deccan Ryots’ Act ... ... ... ... 70–71</p>
-<p class="toc">Direct management ... ... ... ... 109–110</p>
-<p class="toc">Diwan Sawan Mall ... ... ... ... 11, 12</p>
+<p class="toc toc-linked"><span class="toc-title">Accounts—improvements in</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-161">149</a></p>
+<p class="toc toc-linked"><span class="toc-title">Advances to agriculturists</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-113">101</a></p>
+<p class="toc toc-linked"><span class="toc-title">Agriculturists—condition of Musalman</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-85">73–92</a></p>
+<p class="toc toc-linked"><span class="toc-title">„ —in Bombay</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-70">58–64</a></p>
+<p class="toc toc-linked"><span class="toc-title">Arains—particulars about</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-44">32</a></p>
+<p class="toc toc-linked"><span class="toc-title">Attachment and sale—rules of, in Kapurthala</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-210">198–199</a></p>
+<p class="toc toc-linked"><span class="toc-title">Arbitration</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-89">77</a></p>
+<p class="toc toc-linked"><span class="toc-title">„ —changes proposed in</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-154">142</a></p>
+<p class="toc toc-linked"><span class="toc-title">Awans—particulars about</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-41">29</a></p>
+<p class="toc toc-linked"><span class="toc-title">Area and population statement</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-25">13</a></p>
+<p class="toc toc-linked"><span class="toc-title">Bannu district</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-98">86, 163</a></p>
+<p class="toc toc-linked"><span class="toc-title">Biluches—particulars of</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-34">22, 23</a></p>
+<p class="toc toc-linked"><span class="toc-title">Brahmans— „ „</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-46">34</a></p>
+<p class="toc toc-linked"><span class="toc-title">Bunniahs— „ „</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-47">35–39</a></p>
+<p class="toc toc-linked"><span class="toc-title">“Calcutta Review” on Indian legislation</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-196">184–190</a></p>
+<p class="toc toc-linked"><span class="toc-title">Chief Court on effect of infant marriage</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-132">120–121</a></p>
+<p class="toc toc-linked"><span class="toc-title">„ „ „ misconception of powers</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-134">122</a></p>
+<p class="toc toc-linked"><span class="toc-title">„ „ „ presumption of ignorance</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-138">126–129</a></p>
+<p class="toc toc-linked"><span class="toc-title">Census of 1881—figures of</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-25">13</a></p>
+<p class="toc toc-linked"><span class="toc-title">Central Punjab</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-14">2</a></p>
+<p class="toc toc-linked"><span class="toc-title">„ „ —people of the</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-26">14</a></p>
+<p class="toc toc-linked"><span class="toc-title">Civil Procedure Code—effect of “may” and “shall” in</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-153">141</a></p>
+<p class="toc toc-linked"><span class="toc-title">„ „ „ —changes wanted in</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-151">139–153</a></p>
+<p class="toc toc-linked"><span class="toc-title">Class legislation</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-69">57</a></p>
+<p class="toc toc-linked"><span class="toc-title">Conversion of Hindus to Islam</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-15">3, 8</a></p>
+<p class="toc toc-linked"><span class="toc-title">Cyclical system</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-122">110</a></p>
+<p class="toc toc-linked"><span class="toc-title">Debt—imprisonment for</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-157">145, 146</a></p>
+<p class="toc toc-linked"><span class="toc-title">Decrees and executions</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-154">142, 143</a></p>
+<p class="toc toc-linked"><span class="toc-title">Dehra-Ghazi-Khan</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-98">86, 163</a></p>
+<p class="toc toc-linked"><span class="toc-title">Dehra-Ismail-Khan</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-98">86, 164</a></p>
+<p class="toc toc-linked"><span class="toc-title">Deccan—agrarian rising in the</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-81">69</a></p>
+<p class="toc toc-linked"><span class="toc-title">Deccan Ryots’ Act</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-82">70–71</a></p>
+<p class="toc toc-linked"><span class="toc-title">Direct management</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-121">109–110</a></p>
+<p class="toc toc-linked"><span class="toc-title">Diwan Sawan Mall</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-23">11, 12</a></p>
 <ul class="index">
 <li><span id="page-8" class="pga"></span><span id="01-index-to-contents-pii" class="pg pb" data-n="ii" title="Page ii of the printed book"></span>Eastern Punjab—inhabitants of the ... <a class="index-folio-link" href="#page-25">13</a></li>
 <li>Education of Musalmans ... <a class="index-folio-link" href="#page-108">96</a></li>
@@ -221,35 +228,35 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <li>Punjab—state of the, before annexation ... ... ... <a class="index-folio-link" href="#page-20">8</a>-<a class="index-folio-link" href="#page-22">10</a>, <a class="index-folio-link" href="#page-54">42</a> ,, —state of the, after annexation ... ... ... <a class="index-folio-link" href="#page-57">45</a>, <a class="index-folio-link" href="#page-58">46</a> ,, —races of the ... ... ... ... <a class="index-folio-link" href="#page-25">13</a>-<a class="index-folio-link" href="#page-53">41</a> ,, —divisions of the Western ... ... ... <a class="index-folio-link" href="#page-14">2</a>-<a class="index-folio-link" href="#page-15">3</a> ,, —colonisation of the ... ... ... ... <a class="index-folio-link" href="#page-19">7</a></li>
 </ul>
 <p><span id="page-10" class="pga"></span><span id="01-index-to-contents-piv" class="pg pb" data-n="iv" title="Page iv of the printed book"></span><i>Page.</i></p>
-<p class="toc">Rajputs—particulars about ... ... ... ... 25, 27</p>
-<p class="toc">Rainfall—rule of ... ... ... ... 89</p>
-<p class="toc">„ —tracts of short ... ... ... ... 108</p>
-<p class="toc">Rawalpindi district ... ... ... ... 172</p>
-<p class="toc">Reforms in land tenure ... ... ... ... 102-105</p>
-<p class="toc">„ „ —native views on ... ... ... 139-140</p>
-<p class="toc">„ „ —direction of ... ... ... 141</p>
-<p class="toc">Relief Acts—agreement in ... ... ... ... 72</p>
-<p class="toc">Registration of bonds ... ... ... ... 150-152</p>
-<p class="toc">Revenue system of Sikhs ... ... ... ... 43-45</p>
-<p class="toc">„ „ introduced by us ... ... ... 46-53</p>
-<p class="toc">„ balances ... ... ... ... 115</p>
-<p class="toc">Settlements—summary ... ... ... ... 47</p>
-<p class="toc">„ —regular ... ... ... ... 48</p>
-<p class="toc">Specific reforms stated ... ... ... ... 144-153</p>
+<p class="toc toc-linked"><span class="toc-title">Rajputs—particulars about</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-37">25, 27</a></p>
+<p class="toc toc-linked"><span class="toc-title">Rainfall—rule of</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-101">89</a></p>
+<p class="toc toc-linked"><span class="toc-title">„ —tracts of short</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-120">108</a></p>
+<p class="toc toc-linked"><span class="toc-title">Rawalpindi district</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-184">172</a></p>
+<p class="toc toc-linked"><span class="toc-title">Reforms in land tenure</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-114">102-105</a></p>
+<p class="toc toc-linked"><span class="toc-title">„ „ —native views on</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-151">139-140</a></p>
+<p class="toc toc-linked"><span class="toc-title">„ „ —direction of</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-153">141</a></p>
+<p class="toc toc-linked"><span class="toc-title">Relief Acts—agreement in</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-84">72</a></p>
+<p class="toc toc-linked"><span class="toc-title">Registration of bonds</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-162">150-152</a></p>
+<p class="toc toc-linked"><span class="toc-title">Revenue system of Sikhs</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-55">43-45</a></p>
+<p class="toc toc-linked"><span class="toc-title">„ „ introduced by us</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-58">46-53</a></p>
+<p class="toc toc-linked"><span class="toc-title">„ balances</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-127">115</a></p>
+<p class="toc toc-linked"><span class="toc-title">Settlements—summary</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-59">47</a></p>
+<p class="toc toc-linked"><span class="toc-title">„ —regular</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-60">48</a></p>
+<p class="toc toc-linked"><span class="toc-title">Specific reforms stated</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-156">144-153</a></p>
 <p class="toc">Sikhs particulars about ... ... ... ... 15, 16, 34</p>
-<p class="toc">Sind landlords ... ... ... ... ... 65, 72</p>
-<p class="toc">South-western plain described... ... ... ... 4</p>
-<p class="toc">Suits--increase in number of ... ... ... ... 75, 76</p>
-<p class="toc">Syads .. ... ... ... ... ... 27-28</p>
-<p class="toc">Tenants and peasant proprietors ... ... ... 55-56</p>
-<p class="toc">Urban population ... ... ... ... 17</p>
-<p class="toc">Ultimate landlord—the State is ... ... ... 45</p>
-<p class="toc">Western Punjab—tribes of the ... ... ... 18</p>
-<p class="toc">Working days in the year ... ... ... ... 135</p>
+<p class="toc toc-linked"><span class="toc-title">Sind landlords</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-77">65, 72</a></p>
+<p class="toc toc-linked"><span class="toc-title">South-western plain described</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-16">4</a></p>
+<p class="toc toc-linked"><span class="toc-title">Suits--increase in number of</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-87">75, 76</a></p>
+<p class="toc toc-linked"><span class="toc-title">Syads</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-39">27-28</a></p>
+<p class="toc toc-linked"><span class="toc-title">Tenants and peasant proprietors</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-67">55-56</a></p>
+<p class="toc toc-linked"><span class="toc-title">Urban population</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-29">17</a></p>
+<p class="toc toc-linked"><span class="toc-title">Ultimate landlord—the State is</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-57">45</a></p>
+<p class="toc toc-linked"><span class="toc-title">Western Punjab—tribes of the</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-30">18</a></p>
+<p class="toc toc-linked"><span class="toc-title">Working days in the year</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-147">135</a></p>
 </section>
 <section class="chapter" id="02-chapter-i-a-general-description-of-the-punjab" aria-labelledby="02-chapter-i-a-general-description-of-the-punjab-h">
 <header>
-<p class="label">CHAPTER I</p>
+<p class="label">Chapter I</p>
 <h2 id="02-chapter-i-a-general-description-of-the-punjab-h">A General Description of the Punjab</h2></header>
 <hr class="orn">
 <h3><span id="page-13" class="pga"></span><span id="02-chapter-i-a-general-description-of-the-punjab-p1" class="pg pb" data-n="1" title="Page 1 of the printed book"></span><span class="sca">MUSALMANS AND MONEY-LENDERS</span>.</h3>
@@ -272,7 +279,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="03-chapter-ii-historical-and-fiscal-retrospect" aria-labelledby="03-chapter-ii-historical-and-fiscal-retrospect-h">
 <header>
-<p class="label">CHAPTER II</p>
+<p class="label">Chapter II</p>
 <h2 id="03-chapter-ii-historical-and-fiscal-retrospect-h">Historical and Fiscal Retrospect</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-19" class="pga"></span><span id="03-chapter-ii-historical-and-fiscal-retrospect-p7" class="pg pb" data-n="7" title="Page 7 of the printed book"></span><span class="sc">Before</span> I attempt to classify, describe, and allocate the races comprising the rural population of the Punjab, but more particularly the dominant Musalman tribes settled west of the Jhelum meridian, I shall devote a few pages to a historical and fiscal retrospect. The state of the country upon annexation will thus be understood.</p>
@@ -288,7 +295,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="04-chapter-iii-the-people" aria-labelledby="04-chapter-iii-the-people-h">
 <header>
-<p class="label">CHAPTER III</p>
+<p class="label">Chapter III</p>
 <h2 id="04-chapter-iii-the-people-h">The People</h2></header>
 <hr class="orn">
 <p class="first"><span id="page-25" class="pga"></span><span id="04-chapter-iii-the-people-p13" class="pg pb" data-n="13" title="Page 13 of the printed book"></span><span class="sc">By the latest</span> census of 1881, the population of the Punjab, exclusive of its dependencies, is 18,850,437. Its distribution is shown in the following statement:—</p>
@@ -314,7 +321,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="05-chapter-iv-the-musalman-tribes-of-the-western-punjab" aria-labelledby="05-chapter-iv-the-musalman-tribes-of-the-western-punjab-h">
 <header>
-<p class="label">CHAPTER IV</p>
+<p class="label">Chapter IV</p>
 <h2 id="05-chapter-iv-the-musalman-tribes-of-the-western-punjab-h">the musalman tribes of the western punjab </h2></header>
 <hr class="orn">
 <p class="first"><span id="page-32" class="pga"></span><span id="05-chapter-iv-the-musalman-tribes-of-the-western-punjab-p20" class="pg pb" data-n="20" title="Page 20 of the printed book"></span><span class="sc">Reverting</span> to the dominant agricultural tribes, the leading characteristics of each will now be described in the order followed in the table given at page 18.<a class="nref" id="05-chapter-iv-the-musalman-tribes-of-the-western-punjab-r1" href="#05-chapter-iv-the-musalman-tribes-of-the-western-punjab-n1" role="doc-noteref">*</a></p>
@@ -354,7 +361,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="06-chapter-v-hindus-and-sikhs-of-the-western-division-and-their-" aria-labelledby="06-chapter-v-hindus-and-sikhs-of-the-western-division-and-their--h">
 <header>
-<p class="label">CHAPTER V</p>
+<p class="label">Chapter V</p>
 <h2 id="06-chapter-v-hindus-and-sikhs-of-the-western-division-and-their--h">Hindus and Sikhs of the Western Division, and Their Occupations</h2></header>
 <hr class="orn">
 <aside class="side" role="note">Urban population.</aside><aside class="side" role="note">Sikhs.</aside><p class="first"><span id="page-46" class="pga"></span><span id="06-chapter-v-hindus-and-sikhs-of-the-western-division-and-their--p34" class="pg pb" data-n="34" title="Page 34 of the printed book"></span><span class="sca">IN</span> addition to the Musalman peasantry, with their dependents and a sprinkling of Sikh and Hindu cultivators, is a large urban and mercantile population, chiefly composed of Hindus. The Sikhs, who only number 73,000, are found in Montgomery and throughout the northern table-land, mostly intermixed with Ghakhars, Gujars, and Moghals, all of whom the Sikh Government systematically suppressed. A large proportion of those so-called Sikhs are not true Jat Sikhs, but Khatri Sikhs, and, as such, more devoted to mercantile pursuits than to farming.</p>
@@ -375,7 +382,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="07-chapter-vi-the-revenue-system-in-the-punjab-before-and-since-" aria-labelledby="07-chapter-vi-the-revenue-system-in-the-punjab-before-and-since--h">
 <header>
-<p class="label">CHAPTER VI</p>
+<p class="label">Chapter VI</p>
 <h2 id="07-chapter-vi-the-revenue-system-in-the-punjab-before-and-since--h">The Revenue System in the Punjab Before and Since Annexation Contrasted</h2></header>
 <hr class="orn">
 <aside class="side" role="note">State of Punjab agriculturists in the eighteenth century.</aside><aside class="side" role="note">Famines.</aside><p class="first"><span id="page-54" class="pga"></span><span id="07-chapter-vi-the-revenue-system-in-the-punjab-before-and-since--p42" class="pg pb" data-n="42" title="Page 42 of the printed book"></span><span class="sc">From</span> the death of the Emperor Aurangzeb (1707) until Maharaja Runjeet Singh had completed the conquest of the Western Punjab (1823), that country was without a central Government. Throughout each domain, the strongest tribe, acting collectively, or moved by some master-spirit of the day, ruled all weaker tribes and castes. The state of society was then what it is now in the independent hills beyond our N.-W. Frontier. Loosely-defined tribal, and even sectional village boundaries were recognised, jealously guarded, and frequently fought over. Within them, according to the ebb and flow of public opinion and private feud, the little entities composing the tribe or community, shifted about, now in friendly union, now in hostile severance. Party strife, however, except amongst Pathans, was never allowed to weaken the tribe collectively, and was always in abeyance against danger from without. The shop-keeping and trading classes pursued their respective avocations, as humble dependents and servants of the strong men of the day. There was little intercourse between tribe and tribe. Such a state of things conduced rather to strengthen than to subvert local self-Government throughout tribal domains. Population was thin, hence there was plenty of land for all. The fights and squabbles of rude agricultural tribes never caused much bloodshed. At most the want of a strong central control rather checked increase than diminished numbers. What decimated the <span id="page-55" class="pga"></span><span id="07-chapter-vi-the-revenue-system-in-the-punjab-before-and-since--p43" class="pg" data-n="43" title="Page 43 of the printed book"></span> population from time to time and wiped out villages— the remnants being dispersed and absorbed by those which had suffered less—were famine, and pestilence which sometimes follows in the wake of famine. In 1783 the Punjab was visited by a famine, which must have killed a quarter of its population and half the cattle in it. Half the deserted village sites in the country are traceable to it. Again, in 1812 and in 1833, the Punjab suffered terribly from famine. There were no roads and few canals in those days, and the cultivated area was small: hence the failure of the spring crop in any tract caused food-grains to rise to famine prices. But when the drought was so prolonged that the cattle died from starvation, the inhabitants either died too or dispersed, and their old village site fell into ruins and knew them no more.</p>
@@ -400,7 +407,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="08-chapter-vii-agricultural-indebtedness-throughout-india-and-re" aria-labelledby="08-chapter-vii-agricultural-indebtedness-throughout-india-and-re-h">
 <header>
-<p class="label">CHAPTER VII</p>
+<p class="label">Chapter VII</p>
 <h2 id="08-chapter-vii-agricultural-indebtedness-throughout-india-and-re-h">Agricultural Indebtedness Throughout India and Relief Acts</h2></header>
 <hr class="orn">
 <aside class="side" role="note">Who are the “people of India?”</aside><p class="first"><span id="page-66" class="pga"></span><span id="08-chapter-vii-agricultural-indebtedness-throughout-india-and-re-p54" class="pg pb" data-n="54" title="Page 54 of the printed book"></span><span class="sca">THE</span> “people of India” are the dumb toiling millions of peasants inhabiting the villages, hamlets, and scattered homesteads of the land. The town-bred exotics who are annually forced through in our educational hot-houses, and glibly mouth the phrase, whilst posing as representatives of that people, have less claim to the title than the puny operatives of our manufacturing towns have of being typical specimens of John Bull.</p>
@@ -471,7 +478,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="09-chapter-viii-present-condition-of-the-musalman-agriculturists" aria-labelledby="09-chapter-viii-present-condition-of-the-musalman-agriculturists-h">
 <header>
-<p class="label">CHAPTER VIII</p>
+<p class="label">Chapter VIII</p>
 <h2 id="09-chapter-viii-present-condition-of-the-musalman-agriculturists-h">present condition of the musalman agriculturists of the western punjab</h2></header>
 <hr class="orn">
 <aside class="side" role="note">Recapitulation.</aside><p class="first"><span id="page-85" class="pga"></span><span id="09-chapter-viii-present-condition-of-the-musalman-agriculturists-p73" class="pg pb" data-n="73" title="Page 73 of the printed book"></span><span class="sc">The</span> Punjab was annexed in 1849. The Mahomedan tribes occupying its western half were then collectively, each within their own domain, owners and cultivators of the soil. No sanction existing to enable a money-lender to hold land, the limit of an individual cultivator’s credit was his willingness to surrender the surplus of a good crop to his creditor. The revenue system of the Sikh Government was to take in kind as much of each crop as it could safely obtain without causing insurrection or discouraging cultivation. Thus the opportunity presented, in 1849, for introducing the best possible revenue and land laws into a newlyconquered country, was unique. The early administrators of the Punjab had practically a <i>tabula rasa</i> to work upon.</p>
@@ -531,7 +538,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="10-chapter-ix-restriction-on-free-trade-in-land-necessary" aria-labelledby="10-chapter-ix-restriction-on-free-trade-in-land-necessary-h">
 <header>
-<p class="label">CHAPTER IX</p>
+<p class="label">Chapter IX</p>
 <h2 id="10-chapter-ix-restriction-on-free-trade-in-land-necessary-h">Restriction on Free Trade in Land Necessary</h2></header>
 <hr class="orn">
 <aside class="side" role="note">Statistics of land alienated to money-lenders still imperfect.</aside><p class="first"><span id="page-105" class="pga"></span><span id="10-chapter-ix-restriction-on-free-trade-in-land-necessary-p93" class="pg pb" data-n="93" title="Page 93 of the printed book"></span><span class="sc">Fifteen</span> years ago, when reviewing the Revenue Report of the Punjab for 1871-72, the Lieutenant-Governor remarked:— “There do not appear to be any statistics available for showing the amount of land which generally, since annexation, or during any particular year, has been sold or mortgaged to money-lenders by zemindars.” Some figures having been prepared, the Lieutenant-Governor in the following year “resolved” that they were “indicative of remarkable prosperity and a very moderate land revenue assessment.” Since that year first regular settlements and the revisions of such settlements earlier made, have been completed or are in progress in 22 <a class="nref" id="10-chapter-ix-restriction-on-free-trade-in-land-necessary-r1" href="#10-chapter-ix-restriction-on-free-trade-in-land-necessary-n1" role="doc-noteref">*</a> districts, and efforts have been made to obtain reliable statistics as to transfers of rights in land, but with small success; for, writing on December 24th, 1885, the Lieutenant-Governor, reviewing the Revenue Report for 1884-85, remarked that such returns were still admittedly defective and uncertain in meaning. <a class="nref" id="10-chapter-ix-restriction-on-free-trade-in-land-necessary-r2" href="#10-chapter-ix-restriction-on-free-trade-in-land-necessary-n2" role="doc-noteref">†</a> He then proposes <span id="page-106" class="pga"></span><span id="10-chapter-ix-restriction-on-free-trade-in-land-necessary-p94" class="pg" data-n="94" title="Page 94 of the printed book"></span> that typical villages should be selected, and the history of transfers worked out in them, so that by the “patient study of particular instances,” Government “may be enabled to generalize with confidence on a wider field.”</p>
@@ -553,7 +560,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="11-chapter-x-restrictions-on-the-free-transfer-of-land" aria-labelledby="11-chapter-x-restrictions-on-the-free-transfer-of-land-h">
 <header>
-<p class="label">CHAPTER X</p>
+<p class="label">Chapter X</p>
 <h2 id="11-chapter-x-restrictions-on-the-free-transfer-of-land-h">restrictions on the free transfer of land</h2></header>
 <hr class="orn">
 <h3><span id="page-111" class="pga"></span><span id="11-chapter-x-restrictions-on-the-free-transfer-of-land-p99" class="pg pb" data-n="99" title="Page 99 of the printed book"></span>I.—<i>Land Tenure.</i></h3>
@@ -572,7 +579,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="12-chapter-xi-reform-in-our-land-revenue-system-in-rainless-trac" aria-labelledby="12-chapter-xi-reform-in-our-land-revenue-system-in-rainless-trac-h">
 <header>
-<p class="label">CHAPTER XI</p>
+<p class="label">Chapter XI</p>
 <h2 id="12-chapter-xi-reform-in-our-land-revenue-system-in-rainless-trac-h">Reform in Our Land Revenue System in Rainless Tracts</h2></header>
 <hr class="orn">
 <h3><span id="page-118" class="pga"></span><span id="12-chapter-xi-reform-in-our-land-revenue-system-in-rainless-trac-p106" class="pg pb" data-n="106" title="Page 106 of the printed book"></span>2.—<i>Land Revenue System.</i></h3>
@@ -598,7 +605,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="13-chapter-xii-civil-justice-for-agriculturists" aria-labelledby="13-chapter-xii-civil-justice-for-agriculturists-h">
 <header>
-<p class="label">CHAPTER XII</p>
+<p class="label">Chapter XII</p>
 <h2 id="13-chapter-xii-civil-justice-for-agriculturists-h">Civil Justice for Agriculturists</h2></header>
 <hr class="orn">
 <aside class="side" role="note">The “patriarchal system” of administration.</aside><p class="first"><span id="page-128" class="pga"></span><span id="13-chapter-xii-civil-justice-for-agriculturists-p116" class="pg pb" data-n="116" title="Page 116 of the printed book"></span><span class="sc">For</span> the first 17 years of its existence as a British Province, what has been aptly called “the patriarchal system” of administration obtained in the Punjab. Under it each District Officer was a little king within the limits of his jurisdiction, and was affectionately called by the people their “father and mother” (<i>ma-bap</i>). In order to temper his autocratic power and secure reasonable uniformity in the dispensation of civil justice, a collection of rules, which soon acquired the name of the “Punjab Civil Code,” was prepared in 1853, under the auspices of the Lieutenant-Governor, and circulated as a manual for information and guidance. Being lucid, simple, and suited to the circumstances of the people, they soon acquired the force of law. In rural tracts they answered their purpose admirably. But in towns, as commerce expanded and business relationships became more complex, occasions arose when less individual latitude and more direction were required.</p>
@@ -650,7 +657,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="14-chapter-xiii-reforms-in-civil-law-and-procedure" aria-labelledby="14-chapter-xiii-reforms-in-civil-law-and-procedure-h">
 <header>
-<p class="label">CHAPTER XIII</p>
+<p class="label">Chapter XIII</p>
 <h2 id="14-chapter-xiii-reforms-in-civil-law-and-procedure-h">Reforms in Civil Law and Procedure</h2></header>
 <hr class="orn">
 <h3><span id="page-151" class="pga"></span><span id="14-chapter-xiii-reforms-in-civil-law-and-procedure-p139" class="pg pb" data-n="139" title="Page 139 of the printed book"></span>3.—<i>Civil Law and Procedure</i>. 4.—<i>Specific Miscellaneous Reforms.</i></h3>

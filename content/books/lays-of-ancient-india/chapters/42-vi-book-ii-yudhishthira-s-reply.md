@@ -1,5 +1,5 @@
 ---
-title: "VI. Book II. Yudhishthira’s Reply"
+title: "Book II. Yudhishthira’s Reply"
 chapter_number: "41"
 section_kind: "chapter"
 weight: 41
@@ -20,7 +20,7 @@ prev: "/books/lays-of-ancient-india/chapters/41-vi-book-i-draupadi-s-remonstranc
 next: "/books/lays-of-ancient-india/chapters/43-vi-book-iii-vyasa-s-instructions/"
 ---
 
-<div class="page-rail-marker" id="page-176"><button type="button" class="folio-trigger" data-page="176" data-folio="138" data-scan="https://archive.org/download/laysofancientind00dutt/page/n175_w1400.jpg" aria-label="Inspect scan for page 138">[p. 138]</button></div><h2 class="sec-h1">BOOK II.</h2><h3 class="sec-h2"><em>YUDHISHTHIRA’S REPLY.</em></h3><div class="prose-unit"><div class="verse-stanza"><span class="line"><span class="sc">LISTENING</span> to her speech so noble,—</span><br>
+<div class="page-rail-marker" id="page-176"><button type="button" class="folio-trigger" data-page="176" data-folio="138" data-scan="https://archive.org/download/laysofancientind00dutt/page/n175_w1400.jpg" aria-label="Inspect scan for page 138">[p. 138]</button></div><h2 class="sec-h1">BOOK II.</h2><h3 class="sec-h2"><em>YUDHISHTHIRA’S REPLY.</em></h3><div class="prose-unit"><div class="verse-stanza"><span class="line"><span class="sca">LISTENING</span> to her speech so noble,—</span><br>
 <span class="line">Speech with force and sweetness graced,</span><br>
 <span class="line">Bhîma thus with words of wisdom</span><br>
 <span class="line">Virtuous Yudhishthir addressed. (1)</span></div></div><div class="prose-unit"><div class="verse-stanza"><span class="line">“Pleading with her eyes so gentle,</span><br>

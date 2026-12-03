@@ -131,7 +131,7 @@ Thus six years after the Tea Committee was originally formed and experiments com
 [^sec-02-fn-005]: (5) Letpet Tea.
 [^sec-02-fn-006]: (6) Letter from the Tea Committee to the Government of India, 24th December 1834.
 [^sec-02-fn-007]: (7) *Calcutta Courier*, September 14, 1835.
-[^sec-02-fn-008]: (8) To Mr. Gordon, as Secretary of the Tea Committee on 8rd February 1835.
+- **(8)** To Mr. Gordon, as Secretary of the Tea Committee on 8rd February 1835.
 [^sec-02-fn-009]: (9) *Englishman*, 1st September 1835.
 [^sec-02-fn-010]: (10) Transaction of Agri-Horticultural Society of India, Vol. V, 1837-38.
 [^sec-02-fn-011]: (11) Transaction of Agri-Horticultural Society of India, Vol. IV, 1837.

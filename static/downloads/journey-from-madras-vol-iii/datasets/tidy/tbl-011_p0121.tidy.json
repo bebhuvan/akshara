@@ -48,7 +48,7 @@
     "column_index": 4,
     "column_header": "Measurement. :: Acres. dec.",
     "raw_text": "131,0727",
-    "value_numeric": 1310727.0,
+    "value_numeric": 131.0727,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -120,7 +120,7 @@
     "column_index": 8,
     "column_header": "Seed rough rice. :: For One Acre. :: Bush. dec.",
     "raw_text": "1,3580",
-    "value_numeric": 13580.0,
+    "value_numeric": 1.358,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -336,7 +336,7 @@
     "column_index": 4,
     "column_header": "Measurement. :: Acres. dec.",
     "raw_text": "498,2333",
-    "value_numeric": 4982333.0,
+    "value_numeric": 498.2333,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -408,7 +408,7 @@
     "column_index": 8,
     "column_header": "Seed rough rice. :: For One Acre. :: Bush. dec.",
     "raw_text": "0,9345",
-    "value_numeric": 9345.0,
+    "value_numeric": 0.9345,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -624,7 +624,7 @@
     "column_index": 4,
     "column_header": "Measurement. :: Acres. dec.",
     "raw_text": "26,5564",
-    "value_numeric": 265564.0,
+    "value_numeric": 26.5564,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -678,7 +678,7 @@
     "column_index": 7,
     "column_header": "Seed rough rice. :: Total. :: Bush dec.",
     "raw_text": "34,4276",
-    "value_numeric": 344276.0,
+    "value_numeric": 34.4276,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -696,7 +696,7 @@
     "column_index": 8,
     "column_header": "Seed rough rice. :: For One Acre. :: Bush. dec.",
     "raw_text": "1,2964",
-    "value_numeric": 12964.0,
+    "value_numeric": 1.2964,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -912,7 +912,7 @@
     "column_index": 4,
     "column_header": "Measurement. :: Acres. dec.",
     "raw_text": "37,6727",
-    "value_numeric": 376727.0,
+    "value_numeric": 37.6727,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1200,7 +1200,7 @@
     "column_index": 4,
     "column_header": "Measurement. :: Acres. dec.",
     "raw_text": "61,0243",
-    "value_numeric": 610243.0,
+    "value_numeric": 61.0243,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1488,7 +1488,7 @@
     "column_index": 4,
     "column_header": "Measurement. :: Acres. dec.",
     "raw_text": "11,9955",
-    "value_numeric": 119955.0,
+    "value_numeric": 11.9955,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1542,7 +1542,7 @@
     "column_index": 7,
     "column_header": "Seed rough rice. :: Total. :: Bush dec.",
     "raw_text": "24,1728",
-    "value_numeric": 241728.0,
+    "value_numeric": 24.1728,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1776,7 +1776,7 @@
     "column_index": 4,
     "column_header": "Measurement. :: Acres. dec.",
     "raw_text": "6,8204",
-    "value_numeric": 68204.0,
+    "value_numeric": 6.8204,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1830,7 +1830,7 @@
     "column_index": 7,
     "column_header": "Seed rough rice. :: Total. :: Bush dec.",
     "raw_text": "7,5691",
-    "value_numeric": 75691.0,
+    "value_numeric": 7.5691,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false

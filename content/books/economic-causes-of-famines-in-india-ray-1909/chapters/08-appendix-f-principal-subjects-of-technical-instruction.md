@@ -1,5 +1,5 @@
 ---
-title: "APPENDIX F: Principal Subjects of Technical Instruction."
+title: "APPENDIX F: Principal Subjects of Technical Instruction"
 chapter_number: "APP. F"
 section_kind: "appendix"
 weight: 8

@@ -1,5 +1,5 @@
 ---
-title: "V.3. Muktâlatâ, Princess of Ceylon"
+title: "Muktâlatâ, Princess of Ceylon"
 chapter_number: "38"
 section_kind: "chapter"
 weight: 38
@@ -20,7 +20,7 @@ prev: "/books/lays-of-ancient-india/chapters/38-v-2-the-conquests-of-raghu/"
 next: "/books/lays-of-ancient-india/chapters/40-part-vi-the-hunter-and-the-hero-introduction/"
 ---
 
-<div class="page-rail-marker" id="page-156"><button type="button" class="folio-trigger" data-page="156" data-folio="118" data-scan="https://archive.org/download/laysofancientind00dutt/page/n155_w1400.jpg" aria-label="Inspect scan for page 118">[p. 118]</button></div><div class="prose-unit"><p class="prose-p">Kshemendra is a voluminous but not a great poet, and flourished in Kashmir in the eleventh century after Christ. His versification is fluent and graceful, and he seems to have condensed all that was best in older Sanscrit literature—poetry, rhetoric, tales, and fiction—into compact readable works. Buddhist stories too did not come amiss to him, and in his <em>Kalpalatâ</em> he gives us 108 Buddhist tales, one of which is given below. This work, <em>Kalpalatâ</em>, like most other Buddhist works, was lost in India, but my respected friend, Mr. Sarat Chandra Das, has during his journeys in Thibet recovered a copy of the work with a Thibetan translation, which is being published now by the Asiatic Society of Bengal.</p></div><div class="prose-unit"><div class="verse-stanza"><span class="stanza-no">1.</span><br>
+<div class="page-rail-marker" id="page-156"><button type="button" class="folio-trigger" data-page="156" data-folio="118" data-scan="https://archive.org/download/laysofancientind00dutt/page/n155_w1400.jpg" aria-label="Inspect scan for page 118">[p. 118]</button></div><div class="prose-unit"><p class="prose-p prose-opening"><span class="sc">Kshemendra is a</span> voluminous but not a great poet, and flourished in Kashmir in the eleventh century after Christ. His versification is fluent and graceful, and he seems to have condensed all that was best in older Sanscrit literature—poetry, rhetoric, tales, and fiction—into compact readable works. Buddhist stories too did not come amiss to him, and in his <em>Kalpalatâ</em> he gives us 108 Buddhist tales, one of which is given below. This work, <em>Kalpalatâ</em>, like most other Buddhist works, was lost in India, but my respected friend, Mr. Sarat Chandra Das, has during his journeys in Thibet recovered a copy of the work with a Thibetan translation, which is being published now by the Asiatic Society of Bengal.</p></div><div class="prose-unit"><div class="verse-stanza"><span class="stanza-no">1.</span><br>
 <span class="line"><span class="sc">Like</span> the bright moon’s golden crescent,</span><br>
 <span class="line">Rising from the milky sea,</span><br>
 <span class="line">She was born with heavenly beauty</span><br>

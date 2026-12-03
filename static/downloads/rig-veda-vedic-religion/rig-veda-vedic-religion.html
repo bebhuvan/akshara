@@ -13,7 +13,7 @@
 :root{--paper:#fdfcf9;--ink:#1d1b18;--ink2:#5d574f;--ink3:#8d857a;--rule:#dcd6ca;--accent:#6d2a2a;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--paper:#191816;--ink:#e6e1d8;--ink2:#b0a99d;--ink3:#857e73;--rule:#3a3631;--accent:#d9a3a3}}
 html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}
-body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Gujarati", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
+body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Gujarati", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
   font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal;hyphens:auto;hanging-punctuation:first allow-end}
 main,header.book{max-width:33em;margin:0 auto;padding:0 1.25rem;position:relative}
 a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:.18em}a:hover{text-decoration-color:var(--accent)}
@@ -42,7 +42,8 @@ h3{font-weight:400;font-size:1em;text-align:center;letter-spacing:.06em;margin:2
 main p{margin:0;text-align:left}
 main p+p{text-indent:1.15em}
 p.imprint{text-align:center;text-indent:0!important}
-.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.05em}
+.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.03em}
+.unclear{border-bottom:1px dashed var(--accent);background:rgba(110,36,43,.06)}
 b,strong{font-weight:700}
 blockquote{margin:1em 0 1em 1.4em;font-size:.95em}
 blockquote p{text-indent:0!important}
@@ -53,7 +54,15 @@ blockquote.epi{margin:0 0 2em;color:var(--ink2)}
 .stanza .sn{display:block;font-size:.78em;color:var(--ink3);margin-bottom:.35em;letter-spacing:.04em}
 .stanza+p,h3+p,blockquote+p,.table-wrap+p,figure+p{text-indent:0!important}
 p.li{padding-left:1.4em;text-indent:-1.4em!important;margin:.3em 0}
+p.glossary-entry{padding-left:1.4em;text-indent:-1.4em!important;margin:.22em 0;break-inside:avoid}
+.frontmatter-monument{padding-top:1.5em;text-align:center}
+.frontmatter-monument p,.frontmatter-monument h3{text-align:center;text-indent:0!important;margin:.45em 0}
 p.toc{padding-left:1.5em;text-indent:-1.5em!important;font-size:.92em;margin:.15em 0}
+p.toc-linked{display:flex;align-items:baseline;gap:.4em;padding-left:0;text-indent:0!important;font-size:.92em;margin:.2em 0}
+p.toc-linked .toc-leader{flex:1 1 1.4em;border-bottom:1px dotted var(--rule);margin:0 .15em;transform:translateY(-.2em)}
+p.toc-linked .toc-pg{flex:none;font-variant-numeric:lining-nums tabular-nums;text-decoration:none}
+p.toc-linked .toc-pg:hover{text-decoration:underline}
+p.toc-col-head{text-align:right;font-size:.76em;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);padding-left:0;text-indent:0!important}
 ul.index{list-style:none;padding:0;margin:0;font-size:.9em;columns:2 14em;column-gap:2em}
 ul.index li{padding-left:1.2em;text-indent:-1.2em;margin:0 0 .15em;break-inside:avoid}
 ul.index-sub{list-style:none;padding:0 0 0 1.1em;margin:.08em 0 .12em;text-indent:0}
@@ -94,7 +103,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 :target{scroll-margin-top:30vh}
 @media print{:root{--paper:#fff;--ink:#000;--ink2:#444;--ink3:#666;--rule:#ccc;--accent:#000}html,body{background:#fff;color:#000}
   body{font-size:11pt}header.book{break-after:page}.chapter{break-before:page;margin:0}nav.toc{break-after:page}
-  .pg::before{display:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
+  .pg::before{display:none}.unclear{background:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
 </style>
 </head>
 <body>
@@ -109,14 +118,11 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </header>
 <main>
 <section class="about" aria-label="About this edition"><h2>About Akshara</h2><p>Akshara is a library of India’s public-domain books, set again with care so that anyone may read, study and reuse them freely. Each book is read from photographs of a printed copy, checked against those photographs, and published as web pages, EPUB, PDF, plain text and data, with every page linked to its photograph.</p><p>The book itself is in the public domain. This edition is free to copy, share, adapt and reuse for any purpose, commercial included, as long as you credit Akshara: the transcription and its setting are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. More books, and a way to report an error or help check a page, are at <a href="https://akshara.ink">akshara.ink</a>.</p><h2>The source</h2><p>This text was read from photographs of the copy of the 1913 edition held by University of California Libraries, made available by the <a href="https://archive.org/">Internet Archive</a>, without whose care for old books this edition could not exist.</p><p>The book was scanned on 21 March 2007, at 400 pixels to the inch, with support from MSN. Turn its pages: <a href="https://archive.org/details/rigvedavedicreli00clayiala">archive.org/details/rigvedavedicreli00clayiala</a>.</p><p>Read by machine and checked against the photographs by program; not yet checked by a person, so it may still hold small errors. The numbers in the margin are the pages of the printed book, for citing. This book online: <a href="https://akshara.ink/books/rig-veda-vedic-religion/">akshara.ink/books/rig-veda-vedic-religion</a>.</p><p>Our copy of the scan: SHA-256 7959b9353b5413004a8822159207be2080c295134a7ed5b45d9a4f57abec9d1f.</p></section>
-<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2><ol><li><span class="lb"></span><a href="#01-title-page">Title Page</a></li><li><span class="lb"></span><a href="#02-contents-erratum">Contents &amp; Erratum</a></li><li><span class="lb"></span><a href="#03-preface-orthography-note">Preface &amp; Orthography Note</a></li><li><span class="lb">I</span><a href="#04-i-the-aryans">The Aryans</a></li><li><span class="lb">II</span><a href="#05-ii-the-vedas-of-the-aryans">The Vedas of the Aryans</a></li><li><span class="lb">III</span><a href="#06-iii-the-nature-of-vedic-gods">The Nature of Vedic Gods</a></li><li><span class="lb">IV</span><a href="#07-iv-a-classified-account-of-the-vedic-gods">A Classified Account of the Vedic Gods</a></li><li><span class="lb">V</span><a href="#08-v-the-sacrifices-of-the-aryans">The Sacrifices of the Aryans</a></li><li><span class="lb">VI</span><a href="#09-vi-the-prayers-of-the-aryans">The Prayers of the Aryans</a></li><li><span class="lb">VII</span><a href="#10-vii-the-message-of-the-rig-veda">The Message of the Rig-Veda</a></li><li><span class="lb"></span><a href="#11-readings-from-the-veda">Readings from the Veda</a></li><li><span class="lb"></span><a href="#12-appendix-i-traditions-concerning-the-origin-of-the-vedas">Appendix I. Traditions concerning the Origin of the Vedas</a></li><li><span class="lb"></span><a href="#13-appendix-ii-the-metres-of-the-vedas">Appendix II. The Metres of the Vedas</a></li><li><span class="lb"></span><a href="#14-appendix-iii-vedic-sanskrit">Appendix III. Vedic Sanskrit</a></li><li><span class="lb"></span><a href="#15-appendix-iv-the-contents-of-the-rig-veda">Appendix IV. The Contents of the Rig-Veda</a></li><li><span class="lb"></span><a href="#16-appendix-v-contents-of-the-sama-veda">Appendix V. Contents of the Sama-Veda</a></li><li><span class="lb"></span><a href="#17-appendix-vi-the-contents-of-the-yajur-veda">Appendix VI. The Contents of the Yajur-Veda</a></li><li><span class="lb"></span><a href="#18-appendix-vii-the-contents-of-the-atharva-veda">Appendix VII. The Contents of the Atharva-Veda</a></li><li><span class="lb"></span><a href="#19-bibliography">Bibliography</a></li><li><span class="lb"></span><a href="#20-index">Index</a></li><li><span class="lb"></span><a href="#21-publisher-s-catalogue-christian-literature-society">Publisher’s Catalogue (Christian Literature Society)</a></li></ol></nav>
-<section class="chapter" id="01-title-page" aria-labelledby="01-title-page-h">
-<header>
-<h2 id="01-title-page-h">Title Page</h2></header>
-<hr class="orn">
+<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2><ol><li><span class="lb"></span><a href="#01-title-page">Original Title Leaf</a></li><li><span class="lb"></span><a href="#02-contents-erratum">Contents &amp; Erratum</a></li><li><span class="lb"></span><a href="#03-preface-orthography-note">Preface &amp; Orthography Note</a></li><li><span class="lb">I</span><a href="#04-i-the-aryans">The Aryans</a></li><li><span class="lb">II</span><a href="#05-ii-the-vedas-of-the-aryans">The Vedas of the Aryans</a></li><li><span class="lb">III</span><a href="#06-iii-the-nature-of-vedic-gods">The Nature of Vedic Gods</a></li><li><span class="lb">IV</span><a href="#07-iv-a-classified-account-of-the-vedic-gods">A Classified Account of the Vedic Gods</a></li><li><span class="lb">V</span><a href="#08-v-the-sacrifices-of-the-aryans">The Sacrifices of the Aryans</a></li><li><span class="lb">VI</span><a href="#09-vi-the-prayers-of-the-aryans">The Prayers of the Aryans</a></li><li><span class="lb">VII</span><a href="#10-vii-the-message-of-the-rig-veda">The Message of the Rig-Veda</a></li><li><span class="lb"></span><a href="#11-readings-from-the-veda">Readings from the Veda</a></li><li><span class="lb"></span><a href="#12-appendix-i-traditions-concerning-the-origin-of-the-vedas">Appendix I. Traditions concerning the Origin of the Vedas</a></li><li><span class="lb"></span><a href="#13-appendix-ii-the-metres-of-the-vedas">Appendix II. The Metres of the Vedas</a></li><li><span class="lb"></span><a href="#14-appendix-iii-vedic-sanskrit">Appendix III. Vedic Sanskrit</a></li><li><span class="lb"></span><a href="#15-appendix-iv-the-contents-of-the-rig-veda">Appendix IV. The Contents of the Rig-Veda</a></li><li><span class="lb"></span><a href="#16-appendix-v-contents-of-the-sama-veda">Appendix V. Contents of the Sama-Veda</a></li><li><span class="lb"></span><a href="#17-appendix-vi-the-contents-of-the-yajur-veda">Appendix VI. The Contents of the Yajur-Veda</a></li><li><span class="lb"></span><a href="#18-appendix-vii-the-contents-of-the-atharva-veda">Appendix VII. The Contents of the Atharva-Veda</a></li><li><span class="lb"></span><a href="#19-bibliography">Bibliography</a></li><li><span class="lb"></span><a href="#20-index">Index</a></li><li><span class="lb"></span><a href="#21-publisher-s-catalogue-christian-literature-society">Publisher’s Catalogue (Christian Literature Society)</a></li></ol></nav>
+<section class="chapter frontmatter-monument" id="01-title-page" aria-label="Original Title Leaf">
 <h3><span id="page-5" class="pga"></span><span id="01-title-page-p5" class="pg pb" data-n="5" title="Page 5 of the printed book"></span>THE RIG-VEDA and VEDIC RELIGION</h3>
 <h3>WITH READINGS FROM THE VEDAS</h3>
-<p class="first"><span class="sca">BY A</span>. C. CLAYTON Author of <i>The Paraiyan (Madras Government Museum Bulletin), Gangai’s Pilgrimage, The Tamil Bible Dictionary, etc.</i></p>
+<p>BY A. C. CLAYTON Author of <i>The Paraiyan (Madras Government Museum Bulletin), Gangai’s Pilgrimage, The Tamil Bible Dictionary, etc.</i></p>
 <p class="imprint">CHRISTIAN LITERATURE SOCIETY FOR INDIA<br>LONDON AND MADRAS<br>1913</p>
 <p class="imprint"><span id="page-6" class="pga"></span><span id="01-title-page-p6" class="pg pb" data-n="6" title="Page 6 of the printed book"></span><i>This Book may be had from—</i><br><span class="sc">The C. L. S. Depot, Memorial Hall Compound,<br>P. O. Box 3, Madras.</span><br>„ <span class="sc">Dhurramtollah Street,<br>Calcutta.</span><br>„ <span class="sc">Clive Road, Allahabad.</span><br>„ <span class="sc">Dam Street, Colombo.</span><br>„ <span class="sc">35 John Street, Bedford<br>Row, London, W. C.</span></p>
 <h3><span id="page-7" class="pga"></span><span id="01-title-page-p7" class="pg pb" data-n="7" title="Page 7 of the printed book"></span>The Rig-veda and Vedic Religion</h3>
@@ -127,24 +133,24 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <h2 id="02-contents-erratum-h">Contents &amp; Erratum</h2></header>
 <hr class="orn">
 <h3><span id="page-9" class="pga"></span><span id="02-contents-erratum-p9" class="pg pb" data-n="9" title="Page 9 of the printed book"></span>CONTENTS</h3>
-<p class="toc">I. <span class="sc">The Aryans</span> ... ... ... 3</p>
-<p class="toc">II. <span class="sc">The Vedas of the Aryans</span> ... 20</p>
-<p class="toc">III. <span class="sc">The Nature of Vedic Gods</span> ... 50</p>
-<p class="toc">IV. <span class="sc">A Classified Account of the Vedic Gods</span> ... ... ... 62</p>
-<p class="toc">V. <span class="sc">The Sacrifices of the Aryans</span> ... 104</p>
-<p class="toc">VI. <span class="sc">The Prayers of the Aryans</span> ... 137</p>
-<p class="toc">VII. <span class="sc">The Message of the Rig-veda</span> ... 154</p>
-<p class="toc"><span class="sc">Readings from the Veda</span> ... 173</p>
+<p class="toc toc-linked"><span class="toc-title">I. <span class="sc">The Aryans</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-15">3</a></p>
+<p class="toc toc-linked"><span class="toc-title">II. <span class="sc">The Vedas of the Aryans</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-32">20</a></p>
+<p class="toc toc-linked"><span class="toc-title">III. <span class="sc">The Nature of Vedic Gods</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-62">50</a></p>
+<p class="toc toc-linked"><span class="toc-title">IV. <span class="sc">A Classified Account of the Vedic Gods</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-74">62</a></p>
+<p class="toc toc-linked"><span class="toc-title">V. <span class="sc">The Sacrifices of the Aryans</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-116">104</a></p>
+<p class="toc toc-linked"><span class="toc-title">VI. <span class="sc">The Prayers of the Aryans</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-149">137</a></p>
+<p class="toc toc-linked"><span class="toc-title">VII. <span class="sc">The Message of the Rig-veda</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-166">154</a></p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Readings from the Veda</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-185">173</a></p>
 <h3><span class="sc">Appendices.</span></h3>
-<p class="toc">I. <span class="sc">Traditions concerning the Origin of the Vedas</span> ... 244</p>
+<p class="toc toc-linked"><span class="toc-title">I. <span class="sc">Traditions concerning the Origin of the Vedas</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-256">244</a></p>
 <p class="toc">II. <span class="sc">The Metres of the Vedas.</span> 259</p>
-<p class="toc">III. <span class="sc">Vedic Sanskrit</span> ... 264</p>
-<p class="toc">IV. <span class="sc">The Contents of the Rig-veda</span> ... ... 266</p>
-<p class="toc">V. <span class="sc">The Contents of the Sama-veda</span> ... ... 271</p>
-<p class="toc">VI. <span class="sc">The Contents of the Yajur-veda</span> ... ... 272</p>
-<p class="toc">VII. <span class="sc">The Contents of the Atharva-veda</span> ... 274</p>
-<p class="toc"><span class="sc">Bibliography</span> ... ... 276</p>
-<p class="toc"><span class="sc">Index</span> ... ... ... 279</p>
+<p class="toc toc-linked"><span class="toc-title">III. <span class="sc">Vedic Sanskrit</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-276">264</a></p>
+<p class="toc toc-linked"><span class="toc-title">IV. <span class="sc">The Contents of the Rig-veda</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-278">266</a></p>
+<p class="toc toc-linked"><span class="toc-title">V. <span class="sc">The Contents of the Sama-veda</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-283">271</a></p>
+<p class="toc toc-linked"><span class="toc-title">VI. <span class="sc">The Contents of the Yajur-veda</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-284">272</a></p>
+<p class="toc toc-linked"><span class="toc-title">VII. <span class="sc">The Contents of the Atharva-veda</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-286">274</a></p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Bibliography</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-288">276</a></p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Index</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-291">279</a></p>
 <h3><span id="page-10" class="pga"></span><span id="02-contents-erratum-p10" class="pg pb" data-n="10" title="Page 10 of the printed book"></span>ERRATUM</h3>
 <p>On page 121, in the tenth line from the foot of the page, the reference should read: <i>Rig-veda</i> i. 162. 20, 21.</p>
 </section>
@@ -152,7 +158,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <header>
 <h2 id="03-preface-orthography-note-h">Preface &amp; Orthography Note</h2></header>
 <hr class="orn">
-<p class="first"><span id="page-11" class="pga"></span><span id="03-preface-orthography-note-p11" class="pg pb" data-n="11" title="Page 11 of the printed book"></span><span class="sca">ABOUT</span> two years ago the writer was asked to prepare for the Christian Literature Society for India a revised edition of the late Dr. Murdoch’s <i>Account of the Vedas</i> and consented to do so. But he soon found that no revision of that book, useful as it had been, could be made that would adequately represent modern knowledge and modern methods of interpretation of the Vedas. Consequently the present volume, though containing all that was of permanent value in Dr. Murdoch’s handbook, is a distinct and new treatment of the subject. But it makes no claim to be original. It is only a careful compilation of what is known of the life and religion and Hymns of Vedic times, and the bibliography and the footnotes will show to how many teachers the writer is, most gratefully, a debtor. He has ventured on independent statements only when reference is made to the influence of the Dravidian on the Aryan religion, or to the religious practices of Dravidians in South India at the present time—subjects on which he has had special opportunities of observation since 1892.</p>
+<p><span id="page-11" class="pga"></span><span id="03-preface-orthography-note-p11" class="pg pb" data-n="11" title="Page 11 of the printed book"></span><span class="sca">ABOUT</span> two years ago the writer was asked to prepare for the Christian Literature Society for India a revised edition of the late Dr. Murdoch’s <i>Account of the Vedas</i> and consented to do so. But he soon found that no revision of that book, useful as it had been, could be made that would adequately represent modern knowledge and modern methods of interpretation of the Vedas. Consequently the present volume, though containing all that was of permanent value in Dr. Murdoch’s handbook, is a distinct and new treatment of the subject. But it makes no claim to be original. It is only a careful compilation of what is known of the life and religion and Hymns of Vedic times, and the bibliography and the footnotes will show to how many teachers the writer is, most gratefully, a debtor. He has ventured on independent statements only when reference is made to the influence of the Dravidian on the Aryan religion, or to the religious practices of Dravidians in South India at the present time—subjects on which he has had special opportunities of observation since 1892.</p>
 <p>By the permission of Messrs. E. J. Lazarus &amp; Co., Benares, the Readings from the Vedas are taken from the admirable series of translations of the Vedas prepared by the late R. T. H. Griffith and published by that firm.</p>
 <p>A. C. CLAYTON.</p>
 <h3><span id="page-12" class="pga"></span><span id="03-preface-orthography-note-p12" class="pg pb" data-n="12" title="Page 12 of the printed book"></span>NOTE ON THE SPELLING AND PRONUNCIATION OF SANSKRIT WORDS</h3>
@@ -3639,7 +3645,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <li>Altar, domestic, <a class="index-folio-link" href="#page-23">11</a>.</li>
 <li>Amulets, <a class="index-folio-link" href="#page-252">240</a>.</li>
 <li>Ancestor worship, <a class="index-folio-link" href="#page-22">10</a>, <a class="index-folio-link" href="#page-100">88</a>-<a class="index-folio-link" href="#page-115">103</a>.</li>
-<li>Angiras, 177 n.-<a class="index-folio-link" href="#page-247">235</a> <i>n</i>.</li>
+<li>Angiras, <a class="index-folio-link" href="#page-189">177</a> n.-<a class="index-folio-link" href="#page-247">235</a> <i>n</i>.</li>
 <li>Annastuti hymn, <a class="index-folio-link" href="#page-242">230</a>.</li>
 <li>Angirases, <a class="index-folio-link" href="#page-108">96</a>, <a class="index-folio-link" href="#page-247">235</a>.</li>
 <li>Animal sacrifices, <a class="index-folio-link" href="#page-125">113</a>.</li>

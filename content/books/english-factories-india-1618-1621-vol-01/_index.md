@@ -164,7 +164,7 @@ editorial_note_markdown: |-
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
   - **16 finding(s) across 15 leaf(s)** (pp. 27, 52, 90, 113, 128, 149, 184, 196, 199, 215 (+5 more)): rare character.
-  - **5 finding(s) across 5 leaf(s)** (pp. 187, 222, 235, 253, 400): attested compositor spelling variants preserved diplomatically from the scan.
+  - **3 finding(s) across 3 leaf(s)** (pp. 187, 222, 253): attested compositor spelling variants preserved diplomatically from the scan.
   - **2 finding(s) across 2 leaf(s)** (pp. 116, 118): table compositor arithmetic variant.
   - **1 finding(s) across 1 leaf(s)** (pp. 297): long multi-sentence heading blocks normalized or flagged for structural review.
   - **1 finding(s) across 1 leaf(s)** (pp. 392): attested compositor footnote callout/note variants preserved diplomatically from the scan.

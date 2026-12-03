@@ -1,5 +1,5 @@
 ---
-title: "CORRIGENDA"
+title: "Corrigenda"
 chapter_number: "10"
 section_kind: "backmatter"
 weight: 10

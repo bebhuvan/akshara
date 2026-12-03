@@ -1,5 +1,5 @@
 ---
-title: "Part I. Vedic Hymns — Introduction"
+title: "Vedic Hymns — Introduction"
 chapter_number: "04"
 section_kind: "chapter"
 weight: 4

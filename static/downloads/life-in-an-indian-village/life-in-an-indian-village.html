@@ -13,7 +13,7 @@
 :root{--paper:#fdfcf9;--ink:#1d1b18;--ink2:#5d574f;--ink3:#8d857a;--rule:#dcd6ca;--accent:#6d2a2a;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--paper:#191816;--ink:#e6e1d8;--ink2:#b0a99d;--ink3:#857e73;--rule:#3a3631;--accent:#d9a3a3}}
 html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}
-body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Gujarati", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
+body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Gujarati", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
   font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal;hyphens:auto;hanging-punctuation:first allow-end}
 main,header.book{max-width:33em;margin:0 auto;padding:0 1.25rem;position:relative}
 a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:.18em}a:hover{text-decoration-color:var(--accent)}
@@ -42,7 +42,7 @@ h3{font-weight:400;font-size:1em;text-align:center;letter-spacing:.06em;margin:2
 main p{margin:0;text-align:left}
 main p+p{text-indent:1.15em}
 p.imprint{text-align:center;text-indent:0!important}
-.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.05em}
+.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.03em}
 .unclear{border-bottom:1px dashed var(--accent);background:rgba(110,36,43,.06)}
 b,strong{font-weight:700}
 blockquote{margin:1em 0 1em 1.4em;font-size:.95em}
@@ -54,7 +54,15 @@ blockquote.epi{margin:0 0 2em;color:var(--ink2)}
 .stanza .sn{display:block;font-size:.78em;color:var(--ink3);margin-bottom:.35em;letter-spacing:.04em}
 .stanza+p,h3+p,blockquote+p,.table-wrap+p,figure+p{text-indent:0!important}
 p.li{padding-left:1.4em;text-indent:-1.4em!important;margin:.3em 0}
+p.glossary-entry{padding-left:1.4em;text-indent:-1.4em!important;margin:.22em 0;break-inside:avoid}
+.frontmatter-monument{padding-top:1.5em;text-align:center}
+.frontmatter-monument p,.frontmatter-monument h3{text-align:center;text-indent:0!important;margin:.45em 0}
 p.toc{padding-left:1.5em;text-indent:-1.5em!important;font-size:.92em;margin:.15em 0}
+p.toc-linked{display:flex;align-items:baseline;gap:.4em;padding-left:0;text-indent:0!important;font-size:.92em;margin:.2em 0}
+p.toc-linked .toc-leader{flex:1 1 1.4em;border-bottom:1px dotted var(--rule);margin:0 .15em;transform:translateY(-.2em)}
+p.toc-linked .toc-pg{flex:none;font-variant-numeric:lining-nums tabular-nums;text-decoration:none}
+p.toc-linked .toc-pg:hover{text-decoration:underline}
+p.toc-col-head{text-align:right;font-size:.76em;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);padding-left:0;text-indent:0!important}
 ul.index{list-style:none;padding:0;margin:0;font-size:.9em;columns:2 14em;column-gap:2em}
 ul.index li{padding-left:1.2em;text-indent:-1.2em;margin:0 0 .15em;break-inside:avoid}
 ul.index-sub{list-style:none;padding:0 0 0 1.1em;margin:.08em 0 .12em;text-indent:0}
@@ -110,11 +118,8 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </header>
 <main>
 <section class="about" aria-label="About this edition"><h2>About Akshara</h2><p>Akshara is a library of India’s public-domain books, set again with care so that anyone may read, study and reuse them freely. Each book is read from photographs of a printed copy, checked against those photographs, and published as web pages, EPUB, PDF, plain text and data, with every page linked to its photograph.</p><p>The book itself is in the public domain. This edition is free to copy, share, adapt and reuse for any purpose, commercial included, as long as you credit Akshara: the transcription and its setting are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. More books, and a way to report an error or help check a page, are at <a href="https://akshara.ink">akshara.ink</a>.</p><h2>The source</h2><p>This text was read from photographs of the copy of the 1891 edition held by University of California Libraries, made available by the <a href="https://archive.org/">Internet Archive</a>, without whose care for old books this edition could not exist.</p><p>The book was scanned on 27 August 2008, at 500 pixels to the inch, with support from MSN. Turn its pages: <a href="https://archive.org/details/lifeinindianvill00ramarich">archive.org/details/lifeinindianvill00ramarich</a>.</p><p>Read by machine and checked against the photographs by program; not yet checked by a person, so it may still hold small errors. The numbers in the margin are the pages of the printed book, for citing. This book online: <a href="https://akshara.ink/books/life-in-an-indian-village/">akshara.ink/books/life-in-an-indian-village</a>.</p><p>Our copy of the scan: SHA-256 edc2931072175cffb4bb34602cfdf004f51bef2b114493aec7a0cd13f1cb83d5.</p></section>
-<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2><ol><li><span class="lb"></span><a href="#01-frontmatter">Frontmatter</a></li><li><span class="lb"></span><a href="#02-contents">Contents</a></li><li><span class="lb"></span><a href="#03-introduction">Introduction</a></li><li><span class="lb">CHAPTER I</span><a href="#04-chapter-i-introductory-remarks-the-headman-the-accountant-the">Introductory remarks—The headman—The accountant—The watchman</a></li><li><span class="lb">CHAPTER II</span><a href="#05-chapter-ii-the-hindu-system-of-caste-the-purohita-or-the-astr">The Hindu system of caste—The Puróhitā, or the astrologer—The temple priests—The schoolmaster</a></li><li><span class="lb">CHAPTER III</span><a href="#06-chapter-iii-hindu-poetry-the-physician-the-carpenter-the-blac">Hindu poetry—The physician—The carpenter—The blacksmith—The shepherd—The story of the dull shepherd</a></li><li><span class="lb">CHAPTER IV</span><a href="#07-chapter-iv-the-washerman-the-potter-the-barber-and-his-wife-t">The washerman—The potter—The barber and his wife, the village midwife—The Pujari, or the priest of the village goddess</a></li><li><span class="lb">CHAPTER V</span><a href="#08-chapter-v-the-panisiva-account-of-the-dispute-between-the-pan">The Panisiva—Account of the dispute between the Panisiva and the potter, and the part played therein by the Brahmin</a></li><li><span class="lb">CHAPTER VI</span><a href="#09-chapter-vi-remarks-on-slavery-in-india-the-pariahs-mayandi-th">Remarks on slavery in India—The pariahs—Mayandi, the headman of the Parcherry—The Valluvan—The chuckler—The Villee—The</a></li><li><span class="lb">CHAPTER VII</span><a href="#10-chapter-vii-the-indian-village-constitution-hindu-women-a-con">The Indian village constitution—Hindu women—A conversation among the women of the village of Kélambakam—Duriyodana&#x27;s</a></li><li><span class="lb">CHAPTER VIII</span><a href="#11-chapter-viii-the-village-bards-the-story-of-the-royal-huntres">The village bards—The story of the royal huntress</a></li><li><span class="lb">CHAPTER IX</span><a href="#12-chapter-ix-jugglers-and-acrobats-introductory-remarks-an-acco">Jugglers and acrobats—Introductory remarks—An account of the several feats performed by the jugglers and acrobats</a></li><li><span class="lb">CHAPTER X</span><a href="#13-chapter-x-snake-charmers-and-animal-tamers-hindu-feeling-rega">Snake-charmers and animal-tamers—Hindu feeling regarding the serpent—The snake-charmer and his feats—The highly</a></li><li><span class="lb">CHAPTER XI</span><a href="#14-chapter-xi-the-village-preacher-his-sermon-on-the-incident-re">The village preacher—His sermon on the incident related in the Mahabaratha, viz., Sindhava&#x27;s Death</a></li><li><span class="lb">CHAPTER XII</span><a href="#15-chapter-xii-the-village-drama-the-story-of-harischandra-gener">The village drama—The story of Harischandra—General remarks regarding the Indian stage</a></li><li><span class="lb">CHAPTER XIII</span><a href="#16-chapter-xiii-feasts-and-festivals-the-pongal-feast-descriptio">Feasts and festivals—The Pongal feast—Description of a festival in the temple—The story of the queen who committed</a></li><li><span class="lb">CHAPTER XIV</span><a href="#17-chapter-xiv-the-religious-brotherhood-how-they-followed-the-t">The religious brotherhood—How they followed the temple idol and sang sacred lyrics</a></li><li><span class="lb">CHAPTER XV</span><a href="#18-chapter-xv-concluding-remarks">Concluding Remarks</a></li></ol></nav>
-<section class="chapter" id="01-frontmatter" aria-labelledby="01-frontmatter-h">
-<header>
-<h2 id="01-frontmatter-h">Frontmatter</h2></header>
-<hr class="orn">
+<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2><ol><li><span class="lb"></span><a href="#01-frontmatter">Original Title Leaf</a></li><li><span class="lb"></span><a href="#02-contents">Contents</a></li><li><span class="lb"></span><a href="#03-introduction">Introduction</a></li><li><span class="lb">Chapter I</span><a href="#04-chapter-i-introductory-remarks-the-headman-the-accountant-the">Introductory remarks—The headman—The accountant—The watchman</a></li><li><span class="lb">Chapter II</span><a href="#05-chapter-ii-the-hindu-system-of-caste-the-purohita-or-the-astr">The Hindu system of caste—The Puróhitā, or the astrologer—The temple priests—The schoolmaster</a></li><li><span class="lb">Chapter III</span><a href="#06-chapter-iii-hindu-poetry-the-physician-the-carpenter-the-blac">Hindu poetry—The physician—The carpenter—The blacksmith—The shepherd—The story of the dull shepherd</a></li><li><span class="lb">Chapter IV</span><a href="#07-chapter-iv-the-washerman-the-potter-the-barber-and-his-wife-t">The washerman—The potter—The barber and his wife, the village midwife—The Pujari, or the priest of the village goddess</a></li><li><span class="lb">Chapter V</span><a href="#08-chapter-v-the-panisiva-account-of-the-dispute-between-the-pan">The Panisiva—Account of the dispute between the Panisiva and the potter, and the part played therein by the Brahmin</a></li><li><span class="lb">Chapter VI</span><a href="#09-chapter-vi-remarks-on-slavery-in-india-the-pariahs-mayandi-th">Remarks on slavery in India—The pariahs—Mayandi, the headman of the Parcherry—The Valluvan—The chuckler—The Villee—The</a></li><li><span class="lb">Chapter VII</span><a href="#10-chapter-vii-the-indian-village-constitution-hindu-women-a-con">The Indian village constitution—Hindu women—A conversation among the women of the village of Kélambakam—Duriyodana&#x27;s</a></li><li><span class="lb">Chapter VIII</span><a href="#11-chapter-viii-the-village-bards-the-story-of-the-royal-huntres">The village bards—The story of the royal huntress</a></li><li><span class="lb">Chapter IX</span><a href="#12-chapter-ix-jugglers-and-acrobats-introductory-remarks-an-acco">Jugglers and acrobats—Introductory remarks—An account of the several feats performed by the jugglers and acrobats</a></li><li><span class="lb">Chapter X</span><a href="#13-chapter-x-snake-charmers-and-animal-tamers-hindu-feeling-rega">Snake-charmers and animal-tamers—Hindu feeling regarding the serpent—The snake-charmer and his feats—The highly</a></li><li><span class="lb">Chapter XI</span><a href="#14-chapter-xi-the-village-preacher-his-sermon-on-the-incident-re">The village preacher—His sermon on the incident related in the Mahabaratha, viz., Sindhava&#x27;s Death</a></li><li><span class="lb">Chapter XII</span><a href="#15-chapter-xii-the-village-drama-the-story-of-harischandra-gener">The village drama—The story of Harischandra—General remarks regarding the Indian stage</a></li><li><span class="lb">Chapter XIII</span><a href="#16-chapter-xiii-feasts-and-festivals-the-pongal-feast-descriptio">Feasts and festivals—The Pongal feast—Description of a festival in the temple—The story of the queen who committed</a></li><li><span class="lb">Chapter XIV</span><a href="#17-chapter-xiv-the-religious-brotherhood-how-they-followed-the-t">The religious brotherhood—How they followed the temple idol and sang sacred lyrics</a></li><li><span class="lb">Chapter XV</span><a href="#18-chapter-xv-concluding-remarks">Concluding Remarks</a></li></ol></nav>
+<section class="chapter frontmatter-monument" id="01-frontmatter" aria-label="Original Title Leaf">
 <h3><span id="page-9" class="pga"></span><span id="01-frontmatter-p1" class="pg pb" data-n="1" title="Page 1 of the printed book"></span><i>LIFE IN AN INDIAN VILLAGE</i></h3>
 <figure><span id="page-10" class="pga"></span><span id="01-frontmatter-p2" class="pg pb" data-n="2" title="Page 2 of the printed book"></span><img src="https://akshara.ink/figures/life-in-an-indian-village/fig-001_p0010.webp" alt="Circular printer&#x27;s device or monogram logo with intertwined letters" loading="lazy"></figure>
 <h3><span id="page-11" class="pga"></span><span id="01-frontmatter-p3" class="pg pb" data-n="3" title="Page 3 of the printed book"></span>LIFE IN AN INDIAN VILLAGE</h3>
@@ -130,30 +135,30 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <h2 id="02-contents-h">Contents</h2></header>
 <hr class="orn">
 <h3><span id="page-13" class="pga"></span><span id="02-contents-p5" class="pg pb" data-n="5" title="Page 5 of the printed book"></span>CHAPTER I.</h3>
-<p class="toc">Introductory remarks—The headman—The accountant—The watchman . . . . 25</p>
+<p class="toc toc-linked"><span class="toc-title">Introductory remarks—The headman—The accountant—The watchman</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-33">25</a></p>
 <h3>CHAPTER II.</h3>
 <p class="toc">The Hindu system of caste—The Puróhitā, or the astrologer—The temple priests—The schoolmaster . 37</p>
 <h3>CHAPTER III.</h3>
-<p class="toc">Hindu poetry—The physician—The carpenter—The blacksmith—The shepherd—The story of the dull shepherd . . . . . 51</p>
+<p class="toc toc-linked"><span class="toc-title">Hindu poetry—The physician—The carpenter—The blacksmith—The shepherd—The story of the dull shepherd</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-59">51</a></p>
 <h3>CHAPTER IV.</h3>
-<p class="toc">The washerman—The potter—The barber and his wife, the village midwife—The Pujari, or the priest of the village goddess . . . . . 62</p>
+<p class="toc toc-linked"><span class="toc-title">The washerman—The potter—The barber and his wife, the village midwife—The Pujari, or the priest of the village goddess</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-70">62</a></p>
 <h3><span id="page-14" class="pga"></span><span id="02-contents-p6" class="pg pb" data-n="6" title="Page 6 of the printed book"></span>CHAPTER V.</h3>
-<p class="toc">The Panisiva—Account of the dispute between the Panisiva and the potter, and the part played therein by the Brahmin Appalacharri—The Shylock of Kélambakam —The dancing girls—The story of the shepherd and his wife . . . . . . 74</p>
+<p class="toc toc-linked"><span class="toc-title">The Panisiva—Account of the dispute between the Panisiva and the potter, and the part played therein by the Brahmin Appalacharri—The Shylock of Kélambakam —The dancing girls—The story of the shepherd and his wife</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-82">74</a></p>
 <h3>CHAPTER VI.</h3>
-<p class="toc">Remarks on slavery in India—The pariahs—Mayandi, the headman of the Parcherry—The Valluvan—The chuckler—The Villee—The Korathy—The Korathy’s lullaby . . . . . . 86</p>
+<p class="toc toc-linked"><span class="toc-title">Remarks on slavery in India—The pariahs—Mayandi, the headman of the Parcherry—The Valluvan—The chuckler—The Villee—The Korathy—The Korathy’s lullaby</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-94">86</a></p>
 <h3>CHAPTER VII.</h3>
-<p class="toc">The Indian village constitution—Hindu women—A conversation among the women of the village of Kélambakam—Duriyodana’s love for Subathira, and the sad result . . . . . . 97</p>
+<p class="toc toc-linked"><span class="toc-title">The Indian village constitution—Hindu women—A conversation among the women of the village of Kélambakam—Duriyodana’s love for Subathira, and the sad result</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-105">97</a></p>
 <h3>CHAPTER VIII.</h3>
 <p class="toc">The village bards—The story of the royal huntress . 111</p>
 <h3>CHAPTER IX.</h3>
-<p class="toc">Jugglers and acrobats—Introductory remarks—An account of the several feats performed by the jugglers and acrobats . . . . . . 120</p>
+<p class="toc toc-linked"><span class="toc-title">Jugglers and acrobats—Introductory remarks—An account of the several feats performed by the jugglers and acrobats</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-128">120</a></p>
 <h3>CHAPTER X.</h3>
 <p class="toc">Snake-charmers and animal-tamers—Hindu feeling regarding the serpent—The snake-charmer and his feats—The highly intelligent cows and bullocks . 133</p>
-<p class="toc"><span id="page-15" class="pga"></span><span id="02-contents-p7" class="pg pb" data-n="7" title="Page 7 of the printed book"></span>CHAPTER XI. The village preacher—His sermon on the incident related in the Mahabaratha, viz., <i>Sindhava’s Death</i> . . 142</p>
-<p class="toc">CHAPTER XII. The village drama—The story of Harischandra—General remarks regarding the Indian stage . . . 162</p>
-<p class="toc">CHAPTER XIII. Feasts and festivals—The Pongal feast—Description of a festival in the temple—The story of the queen who committed suttee . . . . . 178</p>
-<p class="toc">CHAPTER XIV. The religious brotherhood—How they followed the temple idol and sang sacred lyrics . . . 192</p>
-<p class="toc">CHAPTER XV. <span class="sc">Concluding Remarks</span> . . . . . 200</p>
+<p class="toc toc-linked"><span id="page-15" class="pga"></span><span id="02-contents-p7" class="pg pb" data-n="7" title="Page 7 of the printed book"></span><span class="toc-title">CHAPTER XI. The village preacher—His sermon on the incident related in the Mahabaratha, viz., <i>Sindhava’s Death</i></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-150">142</a></p>
+<p class="toc toc-linked"><span class="toc-title">CHAPTER XII. The village drama—The story of Harischandra—General remarks regarding the Indian stage</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-170">162</a></p>
+<p class="toc toc-linked"><span class="toc-title">CHAPTER XIII. Feasts and festivals—The Pongal feast—Description of a festival in the temple—The story of the queen who committed suttee</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-186">178</a></p>
+<p class="toc toc-linked"><span class="toc-title">CHAPTER XIV. The religious brotherhood—How they followed the temple idol and sang sacred lyrics</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-200">192</a></p>
+<p class="toc toc-linked"><span class="toc-title">CHAPTER XV. <span class="sc">Concluding Remarks</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-208">200</a></p>
 </section>
 <section class="chapter" id="03-introduction" aria-labelledby="03-introduction-h">
 <header>
@@ -199,7 +204,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="04-chapter-i-introductory-remarks-the-headman-the-accountant-the" aria-labelledby="04-chapter-i-introductory-remarks-the-headman-the-accountant-the-h">
 <header>
-<p class="label">CHAPTER I</p>
+<p class="label">Chapter I</p>
 <h2 id="04-chapter-i-introductory-remarks-the-headman-the-accountant-the-h">Introductory remarks—The headman—The accountant—The watchman</h2></header>
 <hr class="orn">
 <h3><span id="page-33" class="pga"></span><span id="04-chapter-i-introductory-remarks-the-headman-the-accountant-the-p25" class="pg pb" data-n="25" title="Page 25 of the printed book"></span>I.</h3>
@@ -226,7 +231,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="05-chapter-ii-the-hindu-system-of-caste-the-purohita-or-the-astr" aria-labelledby="05-chapter-ii-the-hindu-system-of-caste-the-purohita-or-the-astr-h">
 <header>
-<p class="label">CHAPTER II</p>
+<p class="label">Chapter II</p>
 <h2 id="05-chapter-ii-the-hindu-system-of-caste-the-purohita-or-the-astr-h">The Hindu system of caste—The Puróhitā, or the astrologer—The temple priests—The schoolmaster</h2></header>
 <hr class="orn">
 <h3><span id="page-45" class="pga"></span><span id="05-chapter-ii-the-hindu-system-of-caste-the-purohita-or-the-astr-p37" class="pg pb" data-n="37" title="Page 37 of the printed book"></span>II.</h3>
@@ -257,7 +262,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="06-chapter-iii-hindu-poetry-the-physician-the-carpenter-the-blac" aria-labelledby="06-chapter-iii-hindu-poetry-the-physician-the-carpenter-the-blac-h">
 <header>
-<p class="label">CHAPTER III</p>
+<p class="label">Chapter III</p>
 <h2 id="06-chapter-iii-hindu-poetry-the-physician-the-carpenter-the-blac-h">Hindu poetry—The physician—The carpenter—The blacksmith—The shepherd—The story of the dull shepherd</h2></header>
 <hr class="orn">
 <h3><span id="page-59" class="pga"></span><span id="06-chapter-iii-hindu-poetry-the-physician-the-carpenter-the-blac-p51" class="pg pb" data-n="51" title="Page 51 of the printed book"></span>III.</h3>
@@ -325,7 +330,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="07-chapter-iv-the-washerman-the-potter-the-barber-and-his-wife-t" aria-labelledby="07-chapter-iv-the-washerman-the-potter-the-barber-and-his-wife-t-h">
 <header>
-<p class="label">CHAPTER IV</p>
+<p class="label">Chapter IV</p>
 <h2 id="07-chapter-iv-the-washerman-the-potter-the-barber-and-his-wife-t-h">The washerman—The potter—The barber and his wife, the village midwife—The Pujari, or the priest of the village goddess</h2></header>
 <hr class="orn">
 <h3><span id="page-70" class="pga"></span><span id="07-chapter-iv-the-washerman-the-potter-the-barber-and-his-wife-t-p62" class="pg pb" data-n="62" title="Page 62 of the printed book"></span>IV.</h3>
@@ -340,7 +345,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="08-chapter-v-the-panisiva-account-of-the-dispute-between-the-pan" aria-labelledby="08-chapter-v-the-panisiva-account-of-the-dispute-between-the-pan-h">
 <header>
-<p class="label">CHAPTER V</p>
+<p class="label">Chapter V</p>
 <h2 id="08-chapter-v-the-panisiva-account-of-the-dispute-between-the-pan-h">The Panisiva—Account of the dispute between the Panisiva and the potter, and the part played therein by the Brahmin</h2></header>
 <hr class="orn">
 <h3><span id="page-82" class="pga"></span><span id="08-chapter-v-the-panisiva-account-of-the-dispute-between-the-pan-p74" class="pg pb" data-n="74" title="Page 74 of the printed book"></span>V.</h3>
@@ -380,7 +385,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="09-chapter-vi-remarks-on-slavery-in-india-the-pariahs-mayandi-th" aria-labelledby="09-chapter-vi-remarks-on-slavery-in-india-the-pariahs-mayandi-th-h">
 <header>
-<p class="label">CHAPTER VI</p>
+<p class="label">Chapter VI</p>
 <h2 id="09-chapter-vi-remarks-on-slavery-in-india-the-pariahs-mayandi-th-h">Remarks on slavery in India—The pariahs—Mayandi, the headman of the Parcherry—The Valluvan—The chuckler—The Villee—The</h2></header>
 <hr class="orn">
 <h3><span id="page-94" class="pga"></span><span id="09-chapter-vi-remarks-on-slavery-in-india-the-pariahs-mayandi-th-p86" class="pg pb" data-n="86" title="Page 86 of the printed book"></span>VI.</h3>
@@ -432,7 +437,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="10-chapter-vii-the-indian-village-constitution-hindu-women-a-con" aria-labelledby="10-chapter-vii-the-indian-village-constitution-hindu-women-a-con-h">
 <header>
-<p class="label">CHAPTER VII</p>
+<p class="label">Chapter VII</p>
 <h2 id="10-chapter-vii-the-indian-village-constitution-hindu-women-a-con-h">The Indian village constitution—Hindu women—A conversation among the women of the village of Kélambakam—Duriyodana&#x27;s</h2></header>
 <hr class="orn">
 <h3><span id="page-105" class="pga"></span><span id="10-chapter-vii-the-indian-village-constitution-hindu-women-a-con-p97" class="pg pb" data-n="97" title="Page 97 of the printed book"></span>VII.</h3>
@@ -472,7 +477,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="11-chapter-viii-the-village-bards-the-story-of-the-royal-huntres" aria-labelledby="11-chapter-viii-the-village-bards-the-story-of-the-royal-huntres-h">
 <header>
-<p class="label">CHAPTER VIII</p>
+<p class="label">Chapter VIII</p>
 <h2 id="11-chapter-viii-the-village-bards-the-story-of-the-royal-huntres-h">The village bards—The story of the royal huntress</h2></header>
 <hr class="orn">
 <h3><span id="page-119" class="pga"></span><span id="11-chapter-viii-the-village-bards-the-story-of-the-royal-huntres-p111" class="pg pb" data-n="111" title="Page 111 of the printed book"></span>VIII.</h3>
@@ -686,7 +691,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="12-chapter-ix-jugglers-and-acrobats-introductory-remarks-an-acco" aria-labelledby="12-chapter-ix-jugglers-and-acrobats-introductory-remarks-an-acco-h">
 <header>
-<p class="label">CHAPTER IX</p>
+<p class="label">Chapter IX</p>
 <h2 id="12-chapter-ix-jugglers-and-acrobats-introductory-remarks-an-acco-h">Jugglers and acrobats—Introductory remarks—An account of the several feats performed by the jugglers and acrobats</h2></header>
 <hr class="orn">
 <h3><span id="page-128" class="pga"></span><span id="12-chapter-ix-jugglers-and-acrobats-introductory-remarks-an-acco-p120" class="pg pb" data-n="120" title="Page 120 of the printed book"></span>IX.</h3>
@@ -706,7 +711,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="13-chapter-x-snake-charmers-and-animal-tamers-hindu-feeling-rega" aria-labelledby="13-chapter-x-snake-charmers-and-animal-tamers-hindu-feeling-rega-h">
 <header>
-<p class="label">CHAPTER X</p>
+<p class="label">Chapter X</p>
 <h2 id="13-chapter-x-snake-charmers-and-animal-tamers-hindu-feeling-rega-h">Snake-charmers and animal-tamers—Hindu feeling regarding the serpent—The snake-charmer and his feats—The highly</h2></header>
 <hr class="orn">
 <h3><span id="page-141" class="pga"></span><span id="13-chapter-x-snake-charmers-and-animal-tamers-hindu-feeling-rega-p133" class="pg pb" data-n="133" title="Page 133 of the printed book"></span>X.</h3>
@@ -719,7 +724,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="14-chapter-xi-the-village-preacher-his-sermon-on-the-incident-re" aria-labelledby="14-chapter-xi-the-village-preacher-his-sermon-on-the-incident-re-h">
 <header>
-<p class="label">CHAPTER XI</p>
+<p class="label">Chapter XI</p>
 <h2 id="14-chapter-xi-the-village-preacher-his-sermon-on-the-incident-re-h">The village preacher—His sermon on the incident related in the Mahabaratha, viz., Sindhava&#x27;s Death</h2></header>
 <hr class="orn">
 <h3><span id="page-150" class="pga"></span><span id="14-chapter-xi-the-village-preacher-his-sermon-on-the-incident-re-p142" class="pg pb" data-n="142" title="Page 142 of the printed book"></span>XI.</h3>
@@ -746,7 +751,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="15-chapter-xii-the-village-drama-the-story-of-harischandra-gener" aria-labelledby="15-chapter-xii-the-village-drama-the-story-of-harischandra-gener-h">
 <header>
-<p class="label">CHAPTER XII</p>
+<p class="label">Chapter XII</p>
 <h2 id="15-chapter-xii-the-village-drama-the-story-of-harischandra-gener-h">The village drama—The story of Harischandra—General remarks regarding the Indian stage</h2></header>
 <hr class="orn">
 <h3><span id="page-170" class="pga"></span><span id="15-chapter-xii-the-village-drama-the-story-of-harischandra-gener-p162" class="pg pb" data-n="162" title="Page 162 of the printed book"></span><span class="sc">xii.</span></h3>
@@ -765,7 +770,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="16-chapter-xiii-feasts-and-festivals-the-pongal-feast-descriptio" aria-labelledby="16-chapter-xiii-feasts-and-festivals-the-pongal-feast-descriptio-h">
 <header>
-<p class="label">CHAPTER XIII</p>
+<p class="label">Chapter XIII</p>
 <h2 id="16-chapter-xiii-feasts-and-festivals-the-pongal-feast-descriptio-h">Feasts and festivals—The Pongal feast—Description of a festival in the temple—The story of the queen who committed</h2></header>
 <hr class="orn">
 <h3><span id="page-186" class="pga"></span><span id="16-chapter-xiii-feasts-and-festivals-the-pongal-feast-descriptio-p178" class="pg pb" data-n="178" title="Page 178 of the printed book"></span>XIII.</h3>
@@ -784,7 +789,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="17-chapter-xiv-the-religious-brotherhood-how-they-followed-the-t" aria-labelledby="17-chapter-xiv-the-religious-brotherhood-how-they-followed-the-t-h">
 <header>
-<p class="label">CHAPTER XIV</p>
+<p class="label">Chapter XIV</p>
 <h2 id="17-chapter-xiv-the-religious-brotherhood-how-they-followed-the-t-h">The religious brotherhood—How they followed the temple idol and sang sacred lyrics</h2></header>
 <hr class="orn">
 <h3><span id="page-200" class="pga"></span><span id="17-chapter-xiv-the-religious-brotherhood-how-they-followed-the-t-p192" class="pg pb" data-n="192" title="Page 192 of the printed book"></span>XIV.</h3>
@@ -855,7 +860,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="18-chapter-xv-concluding-remarks" aria-labelledby="18-chapter-xv-concluding-remarks-h">
 <header>
-<p class="label">CHAPTER XV</p>
+<p class="label">Chapter XV</p>
 <h2 id="18-chapter-xv-concluding-remarks-h">Concluding Remarks</h2></header>
 <hr class="orn">
 <h3><span id="page-208" class="pga"></span><span id="18-chapter-xv-concluding-remarks-p200" class="pg pb" data-n="200" title="Page 200 of the printed book"></span>XV.</h3>

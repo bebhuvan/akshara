@@ -1,5 +1,5 @@
 ---
-title: "APPENDIX VIII: SALES OF LAND IN THE PUNJAB."
+title: "Appendix VIII: Sales of Land in the Punjab"
 chapter_number: "APP. VIII"
 section_kind: "appendix"
 weight: 10
@@ -12,7 +12,7 @@ footnotes_count: 1
 tables_count: 1
 book_id: "recent-economic-developments-punjab-wilson-1910"
 archive_id: "recenteconomicde00wilsrich"
-edition_tier: "community"
+edition_tier: "machine_checked"
 edition_generation: "v6"
 proofing_base_url: "https://proof.akshara.ink"
 proofing_url: "https://proof.akshara.ink/#desk/recent-economic-developments-punjab-wilson-1910/57"

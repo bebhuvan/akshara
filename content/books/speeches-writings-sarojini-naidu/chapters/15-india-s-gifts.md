@@ -20,7 +20,7 @@ prev: "/books/speeches-writings-sarojini-naidu/chapters/14-sir-p-m-mehta/"
 next: "/books/speeches-writings-sarojini-naidu/chapters/16-the-privilege-of-the-younger-generation/"
 ---
 
-<div class="page-rail-marker" id="page-83"><button type="button" class="folio-trigger" data-page="83" data-folio="45" data-scan="https://archive.org/download/speecheswritings00naiduoft/page/n82_w1400.jpg" aria-label="Inspect scan for page 45">[p. 45]</button></div><div class="prose-unit"><p class="prose-p"><em>Mrs. Sarojini Naidu indited the following verses for the Report of the Hyderabad Ladies’ War Relief Association, December</em> 1915:—</p></div><div class="prose-unit"><div class="verse-stanza"><span class="line">Is there aught you need that my hands withhold,</span><br>
+<div class="page-rail-marker" id="page-83"><button type="button" class="folio-trigger" data-page="83" data-folio="45" data-scan="https://archive.org/download/speecheswritings00naiduoft/page/n82_w1400.jpg" aria-label="Inspect scan for page 45">[p. 45]</button></div><div class="prose-unit"><p class="prose-p prose-opening"><em>Mrs. Sarojini Naidu indited the following verses for the Report of the Hyderabad Ladies’ War Relief Association, December</em> 1915:—</p></div><div class="prose-unit"><div class="verse-stanza"><span class="line">Is there aught you need that my hands withhold,</span><br>
 <span class="line">Rich gifts of raiment or grain or gold?</span><br>
 <span class="line">Lo! I have flung to the East and West</span><br>
 <span class="line">Priceless treasures torn from my breast,</span></div></div><div class="prose-unit"><div class="verse-stanza"><span class="line">And yielded the sons of my stricken womb</span><br>

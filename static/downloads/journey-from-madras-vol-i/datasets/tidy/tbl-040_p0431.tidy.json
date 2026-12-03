@@ -12,7 +12,7 @@
     "column_index": 2,
     "column_header": "Peck.",
     "raw_text": "0,69418",
-    "value_numeric": 69418.0,
+    "value_numeric": 0.69418,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -102,7 +102,7 @@
     "column_index": 4,
     "column_header": "Bushels.",
     "raw_text": "22,213684",
-    "value_numeric": 22213684.0,
+    "value_numeric": 22.213684,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -156,7 +156,7 @@
     "column_index": 4,
     "column_header": "Bushels.",
     "raw_text": "17,770909",
-    "value_numeric": 17770909.0,
+    "value_numeric": 17.770909,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false

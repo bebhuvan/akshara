@@ -1,5 +1,5 @@
 ---
-title: "III.1. Buddha’s Birth"
+title: "Buddha’s Birth"
 chapter_number: "29"
 section_kind: "chapter"
 weight: 29
@@ -56,4 +56,4 @@ next: "/books/lays-of-ancient-india/chapters/31-iii-2-buddha-s-death/"
 <span class="line">Chains and shackles broke and fell</span><br>
 <span class="line">In the prisons of the earth!</span><br>
 <span class="line">And the blue and joyous sky</span><br>
-<span class="line">Hailed the saintly Master’s birth!</span></div></div><div class="prose-unit"><p class="prose-p"><em>From the Nâlaka Sutta and Birth Stories.</em></p></div><section class="apparatus-zone" aria-label="Footnotes"><h2 class="apparatus-heading">Critical Apparatus &amp; Notes</h2><ol class="apparatus-list"><li id="sec-30-fn-001" class="apparatus-item" role="doc-endnote"><a class="fn-backlink" href="#ref-sec-30-fn-001" aria-label="Return to text">*.</a> <span class="fn-body">Kapilavastu, the capital town of the Sâkya clan, was situated on the banks of the Rohini river, to the north-east of modern Behar. Buddha was born about 557 <span class="sc">B.C.</span></span></li></ol></section>
+<span class="line">Hailed the saintly Master’s birth!</span></div></div><div class="prose-unit"><p class="prose-p"><em>From the Nâlaka Sutta and Birth Stories.</em></p></div><section class="apparatus-zone" aria-label="Footnotes"><h2 class="apparatus-heading">Critical Apparatus &amp; Notes</h2><ol class="apparatus-list"><li id="sec-30-fn-001" class="apparatus-item" role="doc-endnote"><a class="fn-backlink" href="#ref-sec-30-fn-001" aria-label="Return to text">*.</a> <span class="fn-body">Kapilavastu, the capital town of the Sâkya clan, was situated on the banks of the Rohini river, to the north-east of modern Behar. Buddha was born about 557 <span class="sca">B.C.</span></span></li></ol></section>

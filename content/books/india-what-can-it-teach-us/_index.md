@@ -139,7 +139,7 @@ editorial_note_markdown: |-
 
   - **89 finding(s) across 37 leaf(s)** (pp. 45, 46, 70, 77, 100, 147, 178, 179, 189, 241 (+27 more)): rare character.
   - **22 finding(s) across 12 leaf(s)** (pp. 168, 186, 188, 193, 217, 245, 286, 309, 312, 324 (+2 more)): script character confirmed.
-  - **5 finding(s) across 5 leaf(s)** (pp. 123, 124, 214, 289, 319): attested compositor spelling variants preserved diplomatically from the scan.
+  - **4 finding(s) across 4 leaf(s)** (pp. 123, 124, 214, 289): attested compositor spelling variants preserved diplomatically from the scan.
   - **3 finding(s) across 3 leaf(s)** (pp. 83, 188, 189): attested compositor footnote callout/note variants preserved diplomatically from the scan.
   - **1 finding(s) across 1 leaf(s)** (pp. 315): table compositor arithmetic variant.
 

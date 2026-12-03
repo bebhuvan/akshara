@@ -159,7 +159,7 @@ editorial_note_markdown: |-
 
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
-  - **51 finding(s) across 34 leaf(s)** (pp. 11, 54, 76, 89, 90, 105, 106, 107, 109, 117 (+24 more)): attested compositor spelling variants preserved diplomatically from the scan.
+  - **50 finding(s) across 33 leaf(s)** (pp. 11, 54, 76, 89, 90, 105, 106, 107, 109, 117 (+23 more)): attested compositor spelling variants preserved diplomatically from the scan.
   - **14 finding(s) across 10 leaf(s)** (pp. 54, 117, 119, 121, 159, 183, 235, 303, 383, 510): rare character.
 
   If you spot an error, the scan identified above is the final authority. We would rather be corrected than merely trusted.

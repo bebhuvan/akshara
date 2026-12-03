@@ -31,7 +31,6 @@ PROBSTHAIN'S ORIENTAL SERIES.
 
 ### <span class="sc">CONTENTS.</span>
 
-- Chap. Page
 - FOREWORD .. .. .. .. .. .. v.—xv.
 - I.—<span class="sc">The Village Craftsman</span> .. .. .. .. 1
 - The Village Community—" Five Trades "—Basis

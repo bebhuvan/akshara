@@ -13,7 +13,7 @@
 :root{--paper:#fdfcf9;--ink:#1d1b18;--ink2:#5d574f;--ink3:#8d857a;--rule:#dcd6ca;--accent:#6d2a2a;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--paper:#191816;--ink:#e6e1d8;--ink2:#b0a99d;--ink3:#857e73;--rule:#3a3631;--accent:#d9a3a3}}
 html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}
-body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Gujarati", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
+body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Gujarati", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
   font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal;hyphens:auto;hanging-punctuation:first allow-end}
 main,header.book{max-width:33em;margin:0 auto;padding:0 1.25rem;position:relative}
 a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:.18em}a:hover{text-decoration-color:var(--accent)}
@@ -42,7 +42,8 @@ h3{font-weight:400;font-size:1em;text-align:center;letter-spacing:.06em;margin:2
 main p{margin:0;text-align:left}
 main p+p{text-indent:1.15em}
 p.imprint{text-align:center;text-indent:0!important}
-.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.05em}
+.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.03em}
+.unclear{border-bottom:1px dashed var(--accent);background:rgba(110,36,43,.06)}
 b,strong{font-weight:700}
 blockquote{margin:1em 0 1em 1.4em;font-size:.95em}
 blockquote p{text-indent:0!important}
@@ -53,7 +54,15 @@ blockquote.epi{margin:0 0 2em;color:var(--ink2)}
 .stanza .sn{display:block;font-size:.78em;color:var(--ink3);margin-bottom:.35em;letter-spacing:.04em}
 .stanza+p,h3+p,blockquote+p,.table-wrap+p,figure+p{text-indent:0!important}
 p.li{padding-left:1.4em;text-indent:-1.4em!important;margin:.3em 0}
+p.glossary-entry{padding-left:1.4em;text-indent:-1.4em!important;margin:.22em 0;break-inside:avoid}
+.frontmatter-monument{padding-top:1.5em;text-align:center}
+.frontmatter-monument p,.frontmatter-monument h3{text-align:center;text-indent:0!important;margin:.45em 0}
 p.toc{padding-left:1.5em;text-indent:-1.5em!important;font-size:.92em;margin:.15em 0}
+p.toc-linked{display:flex;align-items:baseline;gap:.4em;padding-left:0;text-indent:0!important;font-size:.92em;margin:.2em 0}
+p.toc-linked .toc-leader{flex:1 1 1.4em;border-bottom:1px dotted var(--rule);margin:0 .15em;transform:translateY(-.2em)}
+p.toc-linked .toc-pg{flex:none;font-variant-numeric:lining-nums tabular-nums;text-decoration:none}
+p.toc-linked .toc-pg:hover{text-decoration:underline}
+p.toc-col-head{text-align:right;font-size:.76em;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);padding-left:0;text-indent:0!important}
 ul.index{list-style:none;padding:0;margin:0;font-size:.9em;columns:2 14em;column-gap:2em}
 ul.index li{padding-left:1.2em;text-indent:-1.2em;margin:0 0 .15em;break-inside:avoid}
 ul.index-sub{list-style:none;padding:0 0 0 1.1em;margin:.08em 0 .12em;text-indent:0}
@@ -94,7 +103,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 :target{scroll-margin-top:30vh}
 @media print{:root{--paper:#fff;--ink:#000;--ink2:#444;--ink3:#666;--rule:#ccc;--accent:#000}html,body{background:#fff;color:#000}
   body{font-size:11pt}header.book{break-after:page}.chapter{break-before:page;margin:0}nav.toc{break-after:page}
-  .pg::before{display:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
+  .pg::before{display:none}.unclear{background:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
 </style>
 </head>
 <body>
@@ -139,51 +148,51 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <h3>BOOK IV.</h3>
 <h3>OF THE INSTITUTIONS, LITERATURE, ARTS, AND MANNERS OF THE HINDOOS.</h3>
 <h3>CHAPTER I.</h3>
-<p class="toc">Origin and Classification of the Hindoos, . . . . . . 1</p>
+<p class="toc toc-linked"><span class="toc-title">Origin and Classification of the Hindoos,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-37">1</a></p>
 <h3>CHAPTER II.</h3>
-<p class="toc">The Religion of the Hindoos, . . . . . . . . 16</p>
+<p class="toc toc-linked"><span class="toc-title">The Religion of the Hindoos,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-52">16</a></p>
 <h3>CHAPTER III.</h3>
-<p class="toc">The Government of the Hindoos, . . . . . . . 84</p>
+<p class="toc toc-linked"><span class="toc-title">The Government of the Hindoos,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-120">84</a></p>
 <h3>CHAPTER IV.</h3>
-<p class="toc">Philosophy, Science, Literature, and Fine Arts of the Hindoos, . . . 113</p>
+<p class="toc toc-linked"><span class="toc-title">Philosophy, Science, Literature, and Fine Arts of the Hindoos,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-149">113</a></p>
 <h3>CHAPTER V.</h3>
-<p class="toc">Agriculture, Manufactures, and Commerce of the Hindoos, . . . . 151</p>
+<p class="toc toc-linked"><span class="toc-title">Agriculture, Manufactures, and Commerce of the Hindoos,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-187">151</a></p>
 <h3>CHAPTER VI.</h3>
-<p class="toc">Manners of the Hindoos, . . . . . . . . 167</p>
+<p class="toc toc-linked"><span class="toc-title">Manners of the Hindoos,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-203">167</a></p>
 <h3>BOOK V.</h3>
 <h3>FROM THE GRANT OF THE DEWANNEE OF BENGAL, BEHAR, AND ORISSA, TO THE ESTABLISHMENT OF THE BOARD OF CONTROL, IN 1784.</h3>
 <h3>CHAPTER I.</h3>
-<p class="toc">Affairs of the Carnatic—The Manilla expedition—Relations with Mahomed Ali—The treaty of Paris—The Company’s jaghire—Reduction of refractory polygars—Mahomed Issooff—Disputes between Mahomed Ali and the Rajah of Tanjore—Relations with the Soubahdar of the Deccan—The Northern Circars—The rise and progress of Hyder Ali, . . . . . . . . 206</p>
+<p class="toc toc-linked"><span class="toc-title">Affairs of the Carnatic—The Manilla expedition—Relations with Mahomed Ali—The treaty of Paris—The Company’s jaghire—Reduction of refractory polygars—Mahomed Issooff—Disputes between Mahomed Ali and the Rajah of Tanjore—Relations with the Soubahdar of the Deccan—The Northern Circars—The rise and progress of Hyder Ali,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-242">206</a></p>
 <h3><span id="page-14" class="pga"></span><span id="02-contents-pvi" class="pg pb" data-n="vi" title="Page vi of the printed book"></span>CHAPTER II.</h3>
-<p class="toc">Alarm produced by Hyder Ali’s progress—Difficulty of choosing between his alliance and that of the Mahrattas—Views of the Directors on the subject—Fruits of the treaty with Nizam Ali—War with Hyder Ali—Confederacy against him broken up—Subsequent events—The Company duped—Termination of the war, . . 243</p>
+<p class="toc toc-linked"><span class="toc-title">Alarm produced by Hyder Ali’s progress—Difficulty of choosing between his alliance and that of the Mahrattas—Views of the Directors on the subject—Fruits of the treaty with Nizam Ali—War with Hyder Ali—Confederacy against him broken up—Subsequent events—The Company duped—Termination of the war,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-279">243</a></p>
 <h3>CHAPTER III.</h3>
-<p class="toc">Arrangements in Bengal consequent on the grant of the dewannee—Verelst succeeds Clive as president—Comparative tranquillity—Financial difficulties—Home proceedings—Dividend—Interference of parliament—Cartier president—Dreadful famine—Discussions in parliament—A crown plenipotentiary—Shah Alum seated on the throne of Delhi—The Mahrattas in Rohilcund, . . . . . . 283</p>
+<p class="toc toc-linked"><span class="toc-title">Arrangements in Bengal consequent on the grant of the dewannee—Verelst succeeds Clive as president—Comparative tranquillity—Financial difficulties—Home proceedings—Dividend—Interference of parliament—Cartier president—Dreadful famine—Discussions in parliament—A crown plenipotentiary—Shah Alum seated on the throne of Delhi—The Mahrattas in Rohilcund,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-319">283</a></p>
 <h3>CHAPTER IV.</h3>
-<p class="toc">The early life of Warren Hastings—His appointment to a writership in Bengal—Important posts assigned to him—His return to England—He proceeds to Madras as the second member of council—His appointment as president of Bengal—The first acts of his administration—Double government abolished—The treaty of Benares—The Rohilla war—Home proceedings—Financial difficulties—Clive put on his defence—His death by suicide—The Regulating Act, . . . . . 299</p>
+<p class="toc toc-linked"><span class="toc-title">The early life of Warren Hastings—His appointment to a writership in Bengal—Important posts assigned to him—His return to England—He proceeds to Madras as the second member of council—His appointment as president of Bengal—The first acts of his administration—Double government abolished—The treaty of Benares—The Rohilla war—Home proceedings—Financial difficulties—Clive put on his defence—His death by suicide—The Regulating Act,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-335">299</a></p>
 <h3>CHAPTER V.</h3>
-<p class="toc">State of matters at Madras—Misunderstandings with Sir Robert Fletcher—New expedition against Tanjore—State of matters at Bombay—Expedition against the Nabob of Baroach—Negotiations with the Mahrattas—Capture of Salsette—Proclamation of the new government of Bengal—Dissensions in the council—Governor-general in a minority—Governor-general charged with corruption by Nuncomar—Nuncomar accused of forgery, convicted, and hanged—Disturbances in Oude—Violent dissensions at Madras—Arrest and death of Lord Pigot, the governor—Proceedings of the Bombay government—Capture of Salsette—Treaty with Ragobah—Treaty of Poorundhur, . . . . . . . . . . . 351</p>
+<p class="toc toc-linked"><span class="toc-title">State of matters at Madras—Misunderstandings with Sir Robert Fletcher—New expedition against Tanjore—State of matters at Bombay—Expedition against the Nabob of Baroach—Negotiations with the Mahrattas—Capture of Salsette—Proclamation of the new government of Bengal—Dissensions in the council—Governor-general in a minority—Governor-general charged with corruption by Nuncomar—Nuncomar accused of forgery, convicted, and hanged—Disturbances in Oude—Violent dissensions at Madras—Arrest and death of Lord Pigot, the governor—Proceedings of the Bombay government—Capture of Salsette—Treaty with Ragobah—Treaty of Poorundhur,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-387">351</a></p>
 <h3>CHAPTER VI.</h3>
-<p class="toc">Financial and judicial arrangements in Bengal—Death of Colonel Monson gives the governor-general a majority in council—His supposed resignation—Proceedings thereupon in England and in Bengal—The supreme court decides as referee—General Clavering dies, and is succeeded by Sir Eyre Coote—Questions as to the jurisdiction of the supreme court—A new appointment given to Sir Elijah Impey—Parliament interferes—Sir Elijah Impey is recalled, . . . . . . 410</p>
+<p class="toc toc-linked"><span class="toc-title">Financial and judicial arrangements in Bengal—Death of Colonel Monson gives the governor-general a majority in council—His supposed resignation—Proceedings thereupon in England and in Bengal—The supreme court decides as referee—General Clavering dies, and is succeeded by Sir Eyre Coote—Questions as to the jurisdiction of the supreme court—A new appointment given to Sir Elijah Impey—Parliament interferes—Sir Elijah Impey is recalled,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-446">410</a></p>
 <h3>CHAPTER VII.</h3>
-<p class="toc">A rupture with the Mahrattas—A force sent overland from the Bengal to the Bombay presidency—Expedition from Bombay to assist Ragobah—Disastrous results—Negotiation with Moodajee Bhonsla, Rajah of Berar—Goddard’s campaign against the Mahrattas—Treaty with the Rana of Gohud—Campaign of Popham—Capture of Gwalior—Capture of Bassein—Hostilities with Scindia—Peace with the Mahrattas, . . . . . . . . . . . . . . 440</p>
-<p class="toc"><span id="page-15" class="pga"></span><span id="02-contents-pvii" class="pg pb" data-n="vii" title="Page vii of the printed book"></span>CHAPTER VIII. War with France—Capture of Pondicherry—Disputes with Nizam Ali and Basalut Jung—War with Hyder Ali—Detachment under Colonel Baillie destroyed—Sir Eyre Coote in command of the Madras army—Lord Macartney governor of Madras—Defeat of Hyder Ali—Military and naval operations—Death of Hyder Ali—Death of Sir Eyre Coote—Subsequent progress of the war—Peace with France—Peace with Tippoo, . . . . . . . . . 468</p>
-<p class="toc">CHAPTER IX. Visit of Mr. Hastings to Benares—Proceedings against the rajah—Parliamentary reports on Indian affairs—Proceedings in Oude—Resignation of Mr. Hastings—Resignation of Lord Macartney—India bills of Mr. Dundas, Mr. Fox, and Mr. Pitt—Establishment of the Board of Control, . . . . . . . . 531</p>
+<p class="toc toc-linked"><span class="toc-title">A rupture with the Mahrattas—A force sent overland from the Bengal to the Bombay presidency—Expedition from Bombay to assist Ragobah—Disastrous results—Negotiation with Moodajee Bhonsla, Rajah of Berar—Goddard’s campaign against the Mahrattas—Treaty with the Rana of Gohud—Campaign of Popham—Capture of Gwalior—Capture of Bassein—Hostilities with Scindia—Peace with the Mahrattas,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-476">440</a></p>
+<p class="toc toc-linked"><span id="page-15" class="pga"></span><span id="02-contents-pvii" class="pg pb" data-n="vii" title="Page vii of the printed book"></span><span class="toc-title">CHAPTER VIII. War with France—Capture of Pondicherry—Disputes with Nizam Ali and Basalut Jung—War with Hyder Ali—Detachment under Colonel Baillie destroyed—Sir Eyre Coote in command of the Madras army—Lord Macartney governor of Madras—Defeat of Hyder Ali—Military and naval operations—Death of Hyder Ali—Death of Sir Eyre Coote—Subsequent progress of the war—Peace with France—Peace with Tippoo,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-504">468</a></p>
+<p class="toc toc-linked"><span class="toc-title">CHAPTER IX. Visit of Mr. Hastings to Benares—Proceedings against the rajah—Parliamentary reports on Indian affairs—Proceedings in Oude—Resignation of Mr. Hastings—Resignation of Lord Macartney—India bills of Mr. Dundas, Mr. Fox, and Mr. Pitt—Establishment of the Board of Control,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-567">531</a></p>
 <h3>BOOK VI. FROM THE ESTABLISHMENT OF THE BOARD OF CONTROL TO THE COMPLETE EXTINCTION OF THE COMPANY’S TRADE.</h3>
 <p class="toc">CHAPTER I. Mr. Macpherson governor-general—The Nabob of Arcot’s debts—Lord Macartney, proposed as governor-general, declines—Lord Cornwallis appointed—His civil and military reforms—The cession of Guntoor—New agreement with Nizam Ali, . 559</p>
-<p class="toc">CHAPTER II. Tippoo’s tyranny and cruelty—His attack on the lines of Travancore—Confederacy against him—Progress of the war under General Medows—Lord Cornwallis assumes the command—Siege and capture of Bangalore—Operations in Coorg—Advance on Seringapatam—Siege of Seringapatam—Treaty of peace, . . . 582</p>
-<p class="toc">CHAPTER III. The arrival of Marquis Cornwallis in England—Impeachment and trial of Warren Hastings—Indian administration of Sir John Shore, . . . . . . 640</p>
-<p class="toc">CHAPTER IV. Sir John Shore governor-general—Death of Mahadajee Scindia—War between the Nizam and the Mahrattas—Death of the Peishwa—Disputed succession in Oude—Death of Mahomed Ali—War with the Dutch, . . . . . . . 655</p>
+<p class="toc toc-linked"><span class="toc-title">CHAPTER II. Tippoo’s tyranny and cruelty—His attack on the lines of Travancore—Confederacy against him—Progress of the war under General Medows—Lord Cornwallis assumes the command—Siege and capture of Bangalore—Operations in Coorg—Advance on Seringapatam—Siege of Seringapatam—Treaty of peace,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-618">582</a></p>
+<p class="toc toc-linked"><span class="toc-title">CHAPTER III. The arrival of Marquis Cornwallis in England—Impeachment and trial of Warren Hastings—Indian administration of Sir John Shore,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-676">640</a></p>
+<p class="toc toc-linked"><span class="toc-title">CHAPTER IV. Sir John Shore governor-general—Death of Mahadajee Scindia—War between the Nizam and the Mahrattas—Death of the Peishwa—Disputed succession in Oude—Death of Mahomed Ali—War with the Dutch,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-691">655</a></p>
 <p class="toc">CHAPTER V. Earl of Mornington, afterwards Marquis Wellesley, appointed governor-general—State of India on his arrival—Treaty with the Nizam—Disbandment of the French corps—War with Tippoo—Siege and capture of Seringapatam—Settlement of Mysore, 675</p>
 <h3><span id="page-16" class="pga"></span><span id="02-contents-pviii" class="pg pb" data-n="viii" title="Page viii of the printed book"></span>CHAPTER VI.</h3>
-<p class="toc">Disputed succession in Tanjore—New settlement of this country—Proceedings in regard to Surat—Deposition of the Nabob of Arcot—Proceedings in Oude—Subsidiary treaty with the Nizam—Expedition to Egypt, . . . . . . . 714</p>
+<p class="toc toc-linked"><span class="toc-title">Disputed succession in Tanjore—New settlement of this country—Proceedings in regard to Surat—Deposition of the Nabob of Arcot—Proceedings in Oude—Subsidiary treaty with the Nizam—Expedition to Egypt,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-750">714</a></p>
 <h3>CHAPTER VII.</h3>
-<p class="toc">New treaty with the Nizam—State of affairs among the Mahrattas—The treaty of Bassein—A new Mahratta war—Operations in the Deccan—Victory of Assaye—Operations in Gujerat and Cuttack—Operations in Hindoostan under General Lake—Storming of Alighur—Battle and occupation of Delhi—Capture of Agra—Battle of Laswaree—Conquest of Bundelcund—Battle of Argaom—Siege of Gawilghur—Peace with Scindia and Ragojee Bhonsla, . . . . . . 739</p>
+<p class="toc toc-linked"><span class="toc-title">New treaty with the Nizam—State of affairs among the Mahrattas—The treaty of Bassein—A new Mahratta war—Operations in the Deccan—Victory of Assaye—Operations in Gujerat and Cuttack—Operations in Hindoostan under General Lake—Storming of Alighur—Battle and occupation of Delhi—Capture of Agra—Battle of Laswaree—Conquest of Bundelcund—Battle of Argaom—Siege of Gawilghur—Peace with Scindia and Ragojee Bhonsla,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-775">739</a></p>
 <h3>CHAPTER VIII.</h3>
-<p class="toc">War with Holkar—Ameer Khan in Bundelcund—Disastrous retreat and discomfiture of Colonel Monson—Holkar invades Hindoostan—His siege of Delhi—His depredations in the Doab—Battle of Deeg—Rout at Furruckabad—Storming of Deeg—Siege of Bhurtpoor—The failure of four assaults—Disputes with Scindia, . . 773</p>
+<p class="toc toc-linked"><span class="toc-title">War with Holkar—Ameer Khan in Bundelcund—Disastrous retreat and discomfiture of Colonel Monson—Holkar invades Hindoostan—His siege of Delhi—His depredations in the Doab—Battle of Deeg—Rout at Furruckabad—Storming of Deeg—Siege of Bhurtpoor—The failure of four assaults—Disputes with Scindia,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-809">773</a></p>
 <h3>CHAPTER IX.</h3>
-<p class="toc">Marquis of Cornwallis again governor-general—His policy—His death—Sir George Barlow governor-general—His policy—Mutiny at Vellore—Lord William Bentinck, governor, and Sir John Cradock, commander-in-chief at Madras, recalled—Disputes as to the appointment of governor-general—Sir George Barlow recalled by the king’s sign-manual, . . . . . . . . . . 803</p>
+<p class="toc toc-linked"><span class="toc-title">Marquis of Cornwallis again governor-general—His policy—His death—Sir George Barlow governor-general—His policy—Mutiny at Vellore—Lord William Bentinck, governor, and Sir John Cradock, commander-in-chief at Madras, recalled—Disputes as to the appointment of governor-general—Sir George Barlow recalled by the king’s sign-manual,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-839">803</a></p>
 <h3>CHAPTER X.</h3>
-<p class="toc">Lord Minto governor-general—Disturbances in Bundelcund—Arrangements with the Nizam—Embassies to Scinde, Cabool, and Persia—Mutiny at Madras—Disturbances in Travancore—Capture of the French and Dutch islands—Misgovernment of Oude—Revenue and judicial systems—The ryotwar settlement—Riot at Benares—The Bengal missionaries—Discussions on the Company’s charter—Close of Lord Minto’s administration, . . . . . . . . . . 820</p>
+<p class="toc toc-linked"><span class="toc-title">Lord Minto governor-general—Disturbances in Bundelcund—Arrangements with the Nizam—Embassies to Scinde, Cabool, and Persia—Mutiny at Madras—Disturbances in Travancore—Capture of the French and Dutch islands—Misgovernment of Oude—Revenue and judicial systems—The ryotwar settlement—Riot at Benares—The Bengal missionaries—Discussions on the Company’s charter—Close of Lord Minto’s administration,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-856">820</a></p>
 </section>
 <section class="chapter" id="03-list-of-illustrations-maps" aria-labelledby="03-list-of-illustrations-maps-h">
 <header>
@@ -204,197 +213,197 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <p class="toc">Punch Agnee, or Penance of Five Fires, . 7</p>
 <p class="toc">Hindoo Weaver and Winder of Thread, . 14</p>
 <p class="toc"><span class="sc">Hindoo Deities</span>:—</p>
-<p class="toc">Brahma, . . . . . 22</p>
-<p class="toc">Trimurti, . . . . . 22</p>
-<p class="toc">Vishnu, . . . . . 23</p>
-<p class="toc">Krishna, . . . . . 30</p>
-<p class="toc">Buddha, . . . . . 31</p>
-<p class="toc">Siva, . . . . . . 32</p>
-<p class="toc">Durga, . . . . . 33</p>
-<p class="toc">Agni, . . . . . . 34</p>
-<p class="toc">Indra, . . . . . 35</p>
-<p class="toc">Varuna, . . . . . 35</p>
-<p class="toc">Ganesa, . . . . . 37</p>
-<p class="toc">Cartikeia, . . . . . 38</p>
-<p class="toc">Kama or Kamadeva, . . . 39</p>
-<p class="toc">Yama, . . . . . 40</p>
-<p class="toc">Gunga (the Ganges), . . . 41</p>
-<p class="toc">Charak Pujah, or Festival of Kali, . . 47</p>
-<p class="toc">Devotees of Kali, . . . . 50</p>
-<p class="toc">Idol of Juggernaut, . . . . 53</p>
+<p class="toc toc-linked"><span class="toc-title">Brahma,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-58">22</a></p>
+<p class="toc toc-linked"><span class="toc-title">Trimurti,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-58">22</a></p>
+<p class="toc toc-linked"><span class="toc-title">Vishnu,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-59">23</a></p>
+<p class="toc toc-linked"><span class="toc-title">Krishna,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-66">30</a></p>
+<p class="toc toc-linked"><span class="toc-title">Buddha,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-67">31</a></p>
+<p class="toc toc-linked"><span class="toc-title">Siva,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-68">32</a></p>
+<p class="toc toc-linked"><span class="toc-title">Durga,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-69">33</a></p>
+<p class="toc toc-linked"><span class="toc-title">Agni,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-70">34</a></p>
+<p class="toc toc-linked"><span class="toc-title">Indra,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-71">35</a></p>
+<p class="toc toc-linked"><span class="toc-title">Varuna,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-71">35</a></p>
+<p class="toc toc-linked"><span class="toc-title">Ganesa,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-73">37</a></p>
+<p class="toc toc-linked"><span class="toc-title">Cartikeia,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-74">38</a></p>
+<p class="toc toc-linked"><span class="toc-title">Kama or Kamadeva,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-75">39</a></p>
+<p class="toc toc-linked"><span class="toc-title">Yama,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-76">40</a></p>
+<p class="toc toc-linked"><span class="toc-title">Gunga (the Ganges),</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-77">41</a></p>
+<p class="toc toc-linked"><span class="toc-title">Charak Pujah, or Festival of Kali,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-83">47</a></p>
+<p class="toc toc-linked"><span class="toc-title">Devotees of Kali,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-86">50</a></p>
+<p class="toc toc-linked"><span class="toc-title">Idol of Juggernaut,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-89">53</a></p>
 <p class="toc">Car and Procession of Juggernaut at Puri, . 56</p>
 <p class="toc"><span class="sc">Hindoo Devotees</span>:—</p>
-<p class="toc">A Naga and a Rammanandi, . . 68</p>
-<p class="toc">A Sanyasi or Soonassie, . . . 69</p>
-<p class="toc">A Vairagis, . . . . . 69</p>
-<p class="toc">A Gosain, . . . . . 71</p>
-<p class="toc">A Dandi, . . . . . 74</p>
-<p class="toc">Lingayets or Jangamas, . . . 76</p>
-<p class="toc">Urdhabahus or Oodoobahoos, . . 76</p>
-<p class="toc">A Kerari on Bed of Spikes, . . 78</p>
-<p class="toc">Jains, . . . . . 81</p>
-<p class="toc">A Brinjarie or Carrier of Grain, . . 113</p>
-<p class="toc">A Dybuck or Astronomer, . . . 123</p>
-<p class="toc">Hindoo Musical Instruments, . . 139</p>
-<p class="toc">Pagodas at Mahabalipooram, . . 145</p>
-<p class="toc">Great Temple of Bhobaneser, . . 147</p>
+<p class="toc toc-linked"><span class="toc-title">A Naga and a Rammanandi,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-104">68</a></p>
+<p class="toc toc-linked"><span class="toc-title">A Sanyasi or Soonassie,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-105">69</a></p>
+<p class="toc toc-linked"><span class="toc-title">A Vairagis,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-105">69</a></p>
+<p class="toc toc-linked"><span class="toc-title">A Gosain,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-107">71</a></p>
+<p class="toc toc-linked"><span class="toc-title">A Dandi,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-110">74</a></p>
+<p class="toc toc-linked"><span class="toc-title">Lingayets or Jangamas,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-112">76</a></p>
+<p class="toc toc-linked"><span class="toc-title">Urdhabahus or Oodoobahoos,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-112">76</a></p>
+<p class="toc toc-linked"><span class="toc-title">A Kerari on Bed of Spikes,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-114">78</a></p>
+<p class="toc toc-linked"><span class="toc-title">Jains,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-117">81</a></p>
+<p class="toc toc-linked"><span class="toc-title">A Brinjarie or Carrier of Grain,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-149">113</a></p>
+<p class="toc toc-linked"><span class="toc-title">A Dybuck or Astronomer,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-159">123</a></p>
+<p class="toc toc-linked"><span class="toc-title">Hindoo Musical Instruments,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-175">139</a></p>
+<p class="toc toc-linked"><span class="toc-title">Pagodas at Mahabalipooram,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-181">145</a></p>
+<p class="toc toc-linked"><span class="toc-title">Great Temple of Bhobaneser,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-183">147</a></p>
 <p class="toc">Vimala Sah Jain Temple, Mount Aboo, . 148</p>
-<p class="toc">Observatory at Delhi, . . . 149</p>
-<p class="toc">Bowlee or Reservoir at Boondee, . . 150</p>
-<p class="toc">Hindoo Ploughs, . . . . 153</p>
-<p class="toc">Drill of Baroach, . . . . 154</p>
-<p class="toc">Hindoo Carpenters, . . . . 165</p>
-<p class="toc">Spinning Wheel, Bombay, . . . 165</p>
-<p class="toc">Interior of a Bengal Native Hut, . . 169</p>
-<p class="toc">Choultry at Ramisseram, . . . 171</p>
-<p class="toc">Hindoo Sweetmeat Shop, . . . 172</p>
-<p class="toc">Carriages Drawn by Oxen, . . . 173</p>
-<p class="toc">Hindoo Marriage Festival, . . . 175</p>
-<p class="toc">A Suttee, . . . . . 185</p>
-<p class="toc">Thugs dividing their Spoil, . . . 191</p>
-<p class="toc">Nautch Girls, . . . . . 197</p>
-<p class="toc">Brahmin Schoolmaster and Scholars, . . 200</p>
-<p class="toc">The Fakir’s Rock on the Ganges, . . 205</p>
-<p class="toc">Devil’s Peak, Condapilly, . . . 215</p>
-<p class="toc">Portrait of Hyder Ali, . . . 217</p>
-<p class="toc">Fort of Dindigul, in Mysore, . . . 220</p>
-<p class="toc">Third Delhi Gate, Bangalore, . . 224</p>
-<p class="toc">Anchittydroog, . . . . . 230</p>
-<p class="toc">Distant View of Seringapatam, . . 232</p>
-<p class="toc">Ooscota, in Mysore, . . . . 234</p>
-<p class="toc">Fort of Palghaut, Western Ghauts, . . 242</p>
-<p class="toc">View of Tellicherry, from the Sea, . . 244</p>
-<p class="toc">Pagoda at Trinomalee, . . . 252</p>
-<p class="toc">Hill-fort of Kistnagherry, in Mysore, . . 266</p>
-<p class="toc">General View of Oossoor, . . . 273</p>
+<p class="toc toc-linked"><span class="toc-title">Observatory at Delhi,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-185">149</a></p>
+<p class="toc toc-linked"><span class="toc-title">Bowlee or Reservoir at Boondee,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-186">150</a></p>
+<p class="toc toc-linked"><span class="toc-title">Hindoo Ploughs,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-189">153</a></p>
+<p class="toc toc-linked"><span class="toc-title">Drill of Baroach,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-190">154</a></p>
+<p class="toc toc-linked"><span class="toc-title">Hindoo Carpenters,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-201">165</a></p>
+<p class="toc toc-linked"><span class="toc-title">Spinning Wheel, Bombay,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-201">165</a></p>
+<p class="toc toc-linked"><span class="toc-title">Interior of a Bengal Native Hut,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-205">169</a></p>
+<p class="toc toc-linked"><span class="toc-title">Choultry at Ramisseram,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-207">171</a></p>
+<p class="toc toc-linked"><span class="toc-title">Hindoo Sweetmeat Shop,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-208">172</a></p>
+<p class="toc toc-linked"><span class="toc-title">Carriages Drawn by Oxen,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-209">173</a></p>
+<p class="toc toc-linked"><span class="toc-title">Hindoo Marriage Festival,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-211">175</a></p>
+<p class="toc toc-linked"><span class="toc-title">A Suttee,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-221">185</a></p>
+<p class="toc toc-linked"><span class="toc-title">Thugs dividing their Spoil,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-227">191</a></p>
+<p class="toc toc-linked"><span class="toc-title">Nautch Girls,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-233">197</a></p>
+<p class="toc toc-linked"><span class="toc-title">Brahmin Schoolmaster and Scholars,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-236">200</a></p>
+<p class="toc toc-linked"><span class="toc-title">The Fakir’s Rock on the Ganges,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-241">205</a></p>
+<p class="toc toc-linked"><span class="toc-title">Devil’s Peak, Condapilly,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-251">215</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Hyder Ali,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-253">217</a></p>
+<p class="toc toc-linked"><span class="toc-title">Fort of Dindigul, in Mysore,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-256">220</a></p>
+<p class="toc toc-linked"><span class="toc-title">Third Delhi Gate, Bangalore,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-260">224</a></p>
+<p class="toc toc-linked"><span class="toc-title">Anchittydroog,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-266">230</a></p>
+<p class="toc toc-linked"><span class="toc-title">Distant View of Seringapatam,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-268">232</a></p>
+<p class="toc toc-linked"><span class="toc-title">Ooscota, in Mysore,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-270">234</a></p>
+<p class="toc toc-linked"><span class="toc-title">Fort of Palghaut, Western Ghauts,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-278">242</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of Tellicherry, from the Sea,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-280">244</a></p>
+<p class="toc toc-linked"><span class="toc-title">Pagoda at Trinomalee,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-288">252</a></p>
+<p class="toc toc-linked"><span class="toc-title">Hill-fort of Kistnagherry, in Mysore,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-302">266</a></p>
+<p class="toc toc-linked"><span class="toc-title">General View of Oossoor,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-309">273</a></p>
 <p class="toc">Mahomed Ali, Nabob of the Carnatic, . 289</p>
 <p class="toc">Native Portrait of Nujeef Khan Zulficar, . 298</p>
-<p class="toc">Portrait of Warren Hastings, . . . 301</p>
-<p class="toc">Government House and Council Chamber, Madras, . . . . . 304</p>
-<p class="toc">Banyan or Hindoo Shopkeeper, . . 313</p>
-<p class="toc">Council House, Calcutta, . . . 318</p>
-<p class="toc">Benares, from the River, . . . 323</p>
-<p class="toc">Ghaut at Etawah, on the Jumna, . . 326</p>
-<p class="toc">A Rohilla, . . . . . 328</p>
-<p class="toc">The East India House, and part of Leaden hall Street, 1726–1799, . . . 344</p>
-<p class="toc">Portrait of Sir Robert Fletcher, . . 351</p>
-<p class="toc">The Great Pagoda, Tanjore, . . . 354</p>
-<p class="toc">View of Baroach on the Nerbudda, . . 355</p>
-<p class="toc">Native Portrait of Ragonath Row, . . 356</p>
-<p class="toc">View of Bellary, from the East, . . 358</p>
-<p class="toc">Portrait of Nana Furnavese, . . . 359</p>
-<p class="toc">Portrait of Sir Phillip Francis, K.B , . . 371</p>
-<p class="toc">A Mahratta Pundit, . . . . 377</p>
-<p class="toc"><span id="page-18" class="pga"></span><span id="03-list-of-illustrations-maps-px" class="pg pb" data-n="x" title="Page x of the printed book"></span>Portrait of Sir Elijah Impey, . . . . 382</p>
-<p class="toc">Portrait of Asoff-ul-Dowlah, . . . . 386</p>
-<p class="toc">Ravine at Etawah, . . . . . . 388</p>
-<p class="toc">Portrait of George Pigot, Baron Pigot, . . 391</p>
-<p class="toc">Portrait of Sir Edward Hughes, . . . 396</p>
-<p class="toc">Foot Soldier in the service of Ragobah, . . 400</p>
-<p class="toc">View of Cambay, from the South, 1772, . . 402</p>
-<p class="toc">View of Poorundhur, . . . . . 409</p>
-<p class="toc">A Zemindar, . . . . . . . 415</p>
-<p class="toc">Calpee on the Jumna, . . . . . 443</p>
-<p class="toc">View from the top of the Bhore Ghauts, . . 448</p>
-<p class="toc">The Gate of Diamonds at Dubhoy, . . . 455</p>
-<p class="toc">Gwalior—Angle of the wall where the fortress was surprised by General Popham, . . 459</p>
-<p class="toc">View in the Bhore Ghauts, . . . . 463</p>
-<p class="toc">Mosque in Panwell, . . . . . 465</p>
-<p class="toc">Portrait of Sir Edward Vernon, . . . 468</p>
-<p class="toc">Portrait of Sir Thomas Rumbold, . . . 472</p>
-<p class="toc">Portrait of Rev. C. F. Swartz, . . . . 475</p>
-<p class="toc">View of Adoni, from the South-west, . . 477</p>
-<p class="toc">Chobdar or Staff-bearer, . . . . 478</p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Warren Hastings,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-337">301</a></p>
+<p class="toc toc-linked"><span class="toc-title">Government House and Council Chamber, Madras,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-340">304</a></p>
+<p class="toc toc-linked"><span class="toc-title">Banyan or Hindoo Shopkeeper,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-349">313</a></p>
+<p class="toc toc-linked"><span class="toc-title">Council House, Calcutta,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-354">318</a></p>
+<p class="toc toc-linked"><span class="toc-title">Benares, from the River,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-359">323</a></p>
+<p class="toc toc-linked"><span class="toc-title">Ghaut at Etawah, on the Jumna,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-362">326</a></p>
+<p class="toc toc-linked"><span class="toc-title">A Rohilla,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-364">328</a></p>
+<p class="toc toc-linked"><span class="toc-title">The East India House, and part of Leaden hall Street, 1726–1799,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-380">344</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Sir Robert Fletcher,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-387">351</a></p>
+<p class="toc toc-linked"><span class="toc-title">The Great Pagoda, Tanjore,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-390">354</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of Baroach on the Nerbudda,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-391">355</a></p>
+<p class="toc toc-linked"><span class="toc-title">Native Portrait of Ragonath Row,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-392">356</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of Bellary, from the East,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-394">358</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Nana Furnavese,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-395">359</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Sir Phillip Francis, K.B ,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-407">371</a></p>
+<p class="toc toc-linked"><span class="toc-title">A Mahratta Pundit,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-413">377</a></p>
+<p class="toc toc-linked"><span id="page-18" class="pga"></span><span id="03-list-of-illustrations-maps-px" class="pg pb" data-n="x" title="Page x of the printed book"></span><span class="toc-title">Portrait of Sir Elijah Impey,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-418">382</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Asoff-ul-Dowlah,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-422">386</a></p>
+<p class="toc toc-linked"><span class="toc-title">Ravine at Etawah,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-424">388</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of George Pigot, Baron Pigot,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-427">391</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Sir Edward Hughes,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-432">396</a></p>
+<p class="toc toc-linked"><span class="toc-title">Foot Soldier in the service of Ragobah,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-436">400</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of Cambay, from the South, 1772,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-438">402</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of Poorundhur,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-445">409</a></p>
+<p class="toc toc-linked"><span class="toc-title">A Zemindar,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-451">415</a></p>
+<p class="toc toc-linked"><span class="toc-title">Calpee on the Jumna,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-479">443</a></p>
+<p class="toc toc-linked"><span class="toc-title">View from the top of the Bhore Ghauts,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-484">448</a></p>
+<p class="toc toc-linked"><span class="toc-title">The Gate of Diamonds at Dubhoy,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-491">455</a></p>
+<p class="toc toc-linked"><span class="toc-title">Gwalior—Angle of the wall where the fortress was surprised by General Popham,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-495">459</a></p>
+<p class="toc toc-linked"><span class="toc-title">View in the Bhore Ghauts,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-499">463</a></p>
+<p class="toc toc-linked"><span class="toc-title">Mosque in Panwell,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-501">465</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Sir Edward Vernon,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-504">468</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Sir Thomas Rumbold,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-508">472</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Rev. C. F. Swartz,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-511">475</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of Adoni, from the South-west,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-513">477</a></p>
+<p class="toc toc-linked"><span class="toc-title">Chobdar or Staff-bearer,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-514">478</a></p>
 <p class="toc">Plan of the Attacks on Lieut.-colonel Baillie, . 482</p>
-<p class="toc">Gateway of the Pagoda at Chilambrum, . . 490</p>
+<p class="toc toc-linked"><span class="toc-title">Gateway of the Pagoda at Chilambrum,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-526">490</a></p>
 <p class="toc">Plan to illustrate the Battle of Porto Novo, . 492</p>
-<p class="toc">Distant View of Trincomalee, . . . . 505</p>
-<p class="toc">Hyder Ali’s own Family Tomb at Colar, . . 507</p>
-<p class="toc">Portrait of Admiral de Suffrein, . . . 511</p>
+<p class="toc toc-linked"><span class="toc-title">Distant View of Trincomalee,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-541">505</a></p>
+<p class="toc toc-linked"><span class="toc-title">Hyder Ali’s own Family Tomb at Colar,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-543">507</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Admiral de Suffrein,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-547">511</a></p>
 <p class="toc">Plan to illustrate the Battle of Cuddalore, . 513</p>
-<p class="toc">Fort Onore after the Siege, 1783, . . . 516</p>
-<p class="toc">Basket-boat and Cattle crossing a River, . . 522</p>
-<p class="toc">Portrait of Tippoo Sultan, . . . . 525</p>
-<p class="toc">Benares, the Churrun Padookha and Munikurnika Ghat, . . . . . 535</p>
-<p class="toc">Gate of the Lall Baug at Fyzabad, . . 545</p>
+<p class="toc toc-linked"><span class="toc-title">Fort Onore after the Siege, 1783,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-552">516</a></p>
+<p class="toc toc-linked"><span class="toc-title">Basket-boat and Cattle crossing a River,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-558">522</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Tippoo Sultan,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-561">525</a></p>
+<p class="toc toc-linked"><span class="toc-title">Benares, the Churrun Padookha and Munikurnika Ghat,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-571">535</a></p>
+<p class="toc toc-linked"><span class="toc-title">Gate of the Lall Baug at Fyzabad,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-581">545</a></p>
 <p class="toc">Portrait of Henry Dundas, Viscount Melville, 549</p>
-<p class="toc">Black Town, Calcutta, . . . . . 558</p>
-<p class="toc">Portrait of Sir John Macpherson, . . . 560</p>
-<p class="toc">Portrait of Lord Macartney, . . . . 562</p>
-<p class="toc">Portrait of Lord Cornwallis, . . . . 569</p>
-<p class="toc">Portrait of General Medows, . . . . 589</p>
-<p class="toc">Tippoo Sahib’s Cavalry and Infantry, . . 591</p>
+<p class="toc toc-linked"><span class="toc-title">Black Town, Calcutta,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-594">558</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Sir John Macpherson,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-596">560</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Lord Macartney,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-598">562</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Lord Cornwallis,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-605">569</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of General Medows,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-625">589</a></p>
+<p class="toc toc-linked"><span class="toc-title">Tippoo Sahib’s Cavalry and Infantry,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-627">591</a></p>
 <p class="toc">Conjeveram, from the Artillery Encampment, 593</p>
 <p class="toc">Naigue or Corporal, Bombay Grenadiers, . 595</p>
-<p class="toc">Tippoo Sahib’s Palace, Bangalore, . . 596</p>
-<p class="toc">The Pettah of Bangalore—Gate where Colonel Moorhouse fell, . . . . . 598</p>
+<p class="toc toc-linked"><span class="toc-title">Tippoo Sahib’s Palace, Bangalore,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-632">596</a></p>
+<p class="toc toc-linked"><span class="toc-title">The Pettah of Bangalore—Gate where Colonel Moorhouse fell,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-634">598</a></p>
 <p class="toc">Lake of Mooty Tallaow, near Bangalore, . 604</p>
-<p class="toc">Nundidroog during the Siege, 1791, . . 607</p>
-<p class="toc">Pagodas at Maugree, . . . . . 609</p>
-<p class="toc">View of Savandroog, East Side, . . . 610</p>
-<p class="toc">North-east View of Seringapatam, . . 613</p>
-<p class="toc">Plan of Seringapatam and its Environs, to illustrate the Siege in 1792, . . . 615</p>
-<p class="toc">Seal of Tippoo Sultan, . . . . . 619</p>
-<p class="toc">Tippoo Sultan’s Palace, Seringapatam, . . 619</p>
-<p class="toc">Fort St. George, Madras, . . . . 625</p>
-<p class="toc">Portrait of Edmund Burke, . . . . 641</p>
-<p class="toc">Portrait of Charles James Fox, . . . 643</p>
-<p class="toc">Portrait of William Pitt, . . . . 645</p>
-<p class="toc">Portrait of Sir John Shore, Lord Teignmouth, II. . . . . . . . 656</p>
-<p class="toc">Portrait of Mahadajee Scindia, . . . 658</p>
-<p class="toc">Portrait of Madhoo Row, . . . . 661</p>
-<p class="toc">Morchuls, Emblems of Sovereignty, . . 663</p>
-<p class="toc">The Nizam’s Camp, . . . . . 668</p>
+<p class="toc toc-linked"><span class="toc-title">Nundidroog during the Siege, 1791,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-643">607</a></p>
+<p class="toc toc-linked"><span class="toc-title">Pagodas at Maugree,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-645">609</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of Savandroog, East Side,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-646">610</a></p>
+<p class="toc toc-linked"><span class="toc-title">North-east View of Seringapatam,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-649">613</a></p>
+<p class="toc toc-linked"><span class="toc-title">Plan of Seringapatam and its Environs, to illustrate the Siege in 1792,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-651">615</a></p>
+<p class="toc toc-linked"><span class="toc-title">Seal of Tippoo Sultan,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-655">619</a></p>
+<p class="toc toc-linked"><span class="toc-title">Tippoo Sultan’s Palace, Seringapatam,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-655">619</a></p>
+<p class="toc toc-linked"><span class="toc-title">Fort St. George, Madras,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-661">625</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Edmund Burke,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-677">641</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Charles James Fox,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-679">643</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of William Pitt,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-681">645</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Sir John Shore, Lord Teignmouth, II</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-692">656</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Mahadajee Scindia,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-694">658</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Madhoo Row,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-697">661</a></p>
+<p class="toc toc-linked"><span class="toc-title">Morchuls, Emblems of Sovereignty,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-699">663</a></p>
+<p class="toc toc-linked"><span class="toc-title">The Nizam’s Camp,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-704">668</a></p>
 <p class="toc">Lord Hobart, Earl of Buckinghamshire, . 673</p>
 <p class="toc">Richard, Lord Mornington, Marquis Wellesley, 677</p>
-<p class="toc">Portrait of General Lord Harris, . . . 683</p>
-<p class="toc">Flags of the French Brigades in the Service of the Nizam, . . . . . 685</p>
-<p class="toc">Forts and Tombs at Golconda, . . . 686</p>
-<p class="toc">Hircarrahs or Messengers, . . . . 691</p>
-<p class="toc">Sepoys of the Madras Army, . . . 693</p>
-<p class="toc">View of Seringapatam, from the East, . . 695</p>
-<p class="toc">Plan of Seringapatam and its Environs, to illustrate the operations of 1799, . . 697</p>
-<p class="toc">Sepoy of Tippoo’s Regular Infantry, . . 698</p>
-<p class="toc">Seringapatam—View of the South Works during the Siege, 1799, . . . 699</p>
-<p class="toc">Grand Mosque, Seringapatam, 1799, . . 701</p>
-<p class="toc">Portrait of Sir David Baird, . . . 702</p>
-<p class="toc">Dress worn by Tippoo Sultan on the day of his death, . . . . . . 703</p>
-<p class="toc">Tomb of Hyder Ali and Tippoo Sultan, Seringapatam, . . . . . 704</p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of General Lord Harris,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-719">683</a></p>
+<p class="toc toc-linked"><span class="toc-title">Flags of the French Brigades in the Service of the Nizam,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-721">685</a></p>
+<p class="toc toc-linked"><span class="toc-title">Forts and Tombs at Golconda,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-722">686</a></p>
+<p class="toc toc-linked"><span class="toc-title">Hircarrahs or Messengers,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-727">691</a></p>
+<p class="toc toc-linked"><span class="toc-title">Sepoys of the Madras Army,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-729">693</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of Seringapatam, from the East,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-731">695</a></p>
+<p class="toc toc-linked"><span class="toc-title">Plan of Seringapatam and its Environs, to illustrate the operations of 1799,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-733">697</a></p>
+<p class="toc toc-linked"><span class="toc-title">Sepoy of Tippoo’s Regular Infantry,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-734">698</a></p>
+<p class="toc toc-linked"><span class="toc-title">Seringapatam—View of the South Works during the Siege, 1799,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-735">699</a></p>
+<p class="toc toc-linked"><span class="toc-title">Grand Mosque, Seringapatam, 1799,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-737">701</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of Sir David Baird,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-738">702</a></p>
+<p class="toc toc-linked"><span class="toc-title">Dress worn by Tippoo Sultan on the day of his death,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-739">703</a></p>
+<p class="toc toc-linked"><span class="toc-title">Tomb of Hyder Ali and Tippoo Sultan, Seringapatam,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-740">704</a></p>
 <p class="toc">Jewelled Peacock, from Tippoo Sultan’s Throne, 705</p>
-<p class="toc">Flags of Tippoo Sultan, and the Golden Tiger-headed Footstool to his Throne, . . 705</p>
-<p class="toc">Palace of the Nabob of Arcot, Madras, . . 721</p>
-<p class="toc">The Punj Mahalla Gate, Lucknow, . . 730</p>
-<p class="toc">Hill-fort of Bidgeghur, . . . . 733</p>
-<p class="toc">Hill-fort of Raghur, . . . . . 746</p>
-<p class="toc">Bazaar in Scindia’s Camp, . . . . 748</p>
+<p class="toc toc-linked"><span class="toc-title">Flags of Tippoo Sultan, and the Golden Tiger-headed Footstool to his Throne,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-741">705</a></p>
+<p class="toc toc-linked"><span class="toc-title">Palace of the Nabob of Arcot, Madras,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-757">721</a></p>
+<p class="toc toc-linked"><span class="toc-title">The Punj Mahalla Gate, Lucknow,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-766">730</a></p>
+<p class="toc toc-linked"><span class="toc-title">Hill-fort of Bidgeghur,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-769">733</a></p>
+<p class="toc toc-linked"><span class="toc-title">Hill-fort of Raghur,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-782">746</a></p>
+<p class="toc toc-linked"><span class="toc-title">Bazaar in Scindia’s Camp,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-784">748</a></p>
 <p class="toc">Portrait of General Sir Arthur Wellesley, . 750</p>
-<p class="toc">Plan to illustrate the Battle of Assaye, . . 753</p>
-<p class="toc">North View of the Fort of Aseerghur, . . 755</p>
-<p class="toc">Fort of Powanghur, Gujerat, . . . 756</p>
+<p class="toc toc-linked"><span class="toc-title">Plan to illustrate the Battle of Assaye,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-789">753</a></p>
+<p class="toc toc-linked"><span class="toc-title">North View of the Fort of Aseerghur,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-791">755</a></p>
+<p class="toc toc-linked"><span class="toc-title">Fort of Powanghur, Gujerat,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-792">756</a></p>
 <p class="toc">Plan of the attack on General Perron’s Camp, 759</p>
-<p class="toc">Great Gun at Agra, . . . . . 764</p>
+<p class="toc toc-linked"><span class="toc-title">Great Gun at Agra,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-800">764</a></p>
 <p class="toc">Plan to illustrate the Battle of Laswaree, . 766</p>
-<p class="toc">Gosain Soldiers, Horse and Foot, . . . 768</p>
-<p class="toc">The Fort of Gawilghur, . . . . 770</p>
-<p class="toc">Ruins of the Fortress of Biana, . . . 774</p>
-<p class="toc">City and Fortress of Tonk, . . . . 775</p>
-<p class="toc">Pass of Mokundra, Malwah, . . . 777</p>
-<p class="toc">Ruins at Deeg, . . . . . . 783</p>
-<p class="toc">Portrait of General Lord Lake, . . . 789</p>
-<p class="toc">The Rajah’s Palace, Bhurtpoor, . . . 796</p>
-<p class="toc">The City of Kottah, from the East, . . 801</p>
+<p class="toc toc-linked"><span class="toc-title">Gosain Soldiers, Horse and Foot,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-804">768</a></p>
+<p class="toc toc-linked"><span class="toc-title">The Fort of Gawilghur,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-806">770</a></p>
+<p class="toc toc-linked"><span class="toc-title">Ruins of the Fortress of Biana,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-810">774</a></p>
+<p class="toc toc-linked"><span class="toc-title">City and Fortress of Tonk,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-811">775</a></p>
+<p class="toc toc-linked"><span class="toc-title">Pass of Mokundra, Malwah,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-813">777</a></p>
+<p class="toc toc-linked"><span class="toc-title">Ruins at Deeg,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-819">783</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of General Lord Lake,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-825">789</a></p>
+<p class="toc toc-linked"><span class="toc-title">The Rajah’s Palace, Bhurtpoor,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-832">796</a></p>
+<p class="toc toc-linked"><span class="toc-title">The City of Kottah, from the East,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-837">801</a></p>
 <p class="toc">Monument to Lord Cornwallis at Calcutta, . 807</p>
-<p class="toc">View near Tonk, . . . . . 810</p>
-<p class="toc">Gateway at Vellore, . . . . . 812</p>
-<p class="toc">Portrait of the Earl of Minto, . . . 821</p>
-<p class="toc">Hill-fort of Ajagerh, in Bundelcund, . . 821</p>
-<p class="toc">Fort of Kalinjer, in Bundelcund, . . . 828</p>
-<p class="toc">The King’s Palace, Delhi, . . . . 832</p>
-<p class="toc">View of Chitteldroog, 1803, . . . 843</p>
-<p class="toc">Poonah, from the River, . . . . 844</p>
-<p class="toc">Port Louis, Mauritius, . . . . . 847</p>
+<p class="toc toc-linked"><span class="toc-title">View near Tonk,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-846">810</a></p>
+<p class="toc toc-linked"><span class="toc-title">Gateway at Vellore,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-848">812</a></p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of the Earl of Minto,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-857">821</a></p>
+<p class="toc toc-linked"><span class="toc-title">Hill-fort of Ajagerh, in Bundelcund,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-857">821</a></p>
+<p class="toc toc-linked"><span class="toc-title">Fort of Kalinjer, in Bundelcund,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-864">828</a></p>
+<p class="toc toc-linked"><span class="toc-title">The King’s Palace, Delhi,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-868">832</a></p>
+<p class="toc toc-linked"><span class="toc-title">View of Chitteldroog, 1803,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-879">843</a></p>
+<p class="toc toc-linked"><span class="toc-title">Poonah, from the River,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-880">844</a></p>
+<p class="toc toc-linked"><span class="toc-title">Port Louis, Mauritius,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-883">847</a></p>
 <p class="toc">Portrait of Sir Thomas Stamford Raffles, . 849</p>
-<p class="toc">Portrait of William Carey, D.D., . . . 851</p>
+<p class="toc toc-linked"><span class="toc-title">Portrait of William Carey, D.D.,</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-887">851</a></p>
 <figure><span id="page-20" class="pga"></span><span id="03-list-of-illustrations-maps-pxii" class="pg pb" data-n="xii" title="Page xii of the printed book"></span><img src="https://akshara.ink/figures/comprehensive-history-india-v2/fig-005_p0020.webp" alt="Sketch Map of India showing the limits of the Presidencies of Bengal, Bombay and Madras, with colour-coded boundaries for Bengal, Bombay, Madras, and Protected and Independent States." loading="lazy"></figure>
 <figure><span id="page-21" class="pga"></span><span id="03-list-of-illustrations-maps-pxiii" class="pg pb" data-n="xiii" title="Page xiii of the printed book"></span><img src="https://akshara.ink/figures/comprehensive-history-india-v2/fig-006_p0021.webp" alt="Map of Southern India, Ceylon, the Bay of Bengal, and Burma, with an inset of the Malay Peninsula and Sumatra. — Drawn by Edw.d Weller, F.R.G.S. — BLACKIE &amp; SON, GLASGOW, EDINBURGH &amp; LONDON. — Engraved by Edw.d Weller, Duke Str.t Bloomsbury." loading="lazy"><figcaption>Drawn by Edw.<sup>d</sup> Weller, F.R.G.S. — BLACKIE &amp; SON, GLASGOW, EDINBURGH &amp; LONDON. — Engraved by Edw.<sup>d</sup> Weller, Duke Str.<sup>t</sup> Bloomsbury.</figcaption></figure>
 <figure><span id="page-23" class="pga"></span><span id="03-list-of-illustrations-maps-pxv" class="pg pb" data-n="xv" title="Page xv of the printed book"></span><img src="https://akshara.ink/figures/comprehensive-history-india-v2/fig-007_p0023.webp" alt="Map of the Valley of the Ganges from Benares to Cawnpoor, showing Lucknow, Oude, Allahabad, Mirzapoor, and surrounding districts. — THE VALLEY OF THE GANGES FROM BENARES TO CAWNPOOR. — W. Hughes, London. — BLACKIE &amp; SON : GLASGOW, EDINBURGH &amp; LONDON." loading="lazy"><figcaption>THE VALLEY OF THE GANGES FROM BENARES TO CAWNPOOR. — W. Hughes, London. — BLACKIE &amp; SON: GLASGOW, EDINBURGH &amp; LONDON.</figcaption></figure>

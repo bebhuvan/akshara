@@ -1,5 +1,5 @@
 ---
-title: "VI. Book XI. The Combat"
+title: "Book XI. The Combat"
 chapter_number: "50"
 section_kind: "chapter"
 weight: 50
@@ -20,7 +20,7 @@ prev: "/books/lays-of-ancient-india/chapters/50-vi-book-x-the-boar-hunt/"
 next: "/books/lays-of-ancient-india/chapters/52-vi-book-xii-prayer-and-blessing/"
 ---
 
-<div class="page-rail-marker" id="page-249"><button type="button" class="folio-trigger" data-page="249" data-folio="211" data-scan="https://archive.org/download/laysofancientind00dutt/page/n248_w1400.jpg" aria-label="Inspect scan for page 211">[p. 211]</button></div><h2 class="sec-h1">BOOK XI.</h2><h3 class="sec-h2"><em>THE COMBAT.</em></h3><div class="prose-unit"><div class="verse-stanza"><span class="line"><span class="sc">TOWERING</span> like a forest tree</span><br>
+<div class="page-rail-marker" id="page-249"><button type="button" class="folio-trigger" data-page="249" data-folio="211" data-scan="https://archive.org/download/laysofancientind00dutt/page/n248_w1400.jpg" aria-label="Inspect scan for page 211">[p. 211]</button></div><h2 class="sec-h1">BOOK XI.</h2><h3 class="sec-h2"><em>THE COMBAT.</em></h3><div class="prose-unit"><div class="verse-stanza"><span class="line"><span class="sca">TOWERING</span> like a forest tree</span><br>
 <span class="line">Stood the God of the lofty mind,</span><br>
 <span class="line">And his darksome hosts remained</span><br>
 <span class="line">Like his shadow cast behind.</span><br>

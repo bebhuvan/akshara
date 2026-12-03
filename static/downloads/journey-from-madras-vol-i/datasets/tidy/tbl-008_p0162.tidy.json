@@ -282,7 +282,7 @@
     "column_index": 6,
     "column_header": "Grains pure Gold or Silver.",
     "raw_text": "90,8955",
-    "value_numeric": 908955.0,
+    "value_numeric": 90.8955,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -480,7 +480,7 @@
     "column_index": 6,
     "column_header": "Grains pure Gold or Silver.",
     "raw_text": "45,4477",
-    "value_numeric": 454477.0,
+    "value_numeric": 45.4477,
     "unit": "",
     "is_null_or_leader": false,
     "arithmetic_verified": false

@@ -13,7 +13,7 @@
 :root{--paper:#fdfcf9;--ink:#1d1b18;--ink2:#5d574f;--ink3:#8d857a;--rule:#dcd6ca;--accent:#6d2a2a;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--paper:#191816;--ink:#e6e1d8;--ink2:#b0a99d;--ink3:#857e73;--rule:#3a3631;--accent:#d9a3a3}}
 html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}
-body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Gujarati", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
+body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Gujarati", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
   font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal;hyphens:auto;hanging-punctuation:first allow-end}
 main,header.book{max-width:33em;margin:0 auto;padding:0 1.25rem;position:relative}
 a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:.18em}a:hover{text-decoration-color:var(--accent)}
@@ -42,7 +42,8 @@ h3{font-weight:400;font-size:1em;text-align:center;letter-spacing:.06em;margin:2
 main p{margin:0;text-align:left}
 main p+p{text-indent:1.15em}
 p.imprint{text-align:center;text-indent:0!important}
-.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.05em}
+.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.03em}
+.unclear{border-bottom:1px dashed var(--accent);background:rgba(110,36,43,.06)}
 b,strong{font-weight:700}
 blockquote{margin:1em 0 1em 1.4em;font-size:.95em}
 blockquote p{text-indent:0!important}
@@ -53,7 +54,15 @@ blockquote.epi{margin:0 0 2em;color:var(--ink2)}
 .stanza .sn{display:block;font-size:.78em;color:var(--ink3);margin-bottom:.35em;letter-spacing:.04em}
 .stanza+p,h3+p,blockquote+p,.table-wrap+p,figure+p{text-indent:0!important}
 p.li{padding-left:1.4em;text-indent:-1.4em!important;margin:.3em 0}
+p.glossary-entry{padding-left:1.4em;text-indent:-1.4em!important;margin:.22em 0;break-inside:avoid}
+.frontmatter-monument{padding-top:1.5em;text-align:center}
+.frontmatter-monument p,.frontmatter-monument h3{text-align:center;text-indent:0!important;margin:.45em 0}
 p.toc{padding-left:1.5em;text-indent:-1.5em!important;font-size:.92em;margin:.15em 0}
+p.toc-linked{display:flex;align-items:baseline;gap:.4em;padding-left:0;text-indent:0!important;font-size:.92em;margin:.2em 0}
+p.toc-linked .toc-leader{flex:1 1 1.4em;border-bottom:1px dotted var(--rule);margin:0 .15em;transform:translateY(-.2em)}
+p.toc-linked .toc-pg{flex:none;font-variant-numeric:lining-nums tabular-nums;text-decoration:none}
+p.toc-linked .toc-pg:hover{text-decoration:underline}
+p.toc-col-head{text-align:right;font-size:.76em;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);padding-left:0;text-indent:0!important}
 ul.index{list-style:none;padding:0;margin:0;font-size:.9em;columns:2 14em;column-gap:2em}
 ul.index li{padding-left:1.2em;text-indent:-1.2em;margin:0 0 .15em;break-inside:avoid}
 ul.index-sub{list-style:none;padding:0 0 0 1.1em;margin:.08em 0 .12em;text-indent:0}
@@ -94,7 +103,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 :target{scroll-margin-top:30vh}
 @media print{:root{--paper:#fff;--ink:#000;--ink2:#444;--ink3:#666;--rule:#ccc;--accent:#000}html,body{background:#fff;color:#000}
   body{font-size:11pt}header.book{break-after:page}.chapter{break-before:page;margin:0}nav.toc{break-after:page}
-  .pg::before{display:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
+  .pg::before{display:none}.unclear{background:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
 </style>
 </head>
 <body>
@@ -117,7 +126,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <h3><span id="page-23" class="pga"></span><span id="02-title-page-dedication-p23" class="pg pb" data-n="23" title="Page 23 of the printed book"></span>TRÜBNER’S ORIENTAL SERIES.</h3>
 <h3><span id="page-25" class="pga"></span><span id="02-title-page-dedication-piii" class="pg pb" data-n="iii" title="Page iii of the printed book"></span>LAYS OF ANCIENT INDIA</h3>
 <h3>SELECTIONS FROM INDIAN POETRY RENDERED INTO ENGLISH VERSE</h3>
-<p class="first"><span class="sca">BY</span></p>
+<p>BY</p>
 <h3>ROMESH CHUNDER DUTT, C.I.E.</h3>
 <p>BARRISTER-AT-LAW, AND OF THE INDIAN CIVIL SERVICE; MEMBER OF THE ROYAL ASIATIC SOCIETY AND OF THE ASIATIC SOCIETY OF BENGAL</p>
 <p>AUTHOR OF “A HISTORY OF CIVILISATION IN ANCIENT INDIA,” ETC.</p>
@@ -129,7 +138,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <header>
 <h2 id="03-preface-h">Preface</h2></header>
 <hr class="orn">
-<p class="first"><span id="page-29" class="pga"></span><span id="03-preface-pvii" class="pg pb" data-n="vii" title="Page vii of the printed book"></span><span class="sc">Indian</span> poetry has been made known to English readers by distinguished English writers. A hundred years ago Sir William Jones translated the beautiful play of Sakuntalâ into English, and for the first time drew the attention of European readers to the beauty of Indian thought and poetry. H. H. Wilson followed in his footsteps, and rendered into graceful English verse some others of the best dramatic works in the Sanscrit language, and also a beautiful poem called Meghadûta. Wilson’s English translation of the Rig Veda has since been completed and published; and Mr. Griffiths has brought out a commendable metrical translation of the great epic Râmâyana. Max Müller has translated the ancient Upanishads and the Buddhist work Dhammapada into English prose; and the genius of Sir Edwin Arnold has made thousands of readers in Europe and in America familiar with the wealth of Indian thought and imagery, and the beauty of Buddhist precepts and doctrines.</p>
+<p><span id="page-29" class="pga"></span><span id="03-preface-pvii" class="pg pb" data-n="vii" title="Page vii of the printed book"></span><span class="sc">Indian</span> poetry has been made known to English readers by distinguished English writers. A hundred years ago Sir William Jones translated the beautiful play of Sakuntalâ into English, and for the first time drew the attention of European readers to the beauty of Indian thought and poetry. H. H. Wilson followed in his footsteps, and rendered into graceful English verse some others of the best dramatic works in the Sanscrit language, and also a beautiful poem called Meghadûta. Wilson’s English translation of the Rig Veda has since been completed and published; and Mr. Griffiths has brought out a commendable metrical translation of the great epic Râmâyana. Max Müller has translated the ancient Upanishads and the Buddhist work Dhammapada into English prose; and the genius of Sir Edwin Arnold has made thousands of readers in Europe and in America familiar with the wealth of Indian thought and imagery, and the beauty of Buddhist precepts and doctrines.</p>
 <p>The time has come for placing before English readers a carefully prepared book of selections from the entire <span id="page-30" class="pga"></span><span id="03-preface-pviii" class="pg" data-n="viii" title="Page viii of the printed book"></span> range of ancient Indian poetry. Such a book of selections should convey something not only of the beauty of Indian poetry in general, but also of the distinctive features of the poetry of each special period,—something of the freshness and simplicity of the Vedic Hymns, the sublime and lofty thought of the Upanishads, the unsurpassed beauty of Buddhist precepts, and the incomparable richness and imagery of the later or classical Sanscrit poetry. And it seems to me that such a book, comprising specimens from the literature of successive periods, is likely to give the English reader a general bird’s-eye view of Indian poetry, Indian thought, and Indian religion.</p>
 <p>I cannot help feeling my own unfitness for undertaking such a task in a language which is not my mother tongue. But nevertheless the reception which has been accorded to my work on <i>Civilisation in Ancient India</i> emboldens me to make the attempt; and I believe that the readers of my previous work, who have studied the history of ancient India through its successive periods, will feel some interest in the <i>Lays of Ancient India</i>, illustrating the life and thought of those periods.</p>
 <p>The literature of ancient India, like its history, divides itself into five successive periods. The Vedic period is believed to cover five or six centuries, from 2000 to 1400 <span class="sca">B.C.</span>; and of the thousand hymns of the Rig Veda which have been left to us I have translated fourteen in the present volume. The freshness and <span id="page-31" class="pga"></span><span id="03-preface-pix" class="pg" data-n="ix" title="Page ix of the printed book"></span> joyousness of the Vedic Hymns characterise them as a true and faithful picture of the times in which they were composed.</p>
@@ -147,56 +156,53 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <h2 id="04-contents-h">Contents</h2></header>
 <hr class="orn">
 <h3><span id="page-35" class="pga"></span><span id="04-contents-pxiii" class="pg pb" data-n="xiii" title="Page xiii of the printed book"></span>I. VEDIC HYMNS.</h3>
-<p class="toc">PAGE</p>
-<p class="toc">1. INDRA, THE RAIN-GIVER . . . . . . . 3</p>
-<p class="toc">2. INDRA, THE SUPREME DEITY . . . . . . 8</p>
-<p class="toc">3. VARUNA, THE GOD OF SKY . . . . . . . 13</p>
-<p class="toc">4. VARUNA, THE GOD OF RIGHTEOUSNESS . . . . . 17</p>
-<p class="toc">5. AGNI, OR THE FIRE . . . . . . . 20</p>
-<p class="toc">6. USHAS, OR THE DAWN . . . . . . . 23</p>
-<p class="toc">7. SAVITRI, OR THE SUN . . . . . . . 29</p>
-<p class="toc">8. THE GODS OF AGRICULTURE . . . . . . 31</p>
-<p class="toc">9. THE GOD OF PASTURE . . . . . . . 34</p>
-<p class="toc">10. A BATTLE HYMN . . . . . . . . 37</p>
-<p class="toc">11. A BRIDAL HYMN . . . . . . . . 41</p>
-<p class="toc">12. A FUNERAL HYMN . . . . . . . . 44</p>
-<p class="toc">13. THE GOLDEN CHILD . . . . . . . 47</p>
-<p class="toc">14. THE CREATOR . . . . . . . . 51</p>
+<p class="toc toc-linked"><span class="toc-title">1. INDRA, THE RAIN-GIVER</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-41">3</a></p>
+<p class="toc toc-linked"><span class="toc-title">2. INDRA, THE SUPREME DEITY</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-46">8</a></p>
+<p class="toc toc-linked"><span class="toc-title">3. VARUNA, THE GOD OF SKY</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-51">13</a></p>
+<p class="toc toc-linked"><span class="toc-title">4. VARUNA, THE GOD OF RIGHTEOUSNESS</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-55">17</a></p>
+<p class="toc toc-linked"><span class="toc-title">5. AGNI, OR THE FIRE</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-58">20</a></p>
+<p class="toc toc-linked"><span class="toc-title">6. USHAS, OR THE DAWN</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-61">23</a></p>
+<p class="toc toc-linked"><span class="toc-title">7. SAVITRI, OR THE SUN</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-67">29</a></p>
+<p class="toc toc-linked"><span class="toc-title">8. THE GODS OF AGRICULTURE</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-69">31</a></p>
+<p class="toc toc-linked"><span class="toc-title">9. THE GOD OF PASTURE</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-72">34</a></p>
+<p class="toc toc-linked"><span class="toc-title">10. A BATTLE HYMN</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-75">37</a></p>
+<p class="toc toc-linked"><span class="toc-title">11. A BRIDAL HYMN</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-79">41</a></p>
+<p class="toc toc-linked"><span class="toc-title">12. A FUNERAL HYMN</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-82">44</a></p>
+<p class="toc toc-linked"><span class="toc-title">13. THE GOLDEN CHILD</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-85">47</a></p>
+<p class="toc toc-linked"><span class="toc-title">14. THE CREATOR</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-89">51</a></p>
 <h3>II. PASSAGES FROM THE UPANISHADS.</h3>
-<p class="toc">1. BRAHMAN, OR THE UNIVERSAL SOUL . . . . . 55</p>
-<p class="toc">2. THE LEGEND OF SATYAKÂMA . . . . . . 57</p>
-<p class="toc"><span id="page-36" class="pga"></span><span id="04-contents-pxiv" class="pg pb" data-n="xiv" title="Page xiv of the printed book"></span>PAGE</p>
-<p class="toc">3. <span class="sca">THE LEGEND OF GÂRGÎ</span> . . . . . . . 61</p>
-<p class="toc">4. <span class="sca">THE LEGEND OF MAITREYÎ</span> . . . . . . 66</p>
-<p class="toc">5. <span class="sca">THE LEGEND OF UMÂ</span> . . . . . . . 70</p>
-<p class="toc">6. <span class="sca">THE LEGEND OF NACHIKETAS</span> . . . . . . 73</p>
-<p class="toc">7. <span class="sca">THE LEGEND OF BÂLÂKI</span> . . . . . . . 76</p>
-<p class="toc">8. <span class="sca">HYMN OF THE DYING MAN</span> . . . . . . 81</p>
+<p class="toc toc-linked"><span class="toc-title">1. BRAHMAN, OR THE UNIVERSAL SOUL</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-93">55</a></p>
+<p class="toc toc-linked"><span class="toc-title">2. THE LEGEND OF SATYAKÂMA</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-95">57</a></p>
+<p class="toc toc-linked"><span id="page-36" class="pga"></span><span id="04-contents-pxiv" class="pg pb" data-n="xiv" title="Page xiv of the printed book"></span><span class="toc-title">3. <span class="sca">THE LEGEND OF GÂRGÎ</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-99">61</a></p>
+<p class="toc toc-linked"><span class="toc-title">4. <span class="sca">THE LEGEND OF MAITREYÎ</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-104">66</a></p>
+<p class="toc toc-linked"><span class="toc-title">5. <span class="sca">THE LEGEND OF UMÂ</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-108">70</a></p>
+<p class="toc toc-linked"><span class="toc-title">6. <span class="sca">THE LEGEND OF NACHIKETAS</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-111">73</a></p>
+<p class="toc toc-linked"><span class="toc-title">7. <span class="sca">THE LEGEND OF BÂLÂKI</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-114">76</a></p>
+<p class="toc toc-linked"><span class="toc-title">8. <span class="sca">HYMN OF THE DYING MAN</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-119">81</a></p>
 <h3>III. PASSAGES FROM BUDDHIST SCRIPTURES.</h3>
-<p class="toc">1. <span class="sca">BUDDHA’S BIRTH</span> . . . . . . . . 85</p>
-<p class="toc">2. <span class="sca">BUDDHA’S DEATH</span> . . . . . . . . 87</p>
-<p class="toc">3. <span class="sca">TEN PRECEPTS FROM DHAMMAPADA</span> . . . . . 89</p>
+<p class="toc toc-linked"><span class="toc-title">1. <span class="sca">BUDDHA’S BIRTH</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-123">85</a></p>
+<p class="toc toc-linked"><span class="toc-title">2. <span class="sca">BUDDHA’S DEATH</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-125">87</a></p>
+<p class="toc toc-linked"><span class="toc-title">3. <span class="sca">TEN PRECEPTS FROM DHAMMAPADA</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-127">89</a></p>
 <h3>IV. EDICTS OF ASOKA.</h3>
-<p class="toc">1. <span class="sca">MESSAGE TO HIS PEOPLE</span> . . . . . . . 95</p>
-<p class="toc">2. <span class="sca">MESSAGE TO FOREIGN NATIONS</span> . . . . . . 98</p>
+<p class="toc toc-linked"><span class="toc-title">1. <span class="sca">MESSAGE TO HIS PEOPLE</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-133">95</a></p>
+<p class="toc toc-linked"><span class="toc-title">2. <span class="sca">MESSAGE TO FOREIGN NATIONS</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-136">98</a></p>
 <h3>V. KÂVYA POETRY.</h3>
-<p class="toc">1. <span class="sca">THE PENANCE OF UMÂ</span> . . . . . . . 105</p>
-<p class="toc">2. <span class="sca">THE CONQUESTS OF RAGHU</span> . . . . . . . 112</p>
-<p class="toc">3. <span class="sca">MUKTÂLATÂ, PRINCESS OF CEYLON</span> . . . . . 118</p>
+<p class="toc toc-linked"><span class="toc-title">1. <span class="sca">THE PENANCE OF UMÂ</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-143">105</a></p>
+<p class="toc toc-linked"><span class="toc-title">2. <span class="sca">THE CONQUESTS OF RAGHU</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-150">112</a></p>
+<p class="toc toc-linked"><span class="toc-title">3. <span class="sca">MUKTÂLATÂ, PRINCESS OF CEYLON</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-156">118</a></p>
 <h3><span id="page-37" class="pga"></span><span id="04-contents-pxv" class="pg pb" data-n="xv" title="Page xv of the printed book"></span>VI. THE HUNTER AND THE HERO.</h3>
-<p class="toc">PAGE</p>
-<p class="toc">BOOK I. DRAUPADÎ’S REMONSTRANCE . . . . . . 131</p>
-<p class="toc">II. YUDHISHTHIRA’S REPLY . . . . . . 138</p>
-<p class="toc">III. VYÂSA’S INSTRUCTIONS . . . . . . 147</p>
-<p class="toc">IV. AUTUMN FIELDS . . . . . . 156</p>
-<p class="toc">V. THE HIMALAYAS . . . . . . 162</p>
-<p class="toc">VI. ARJUNA’S PENANCE . . . . . . 170</p>
-<p class="toc">VII. THE NYMPHS . . . . . . 177</p>
-<p class="toc">VIII. THE ADVENT OF INDRA . . . . . . 185</p>
-<p class="toc">IX. THE ADVENT OF SIVA . . . . . . 197</p>
-<p class="toc">X. THE BOAR HUNT . . . . . . 205</p>
-<p class="toc">XI. THE COMBAT . . . . . . 211</p>
-<p class="toc">XII. PRAYER AND BLESSING . . . . . . 218</p>
+<p class="toc toc-linked"><span class="toc-title">BOOK I. DRAUPADÎ’S REMONSTRANCE</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-169">131</a></p>
+<p class="toc toc-linked"><span class="toc-title">II. YUDHISHTHIRA’S REPLY</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-176">138</a></p>
+<p class="toc toc-linked"><span class="toc-title">III. VYÂSA’S INSTRUCTIONS</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-185">147</a></p>
+<p class="toc toc-linked"><span class="toc-title">IV. AUTUMN FIELDS</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-194">156</a></p>
+<p class="toc toc-linked"><span class="toc-title">V. THE HIMALAYAS</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-200">162</a></p>
+<p class="toc toc-linked"><span class="toc-title">VI. ARJUNA’S PENANCE</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-208">170</a></p>
+<p class="toc toc-linked"><span class="toc-title">VII. THE NYMPHS</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-215">177</a></p>
+<p class="toc toc-linked"><span class="toc-title">VIII. THE ADVENT OF INDRA</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-223">185</a></p>
+<p class="toc toc-linked"><span class="toc-title">IX. THE ADVENT OF SIVA</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-235">197</a></p>
+<p class="toc toc-linked"><span class="toc-title">X. THE BOAR HUNT</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-243">205</a></p>
+<p class="toc toc-linked"><span class="toc-title">XI. THE COMBAT</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-249">211</a></p>
+<p class="toc toc-linked"><span class="toc-title">XII. PRAYER AND BLESSING</span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-256">218</a></p>
 </section>
 <section class="chapter" id="05-part-i-vedic-hymns-introduction" aria-labelledby="05-part-i-vedic-hymns-introduction-h">
 <header>
@@ -1230,10 +1236,9 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <section class="chapter" id="21-ii-1-brahman-or-the-universal-soul" aria-labelledby="21-ii-1-brahman-or-the-universal-soul-h">
 <header>
 <p class="label">II.1</p>
-<h2 id="21-ii-1-brahman-or-the-universal-soul-h">Brahman, or the Universal Soul</h2></header>
+<h2 id="21-ii-1-brahman-or-the-universal-soul-h">Brahman, or the Universal Soul<a class="nref" id="21-ii-1-brahman-or-the-universal-soul-r1" href="#21-ii-1-brahman-or-the-universal-soul-n1" role="doc-noteref">*</a></h2></header>
 <hr class="orn">
-<h3><span id="page-93" class="pga"></span><span id="21-ii-1-brahman-or-the-universal-soul-p55" class="pg pb" data-n="55" title="Page 55 of the printed book"></span><i>BRAHMAN,<a class="nref" id="21-ii-1-brahman-or-the-universal-soul-r1" href="#21-ii-1-brahman-or-the-universal-soul-n1" role="doc-noteref">*</a> OR THE UNIVERSAL SOUL.</i></h3>
-<blockquote class="epi"><p>“The monotheism of the Upanishads, which has been the monotheism of the Hindu religion ever since, recognises God as the Universal Being; all things else have emanated from Him, are a part of Him, and will mingle with Him.”—<i>Civilisation in Ancient India</i>, vol. i. p. 191.</p></blockquote>
+<blockquote class="epi"><p><span id="page-93" class="pga"></span><span id="21-ii-1-brahman-or-the-universal-soul-p55" class="pg pb" data-n="55" title="Page 55 of the printed book"></span>“The monotheism of the Upanishads, which has been the monotheism of the Hindu religion ever since, recognises God as the Universal Being; all things else have emanated from Him, are a part of Him, and will mingle with Him.”—<i>Civilisation in Ancient India</i>, vol. i. p. 191.</p></blockquote>
 <p class="stanza" style="--vi:13.0ch"><span class="sn">1.</span><br>
 <span class="l"><span class="sc">This</span> Universe is Brahman’s Self!</span><br>
 <span class="l">A part of Him,—these creatures all!</span><br>
@@ -5201,7 +5206,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <h3><span id="page-1" class="pga"></span><span id="01-cover-seal-trubner-s-oriental-series-catalogue-p1" class="pg pb" data-n="1" title="Page 1 of the printed book"></span><span id="page-3" class="pga"></span><span id="01-cover-seal-trubner-s-oriental-series-catalogue-p3" class="pg pb" data-n="3" title="Page 3 of the printed book"></span>TRÜBNER’S ORIENTAL SERIES.</h3>
 <blockquote><p>“A knowledge of the commonplace, at least, of Oriental literature, philosophy, and religion is as necessary to the general reader of the present day as an acquaintance with the Latin and Greek classics was a generation or so ago. Immense strides have been made within the present century in these branches of learning; Sanskrit has been brought within the range of accurate philology, and its invaluable ancient literature thoroughly investigated; the language and sacred books of the Zoroastrians have been laid bare; Egyptian, Assyrian, and other records of the remote past have been deciphered, and a group of scholars speak of still more recondite Accadian and Hittite monuments; but the results of all the scholarship that has been devoted to these subjects have been almost inaccessible to the public because they were contained for the most part in learned or expensive works, or scattered throughout the numbers of scientific periodicals. Messrs. <span class="sc">Trübner &amp; Co.</span>, in a spirit of enterprise which does them infinite credit, have determined to supply the constantly-increasing want, and to give in a popular, or, at least, a comprehensive form, all this mass of knowledge to the world.”—<i>Times.</i></p></blockquote>
 <h3><i>THE FOLLOWING WORKS HAVE ALREADY APPEARED:—</i></h3>
-<p class="first"><span class="sc">Third Edition</span>, post 8vo, cloth, pp. xvi.—428, price 16s.</p>
+<p>Third Edition, post 8vo, cloth, pp. xvi.—428, price 16s.</p>
 <h3><b>ESSAYS ON THE SACRED LANGUAGE, WRITINGS, AND RELIGION OF THE PARSIS.</b></h3>
 <p><span class="sc">By MARTIN HAUG, Ph.D.</span>, Late of the Universities of Tübingen, Göttingen, and Bonn; Superintendent of Sanskrit Studies, and Professor of Sanskrit in the Poona College. <span class="sc">Edited and Enlarged by Dr. E. W. WEST.</span> To which is added a Biographical Memoir of the late Dr. <span class="sc">Haug</span> by Prof. E. P. <span class="sc">Evans</span>.</p>
 <p class="li">I. History of the Researches into the Sacred Writings and Religion of the Parsis, from the Earliest Times down to the Present.</p>

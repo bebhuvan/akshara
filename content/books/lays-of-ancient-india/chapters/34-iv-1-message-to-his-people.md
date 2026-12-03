@@ -1,5 +1,5 @@
 ---
-title: "IV.1. Message to His People"
+title: "Message to His People"
 chapter_number: "33"
 section_kind: "chapter"
 weight: 33

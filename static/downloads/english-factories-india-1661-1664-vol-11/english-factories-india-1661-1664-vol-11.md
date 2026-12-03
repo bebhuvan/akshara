@@ -2126,7 +2126,7 @@ It was probably in this packet that Travers forwarded an answer, dated 5 Novembe
 [^sec-13-fn-050]: (1) As already mentioned (p. 99) Antonio de Mello de Castro had come out with the title of Governor. Evidently he had now been dignified with the higher rank. The *Batavia Dagh-Register*, 1664 says (p. 324) that a letter had arrived from Portugal continuing him in office.
 [^sec-13-fn-051]: (1) A letter from Kārwār of 19 November says that a quantity of goods was put on board during the vessel's short stay at her first visit, but most of those purchased had not arrived from Hubli. Another of 10 February, 1664 shows that she embarked a further quantity at the end of November.
 [^sec-13-fn-052]: (2) The Ikkeri Rāja (see pp. 120, 239). His capital was at Bidarūr (Bednūr), now known as Nagar (in Shimoga District, Mysore).
-[^sec-13-fn-053]: (1) Some details will also be found in the log of the *Loyal Merchant* (*Orme MSS.*, no. 263), and in the *Batavia Dagh-Register*, 1664 (p. 320).
+- **(1)** Some details will also be found in the log of the *Loyal Merchant* (*Orme MSS.*, no. 263), and in the *Batavia Dagh-Register*, 1664 (p. 320).
 [^sec-13-fn-054]: (2) She had called at Vengurla, where some negotiations took place with the Governor for the establishment of an English factory (*Batavia Dagh-Register*, 1664, p. 320).
 [^sec-13-fn-055]: (1) Mal. *ōla*, a letter written on a palm-leaf.
 [^sec-13-fn-056]: (1) The *palmeira* or palm-tree.

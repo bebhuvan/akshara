@@ -1,5 +1,5 @@
 ---
-title: "THE PĀLAS OF BENGAL."
+title: "The Pālas of Bengal"
 chapter_number: "FRONTMATTER"
 section_kind: "frontmatter"
 weight: 1

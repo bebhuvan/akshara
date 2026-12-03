@@ -224,10 +224,9 @@ editorial_note_markdown: |-
 
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
-  - **3 finding(s) across 1 leaf(s)** (pp. 180): table compositor arithmetic variant.
-  - **2 finding(s) across 2 leaf(s)** (pp. 318, 319): table collapsed rows.
+  - **2 finding(s) across 2 leaf(s)** (pp. 318, 319): tables where multiple printed rows appear jammed into a single extracted row.
   - **2 finding(s) across 2 leaf(s)** (pp. 40, 190): rare character.
-  - **1 finding(s) across 1 leaf(s)** (pp. 185): control characters removed.
+  - **1 finding(s) across 1 leaf(s)** (pp. 185): pages where invisible control characters in the model output were stripped during normalization.
   - **1 finding(s) across 1 leaf(s)** (pp. 141): attested compositor footnote callout/note variants preserved diplomatically from the scan.
   - **1 finding(s) across 1 leaf(s)** (pp. 149): table blind total confirmed.
 

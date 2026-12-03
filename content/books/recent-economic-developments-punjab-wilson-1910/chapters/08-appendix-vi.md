@@ -1,5 +1,5 @@
 ---
-title: "APPENDIX VI"
+title: "Appendix VI"
 chapter_number: "APP. VI"
 section_kind: "appendix"
 weight: 8
@@ -12,7 +12,7 @@ footnotes_count: 0
 tables_count: 1
 book_id: "recent-economic-developments-punjab-wilson-1910"
 archive_id: "recenteconomicde00wilsrich"
-edition_tier: "community"
+edition_tier: "machine_checked"
 edition_generation: "v6"
 proofing_base_url: "https://proof.akshara.ink"
 proofing_url: "https://proof.akshara.ink/#desk/recent-economic-developments-punjab-wilson-1910/55"

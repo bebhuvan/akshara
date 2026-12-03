@@ -9,7 +9,7 @@ imprint: "London: Kegan Paul, Trench, Trübner & Co."
 language: "English"
 pages: 468
 extracted_pages: 466
-reread_pages: 8
+reread_pages: 9
 human_verified_pages: 0
 chapters: 28
 footnotes_count: 345
@@ -41,11 +41,11 @@ rubric_pillars:
     max: 25.0
     notes: "Clean (0 deductions)"
 reader_model: "Gemini 3.8 Flash"
-provenance_statement: "Automated reading (1 open review item); 8 of 466 pages had flagged passages re-read against the scan; no pages yet checked by a person."
+provenance_statement: "Automated reading (1 open review item); 9 of 466 pages had flagged passages re-read against the scan; no pages yet checked by a person."
 taxonomy_provenance:
   - "Read: Gemini 3.8 Flash"
   - "Source: Camera JP2 Originals"
-  - "Scan-Triaged: 24 fixes · 8 pp. checked"
+  - "Scan-Triaged: 24 fixes · 9 pp. checked"
   - "Human Proofed: 0% (Machine + Scan-Crop Only)"
   - "Tables: 10/10 Arithmetic-Checked"
 taxonomy_diplomatic:
@@ -332,14 +332,14 @@ editorial_note_markdown: |-
 
   - **Models**: `gemini-3.8-flash` (466 pp.).
   - **Reader**: Read by gemini-3.8-flash on 466 of 466 pages. Declared reader profile: english_prose (new readings use gemini-3.8-flash, with the book spelling note on prose pages).
-  - **Human Proofing**: 24 replayed correction(s). Automated reading (1 open review item); 8 of 466 pages had flagged passages re-read against the scan; no pages yet checked by a person.
+  - **Human Proofing**: 24 replayed correction(s). Automated reading (1 open review item); 9 of 466 pages had flagged passages re-read against the scan; no pages yet checked by a person.
 
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
-  - **13 finding(s) across 5 leaf(s)** (pp. 141, 164, 251, 389, 433): table compositor arithmetic variant.
   - **10 finding(s) across 2 leaf(s)** (pp. 428, 429): table blind total confirmed.
+  - **6 finding(s) across 4 leaf(s)** (pp. 141, 164, 432, 433): table compositor arithmetic variant.
   - **3 finding(s) across 3 leaf(s)** (pp. 7, 35, 416): rare character.
-  - **1 finding(s) across 1 leaf(s)** (pp. 259): table collapsed rows.
+  - **1 finding(s) across 1 leaf(s)** (pp. 259): tables where multiple printed rows appear jammed into a single extracted row.
 
   If you spot an error, the scan identified above is the final authority. We would rather be corrected than merely trusted.
 aliases:

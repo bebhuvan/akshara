@@ -1,5 +1,5 @@
 ---
-title: "Part V. Kâvya Poetry — Introduction"
+title: "Kâvya Poetry — Introduction"
 chapter_number: "35"
 section_kind: "chapter"
 weight: 35

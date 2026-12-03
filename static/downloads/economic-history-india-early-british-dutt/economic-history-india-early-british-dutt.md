@@ -2553,7 +2553,7 @@ The real object of the Parliamentary inquiry of 1813 was to promote the interest
 [^sec-17-fn-009]: (1) Minutes of Evidence, &c., on the Affairs of the East India Company (1813), pp. 463 and 467.
 [^sec-17-fn-010]: (1) Memorials of the Indian Government, being a selection from the papers of Henry St. George Tucker (London, 1853), p. 494.
 [^sec-17-fn-011]: (1) Mill's *History of British India*, Wilson's continuation, Book I., chapter viii., note.
-[^sec-17-fn-012]: (2) Taken from statement in p. 487, of Minutes of Evidence, &c., on the Affairs of the East India Company, 1813.
+- **(2)** Taken from statement in p. 487, of Minutes of Evidence, &c., on the Affairs of the East India Company, 1813.
 [^sec-17-fn-013]: (1) Minutes of Evidence, &c., on the Affairs of the East India Company (1813,) p. 532.
 [^sec-17-fn-014]: (2) *Ibid.*, p. 153.
 [^sec-17-fn-015]: (3) *Ibid.*, pp. 537-539.

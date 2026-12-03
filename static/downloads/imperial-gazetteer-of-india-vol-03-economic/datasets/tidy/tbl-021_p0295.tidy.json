@@ -15,7 +15,7 @@
     "value_numeric": 12.32,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -33,7 +33,7 @@
     "value_numeric": 1561.77,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -51,7 +51,7 @@
     "value_numeric": 14.06,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -69,7 +69,7 @@
     "value_numeric": 25.52,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -87,7 +87,7 @@
     "value_numeric": 40.28,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -105,7 +105,7 @@
     "value_numeric": 0.24,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -123,7 +123,7 @@
     "value_numeric": 66.66,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -141,7 +141,7 @@
     "value_numeric": 1587.53,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -159,7 +159,7 @@
     "value_numeric": 3.43,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -177,7 +177,7 @@
     "value_numeric": 19.41,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -195,7 +195,7 @@
     "value_numeric": 3.13,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -213,7 +213,7 @@
     "value_numeric": 1.31,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -231,7 +231,7 @@
     "value_numeric": 6.56,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -249,7 +249,7 @@
     "value_numeric": 20.72,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -267,7 +267,7 @@
     "value_numeric": 73.22,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -285,7 +285,7 @@
     "value_numeric": 1608.25,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -303,7 +303,7 @@
     "value_numeric": null,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -321,7 +321,7 @@
     "value_numeric": null,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -339,7 +339,7 @@
     "value_numeric": 25.76,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -357,7 +357,7 @@
     "value_numeric": 583.25,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -375,7 +375,7 @@
     "value_numeric": 58.82,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -393,7 +393,7 @@
     "value_numeric": 980.98,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -411,7 +411,7 @@
     "value_numeric": 79.73,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -429,7 +429,7 @@
     "value_numeric": 890.65,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -447,7 +447,7 @@
     "value_numeric": 94.1,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -465,7 +465,7 @@
     "value_numeric": 1791.06,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -483,7 +483,7 @@
     "value_numeric": 77.09,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "imperial-gazetteer-of-india-vol-03-economic",
@@ -501,6 +501,6 @@
     "value_numeric": 1628.65,
     "unit": "Rs",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   }
 ]

@@ -383,8 +383,8 @@
       "column_count": 7,
       "row_count": 13,
       "tidy_observation_count": 66,
-      "arithmetic_verified": false,
-      "arithmetic_status": "compositor_variant"
+      "arithmetic_verified": true,
+      "arithmetic_status": "verified_total"
     }
   ]
 }

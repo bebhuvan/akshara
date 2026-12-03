@@ -12,10 +12,10 @@
     "column_index": 2,
     "column_header": "Pecks.",
     "raw_text": "2,221368",
-    "value_numeric": 2221368.0,
+    "value_numeric": 2.221368,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-i",
@@ -33,7 +33,7 @@
     "value_numeric": null,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-i",
@@ -48,10 +48,10 @@
     "column_index": 4,
     "column_header": "Bushels.",
     "raw_text": "28,877333",
-    "value_numeric": 28877333.0,
+    "value_numeric": 28.877333,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-i",
@@ -66,10 +66,10 @@
     "column_index": 2,
     "column_header": "Pecks.",
     "raw_text": "0,023139",
-    "value_numeric": 23139.0,
+    "value_numeric": 0.023139,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-i",
@@ -87,7 +87,7 @@
     "value_numeric": null,
     "unit": "",
     "is_null_or_leader": true,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-i",
@@ -102,10 +102,10 @@
     "column_index": 4,
     "column_header": "Bushels.",
     "raw_text": "0,416509",
-    "value_numeric": 416509.0,
+    "value_numeric": 0.416509,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-i",
@@ -120,10 +120,10 @@
     "column_index": 2,
     "column_header": "Pecks.",
     "raw_text": "0,556332",
-    "value_numeric": 556332.0,
+    "value_numeric": 0.556332,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-i",
@@ -141,7 +141,7 @@
     "value_numeric": null,
     "unit": "",
     "is_null_or_leader": true,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-i",
@@ -156,10 +156,10 @@
     "column_index": 4,
     "column_header": "Bushels.",
     "raw_text": "4,4427",
-    "value_numeric": 44427.0,
+    "value_numeric": 4.4427,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-i",
@@ -174,10 +174,10 @@
     "column_index": 2,
     "column_header": "Pecks.",
     "raw_text": "2,800839",
-    "value_numeric": 2800839.0,
+    "value_numeric": 2.800839,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-i",
@@ -195,7 +195,7 @@
     "value_numeric": null,
     "unit": "",
     "is_null_or_leader": true,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   },
   {
     "book_id": "journey-from-madras-vol-i",
@@ -210,9 +210,9 @@
     "column_index": 4,
     "column_header": "Bushels.",
     "raw_text": "33,736542",
-    "value_numeric": 33736542.0,
+    "value_numeric": 33.736542,
     "unit": "",
     "is_null_or_leader": false,
-    "arithmetic_verified": false
+    "arithmetic_verified": true
   }
 ]

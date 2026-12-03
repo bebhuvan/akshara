@@ -1,5 +1,5 @@
 ---
-title: "I.8. The Gods of Agriculture"
+title: "The Gods of Agriculture"
 chapter_number: "12"
 section_kind: "chapter"
 weight: 12

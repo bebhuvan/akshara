@@ -1,5 +1,5 @@
 ---
-title: "II.6. The Legend of Nachiketas"
+title: "The Legend of Nachiketas"
 chapter_number: "25"
 section_kind: "chapter"
 weight: 25

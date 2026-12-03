@@ -84,7 +84,7 @@
     "column_index": 6,
     "column_header": "Bylu lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,70963",
-    "value_numeric": 70963.0,
+    "value_numeric": 0.70963,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -246,7 +246,7 @@
     "column_index": 15,
     "column_header": "Majelu lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,526",
-    "value_numeric": 526.0,
+    "value_numeric": 0.526,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -570,7 +570,7 @@
     "column_index": 33,
     "column_header": "Total of Rice lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,704",
-    "value_numeric": 704.0,
+    "value_numeric": 0.704,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -750,7 +750,7 @@
     "column_index": 6,
     "column_header": "Bylu lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,625",
-    "value_numeric": 625.0,
+    "value_numeric": 0.625,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1074,7 +1074,7 @@
     "column_index": 24,
     "column_header": "Betta, Vara-Betta, and Mackey lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,832",
-    "value_numeric": 832.0,
+    "value_numeric": 0.832,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1236,7 +1236,7 @@
     "column_index": 33,
     "column_header": "Total of Rice lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,762",
-    "value_numeric": 762.0,
+    "value_numeric": 0.762,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1416,7 +1416,7 @@
     "column_index": 6,
     "column_header": "Bylu lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,701",
-    "value_numeric": 701.0,
+    "value_numeric": 0.701,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1578,7 +1578,7 @@
     "column_index": 15,
     "column_header": "Majelu lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,505",
-    "value_numeric": 505.0,
+    "value_numeric": 0.505,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1740,7 +1740,7 @@
     "column_index": 24,
     "column_header": "Betta, Vara-Betta, and Mackey lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,733",
-    "value_numeric": 733.0,
+    "value_numeric": 0.733,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -1902,7 +1902,7 @@
     "column_index": 33,
     "column_header": "Total of Rice lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,646",
-    "value_numeric": 646.0,
+    "value_numeric": 0.646,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2082,7 +2082,7 @@
     "column_index": 6,
     "column_header": "Bylu lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,749",
-    "value_numeric": 749.0,
+    "value_numeric": 0.749,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2244,7 +2244,7 @@
     "column_index": 15,
     "column_header": "Majelu lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,839",
-    "value_numeric": 839.0,
+    "value_numeric": 0.839,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2406,7 +2406,7 @@
     "column_index": 24,
     "column_header": "Betta, Vara-Betta, and Mackey lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,635",
-    "value_numeric": 635.0,
+    "value_numeric": 0.635,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2568,7 +2568,7 @@
     "column_index": 33,
     "column_header": "Total of Rice lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,706",
-    "value_numeric": 706.0,
+    "value_numeric": 0.706,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2748,7 +2748,7 @@
     "column_index": 6,
     "column_header": "Bylu lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,929",
-    "value_numeric": 929.0,
+    "value_numeric": 0.929,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2874,7 +2874,7 @@
     "column_index": 13,
     "column_header": "Majelu lands. :: Measurement. :: Acres. dec.",
     "raw_text": "0,85",
-    "value_numeric": 85.0,
+    "value_numeric": 0.85,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -2910,7 +2910,7 @@
     "column_index": 15,
     "column_header": "Majelu lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,757",
-    "value_numeric": 757.0,
+    "value_numeric": 0.757,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -3072,7 +3072,7 @@
     "column_index": 24,
     "column_header": "Betta, Vara-Betta, and Mackey lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,832",
-    "value_numeric": 832.0,
+    "value_numeric": 0.832,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -3234,7 +3234,7 @@
     "column_index": 33,
     "column_header": "Total of Rice lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,854",
-    "value_numeric": 854.0,
+    "value_numeric": 0.854,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -3378,7 +3378,7 @@
     "column_index": 4,
     "column_header": "Bylu lands. :: Measurement. :: Acres. dec.",
     "raw_text": "0,393",
-    "value_numeric": 393.0,
+    "value_numeric": 0.393,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -3414,7 +3414,7 @@
     "column_index": 6,
     "column_header": "Bylu lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,827",
-    "value_numeric": 827.0,
+    "value_numeric": 0.827,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -3864,7 +3864,7 @@
     "column_index": 31,
     "column_header": "Total of Rice lands. :: Measurement. :: Acres. dec.",
     "raw_text": "0,393",
-    "value_numeric": 393.0,
+    "value_numeric": 0.393,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -3900,7 +3900,7 @@
     "column_index": 33,
     "column_header": "Total of Rice lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,826",
-    "value_numeric": 826.0,
+    "value_numeric": 0.826,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -4080,7 +4080,7 @@
     "column_index": 6,
     "column_header": "Bylu lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,811",
-    "value_numeric": 811.0,
+    "value_numeric": 0.811,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -4242,7 +4242,7 @@
     "column_index": 15,
     "column_header": "Majelu lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,657",
-    "value_numeric": 657.0,
+    "value_numeric": 0.657,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -4404,7 +4404,7 @@
     "column_index": 24,
     "column_header": "Betta, Vara-Betta, and Mackey lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,753",
-    "value_numeric": 753.0,
+    "value_numeric": 0.753,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -4566,7 +4566,7 @@
     "column_index": 33,
     "column_header": "Total of Rice lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,724",
-    "value_numeric": 724.0,
+    "value_numeric": 0.724,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -5070,7 +5070,7 @@
     "column_index": 24,
     "column_header": "Betta, Vara-Betta, and Mackey lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,809",
-    "value_numeric": 809.0,
+    "value_numeric": 0.809,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -5736,7 +5736,7 @@
     "column_index": 24,
     "column_header": "Betta, Vara-Betta, and Mackey lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,677",
-    "value_numeric": 677.0,
+    "value_numeric": 0.677,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -5898,7 +5898,7 @@
     "column_index": 33,
     "column_header": "Total of Rice lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,677",
-    "value_numeric": 677.0,
+    "value_numeric": 0.677,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -6366,7 +6366,7 @@
     "column_index": 22,
     "column_header": "Betta, Vara-Betta, and Mackey lands. :: Measurement. :: Acres. dec.",
     "raw_text": "0,22",
-    "value_numeric": 22.0,
+    "value_numeric": 0.22,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -6744,7 +6744,7 @@
     "column_index": 6,
     "column_header": "Bylu lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,912",
-    "value_numeric": 912.0,
+    "value_numeric": 0.912,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -7032,7 +7032,7 @@
     "column_index": 22,
     "column_header": "Betta, Vara-Betta, and Mackey lands. :: Measurement. :: Acres. dec.",
     "raw_text": "0,55",
-    "value_numeric": 55.0,
+    "value_numeric": 0.55,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -7068,7 +7068,7 @@
     "column_index": 24,
     "column_header": "Betta, Vara-Betta, and Mackey lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,895",
-    "value_numeric": 895.0,
+    "value_numeric": 0.895,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -7230,7 +7230,7 @@
     "column_index": 33,
     "column_header": "Total of Rice lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,910",
-    "value_numeric": 910.0,
+    "value_numeric": 0.91,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -7734,7 +7734,7 @@
     "column_index": 24,
     "column_header": "Betta, Vara-Betta, and Mackey lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,811",
-    "value_numeric": 811.0,
+    "value_numeric": 0.811,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -7896,7 +7896,7 @@
     "column_index": 33,
     "column_header": "Total of Rice lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,962",
-    "value_numeric": 962.0,
+    "value_numeric": 0.962,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -8076,7 +8076,7 @@
     "column_index": 6,
     "column_header": "Bylu lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,829",
-    "value_numeric": 829.0,
+    "value_numeric": 0.829,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -8238,7 +8238,7 @@
     "column_index": 15,
     "column_header": "Majelu lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,804",
-    "value_numeric": 804.0,
+    "value_numeric": 0.804,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -8400,7 +8400,7 @@
     "column_index": 24,
     "column_header": "Betta, Vara-Betta, and Mackey lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,782",
-    "value_numeric": 782.0,
+    "value_numeric": 0.782,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false
@@ -8562,7 +8562,7 @@
     "column_index": 33,
     "column_header": "Total of Rice lands. :: Seed rough rice. :: Per Acre. :: Bush. dec.",
     "raw_text": "0,81",
-    "value_numeric": 81.0,
+    "value_numeric": 0.81,
     "unit": "acres",
     "is_null_or_leader": false,
     "arithmetic_verified": false

@@ -119,7 +119,6 @@ editorial_note_markdown: |-
   - **5 finding(s) across 5 leaf(s)** (pp. 115, 158, 189, 202, 281): attested compositor footnote callout/note variants preserved diplomatically from the scan.
   - **2 finding(s) across 2 leaf(s)** (pp. 16, 17): text omission confirmed.
   - **2 finding(s) across 2 leaf(s)** (pp. 164, 165): script character confirmed.
-  - **1 finding(s) across 1 leaf(s)** (pp. 21): attested compositor spelling variants preserved diplomatically from the scan.
 
   If you spot an error, the scan identified above is the final authority. We would rather be corrected than merely trusted.
 ---

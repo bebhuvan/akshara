@@ -1,5 +1,5 @@
 ---
-title: "Part III. Passages from Buddhist Scriptures — Introduction"
+title: "Passages from Buddhist Scriptures — Introduction"
 chapter_number: "28"
 section_kind: "chapter"
 weight: 28

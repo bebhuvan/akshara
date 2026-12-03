@@ -1,5 +1,5 @@
 ---
-title: "INTRODUCTORY NOTES"
+title: "Introductory Notes"
 chapter_number: "FRONTMATTER"
 section_kind: "frontmatter"
 weight: 3

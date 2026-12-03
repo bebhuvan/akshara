@@ -1,0 +1,23 @@
+---
+title: "Of Certain Deluded Weavers"
+chapter_number: "46"
+section_kind: "chapter"
+weight: 46
+start_page: 288
+end_page: 289
+printed_start_folio: "268"
+printed_end_folio: "269"
+reading_time: 3
+footnotes_count: 0
+tables_count: 0
+book_id: "romantic-tales-panjab-swynnerton-1908"
+archive_id: "romantictalesfro00swyniala"
+edition_tier: "community"
+edition_generation: "v6"
+proofing_base_url: "https://proof.akshara.ink"
+proofing_url: "https://proof.akshara.ink/#desk/romantic-tales-panjab-swynnerton-1908/288"
+prev: "/books/romantic-tales-panjab-swynnerton-1908/chapters/45-xlii-on-a-weaver-s-stupidity/"
+next: "/books/romantic-tales-panjab-swynnerton-1908/chapters/47-xliv-a-tale-of-a-king-and-a-farmer/"
+---
+
+<span id="page-288" class="sec-page-anchor" aria-hidden="true"></span><h2 class="sec-h1">XLIII</h2><div class="prose-unit"><p class="prose-p prose-opening"><span class="sc">It</span> was long ago, when the Durânis had subdued the country, that there was a certain small village inhabited only by weavers. As the Durânis spoke in Persian, and the weavers only knew Panjábî, it happened that, when the new officers appeared to collect the revenue, the poor villagers were unable to explain their grievances, but had perforce to sit still and submit to all the exactions possible. Then the weavers summoned a meeting of their people, and agreed that they would all put ten rupees each into a common stock for the purpose of despatching two of their number to Kabul to purchase a supply of the language of Persia. This was no sooner said than done, and two old grey-beards from among their tribe, whose wisdom had become the common admiration, set out on the long journey past Peshawur and through the dark Khyber Pass to obtain the coveted gift. At every village they made the anxious inquiry, “Have you any Persian for sale?” and from every village, because they were seen to be weavers, they were hooted away, or passed contemptuously by. They had arrived at the town of Jâlâlâbâd, and were about to enter the gates, when they met a man who was both clever and cruel. “We would buy some Persian for our village,” said the poor weavers. Then said the man to himself, “These fellows are great fools, but let me see if I cannot please them and secure their money too.” So he answered them, “Here, come with me, and hand me over a fair price, and I will provide you with two jars full of the most excellent Persian.” So he took them home for the night and gave them some supper. <button type="button" class="folio-trigger folio-turn" id="page-289" data-page="289" data-folio="269" data-scan="https://archive.org/download/romantictalesfro00swyniala/page/n288_w1400.jpg" aria-label="Inspect original scan for page 269">[p. 269]</button> Now, it happened that it was the time of year when wasps have their nests hanging from the beams, so this wretched man put sweet-stuffs into a couple of jars and then filled the jars with black wasps, and, having tied them down, he sold them to the travellers, saying, ‘‘Be careful not to open these jars on the way, lest the Persian escape, but keep them safely sealed, and when you arrive home call your friends together on a Thursday, and, entering all together into a dark chamber, close the doors, undress your bodies, and then, opening the jars, let every man among you take his share and be satisfied.’’</p></div><div class="prose-unit"><p class="prose-p">These foolish men then left for India, and having arrived at their own village, they called their neighbours together and told them the good news. So they all hastened into a dark chamber, and, when they had closed every aperture, they divested themselves of their shirts and opened the jars. The imprisoned wasps flew instantly forth, and stung them severely, while, groping here and there from their attacks, the deluded weavers kept crying, ‘‘Where is the door? Where is the door?’’ At last the door was found, and an escape was made into the open air, but when they looked at each other in the light of day, scarcely could they recognize each other by reason of their swollen features. One of them, having missed his mother, who had been one of the party, cried to some bystanders, ‘‘Has no one seen my mother?’’ ‘‘Your mother,’’ answered they, ‘‘has run away, and gone with quantities of Persian, which was sticking to her fast.’’ So, searching high and low, they found the poor old thing, but she was all swollen, and she became ill and took to her bed.</p></div><div class="prose-unit"><p class="prose-p">After this sad experience the weavers of the village determined never more to meddle with Persian, but to leave that tongue for those who were cunning to master strange languages.</p></div>

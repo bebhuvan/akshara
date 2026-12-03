@@ -120,7 +120,7 @@ editorial_note_markdown: |-
 
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
-  - **15 finding(s) across 10 leaf(s)** (pp. 13, 23, 69, 79, 101, 244, 354, 411, 424, 442): attested compositor spelling variants preserved diplomatically from the scan.
+  - **7 finding(s) across 6 leaf(s)** (pp. 23, 69, 79, 101, 354, 411): attested compositor spelling variants preserved diplomatically from the scan.
   - **7 finding(s) across 7 leaf(s)** (pp. 150, 161, 203, 241, 276, 426, 441): rare character.
   - **1 finding(s) across 1 leaf(s)** (pp. 311): script anomaly.
 

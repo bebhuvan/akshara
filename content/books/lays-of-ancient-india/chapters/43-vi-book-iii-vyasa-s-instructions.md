@@ -1,5 +1,5 @@
 ---
-title: "VI. Book III. Vyâsa’s Instructions"
+title: "Book III. Vyâsa’s Instructions"
 chapter_number: "42"
 section_kind: "chapter"
 weight: 42

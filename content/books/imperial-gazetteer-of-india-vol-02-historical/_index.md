@@ -15,7 +15,7 @@ chapters: 19
 footnotes_count: 138
 tables_count: 0
 figures_count: 18
-reading_time: "~21 hrs"
+reading_time: "~20 hrs"
 type: "books"
 layout: "book"
 collection_slug: "indian-economic-history"
@@ -114,7 +114,7 @@ editorial_note_markdown: |-
 
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
-  - **72 finding(s) across 41 leaf(s)** (pp. 22, 129, 130, 144, 164, 176, 184, 196, 212, 213 (+31 more)): attested compositor spelling variants preserved diplomatically from the scan.
+  - **57 finding(s) across 34 leaf(s)** (pp. 129, 130, 144, 164, 176, 184, 196, 212, 213, 216 (+24 more)): attested compositor spelling variants preserved diplomatically from the scan.
   - **38 finding(s) across 17 leaf(s)** (pp. 130, 141, 151, 172, 181, 182, 338, 343, 348, 361 (+7 more)): rare character.
   - **1 finding(s) across 1 leaf(s)** (pp. 142): faded or blotted `<unclear>` passages awaiting human scan inspection.
   - **1 finding(s) across 1 leaf(s)** (pp. 114): attested compositor footnote callout/note variants preserved diplomatically from the scan.

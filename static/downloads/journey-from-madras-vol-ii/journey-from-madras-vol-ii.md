@@ -153,26 +153,26 @@ Of this southern species there are several breeds of very different qualities. P
 
 <!-- page: 17 | folio: 9 -->
 
-![Fig 34. — MADRAS OX.](../figures/fig-001_p0017.webp)
+![Vol. II. p. 8. — PLATE XIII. — Fig 34. — MADRAS OX.](../figures/fig-001_p0017.webp)
 
 
-![Fig 35. — MADHU-GIRI OX.](../figures/fig-002_p0017.webp)
+![Fig 35. — MADHU-GIRI OX. — Warner sc.](../figures/fig-002_p0017.webp)
 
 
 <!-- page: 19 | folio: 11 -->
 
-![Fig 36. — MADHU-GIRI BULL. — Fig 37.](../figures/fig-003_p0019.webp)
+![Vol. II. p. 8. — PLATE XIV. — Fig 36. — MADHU-GIRI BULL.](../figures/fig-003_p0019.webp)
 
 
-![MADHU-GIRI COW.](../figures/fig-004_p0019.webp)
+![Fig 37. — MADHU-GIRI COW. — Warner sc.](../figures/fig-004_p0019.webp)
 
 
 <!-- page: 21 | folio: 7 -->
 
-![Fig. 38. — SERINGAPATAM BULL. from the late Sultan's herd. — Fig. 39.](../figures/fig-005_p0021.webp)
+![Vol. II. p. 8. — PLATE XV. — Fig. 38. — SERINGAPATAM BULL. from the late Sultan's herd.](../figures/fig-005_p0021.webp)
 
 
-![SERINGAPATAM OX.](../figures/fig-006_p0021.webp)
+![Fig. 39. — SERINGAPATAM OX. — Warner sc.](../figures/fig-006_p0021.webp)
 
 > _[Margin: CHAPTER VII. August 11.]_
 
@@ -3215,18 +3215,18 @@ Many sheep are bred throughout *Coimbetore*, and especially in this district. Un
 
 <!-- page: 294 | folio: 278 -->
 
-![CURUMBAR RAM AND EWE](../figures/fig-009_p0294.webp)
+![Vol. II. p. 277. — PLATE XVII. — CURUMBAR RAM AND EWE](../figures/fig-009_p0294.webp)
 
 
-![Fig 42. — Fig 43.](../figures/fig-010_p0294.webp)
+![Fig 42. — Fig 43. — Warner sc.](../figures/fig-010_p0294.webp)
 
 
 <!-- page: 296 | folio: 276 -->
 
-![SHAYMBLIAR RAM AND EWE](../figures/fig-011_p0296.webp)
+![Vol. II. p. 277. — PLATE XVIII. — SHAYMBLIAR RAM AND EWE](../figures/fig-011_p0296.webp)
 
 
-![Fig 44. — Fig 45.](../figures/fig-012_p0296.webp)
+![Fig 44. — Fig 45. — Warner sc.](../figures/fig-012_p0296.webp)
 
 > _[Margin: Nov. 2. *Curumbar* sheep.]_
 
@@ -4896,10 +4896,10 @@ The cultivatio is the same with that which is used for the rices called *Navarà
 
 <!-- page: 399 | folio: 377 -->
 
-![Chavita Maram of Malabar. — Varundy Maram of Malabar.](../figures/fig-015_p0399.webp)
+![Vol. II. p. 376. — Fig 50. — Chavita Maram of Malabar. — Fig 49. — Varundy Maram of Malabar. — PLATE XX.](../figures/fig-015_p0399.webp)
 
 
-![Fig 50. — Fig 49. — Chakram of Chowgaut. — Fig 51.](../figures/fig-016_p0399.webp)
+![Chakram of Chowgaut. — Fig 51. — Warner sc.](../figures/fig-016_p0399.webp)
 
 > _[Margin: Second crop.]_
 
@@ -5542,7 +5542,7 @@ In all the hills of the country the ore is found forming beds, veins, or detache
 
 <!-- page: 462 | folio: 436 -->
 
-![Horizontal section of a Mound containing three furnaces](../figures/fig-017_p0462.webp)
+![Horizontal section of a Mound containing three furnaces — Vol. II. p. 437. — PLATE XXI.](../figures/fig-017_p0462.webp)
 
 
 ![Vertical transverse section of one furnace (Fig. 53), showing Standing front, Open front, Pipe, Sand, Mound, Back cavity, and Hole for letting out the scoriæ.](../figures/fig-018_p0462.webp)

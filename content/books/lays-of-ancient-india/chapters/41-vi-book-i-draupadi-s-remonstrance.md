@@ -1,5 +1,5 @@
 ---
-title: "VI. Book I. Draupadî’s Remonstrance"
+title: "Book I. Draupadî’s Remonstrance"
 chapter_number: "40"
 section_kind: "chapter"
 weight: 40

@@ -279,6 +279,10 @@ why = "nothing pictorial in the book"
 kind = "map"
 plate = "x-rigveda-map"
 
+["romantic-tales-panjab-swynnerton-1908"]
+kind = "type"
+why = "text-only 1908 Constable folklore edition"
+
 ["some-aspects-indian-commerce-industry-shirras-1911"]
 kind = "type"
 why = "nothing pictorial in the book"

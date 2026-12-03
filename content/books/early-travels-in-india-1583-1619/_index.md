@@ -121,8 +121,8 @@ editorial_note_markdown: |-
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
   - **44 finding(s) across 22 leaf(s)** (pp. 14, 19, 42, 158, 196, 203, 204, 278, 288, 290 (+12 more)): rare character.
-  - **7 finding(s) across 7 leaf(s)** (pp. 22, 120, 129, 131, 215, 358, 381): attested compositor spelling variants preserved diplomatically from the scan.
-  - **2 finding(s) across 2 leaf(s)** (pp. 62, 64): control characters removed.
+  - **6 finding(s) across 6 leaf(s)** (pp. 22, 120, 129, 131, 215, 358): attested compositor spelling variants preserved diplomatically from the scan.
+  - **2 finding(s) across 2 leaf(s)** (pp. 62, 64): pages where invisible control characters in the model output were stripped during normalization.
   - **2 finding(s) across 2 leaf(s)** (pp. 71, 161): attested compositor footnote callout/note variants preserved diplomatically from the scan.
 
   If you spot an error, the scan identified above is the final authority. We would rather be corrected than merely trusted.

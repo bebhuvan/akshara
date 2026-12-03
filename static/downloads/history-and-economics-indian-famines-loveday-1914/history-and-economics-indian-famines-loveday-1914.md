@@ -1,6 +1,6 @@
 # The History & Economics of Indian Famines
 *Alexander Loveday* (1914)
-> Akshara Community Edition · Collection: `indian-economic-history`
+> Akshara Machine Checked Edition · Collection: `indian-economic-history`
 
 
 ## Frontmatter

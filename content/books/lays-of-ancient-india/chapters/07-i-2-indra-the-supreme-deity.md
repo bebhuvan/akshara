@@ -1,5 +1,5 @@
 ---
-title: "I.2. Indra, the Supreme Deity"
+title: "Indra, the Supreme Deity"
 chapter_number: "06"
 section_kind: "chapter"
 weight: 6

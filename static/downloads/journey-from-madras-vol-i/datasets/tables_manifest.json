@@ -326,8 +326,8 @@
       "column_count": 2,
       "row_count": 7,
       "tidy_observation_count": 7,
-      "arithmetic_verified": false,
-      "arithmetic_status": "flagged_for_review"
+      "arithmetic_verified": true,
+      "arithmetic_status": "verified_total"
     },
     {
       "table_id": "tbl-018",
@@ -706,8 +706,8 @@
       "column_count": 4,
       "row_count": 4,
       "tidy_observation_count": 12,
-      "arithmetic_verified": false,
-      "arithmetic_status": "flagged_for_review"
+      "arithmetic_verified": true,
+      "arithmetic_status": "verified_total"
     },
     {
       "table_id": "tbl-038",
@@ -744,8 +744,8 @@
       "column_count": 4,
       "row_count": 3,
       "tidy_observation_count": 9,
-      "arithmetic_verified": false,
-      "arithmetic_status": "flagged_for_review"
+      "arithmetic_verified": true,
+      "arithmetic_status": "verified_total"
     },
     {
       "table_id": "tbl-040",

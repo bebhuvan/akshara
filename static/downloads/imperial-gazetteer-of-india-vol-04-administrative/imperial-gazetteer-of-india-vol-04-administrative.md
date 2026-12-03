@@ -1,6 +1,6 @@
 # The Imperial Gazetteer of India: The Indian Empire, Vol. IV — Administrative
 *Great Britain. India Office* (1907)
-> Akshara Community Edition · Collection: `indian-economic-history`
+> Akshara Machine Checked Edition · Collection: `indian-economic-history`
 
 
 ## Frontmatter
@@ -211,7 +211,6 @@ the Company . . . . . . 10
 
 #### ADMINISTRATIVE DIVISIONS
 
-- <span class="sc">page</span>
 - The major Provinces . . . . . . 46
 - Regulation and non-regulation Provinces . . . . 46
 - The head-quarters offices in regulation Provinces . . . 47
@@ -529,7 +528,6 @@ revenue systems . . . . . . 205
 - The assessment made on the net produce or net assets . 216
 
 <!-- page: 26 | folio: xviii -->
-- <span class="sc">PAGE</span>
 - Calculation of the net produce or assets in the various
     Provinces . . . . . . 218
 - The results only approximate . . . . . 219
@@ -728,7 +726,6 @@ India . . . . . . 281
 
 #### <span class="sc">PUBLIC WORKS ORGANIZATION</span>
 
-- <span class="sc">PAGE</span>
 - Three main classes of Public Works. Their early administration . . . . . . . 307
 - Buildings and Roads . . . . . . . 307
 - Irrigation . . . . . . . . 308
@@ -766,7 +763,6 @@ India . . . . . . 281
 
 ##### *I. The Presidency Armies under the Company*
 
-- PAGE
 - First beginnings . . . . . . . 326
 - Origin of the Presidency armies . . . . . 327
 - Clive’s reforms . . . . . . . 327
@@ -806,7 +802,6 @@ the native armies . . . . . . 349
 of the Madras army . . . . . . 350
 
 <!-- page: 32 | folio: xxiv -->
-- <span class="sc">PAGE</span>
 - Constitution of Imperial Service troops . . . . 351
 - Other changes during this period . . . . 351
 - Abolition of the separate Presidency armies . . . 352
@@ -997,7 +992,6 @@ Service . . . . . . . 363
 
 #### <span class="sc">MEDICAL ADMINISTRATION, HOSPITALS, AND SANITATION</span>
 
-- <span class="sc">PAGE</span>
 - Ancient Indian medicine . . . . . 457
 - Duties of the Medical and Sanitary department in British
 India . . . . . . . 458
@@ -3240,7 +3234,7 @@ R. C. Dutt.—*Open Letters to Lord Curzon on Famines and Land Assessments in In
 [^sec-11-fn-013]: (2) See, for instance, Holt Mackenzie's Memo. of July 1, 1819, paragraphs 317 and 348 (*Selections from Revenue Records, North-Western Provinces*, 1818–20, pp. 75 and 80); evidence of James Mill (quoted, *ibid*. 1822–33, p. 391); Munro's Minute of December 31, 1824 (Arbuthnot's *Munro*, i, p. 247). Cf. Fifth Report of 1812, p. 18 (Madras edition).
 [^sec-11-fn-014]: (1) And this in its turn is in bad years liable to total or partial remission under the arrangements described on page 237 below.
 [^sec-11-fn-015]: (1) To avoid misapprehension it may be well to note that the revenue is not in any Province of India assessed by apportionment as it is in France: that is to say, it is nowhere the custom to fix in a lump sum the revenue of the Province and to distribute it periodically over the Districts and villages in accordance with the local valuations. The fact that the settlements are for long terms and that the assessments in Northern India are first determined in the lump for groups of estates and are subsequently distributed over the estates and holdings gives the assessments, at least in the zamīndāri [p. 224] Provinces, something of the appearance of what the French call an ‘impôt de répartition’; but the object of the tax is to assess each unit (viz. in Northern India the estate and in ryotwāri Provinces the survey number or field) at a certain proportion of its value, so that, although for convenience the data are considered by groups or Districts, the Indian land revenue should apparently be classed as a ‘*rated*’ tax or an ‘impôt de quotité’ and not as an ‘impôt de répartition.’
-[^sec-11-fn-016]: (1) Resolution of the Governor-General-in-Council, No. 1, dated Jan. 16, 1902, paragraph 34.
+- **(1)** Resolution of the Governor-General-in-Council, No. 1, dated Jan. 16, 1902, paragraph 34.
 [^sec-11-fn-017]: (1) Resolution of the Governor-General-in-Council, No. 1, dated Jan. 16, 1902, paragraph 20.
 [^sec-11-fn-018]: (1) Resolution of the Governor-General-in-Council, No. 1, dated Jan. 16, 1902, paragraph 18.
 [^sec-11-fn-019]: (1) The District is a fair unit to consider in this connexion, as the operations may usually be said to commence and close in the various parts of a District at the same time, and the interval between the commencing and closing represents roughly the period during which each landholder in the District is liable to periodical visitation and annoyance. The landholder is not affected by settlements proceeding in other Districts; and when it is said that the Madras survey, for instance, occupied from 1855 to 1896, this relates to the survey of many Districts and does not in the least imply that each landholder was subject to survey operations for forty years. (Even the total length of time taken to survey the Madras Presidency compares not unfavourably with that taken over the French Cadastral Survey, which lasted from 1807 to 1850.)
@@ -3700,7 +3694,7 @@ Annual Reports of the Provincial Excise departments, of the Bengal and Bombay Op
 [^sec-12-fn-018]: (2) Other important sources of Miscellaneous Revenue are Stamps and Registration, but these have been sufficiently referred to in chap. vi (*ante*, p. 174).
 [^sec-12-fn-019]: (1) In Madras a District board may, with the sanction of the Local Government, increase this rate by 3 pies in the rupee for the purpose of constructing local railways or tramways.
 [^sec-12-fn-020]: (1) Resolution of the Government of India, dated January 16, 1902, on the subject of land revenue assessment.
-[^sec-12-fn-021]: (*) The cost price of opium sold in the Excise department is included in the receipts, and the corresponding expenditure in the charges.
+- **(*)** The cost price of opium sold in the Excise department is included in the receipts, and the corresponding expenditure in the charges.
 [^sec-12-fn-022]: (*) The figures here include the population of all India, as the bulk of the inhabitants of the Native States consume British salt. A few States have, however, some local manufacture, and to this extent the average consumption and incidence of taxation are slightly more than above indicated. The difference has, however, been very trifling since the acquisition of the Rājputāna salt sources.
 [^sec-12-fn-023]: (†) Not available.
 [^sec-12-fn-024]: (*) Included under ‘Oils.’

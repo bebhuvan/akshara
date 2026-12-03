@@ -360,8 +360,8 @@ editorial_note_markdown: |-
 
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
-  - **51 finding(s) across 16 leaf(s)** (pp. 174, 176, 178, 179, 183, 188, 192, 195, 196, 198 (+6 more)): table compositor arithmetic variant.
   - **35 finding(s) across 3 leaf(s)** (pp. 15, 98, 101): faded or blotted `<unclear>` passages awaiting human scan inspection.
+  - **24 finding(s) across 13 leaf(s)** (pp. 174, 179, 183, 195, 196, 197, 198, 200, 201, 202 (+3 more)): table compositor arithmetic variant.
   - **16 finding(s) across 3 leaf(s)** (pp. 33, 35, 202): rare character.
   - **6 finding(s) across 6 leaf(s)** (pp. 80, 83, 84, 241, 255, 261): multi-column pages flagged for reading-order verification.
   - **6 finding(s) across 6 leaf(s)** (pp. 176, 181, 182, 200, 201, 205): table blind total confirmed.

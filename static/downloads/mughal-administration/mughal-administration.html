@@ -13,7 +13,7 @@
 :root{--paper:#fdfcf9;--ink:#1d1b18;--ink2:#5d574f;--ink3:#8d857a;--rule:#dcd6ca;--accent:#6d2a2a;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--paper:#191816;--ink:#e6e1d8;--ink2:#b0a99d;--ink3:#857e73;--rule:#3a3631;--accent:#d9a3a3}}
 html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}
-body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Gujarati", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
+body{margin:0;font:400 clamp(1.15rem,0.95rem + 0.6vw,1.32rem)/1.55 "EB Garamond", "Noto Serif", "Noto Serif Devanagari", "Noto Serif Bengali", "Noto Serif Gujarati", "Noto Serif Tamil", "Noto Serif Kannada", "Noto Serif Telugu", "Noto Serif Hebrew", "Noto Naskh Arabic", Georgia, serif;
   font-variant-numeric:oldstyle-nums proportional-nums;font-kerning:normal;hyphens:auto;hanging-punctuation:first allow-end}
 main,header.book{max-width:33em;margin:0 auto;padding:0 1.25rem;position:relative}
 a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:.18em}a:hover{text-decoration-color:var(--accent)}
@@ -42,7 +42,8 @@ h3{font-weight:400;font-size:1em;text-align:center;letter-spacing:.06em;margin:2
 main p{margin:0;text-align:left}
 main p+p{text-indent:1.15em}
 p.imprint{text-align:center;text-indent:0!important}
-.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.05em}
+.sc{font-variant-caps:small-caps;letter-spacing:.02em}.sca{font-variant-caps:all-small-caps;letter-spacing:.03em}
+.unclear{border-bottom:1px dashed var(--accent);background:rgba(110,36,43,.06)}
 b,strong{font-weight:700}
 blockquote{margin:1em 0 1em 1.4em;font-size:.95em}
 blockquote p{text-indent:0!important}
@@ -53,7 +54,15 @@ blockquote.epi{margin:0 0 2em;color:var(--ink2)}
 .stanza .sn{display:block;font-size:.78em;color:var(--ink3);margin-bottom:.35em;letter-spacing:.04em}
 .stanza+p,h3+p,blockquote+p,.table-wrap+p,figure+p{text-indent:0!important}
 p.li{padding-left:1.4em;text-indent:-1.4em!important;margin:.3em 0}
+p.glossary-entry{padding-left:1.4em;text-indent:-1.4em!important;margin:.22em 0;break-inside:avoid}
+.frontmatter-monument{padding-top:1.5em;text-align:center}
+.frontmatter-monument p,.frontmatter-monument h3{text-align:center;text-indent:0!important;margin:.45em 0}
 p.toc{padding-left:1.5em;text-indent:-1.5em!important;font-size:.92em;margin:.15em 0}
+p.toc-linked{display:flex;align-items:baseline;gap:.4em;padding-left:0;text-indent:0!important;font-size:.92em;margin:.2em 0}
+p.toc-linked .toc-leader{flex:1 1 1.4em;border-bottom:1px dotted var(--rule);margin:0 .15em;transform:translateY(-.2em)}
+p.toc-linked .toc-pg{flex:none;font-variant-numeric:lining-nums tabular-nums;text-decoration:none}
+p.toc-linked .toc-pg:hover{text-decoration:underline}
+p.toc-col-head{text-align:right;font-size:.76em;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);padding-left:0;text-indent:0!important}
 ul.index{list-style:none;padding:0;margin:0;font-size:.9em;columns:2 14em;column-gap:2em}
 ul.index li{padding-left:1.2em;text-indent:-1.2em;margin:0 0 .15em;break-inside:avoid}
 ul.index-sub{list-style:none;padding:0 0 0 1.1em;margin:.08em 0 .12em;text-indent:0}
@@ -94,7 +103,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 :target{scroll-margin-top:30vh}
 @media print{:root{--paper:#fff;--ink:#000;--ink2:#444;--ink3:#666;--rule:#ccc;--accent:#000}html,body{background:#fff;color:#000}
   body{font-size:11pt}header.book{break-after:page}.chapter{break-before:page;margin:0}nav.toc{break-after:page}
-  .pg::before{display:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
+  .pg::before{display:none}.unclear{background:none}figure img{background:none;padding:0;filter:none}a{text-decoration:none}@page{size:A5;margin:18mm 16mm 20mm}}
 </style>
 </head>
 <body>
@@ -109,16 +118,13 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </header>
 <main>
 <section class="about" aria-label="About this edition"><h2>About Akshara</h2><p>Akshara is a library of India’s public-domain books, set again with care so that anyone may read, study and reuse them freely. Each book is read from photographs of a printed copy, checked against those photographs, and published as web pages, EPUB, PDF, plain text and data, with every page linked to its photograph.</p><p>The book itself is in the public domain. This edition is free to copy, share, adapt and reuse for any purpose, commercial included, as long as you credit Akshara: the transcription and its setting are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. More books, and a way to report an error or help check a page, are at <a href="https://akshara.ink">akshara.ink</a>.</p><h2>The source</h2><p>This text was read from photographs of the copy of the 1920 edition held by Robarts - University of Toronto, made available by the <a href="https://archive.org/">Internet Archive</a>, without whose care for old books this edition could not exist.</p><p>The book was scanned on 20 December 2007, at 500 pixels to the inch, with support from MSN. Turn its pages: <a href="https://archive.org/details/mughaladministra00sarkuoft">archive.org/details/mughaladministra00sarkuoft</a>.</p><p>Read by machine and checked against the photographs by program; not yet checked by a person, so it may still hold small errors. The numbers in the margin are the pages of the printed book, for citing. This book online: <a href="https://akshara.ink/books/mughal-administration/">akshara.ink/books/mughal-administration</a>.</p><p>Our copy of the scan: SHA-256 9bf0e964962a0e270e85f6b35cde24e3dff1dae37cfc2aa019841a1ce5ca217f.</p></section>
-<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2><ol><li><span class="lb"></span><a href="#01-frontmatter">Frontmatter</a></li><li><span class="lb"></span><a href="#02-contents">Contents</a></li><li><span class="lb">LECTURE I</span><a href="#03-lecture-i-the-government-its-character-and-aims">The Government: its Character and Aims</a></li><li><span class="lb">LECTURE II</span><a href="#04-lecture-ii-the-sovereign-and-the-departmental-heads-sources">The Sovereign and the Departmental Heads. Sources</a></li><li><span class="lb">LECTURE III</span><a href="#05-lecture-iii-the-treasury-and-household-departments">The Treasury and Household Departments</a></li><li><span class="lb">LECTURE IV</span><a href="#06-lecture-iv-provincial-administration">Provincial Administration</a></li><li><span class="lb">LECTURE V</span><a href="#07-lecture-v-taxation-of-land">Taxation of Land</a></li><li><span class="lb">LECTURE VI</span><a href="#08-lecture-vi-moghal-rule-its-achievements-and-failure">Moghal Rule: its achievements and failure</a></li></ol></nav>
-<section class="chapter" id="01-frontmatter" aria-labelledby="01-frontmatter-h">
-<header>
-<h2 id="01-frontmatter-h">Frontmatter</h2></header>
-<hr class="orn">
+<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2><ol><li><span class="lb"></span><a href="#01-frontmatter">Original Title Leaf</a></li><li><span class="lb"></span><a href="#02-contents">Contents</a></li><li><span class="lb">Lecture I</span><a href="#03-lecture-i-the-government-its-character-and-aims">The Government: its Character and Aims</a></li><li><span class="lb">Lecture II</span><a href="#04-lecture-ii-the-sovereign-and-the-departmental-heads-sources">The Sovereign and the Departmental Heads. Sources</a></li><li><span class="lb">Lecture III</span><a href="#05-lecture-iii-the-treasury-and-household-departments">The Treasury and Household Departments</a></li><li><span class="lb">Lecture IV</span><a href="#06-lecture-iv-provincial-administration">Provincial Administration</a></li><li><span class="lb">Lecture V</span><a href="#07-lecture-v-taxation-of-land">Taxation of Land</a></li><li><span class="lb">Lecture VI</span><a href="#08-lecture-vi-moghal-rule-its-achievements-and-failure">Moghal Rule: its achievements and failure</a></li></ol></nav>
+<section class="chapter frontmatter-monument" id="01-frontmatter" aria-label="Original Title Leaf">
 <h3><span id="page-5" class="pga"></span><span id="01-frontmatter-p5" class="pg pb" data-n="5" title="Page 5 of the printed book"></span>THE MUGHAL ADMINISTRATION.</h3>
 <h3><span id="page-7" class="pga"></span><span id="01-frontmatter-p7" class="pg pb" data-n="7" title="Page 7 of the printed book"></span><i>Patna University Readership Lectures, 1920.</i></h3>
 <h3>THE MUGHAL ADMINISTRATION.</h3>
 <h3>SIX LECTURES</h3>
-<p class="first"><span class="sca">BY JADUNATH SARKAR</span>, <span class="sc">m.a., p.r.s.,</span> <i>Indian Educational Service.</i></p>
+<p>BY JADUNATH SARKAR, <span class="sc">m.a., p.r.s.,</span> <i>Indian Educational Service.</i></p>
 <p><i>AUTHOR OF</i> HISTORY OF AURANGZIB, SHIVAJI AND HIS TIMES, STUDIES IN MUGHAL INDIA, ECONOMICS OF BRITISH INDIA, CHAITANYA’S PILGRIMAGES AND TEACHINGS, ANECDOTES OF AURANGZIB, INDIA OF AURANGZIB, <span class="sc">Etc.</span></p>
 <p>[<i>ALL RIGHTS RESERVED BY THE AUTHOR.</i>]</p>
 <p class="imprint">PUBLISHED BY THE PATNA UNIVERSITY.</p>
@@ -129,29 +135,28 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 <h2 id="02-contents-h">Contents</h2></header>
 <hr class="orn">
 <h3><span id="page-9" class="pga"></span><span id="02-contents-pi" class="pg pb" data-n="i" title="Page i of the printed book"></span>LECTURE I.</h3>
-<p class="toc"><span class="sc">Pages</span></p>
-<p class="toc"><span class="sc">The Government: its Character and Aims</span> ... ... 1—12</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">The Government: its Character and Aims</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-11">1—12</a></p>
 <p class="toc">Previous studies of Mughal administration, 1—subjects of these six lectures, 2—Mughal administrative system influences Hindu and British governments, 2—aims of Mughal State, 3—foreign elements in Mughal administration, 4—military nature of the government, 5—State factories, 7—excess of records, 8—law and justice, 8—Muslim law in India, 10—no socialistic activity, 11—people left alone, 12.</p>
 <h3>LECTURE II.</h3>
-<p class="toc"><span class="sc">The Sovereign and the Departmental Heads. Sources</span>... 13—24</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">The Sovereign and the Departmental Heads. Sources</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-23">13—24</a></p>
 <p class="toc">Muslim sovereign’s powers, 13—no ministerial control, 14—chief departments, 15—<i>wazir</i>, 15—<i>bakhshi</i>, 16—steward, 17—judiciary, 17—censor of morals, 19—<span class="sc">sources</span>: <i>Ain-i-Akbari</i>, 20—<i>Dastur-ul-aml</i>, 21—its contents, 21—<i>Mirat-i-Ahmadi</i>, 23—<i>Manual of Officers’ Duties</i>, 23.</p>
 <h3>LECTURE III.</h3>
-<p class="toc"><span class="sc">The Treasury and Household Departments</span> ... ... 25—39</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">The Treasury and Household Departments</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-35">25—39</a></p>
 <p class="toc"><i>Diwan</i>, 25—his position and powers, 25—records that must reach him, 26—some famous diwans’ office procedure, 29—Diwan of Khalsa’s duties, 31—duties of Diwan of Tankha, 33—<i>Khan-i-saman’s</i> duties, 35—<i>Bayutat’s</i> duties, 38.</p>
 <h3>LECTURE IV.</h3>
-<p class="toc"><span class="sc">Provincial Administration</span> ... ... ... 40—51</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Provincial Administration</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-50">40—51</a></p>
 <p class="toc">Mughal officials dislike and neglect villages, 40—how Government kept touch with villages, 40—<i>subahdar</i> and his duties, 41—his plan of action, 42—provincial diwan’s duties, 44—faujdar’s functions, 45—kotwal’s duties, 47—news-reporters, 49.</p>
 <h3><span id="page-10" class="pga"></span><span id="02-contents-pii" class="pg pb" data-n="ii" title="Page ii of the printed book"></span>LECTURE V.</h3>
-<p class="toc"><span class="sc">Taxation of Land</span> ... ... ... ... 52—65</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Taxation of Land</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-62">52—65</a></p>
 <p>Indian peasants reluctant to pay revenue, 52—reasons, 52— the ryot how treated, 53—<i>abwabs</i> or exactions condemned by Emperors, 54—but levied by lower officials, 54—anecdote of Shah Jahan, 55—doings of an extortionate diwan, 56—Sadullah’s censure of revenue collectors, 56—why revenue officials levied perquisites, 57—<i>kroris</i> duties, 58— <i>amin</i>, 59—<i>qanungo</i>, 60—<i>abwabs</i> classified, 60—described in detail, 61.</p>
 <h3>LECTURE VI.</h3>
-<p class="toc"><span class="sc">Moghal Rule: its achievements and failure</span> ... ... 66—76</p>
+<p class="toc toc-linked"><span class="toc-title"><span class="sc">Moghal Rule: its achievements and failure</span></span><span class="toc-leader" aria-hidden="true"></span><a class="toc-pg" href="#page-76">66—76</a></p>
 <p>Mughal rule gave India administrative union and homogeneity, 66—but no nationality, 66—Muslim gifts: history, 66— contact with the outer world, 67—monotheistic Hindu sects, 68—Sufi brotherhood, 68—social manners of N. India Islamised, 69—architecture and art, 69—strength of the Muslim position in India, 70—Muhammadan settlers Indianised, 70—disruptive forces in State, 71—decline of the aristocracy, 72—people make no progress, 73— causes of deterioration of Indian Muhammadans, 73— weakness of all oriental monarchies, 74—the lessons of Indian history, 75.</p>
 <aside class="notes" aria-label="Notes"><ol><li><span class="nm">Note.</span> Z. means British Museum Persian MS. Or. 1641; D. means India Office Library MS. Pers. 370; <i>Mirat</i> means <i>Mirat-i-Ahmadi</i>, Bombay litho. ed.</li></ol></aside>
 </section>
 <section class="chapter" id="03-lecture-i-the-government-its-character-and-aims" aria-labelledby="03-lecture-i-the-government-its-character-and-aims-h">
 <header>
-<p class="label">LECTURE I</p>
+<p class="label">Lecture I</p>
 <h2 id="03-lecture-i-the-government-its-character-and-aims-h">The Government: its Character and Aims</h2></header>
 <hr class="orn">
 <h3><span id="page-11" class="pga"></span><span id="03-lecture-i-the-government-its-character-and-aims-p1" class="pg pb" data-n="1" title="Page 1 of the printed book"></span>MUGHAL ADMINISTRATION</h3>
@@ -210,7 +215,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="04-lecture-ii-the-sovereign-and-the-departmental-heads-sources" aria-labelledby="04-lecture-ii-the-sovereign-and-the-departmental-heads-sources-h">
 <header>
-<p class="label">LECTURE II</p>
+<p class="label">Lecture II</p>
 <h2 id="04-lecture-ii-the-sovereign-and-the-departmental-heads-sources-h">The Sovereign and the Departmental Heads. Sources</h2></header>
 <hr class="orn">
 <h3><span id="page-23" class="pga"></span><span id="04-lecture-ii-the-sovereign-and-the-departmental-heads-sources-p13" class="pg pb" data-n="13" title="Page 13 of the printed book"></span>The Sovereign and the Departmental Heads.</h3>
@@ -290,7 +295,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="05-lecture-iii-the-treasury-and-household-departments" aria-labelledby="05-lecture-iii-the-treasury-and-household-departments-h">
 <header>
-<p class="label">LECTURE III</p>
+<p class="label">Lecture III</p>
 <h2 id="05-lecture-iii-the-treasury-and-household-departments-h">The Treasury and Household Departments</h2></header>
 <hr class="orn">
 <h3><span id="page-35" class="pga"></span><span id="05-lecture-iii-the-treasury-and-household-departments-p25" class="pg pb" data-n="25" title="Page 25 of the printed book"></span>§ 1. <i>Diwan or Chancellor of the Exchequer.</i></h3>
@@ -489,7 +494,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="06-lecture-iv-provincial-administration" aria-labelledby="06-lecture-iv-provincial-administration-h">
 <header>
-<p class="label">LECTURE IV</p>
+<p class="label">Lecture IV</p>
 <h2 id="06-lecture-iv-provincial-administration-h">Provincial Administration</h2></header>
 <hr class="orn">
 <h3><span id="page-50" class="pga"></span><span id="06-lecture-iv-provincial-administration-p40" class="pg pb" data-n="40" title="Page 40 of the printed book"></span>§ 1. <i>Official dislike of village life and indifference to village interests.</i></h3>
@@ -569,7 +574,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="07-lecture-v-taxation-of-land" aria-labelledby="07-lecture-v-taxation-of-land-h">
 <header>
-<p class="label">LECTURE V</p>
+<p class="label">Lecture V</p>
 <h2 id="07-lecture-v-taxation-of-land-h">Taxation of Land</h2></header>
 <hr class="orn">
 <h3><span id="page-62" class="pga"></span><span id="07-lecture-v-taxation-of-land-p52" class="pg pb" data-n="52" title="Page 52 of the printed book"></span><i>§ 1. Chronic antagonism of the Indian peasant to the revenue collector.</i></h3>
@@ -692,7 +697,7 @@ footer.colophon{max-width:33em;margin:0 auto;padding:3em 1.25rem 6em;font-size:.
 </section>
 <section class="chapter" id="08-lecture-vi-moghal-rule-its-achievements-and-failure" aria-labelledby="08-lecture-vi-moghal-rule-its-achievements-and-failure-h">
 <header>
-<p class="label">LECTURE VI</p>
+<p class="label">Lecture VI</p>
 <h2 id="08-lecture-vi-moghal-rule-its-achievements-and-failure-h">Moghal Rule: its achievements and failure</h2></header>
 <hr class="orn">
 <h3><span id="page-76" class="pga"></span><span id="08-lecture-vi-moghal-rule-its-achievements-and-failure-p66" class="pg pb" data-n="66" title="Page 66 of the printed book"></span>Mughal Rule: its achievements and failure.</h3>

@@ -119,7 +119,7 @@ editorial_note_markdown: |-
   Rather than pretend machine transcription is infallible, here is what our validators still flag:
 
   - **8 finding(s) across 7 leaf(s)** (pp. 9, 10, 125, 264, 285, 321, 361): rare character.
-  - **5 finding(s) across 5 leaf(s)** (pp. 130, 158, 227, 283, 286): attested compositor spelling variants preserved diplomatically from the scan.
+  - **4 finding(s) across 4 leaf(s)** (pp. 130, 158, 227, 286): attested compositor spelling variants preserved diplomatically from the scan.
 
   If you spot an error, the scan identified above is the final authority. We would rather be corrected than merely trusted.
 ---

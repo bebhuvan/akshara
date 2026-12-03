@@ -12,7 +12,7 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition n="community">Akshara Community Edition</edition>
+        <edition n="machine_checked">Akshara Machine Checked Edition</edition>
         <respStmt>
           <resp>Provenance accounting</resp>
           <name>586 extracted leaves · 23 re-read against the scan · 0 verified by a person</name>
@@ -241,7 +241,6 @@ the Company . . . . . . 10</p>
           <head>CHAPTER II</head>
           <div type="subsection" n="h2">
             <head>ADMINISTRATIVE DIVISIONS</head>
-            <p rend="toc-entry"><hi rend="smallcaps">page</hi></p>
             <p rend="toc-entry">The major Provinces . . . . . . 46</p>
             <p rend="toc-entry">Regulation and non-regulation Provinces . . . . 46</p>
             <p rend="toc-entry">The head-quarters offices in regulation Provinces . . . 47</p>
@@ -551,7 +550,6 @@ revenue systems . . . . . . 205</p>
               <p rend="toc-entry">Share of the gross produce represented by the land revenue 215</p>
               <p rend="toc-entry">The assessment made on the net produce or net assets . 216</p>
               <pb xml:id="page-26" n="xviii" facs="https://archive.org/download/imperialgazette04hunt/page/n25_w1400.jpg"/>
-              <p rend="toc-entry"><hi rend="smallcaps">PAGE</hi></p>
               <p rend="toc-entry">Calculation of the net produce or assets in the various
     Provinces . . . . . . 218</p>
               <p rend="toc-entry">The results only approximate . . . . . 219</p>
@@ -747,7 +745,6 @@ India . . . . . . 281</p>
           <head>CHAPTER X</head>
           <div type="subsection" n="h2">
             <head><hi rend="smallcaps">PUBLIC WORKS ORGANIZATION</hi></head>
-            <p rend="toc-entry"><hi rend="smallcaps">PAGE</hi></p>
             <p rend="toc-entry">Three main classes of Public Works. Their early administration . . . . . . . 307</p>
             <p rend="toc-entry">Buildings and Roads . . . . . . . 307</p>
             <p rend="toc-entry">Irrigation . . . . . . . . 308</p>
@@ -783,7 +780,6 @@ India . . . . . . 281</p>
             <head>ARMY</head>
             <div type="subsection" n="h3">
               <head><hi rend="italic">I. The Presidency Armies under the Company</hi></head>
-              <p rend="toc-entry">PAGE</p>
               <p rend="toc-entry">First beginnings . . . . . . . 326</p>
               <p rend="toc-entry">Origin of the Presidency armies . . . . . 327</p>
               <p rend="toc-entry">Clive’s reforms . . . . . . . 327</p>
@@ -822,7 +818,6 @@ the native armies . . . . . . 349</p>
               <p rend="toc-entry">Constitution of Burma military police and Burma battalions
 of the Madras army . . . . . . 350</p>
               <pb xml:id="page-32" n="xxiv" facs="https://archive.org/download/imperialgazette04hunt/page/n31_w1400.jpg"/>
-              <p rend="toc-entry"><hi rend="smallcaps">PAGE</hi></p>
               <p rend="toc-entry">Constitution of Imperial Service troops . . . . 351</p>
               <p rend="toc-entry">Other changes during this period . . . . 351</p>
               <p rend="toc-entry">Abolition of the separate Presidency armies . . . 352</p>
@@ -1010,7 +1005,6 @@ Service . . . . . . . 363</p>
           <head>CHAPTER XIV</head>
           <div type="subsection" n="h2">
             <head><hi rend="smallcaps">MEDICAL ADMINISTRATION, HOSPITALS, AND SANITATION</hi></head>
-            <p rend="toc-entry"><hi rend="smallcaps">PAGE</hi></p>
             <p rend="toc-entry">Ancient Indian medicine . . . . . 457</p>
             <p rend="toc-entry">Duties of the Medical and Sanitary department in British
 India . . . . . . . 458</p>

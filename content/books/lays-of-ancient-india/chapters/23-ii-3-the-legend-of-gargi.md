@@ -1,5 +1,5 @@
 ---
-title: "II.3. The Legend of Gârgî"
+title: "The Legend of Gârgî"
 chapter_number: "22"
 section_kind: "chapter"
 weight: 22

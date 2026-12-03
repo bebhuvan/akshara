@@ -1,5 +1,5 @@
 ---
-title: "I.11. A Bridal Hymn"
+title: "A Bridal Hymn"
 chapter_number: "15"
 section_kind: "chapter"
 weight: 15
@@ -20,7 +20,7 @@ prev: "/books/lays-of-ancient-india/chapters/15-i-10-a-battle-hymn/"
 next: "/books/lays-of-ancient-india/chapters/17-i-12-a-funeral-hymn/"
 ---
 
-<div class="page-rail-marker" id="page-79"><button type="button" class="folio-trigger" data-page="79" data-folio="41" data-scan="https://archive.org/download/laysofancientind00dutt/page/n78_w1400.jpg" aria-label="Inspect scan for page 41">[p. 41]</button></div><div class="prose-unit"><p class="prose-p">The last six verses of this long hymn have been translated. They are a part of the marriage ritual of the ancient times, and will interest modern readers.</p></div><h2 class="sec-h1">1.</h2><div class="prose-unit"><p class="prose-p">[<em>To the Bride and Bridegroom:</em>]</p></div><div class="prose-unit"><div class="verse-stanza"><span class="line"><span class="sc">Happy</span> man and beauteous bride!</span><br>
+<div class="page-rail-marker" id="page-79"><button type="button" class="folio-trigger" data-page="79" data-folio="41" data-scan="https://archive.org/download/laysofancientind00dutt/page/n78_w1400.jpg" aria-label="Inspect scan for page 41">[p. 41]</button></div><div class="prose-unit"><p class="prose-p prose-opening"><span class="sc">The last six</span> verses of this long hymn have been translated. They are a part of the marriage ritual of the ancient times, and will interest modern readers.</p></div><h2 class="sec-h1">1.</h2><div class="prose-unit"><p class="prose-p">[<em>To the Bride and Bridegroom:</em>]</p></div><div class="prose-unit"><div class="verse-stanza"><span class="line"><span class="sc">Happy</span> man and beauteous bride!</span><br>
 <span class="line">Be this place your home of pride,</span><br>
 <span class="line">Loving man and duteous wife!</span><br>
 <span class="line">In peaceful union pass your life.</span><br>

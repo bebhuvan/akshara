@@ -42,7 +42,6 @@ MDCCCLXXXVI.
 
 ### INDEX TO CONTENTS.
 
-- *Page.*
 - Accounts—improvements in ... ... ... ... 149
 - Advances to agriculturists ... ... ... ... 101
 - Agriculturists—condition of Musalman ... ... ... 73–92

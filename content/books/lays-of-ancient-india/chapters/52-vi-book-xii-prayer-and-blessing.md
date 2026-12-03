@@ -1,5 +1,5 @@
 ---
-title: "VI. Book XII. Prayer and Blessing"
+title: "Book XII. Prayer and Blessing"
 chapter_number: "51"
 section_kind: "chapter"
 weight: 51

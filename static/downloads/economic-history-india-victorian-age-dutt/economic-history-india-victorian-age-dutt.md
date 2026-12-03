@@ -1577,10 +1577,8 @@ Thomas Bazley, President of the Manchester Chamber of Commerce, furnished a tabl
 
 The same witness deposed that while the spinner obtained from 1 lb. of Surat cotton only 12 ounces of yarn, he obtained from 1 lb. of American cotton 13½ ounces of yarn. The price of the latter was therefore between 3½d. and 6d. the lb. when Indian cotton was between 3d. and 5d.
 
-Towards the conclusion of his evidence, Thomas
+Towards the conclusion of his evidence, Thomas [p. 132] Bazley explained in a few words an Englishman's idea of the trade between England and India. “In India,” he said, “there is an immense extent of territory, and the population of it would consume British manufactures to a most enormous extent. The whole question with respect to our Indian trade is whether they can pay us, by the products of their soil, for what we are prepared to send out as manufactures.”[^sec-11-fn-008]
 
-
-<!-- page: 160 | folio: 132 -->
 
 **Import of Cotton Wool into England, Scotland, and Ireland.**
 | Year. | From the United States. :: lbs. | From British Possessions in the East. :: lbs. |
@@ -1595,8 +1593,6 @@ Towards the conclusion of his evidence, Thomas
 | 1844 | 517,218,622 | 88,639,608 |
 | 1845 | 626,650,412 | 58,437,426 |
 | 1846 | 382,526,000 | 34,270,800 |
-
-Bazley explained in a few words an Englishman's idea of the trade between England and India. “In India,” he said, “there is an immense extent of territory, and the population of it would consume British manufactures to a most enormous extent. The whole question with respect to our Indian trade is whether they can pay us, by the products of their soil, for what we are prepared to send out as manufactures.”[^sec-11-fn-008]
 
 Robert Crawford, a merchant who had been resident in Bombay, gave figures showing the extent of cotton cultivation in some Bombay districts during twelve years, from 1834 to 1845. In Broach cotton cultivation was 43 per cent.; in Surat it was 22 per cent.; in Kandeish it was 10 per cent.; and in Sholapur it was 3 per cent. of the total cultivation on assessed lands. Asked as to the nature of land-assessment in Gujrat, witness said: “As the Government and their officers may justly claim the credit of getting all the revenue they can possibly get, it follows that the land is let at a rack-rent.” And the witness, quoting from the report of Mr. Davies, collector of Broach, said: “As the present state of the market does not unfortunately give him [the cultivator] [p. 133] that reimbursement to enable him to keep up his stock, it far less enables him to reckon upon any profits; the inference is too obvious that he mainly depends upon remissions and balances for his escape from ruin."[^sec-11-fn-009]
 
@@ -4198,10 +4194,8 @@ Then followed the eventful year, 1876–77, when there was a decrease of Land Re
 
 The total Debt of India just before the Mutiny in 1856–57 was 59½ millions, and in the following year it rose to 69½ millions sterling. As the whole charge of the Mutiny wars was thrown on India, the Public Debt rose in 1860 to over a hundred millions. And as the construction of railways was undertaken by the State after the Guarantee System was abandoned, and railway lines were recklessly extended with borrowed capital, the Public Debt rose rapidly from 1870.
 
-It is necessary to explain that the figures for
+It is necessary to explain that the figures for [p. 374] 1870–71 were revised at the instance of the Select Committee on Indian Finance so as to include some obligations not previously exhibited, and this plan was followed in subsequent years. The total Debt of 139 millions at the close of 1876–77 includes the money borrowed and spent by the Government on State Railways and Irrigation Works, but does not include the money spent by private companies under guarantee of interest from the Indian revenues. Down to 1876–77 the Government had spent about 24 millions on State Railways and Irrigation Works; that is to say, £14,651,353 on State Railways, and £9,651,618 on Irrigation Works.
 
-
-<!-- page: 402 | folio: 374 -->
 
 | Year. | Indian Debt and Obligations. :: £ | Debt in England. :: £ | Total. :: £ |
 | --- | --- | --- | --- |
@@ -4224,8 +4218,6 @@ It is necessary to explain that the figures for
 | 1874–75 | 81,738,564 | 48,597,033 | 130,335,597 |
 | 1875–76 | 84,759,776 | 49,797,033 | 134,556,809 |
 | 1876–77 | 83,537,992 | 55,397,033 | 138,935,025 |
-
-1870–71 were revised at the instance of the Select Committee on Indian Finance so as to include some obligations not previously exhibited, and this plan was followed in subsequent years. The total Debt of 139 millions at the close of 1876–77 includes the money borrowed and spent by the Government on State Railways and Irrigation Works, but does not include the money spent by private companies under guarantee of interest from the Indian revenues. Down to 1876–77 the Government had spent about 24 millions on State Railways and Irrigation Works; that is to say, £14,651,353 on State Railways, and £9,651,618 on Irrigation Works.
 
 It is also necessary to explain that the figures given above do not include the East India Stock of twelve millions sterling, forming the capital of the East India Company on which India still paid interest.
 
@@ -6724,10 +6716,8 @@ The *Area and Population* of India, according to the Census of 1901, are shown i
 | 13. Agra and Oudh | 107,164 | 47,691,782 |
 | Total | 1,087,249 | 231,899,507 |
 
-*Revenues and Expenditure.*—The gross revenues of British India in 1901–2 amounted to £76,344,526. Deducting Railway and Irrigation Receipts, the nett revenues of British India were £53,580,985, or in round numbers 53½ millions sterling. The population of British
+*Revenues and Expenditure.*—The gross revenues of British India in 1901–2 amounted to £76,344,526. Deducting Railway and Irrigation Receipts, the nett revenues of British India were £53,580,985, or in round numbers 53½ millions sterling. The population of British [p. 603] India being under 232 milions, the taxation per head of population is very nearly 4s. 8d. per head.
 
-
-<!-- page: 631 | folio: 603 -->
 
 ***Native States in India.***
 | States and Agencies. | Area in sq. miles. | Population. |
@@ -6746,8 +6736,6 @@ The *Area and Population* of India, according to the Census of 1901, are shown i
 | 12. Rajputana Agency | 127,541 | 9,723,301 |
 | 13. Agra and Oudh States | 5,079 | 802,097 |
 | Total | 679,393 | 62,461,549 |
-
-India being under 232 milions, the taxation per head of population is very nearly 4s. 8d. per head.
 
 The income of the people of India, per head, was estimated by Lord Cromer and Sir David Barbour in 1882 to be 27 rupees. Their present income is estimated by Lord Curzon at 30 rupees. Exception has been taken to both these estimates as being too high; but we shall accept them for our present calculation. 30 rupees are equivalent to 40 shillings; and the economic condition of the country can be judged from the fact that the average income of the people of all classes, including the richest, is 40 shillings a year against £42 a year in the United Kingdom. A tax of 4s. 8d. on 40 shillings is a tax of 2s. 4d. on the pound. This is a crushing burden on a nation which earns very little more than its food. In the United Kingdom, with its heavy taxation of £144,000,000 (excluding the cost of the late war), the incidence of the tax per head of a population of 42 millions is less than £3 10s. The proportion of this tax on the earnings of each individual inhabitant (£42) is only 1s. 8d. in the pound. The Indian taxpayer, who [p. 604] earns little more than his food, is taxed 40 per cent. more than the taxpayer of Great Britain and Ireland. The total expenditure for 1901–2 charged against Revenue was £71,394,282. Deducting Railway and Irrigation expenses, the nett expenditure was £49,650,229. Out of this total the Civil Departments and charges, in India and in England, cost £15,286,181; and the Army services cost £15,763,931. *Home Charges.*—Returning once more to the Gross Expenditure of £71,394,282, we find that, out of this total, a sum of £17,368,655 was spent in England as Home Charges—not including the pay of European officers in India, saved and remitted to England. The Home Charges may be conveniently divided into the following heads:—
 

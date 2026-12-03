@@ -383,8 +383,8 @@
       "column_count": 3,
       "row_count": 24,
       "tidy_observation_count": 44,
-      "arithmetic_verified": false,
-      "arithmetic_status": "flagged_for_review"
+      "arithmetic_verified": true,
+      "arithmetic_status": "verified_total"
     },
     {
       "table_id": "tbl-021",
@@ -402,8 +402,8 @@
       "column_count": 3,
       "row_count": 15,
       "tidy_observation_count": 28,
-      "arithmetic_verified": false,
-      "arithmetic_status": "flagged_for_review"
+      "arithmetic_verified": true,
+      "arithmetic_status": "verified_total"
     },
     {
       "table_id": "tbl-022",
@@ -459,8 +459,8 @@
       "column_count": 3,
       "row_count": 26,
       "tidy_observation_count": 52,
-      "arithmetic_verified": false,
-      "arithmetic_status": "flagged_for_review"
+      "arithmetic_verified": true,
+      "arithmetic_status": "verified_total"
     },
     {
       "table_id": "tbl-025",
@@ -478,8 +478,8 @@
       "column_count": 3,
       "row_count": 18,
       "tidy_observation_count": 36,
-      "arithmetic_verified": false,
-      "arithmetic_status": "flagged_for_review"
+      "arithmetic_verified": true,
+      "arithmetic_status": "verified_total"
     },
     {
       "table_id": "tbl-026",
@@ -497,8 +497,8 @@
       "column_count": 3,
       "row_count": 18,
       "tidy_observation_count": 36,
-      "arithmetic_verified": false,
-      "arithmetic_status": "flagged_for_review"
+      "arithmetic_verified": true,
+      "arithmetic_status": "verified_total"
     },
     {
       "table_id": "tbl-027",

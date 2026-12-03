@@ -1,5 +1,5 @@
 ---
-title: "VI. Book VIII. The Advent of Indra"
+title: "Book VIII. The Advent of Indra"
 chapter_number: "47"
 section_kind: "chapter"
 weight: 47
