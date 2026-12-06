@@ -1,0 +1,7 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+reconstructing-india-visvesvaraya-1920,tbl-007,Children at School.,269,257,1,data,,India,2,Rs.,100,100.0,Rs,False,False
+reconstructing-india-visvesvaraya-1920,tbl-007,Children at School.,269,257,2,data,,Japan,2,Rs.,493,493.0,Rs,False,False
+reconstructing-india-visvesvaraya-1920,tbl-007,Children at School.,269,257,3,data,,Canada,2,Rs.,548,548.0,Rs,False,False
+reconstructing-india-visvesvaraya-1920,tbl-007,Children at School.,269,257,4,data,,Great Britain,2,Rs.,568,568.0,Rs,False,False
+reconstructing-india-visvesvaraya-1920,tbl-007,Children at School.,269,257,5,data,,Australia,2,Rs.,686,686.0,Rs,False,False
+reconstructing-india-visvesvaraya-1920,tbl-007,Children at School.,269,257,6,data,,United States,2,Rs.,803,803.0,Rs,False,False

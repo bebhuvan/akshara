@@ -1,0 +1,16 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+remarks-husbandry-commerce-bengal-1804,tbl-017,Table 17,194,182,1,data,,"100 Hides,",2,Column 2,at 10,,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-017,Table 17,194,182,1,data,,"100 Hides,",3,Column 3,£. 50,,GBP,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-017,Table 17,194,182,1,data,,"100 Hides,",4,Column 4,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-017,Table 17,194,182,2,data,,"225 Ditto,",2,Column 2,at 5,,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-017,Table 17,194,182,2,data,,"225 Ditto,",3,Column 3,56,56.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-017,Table 17,194,182,2,data,,"225 Ditto,",4,Column 4,5,5.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-017,Table 17,194,182,3,subtotal,,Row 3,2,Column 2,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-017,Table 17,194,182,3,subtotal,,Row 3,3,Column 3,106,106.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-017,Table 17,194,182,3,subtotal,,Row 3,4,Column 4,5,5.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-017,Table 17,194,182,4,data,,"Coſts and charges as before,",2,Column 2,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-017,Table 17,194,182,4,data,,"Coſts and charges as before,",3,Column 3,88,88.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-017,Table 17,194,182,4,data,,"Coſts and charges as before,",4,Column 4,10,10.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-017,Table 17,194,182,5,total,,Profit,2,Column 2,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-017,Table 17,194,182,5,total,,Profit,3,Column 3,17,17.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-017,Table 17,194,182,5,total,,Profit,4,Column 4,15,15.0,,False,True

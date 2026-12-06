@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1800" width="1200" height="1800">
+  <defs>
+    <linearGradient id="bgShade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2E1016" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#230B10" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1800" fill="#230B10"/>
+  <rect width="1200" height="1800" fill="url(#bgShade)"/>
+
+  <rect x="72" y="72" width="1056" height="1656" fill="none" stroke="#6B383F" stroke-width="2"/><rect x="86" y="86" width="1028" height="1628" fill="none" stroke="#6B383F" stroke-width="0.9"/><line x1="86" y1="220" x2="1114" y2="220" stroke="#E05236" stroke-width="2.2"/><line x1="86" y1="228" x2="1114" y2="228" stroke="#6B383F" stroke-width="1"/><line x1="110" y1="220" x2="110" y2="1540" stroke="#6B383F" stroke-width="1" stroke-opacity="0.45"/><line x1="760" y1="220" x2="760" y2="1540" stroke="#6B383F" stroke-width="1" stroke-opacity="0.45"/><line x1="930" y1="220" x2="930" y2="1540" stroke="#6B383F" stroke-width="1" stroke-opacity="0.45"/><line x1="1090" y1="220" x2="1090" y2="1540" stroke="#6B383F" stroke-width="1" stroke-opacity="0.45"/><rect x="110" y="1310" width="980" height="205" fill="#2E1016" stroke="#6B383F" stroke-width="1.2"/><rect x="110" y="1386" width="24" height="109" fill="#6B383F" fill-opacity="0.52"/><rect x="146" y="1342" width="24" height="153" fill="#E05236" fill-opacity="0.85"/><rect x="182" y="1427" width="24" height="68" fill="#6B383F" fill-opacity="0.52"/><rect x="218" y="1351" width="24" height="144" fill="#6B383F" fill-opacity="0.52"/><rect x="254" y="1408" width="24" height="87" fill="#6B383F" fill-opacity="0.52"/><rect x="290" y="1457" width="24" height="38" fill="#6B383F" fill-opacity="0.52"/><rect x="326" y="1407" width="24" height="88" fill="#E05236" fill-opacity="0.85"/><rect x="362" y="1377" width="24" height="118" fill="#6B383F" fill-opacity="0.52"/><rect x="398" y="1331" width="24" height="164" fill="#6B383F" fill-opacity="0.52"/><rect x="434" y="1338" width="24" height="157" fill="#6B383F" fill-opacity="0.52"/><rect x="470" y="1402" width="24" height="93" fill="#6B383F" fill-opacity="0.52"/><rect x="506" y="1432" width="24" height="63" fill="#E05236" fill-opacity="0.85"/><rect x="542" y="1412" width="24" height="83" fill="#6B383F" fill-opacity="0.52"/><rect x="578" y="1457" width="24" height="38" fill="#6B383F" fill-opacity="0.52"/><rect x="614" y="1362" width="24" height="133" fill="#6B383F" fill-opacity="0.52"/><rect x="650" y="1437" width="24" height="58" fill="#6B383F" fill-opacity="0.52"/><rect x="686" y="1389" width="24" height="106" fill="#E05236" fill-opacity="0.85"/><rect x="722" y="1422" width="24" height="73" fill="#6B383F" fill-opacity="0.52"/><rect x="758" y="1328" width="24" height="167" fill="#6B383F" fill-opacity="0.52"/><rect x="794" y="1380" width="24" height="115" fill="#6B383F" fill-opacity="0.52"/><rect x="830" y="1356" width="24" height="139" fill="#6B383F" fill-opacity="0.52"/><rect x="866" y="1437" width="24" height="58" fill="#E05236" fill-opacity="0.85"/><rect x="902" y="1397" width="24" height="98" fill="#6B383F" fill-opacity="0.52"/><rect x="938" y="1378" width="24" height="117" fill="#6B383F" fill-opacity="0.52"/><rect x="974" y="1410" width="24" height="85" fill="#6B383F" fill-opacity="0.52"/><rect x="1010" y="1456" width="24" height="39" fill="#6B383F" fill-opacity="0.52"/><line x1="86" y1="1540" x2="1114" y2="1540" stroke="#6B383F" stroke-width="1.5"/>
+
+  <text x="112" y="168" fill="#E05236" font-family="JetBrainsMono Nerd Font, Liberation Mono, monospace" font-size="20" font-weight="500" letter-spacing="4">
+    POLITICAL ECONOMY &amp; AGRARIAN ARCHIVE
+  </text>
+  <text x="1088" y="168" text-anchor="end" fill="#D8C8BE" font-family="JetBrainsMono Nerd Font, Liberation Mono, monospace" font-size="20" letter-spacing="3">
+    1909
+  </text>
+
+  <text x="112" y="355" fill="#F7F3EA" font-family="Noto Serif Display, Noto Serif, Georgia, serif" font-size="80" font-weight="600" letter-spacing="-1">
+    <tspan x="112" dy="0">India and the</tspan><tspan x="112" dy="92">Tariff Problem</tspan>
+  </text>
+
+  
+
+  <line x1="112" y1="527" x2="290" y2="527" stroke="#E05236" stroke-width="4"/>
+
+  <text x="112" y="591" fill="#F7F3EA" font-family="Noto Serif, Georgia, serif" font-size="38" font-weight="400">
+    <tspan x="112" dy="0">H. B. Lees-Smith</tspan>
+  </text>
+  <text x="112" y="645" fill="#D8C8BE" font-family="Noto Sans, sans-serif" font-size="22" letter-spacing="3">
+    FIRST PUBLISHED 1909
+  </text>
+
+  <text x="112" y="1605" fill="#F7F3EA" font-family="Noto Serif Display, Noto Serif, Georgia, serif" font-size="36" font-weight="600" letter-spacing="5">
+    AKSHARA
+  </text>
+  <text x="112" y="1652" fill="#D8C8BE" font-family="JetBrainsMono Nerd Font, Liberation Mono, monospace" font-size="18" letter-spacing="2.5">
+    MACHINE-CHECKED EDITION  ·  AKSHARA.INK
+  </text>
+  <text x="1088" y="1628" text-anchor="end" fill="#E05236" font-family="Noto Serif, Georgia, serif" font-size="28" fill-opacity="0.72">
+    ಅಕ್ಷರ
+  </text>
+</svg>

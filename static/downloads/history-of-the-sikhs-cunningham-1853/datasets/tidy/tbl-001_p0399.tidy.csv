@@ -1,0 +1,20 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,1,data,,Juts,2,Villages.,443,443.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,2,data,,Rajpoots,2,Villages.,194,194.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,3,data,,Goojers,2,Villages.,109,109.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,4,data,,Syeds,2,Villages.,17,17.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,5,data,,Shekhs,2,Villages.,25,25.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,6,data,,Puthâns,2,Villages.,8,8.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,7,data,,Moghuls,2,Villages.,5,5.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,8,data,,Brahmins,2,Villages.,28,28.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,9,data,,Kshutrees,2,Villages.,6,6.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,10,data,,Raiens (or Araiens),2,Villages.,47,47.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,11,data,,Kumbos,2,Villages.,19,19.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,12,data,,Mâlees,2,Villages.,12,12.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,13,data,,Rōrs,2,Villages.,33,33.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,14,data,,Dōghurs (Mahometans claiming Kshutree origin),2,Villages.,28,28.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,15,data,,Kulâlls,2,Villages.,5,5.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,16,data,,Gosayen religionists,2,Villages.,3,3.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,17,data,,Bairaghee do,2,Villages.,2,2.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,18,data,,24 miscellaneous tribes occupying equal to,2,Villages.,46,46.0,,False,True
+history-of-the-sikhs-cunningham-1853,tbl-001,Table 1,399,343,19,total,,Total,2,Villages.,"1,030",1030.0,,False,True

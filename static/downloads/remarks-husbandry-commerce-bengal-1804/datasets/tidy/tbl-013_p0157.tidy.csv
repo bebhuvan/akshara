@@ -1,0 +1,49 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,1,data,,"Four ploughings, as before,",2,Column 2,1,1.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,1,data,,"Four ploughings, as before,",3,Column 3,0,0.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,1,data,,"Four ploughings, as before,",4,Column 4,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,1,data,,"Four ploughings, as before,",5,Column 5,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,2,data,,"Two hand-hoeings,",2,Column 2,2,2.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,2,data,,"Two hand-hoeings,",3,Column 3,8,8.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,2,data,,"Two hand-hoeings,",4,Column 4,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,2,data,,"Two hand-hoeings,",5,Column 5,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,3,data,,"Weeding five times,",2,Column 2,5,5.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,3,data,,"Weeding five times,",3,Column 3,0,0.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,3,data,,"Weeding five times,",4,Column 4,8,8.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,3,data,,"Weeding five times,",5,Column 5,8,8.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,4,data,,"Rent,",2,Column 2,4,4.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,4,data,,"Rent,",3,Column 3,0,0.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,4,data,,"Rent,",4,Column 4,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,4,data,,"Rent,",5,Column 5,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,5,data,,"Uſe of money, at twenty-five per centum on the firſt outlay,",2,Column 2,3,3.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,5,data,,"Uſe of money, at twenty-five per centum on the firſt outlay,",3,Column 3,6,6.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,5,data,,"Uſe of money, at twenty-five per centum on the firſt outlay,",4,Column 4,7,7.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,5,data,,"Uſe of money, at twenty-five per centum on the firſt outlay,",5,Column 5,6,6.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,6,total,,Row 6,2,Column 2,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,6,total,,Row 6,3,Column 3,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,6,total,,Row 6,4,Column 4,15,15.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,6,total,,Row 6,5,Column 5,14,14.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,8,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","In December, 7 loads of plant, (each load as much as one labourer carries) at 1 rupiya",2,Column 2,7,7.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,8,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","In December, 7 loads of plant, (each load as much as one labourer carries) at 1 rupiya",3,Column 3,0,0.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,8,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","In December, 7 loads of plant, (each load as much as one labourer carries) at 1 rupiya",4,Column 4,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,8,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","In December, 7 loads of plant, (each load as much as one labourer carries) at 1 rupiya",5,Column 5,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,9,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","March, 5½ do. at 8 anas",2,Column 2,2,2.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,9,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","March, 5½ do. at 8 anas",3,Column 3,12,12.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,9,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","March, 5½ do. at 8 anas",4,Column 4,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,9,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","March, 5½ do. at 8 anas",5,Column 5,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,10,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","May, 5 do. at 8",2,Column 2,2,2.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,10,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","May, 5 do. at 8",3,Column 3,8,8.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,10,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","May, 5 do. at 8",4,Column 4,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,10,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","May, 5 do. at 8",5,Column 5,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,11,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","June, 4 do. at 8",2,Column 2,2,2.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,11,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","June, 4 do. at 8",3,Column 3,0,0.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,11,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","June, 4 do. at 8",4,Column 4,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,11,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","June, 4 do. at 8",5,Column 5,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,12,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","July, 6 do. at 8",2,Column 2,3,3.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,12,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","July, 6 do. at 8",3,Column 3,0,0.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,12,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","July, 6 do. at 8",4,Column 4,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,12,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","July, 6 do. at 8",5,Column 5,,,,True,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,13,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","September, 4½ do, at 8",2,Column 2,2,2.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,13,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","September, 4½ do, at 8",3,Column 3,4,4.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,13,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","September, 4½ do, at 8",4,Column 4,19,19.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-013,Table 13,157,145,13,data,"Annual produce, if the plant be ſold (as is frequently practiſed)","September, 4½ do, at 8",5,Column 5,8,8.0,,False,True

@@ -1,0 +1,76 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,1,data,,Engaged in national or local government,2,Males.,"171,687",171687.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,1,data,,Engaged in national or local government,3,Females.,"26,500",26500.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,1,data,,Engaged in national or local government,4,Total of Males and Females.,"198,187",198187.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,2,data,,Defence of the country,2,Males.,"168,238",168238.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,2,data,,Defence of the country,3,Females.,......,,,True,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,2,data,,Defence of the country,4,Total of Males and Females.,"168,238",168238.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,3,data,,Professions and their subordinate occupations,2,Males.,"311,618",311618.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,3,data,,Professions and their subordinate occupations,3,Females.,"294,642",294642.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,3,data,,Professions and their subordinate occupations,4,Total of Males and Females.,"606,260",606260.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,4,data,,Domestic services,2,Males.,"304,195",304195.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,4,data,,Domestic services,3,Females.,"1,690,722",1690722.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,4,data,,Domestic services,4,Total of Males and Females.,"1,994,917",1994917.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,5,data,,Commercial,2,Males.,"530,685",530685.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,5,data,,Commercial,3,Females.,"59,944",59944.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,5,data,,Commercial,4,Total of Males and Females.,"590,629",590629.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,6,data,,"Conveyance of men, goods, and messages",2,Males.,"1,249,000",1249000.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,6,data,,"Conveyance of men, goods, and messages",3,Females.,"18,825",18825.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,6,data,,"Conveyance of men, goods, and messages",4,Total of Males and Females.,"1,267,825",1267825.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,7,data,,Agriculture,2,Males.,"1,071,040",1071040.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,7,data,,Agriculture,3,Females.,"57,564",57564.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,7,data,,Agriculture,4,Total of Males and Females.,"1,128,604",1128604.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,8,data,,Fishing,2,Males.,"23,725",23725.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,8,data,,Fishing,3,Females.,166,166.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,8,data,,Fishing,4,Total of Males and Females.,"23,891",23891.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,9,data,,Mines and quarries,2,Males.,"800,179",800179.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,9,data,,Mines and quarries,3,Females.,"5,006",5006.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,9,data,,Mines and quarries,4,Total of Males and Females.,"805,185",805185.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,10,data,,"Metals, machines, implements, and conveyances",2,Males.,"1,174,180",1174180.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,10,data,,"Metals, machines, implements, and conveyances",3,Females.,"63,016",63016.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,10,data,,"Metals, machines, implements, and conveyances",4,Total of Males and Females.,"1,237,196",1237196.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,11,data,,"Precious metals, jewels, watches, etc",2,Males.,"130,731",130731.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,11,data,,"Precious metals, jewels, watches, etc",3,Females.,"18,707",18707.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,11,data,,"Precious metals, jewels, watches, etc",4,Total of Males and Females.,"149,438",149438.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,12,data,,Building and works of construction,2,Males.,"1,042,864",1042864.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,12,data,,Building and works of construction,3,Females.,702,702.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,12,data,,Building and works of construction,4,Total of Males and Females.,"1,043,566",1043566.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,13,data,,"Wood, furnishing, fittings, and decorations",2,Males.,"233,000",233000.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,13,data,,"Wood, furnishing, fittings, and decorations",3,Females.,"24,592",24592.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,13,data,,"Wood, furnishing, fittings, and decorations",4,Total of Males and Females.,"257,592",257592.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,14,data,,"Brick, cement, pottery, and glass",2,Males.,"142,365",142365.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,14,data,,"Brick, cement, pottery, and glass",3,Females.,"33,148",33148.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,14,data,,"Brick, cement, pottery, and glass",4,Total of Males and Females.,"175,513",175513.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,15,data,,"Chemicals, oil, soap, etc",2,Males.,"101,938",101938.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,15,data,,"Chemicals, oil, soap, etc",3,Females.,"26,702",26702.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,15,data,,"Chemicals, oil, soap, etc",4,Total of Males and Females.,"128,640",128640.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,16,data,,"Skins, leather, hair, and feathers",2,Males.,"80,071",80071.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,16,data,,"Skins, leather, hair, and feathers",3,Females.,"25,270",25270.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,16,data,,"Skins, leather, hair, and feathers",4,Total of Males and Females.,"105,341",105341.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,17,data,,"Paper, prints, books, and stationery",2,Males.,"188,057",188057.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,17,data,,"Paper, prints, books, and stationery",3,Females.,"90,900",90900.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,17,data,,"Paper, prints, books, and stationery",4,Total of Males and Females.,"278,957",278957.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,18,data,,Textile fabrics,2,Males.,"492,175",492175.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,18,data,,Textile fabrics,3,Females.,"663,222",663222.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,18,data,,Textile fabrics,4,Total of Males and Females.,"1,155,397",1155397.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,19,data,,Dress,2,Males.,"414,637",414637.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,19,data,,Dress,3,Females.,"710,961",710961.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,19,data,,Dress,4,Total of Males and Females.,"1,125,598",1125598.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,20,data,,"Food, tobacco, drink, and lodging",2,Males.,"774,291",774291.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,20,data,,"Food, tobacco, drink, and lodging",3,Females.,"299,518",299518.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,20,data,,"Food, tobacco, drink, and lodging",4,Total of Males and Females.,"1,073,809",1073809.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,21,data,,"Gas, water, and electricity supply and sanitary service",2,Males.,"71,284",71284.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,21,data,,"Gas, water, and electricity supply and sanitary service",3,Females.,141,141.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,21,data,,"Gas, water, and electricity supply and sanitary service",4,Total of Males and Females.,"71,425",71425.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,22,data,,"Other, general, and undefined workers and dealers",2,Males.,"681,016",681016.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,22,data,,"Other, general, and undefined workers and dealers",3,Females.,"61,503",61503.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,22,data,,"Other, general, and undefined workers and dealers",4,Total of Males and Females.,"742,519",742519.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,23,subtotal,,Total engaged in occupations,2,Males.,"10,156,976",10156976.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,23,subtotal,,Total engaged in occupations,3,Females.,"4,171,751",4171751.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,23,subtotal,,Total engaged in occupations,4,Total of Males and Females.,"14,328,727",14328727.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,24,data,,Without specified occupation or unoccupied,2,Males.,"1,977,283",1977283.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,24,data,,Without specified occupation or unoccupied,3,Females.,"9,017,834",9017834.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,24,data,,Without specified occupation or unoccupied,4,Total of Males and Females.,"10,995,117",10995117.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,25,total,,Population over ten years,2,Males.,"12,134,259",12134259.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,25,total,,Population over ten years,3,Females.,"13,189,585",13189585.0,,False,True
+economic-transition-in-india-morison-1911,tbl-002,ENGLAND.,18,6,25,total,,Population over ten years,4,Total of Males and Females.,"25,323,844",25323844.0,,False,True

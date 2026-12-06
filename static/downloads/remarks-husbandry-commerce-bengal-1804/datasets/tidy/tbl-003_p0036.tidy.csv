@@ -1,0 +1,11 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+remarks-husbandry-commerce-bengal-1804,tbl-003,Table 3,36,24,1,data,,"150,000,000 of rice, wheat and barley, at 12 annas,",2,Rupiyas.,"112,500,000",112500000.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-003,Table 3,36,24,2,data,,"60,000,000 millet &c. at 8 annas,",2,Rupiyas.,"30,000,000",30000000.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-003,Table 3,36,24,3,data,,"90,000,000 pulſe, at 10 annas,",2,Rupiyas.,"56,250,000",56250000.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-003,Table 3,36,24,4,subtotal,,Row 4,2,Rupiyas.,"198,750,000",198750000.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-003,Table 3,36,24,5,data,,"Seed reſerved for the following ſeaſon, 43,000,000 máns,",2,Rupiyas.,"28,380,000",28380000.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-003,Table 3,36,24,6,subtotal,,Row 6,2,Rupiyas.,"227,130,000",227130000.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-003,Table 3,36,24,7,data,,"Oil ſeeds,",2,Rupiyas.,"12,000,000",12000000.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-003,Table 3,36,24,8,data,,"Sugar, tobacco, cotton, &c",2,Rupiyas.,"70,000,000",70000000.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-003,Table 3,36,24,9,data,,"Sundries,",2,Rupiyas.,"20,000,000",20000000.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-003,Table 3,36,24,10,total,,"Groſs produce of land, Rupiyas",2,Rupiyas.,"329,130,000",329130000.0,,False,True

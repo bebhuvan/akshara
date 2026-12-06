@@ -331,3 +331,39 @@ inset = "40% 11% 14% 11%"
 ["contributions-south-india-indian-culture-aiyangar-1923"]
 kind = "device"
 plate = "x-calcutta-univ-arms"
+
+["commentary-of-father-monserrate-1922"]
+kind = "type"
+why = "text and chronological table only; no pictorial plates or maps in the 1922 Oxford translation"
+
+["economic-transition-in-india-morison-1911"]
+kind = "type"
+why = "text and statistical tables only; no pictorial plates, maps or devices"
+
+["gokhale-and-economic-reforms-kale-1916"]
+kind = "type"
+why = "text and fiscal tables only; no pictorial plates, maps or devices"
+
+["govinda-samanta-lal-behari-day-1874"]
+kind = "type"
+why = "text-only 1874 Macmillan two-volume edition bound continuously; no pictorial plates or maps"
+
+["history-of-british-india-mill-vol-1"]
+kind = "map"
+plate = "x-mill-hindoostan-map"
+
+["history-of-the-sikhs-cunningham-1853"]
+kind = "map"
+plate = "x-cunningham-punjab-map"
+
+["india-and-the-tariff-problem-lees-smith-1909"]
+kind = "type"
+why = "text and trade tables only; no pictorial plates, maps or devices"
+
+["reconstructing-india-visvesvaraya-1920"]
+kind = "type"
+why = "text and statistical tables only; no pictorial plates, maps or devices"
+
+["remarks-husbandry-commerce-bengal-1804"]
+kind = "type"
+why = "text and agrarian trade tables only; no pictorial plates, maps or devices"

@@ -1,0 +1,45 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,1,data,,Japanese Government Sterling Bonds,2,Date of Issue.,Mar. 1905,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,1,data,,Japanese Government Sterling Bonds,3,Amount.,"£30,000,000",30000000.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,1,data,,Japanese Government Sterling Bonds,4,Rate of Interest.,4½,4.5,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,1,data,,Japanese Government Sterling Bonds,5,Place of Issue.,London and New York,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,2,data,,Japanese Government Sterling Bonds,2,Date of Issue.,July 1905,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,2,data,,Japanese Government Sterling Bonds,3,Amount.,"£30,000,000",30000000.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,2,data,,Japanese Government Sterling Bonds,4,Rate of Interest.,4½,4.5,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,2,data,,Japanese Government Sterling Bonds,5,Place of Issue.,"London, New York and Berlin",,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,3,data,,Japanese Government Sterling Bonds,2,Date of Issue.,Nov. 1905,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,3,data,,Japanese Government Sterling Bonds,3,Amount.,"£25,000,000",25000000.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,3,data,,Japanese Government Sterling Bonds,4,Rate of Interest.,4,4.0,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,3,data,,Japanese Government Sterling Bonds,5,Place of Issue.,"London, New York, Paris and Berlin",,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,4,data,,Japanese Government Sterling Bonds,2,Date of Issue.,Mar. 1907,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,4,data,,Japanese Government Sterling Bonds,3,Amount.,"£23,000,000",23000000.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,4,data,,Japanese Government Sterling Bonds,4,Rate of Interest.,5,5.0,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,4,data,,Japanese Government Sterling Bonds,5,Place of Issue.,London and Paris,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,5,data,,Osaka City Harbour Works Bonds,2,Date of Issue.,Nov. 1902,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,5,data,,Osaka City Harbour Works Bonds,3,Amount.,"Y3,500,000",,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,5,data,,Osaka City Harbour Works Bonds,4,Rate of Interest.,6,6.0,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,5,data,,Osaka City Harbour Works Bonds,5,Place of Issue.,London,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,6,data,,Yokohama City Waterworks Bonds,2,Date of Issue.,July 1902,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,6,data,,Yokohama City Waterworks Bonds,3,Amount.,"Y900,000",,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,6,data,,Yokohama City Waterworks Bonds,4,Rate of Interest.,6,6.0,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,6,data,,Yokohama City Waterworks Bonds,5,Place of Issue.,London,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,7,data,,Yokohama City 5 per cent. Sterling Bonds,2,Date of Issue.,Aug. 1906,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,7,data,,Yokohama City 5 per cent. Sterling Bonds,3,Amount.,"£317,000",317000.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,7,data,,Yokohama City 5 per cent. Sterling Bonds,4,Rate of Interest.,5,5.0,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,7,data,,Yokohama City 5 per cent. Sterling Bonds,5,Place of Issue.,London,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,8,data,,Yokohama City Gas Bonds,2,Date of Issue.,Feb. 1909,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,8,data,,Yokohama City Gas Bonds,3,Amount.,"Y648,000",,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,8,data,,Yokohama City Gas Bonds,4,Rate of Interest.,6,6.0,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,8,data,,Yokohama City Gas Bonds,5,Place of Issue.,London,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,9,data,,Nagoya City 5 per cent. Sterling Bonds,2,Date of Issue.,May 1909,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,9,data,,Nagoya City 5 per cent. Sterling Bonds,3,Amount.,"£800,000",800000.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,9,data,,Nagoya City 5 per cent. Sterling Bonds,4,Rate of Interest.,5,5.0,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,9,data,,Nagoya City 5 per cent. Sterling Bonds,5,Place of Issue.,London,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,10,data,,Kyoto City 5 per cent. Sterling Bonds,2,Date of Issue.,June 1909,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,10,data,,Kyoto City 5 per cent. Sterling Bonds,3,Amount.,"Fc.45,000,000",,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,10,data,,Kyoto City 5 per cent. Sterling Bonds,4,Rate of Interest.,5,5.0,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,10,data,,Kyoto City 5 per cent. Sterling Bonds,5,Place of Issue.,Paris,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,11,data,,Kwansai Railway Debentures,2,Date of Issue.,Nov. 1905,,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,11,data,,Kwansai Railway Debentures,3,Amount.,"£1,000,000",1000000.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,11,data,,Kwansai Railway Debentures,4,Rate of Interest.,4½,4.5,,False,False
+economic-transition-in-india-morison-1911,tbl-012,Table 12,221,209,11,data,,Kwansai Railway Debentures,5,Place of Issue.,London,,,False,False

@@ -1,0 +1,23 @@
+---
+title: "Prefatory Matter"
+chapter_number: "FRONTMATTER"
+section_kind: "frontmatter"
+weight: 1
+start_page: 7
+end_page: 9
+printed_start_folio: "1"
+printed_end_folio: "3"
+reading_time: 2
+footnotes_count: 0
+tables_count: 0
+book_id: "gokhale-and-economic-reforms-kale-1916"
+archive_id: "gokhaleeconomicr00kaleuoft"
+edition_tier: "community"
+edition_generation: "v6"
+proofing_base_url: "https://proof.akshara.ink"
+proofing_url: "https://proof.akshara.ink/#desk/gokhale-and-economic-reforms-kale-1916/7"
+next: "/books/gokhale-and-economic-reforms-kale-1916/chapters/02-contents/"
+---
+
+<div class="page-rail-marker" id="page-7"><button type="button" class="folio-trigger" data-page="7" data-folio="1" data-scan="https://archive.org/download/gokhaleeconomicr00kaleuoft/page/n6_w1400.jpg" aria-label="Inspect scan for page 1">[p. 1]</button></div><h2 class="sec-h1">GOKHALE AND ECONOMIC REFORMS</h2><div class="prose-unit"><p class="prose-p"><em>A Brief Account of the patient and persistent agitation for economic reforms carried on by the late Hon’ble Mr. G. K. Gokhale, in the Viceroy’s Legislative Council and outside</em></p></div><div class="prose-unit"><p class="prose-p">BEING</p></div><h3 class="sec-h2">A Thirty Years’ Review of the Financial and Economic development of India.</h3><div class="prose-unit"><p class="prose-p">BY VAMAN GOVIND KALE, <span class="sca">M. A.</span>, <em>rof. of History &amp; Political Economy, Fergusson College, Poona. Author of “Indian Industrial and Economtcal Problems” “Indian Administration” &amp;c. &amp;c.</em></p></div><div class="prose-unit"><p class="imprint-line">POONA:
+PRINTED AT THE ARYABHUSHAN PRESS.</p></div><div class="prose-unit"><p class="imprint-line">1916.</p></div><div class="page-rail-marker" id="page-8"><button type="button" class="folio-trigger" data-page="8" data-folio="2" data-scan="https://archive.org/download/gokhaleeconomicr00kaleuoft/page/n7_w1400.jpg" aria-label="Inspect scan for page 2">[p. 2]</button></div><div class="prose-unit"><p class="prose-p">few days after Mr. Gokhale’s death last year, I had occasion to contribute to a journal an article giving anestimate of his work as an advocate of economic reform, and later in the year, to read the speeches again along with other literature, in connection with my University lectures on Indian Finance. The idea then occurred to me of writing out a brief but connected account of the substantial contribution he has made to the discussion of various questions of economic importance and of presenting it to the public interested in the subject. I thought that such a summary would prove u seful to the general reader as well as to the studentworld, and this book is the realisation of that idea. I have tried to make plain, topics which are not free from technicalities and complexities and to treat them in a simple aud popular way. How far I have succeeded in attaining my object, the reception the book meets at the hands of the public, alone can tell.</p></div><div class="prose-unit"><p class="prose-p">Mr. Gokhale is, of course, the central figure in this account, and his views constitute the main subject dealt with. But for a clear understanding of the topics discussed, a setting of the exposition of the principles underlying the various topics and of the general situation in which events occurred and measures were adopted, was felt to be necessary. I have supplied this in the proper places. Mr. Gokhale’s advocacy of reforms was inspired with the uniform desire of seeking to promote the material and moral well-being of the people of India, and I have characterised them as ‘economic,’—a word that is usually used in a narrowower sense. I have, of course, excluded from my purview his agitation for administrative and constitutional <button type="button" class="folio-trigger folio-turn" id="page-9" data-page="9" data-folio="3" data-scan="https://archive.org/download/gokhaleeconomicr00kaleuoft/page/n8_w1400.jpg" aria-label="Inspect original scan for page 3">[p. 3]</button> reforms, having only touched it here and there. The following pages thus trace the financial and economic development of India during the past 30 years, and will, it is hoped, make useful reading.</p></div><div class="prose-unit"><p class="prose-p">I am grateful to the Aryabhushan Press for the willing assistance they gave me in bringing out the book on the day of the first anniversary of Mr. Gokhale’s death.</p></div><div class="prose-unit"><p class="prose-p">Fergusson College, Poona. } <em>19th February, 1916.</em></p></div><div class="prose-unit"><p class="prose-p">V. G. KALE.</p></div>

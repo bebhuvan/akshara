@@ -1,0 +1,6 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+remarks-husbandry-commerce-bengal-1804,tbl-005,Table 5,29,17,1,data,,"Waſte but reclaimable, as well as foreſt and ſteril lands,",2,Column 2,"449,986",449986.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-005,Table 5,29,17,2,data,,"Ponds,",2,Column 2,"41,805",41805.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-005,Table 5,29,17,3,data,,"Free lands,",2,Column 2,"298,275",298275.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-005,Table 5,29,17,4,data,,"Productive, (including ſite of buildings)",2,Column 2,"524,909",524909.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-005,Table 5,29,17,5,total,,Bighas of 80 cubits ſquare,2,Column 2,"1,314,975",1314975.0,,False,True

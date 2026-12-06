@@ -1,0 +1,11 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+remarks-husbandry-commerce-bengal-1804,tbl-007,Table 7,112,100,1,data,,"Ploughman, at one rupiya per menſem,",2,Column 2,Rs. 12,12.0,Rs,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-007,Table 7,112,100,1,data,,"Ploughman, at one rupiya per menſem,",3,Column 3,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-007,Table 7,112,100,2,data,,"Allowance to the herdſman, (ſay for five oxen, at half an ana each) two anas and a half per menſem ; or, per annum",2,Column 2,1,1.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-007,Table 7,112,100,2,data,,"Allowance to the herdſman, (ſay for five oxen, at half an ana each) two anas and a half per menſem ; or, per annum",3,Column 3,14,14.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-007,Table 7,112,100,3,data,,"Paſture, two anas a head, annually,",2,Column 2,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-007,Table 7,112,100,3,data,,"Paſture, two anas a head, annually,",3,Column 3,10,10.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-007,Table 7,112,100,4,data,,"Intereſt on thirty rupiyas, the coſt of the cattle, and on two rupiyas, the coſt of the plough and other implements, at two per centum per menſem, including the wear and tear of the plough, and the replacing of cattle,",2,Column 2,8,8.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-007,Table 7,112,100,4,data,,"Intereſt on thirty rupiyas, the coſt of the cattle, and on two rupiyas, the coſt of the plough and other implements, at two per centum per menſem, including the wear and tear of the plough, and the replacing of cattle,",3,Column 3,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-007,Table 7,112,100,5,total,,Row 5,2,Column 2,22,22.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-007,Table 7,112,100,5,total,,Row 5,3,Column 3,8,8.0,,False,False

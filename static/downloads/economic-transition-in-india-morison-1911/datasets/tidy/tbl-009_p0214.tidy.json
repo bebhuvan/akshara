@@ -1,0 +1,38 @@
+[
+  {
+    "book_id": "economic-transition-in-india-morison-1911",
+    "table_id": "tbl-009",
+    "caption": "Table 9",
+    "page_number": 214,
+    "printed_folio": "202",
+    "row_index": 1,
+    "row_role": "data",
+    "row_group": "",
+    "row_label": "£253,349,140",
+    "column_index": 2,
+    "column_header": "Column 2",
+    "raw_text": "on 31st March 1899.",
+    "value_numeric": null,
+    "unit": "",
+    "is_null_or_leader": false,
+    "arithmetic_verified": false
+  },
+  {
+    "book_id": "economic-transition-in-india-morison-1911",
+    "table_id": "tbl-009",
+    "caption": "Table 9",
+    "page_number": 214,
+    "printed_folio": "202",
+    "row_index": 2,
+    "row_role": "data",
+    "row_group": "",
+    "row_label": "£295,280,176",
+    "column_index": 2,
+    "column_header": "Column 2",
+    "raw_text": "on 31st March 1909.",
+    "value_numeric": null,
+    "unit": "",
+    "is_null_or_leader": false,
+    "arithmetic_verified": false
+  }
+]

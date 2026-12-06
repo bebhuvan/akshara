@@ -1,7 +1,362 @@
 {
   "version": "tables-atlas-site-v1",
-  "total_tables": 1316,
+  "total_tables": 1389,
   "tables": [
+    {
+      "book_id": "history-of-british-india-mill-vol-1",
+      "book_title": "The History of British India",
+      "authors": [
+        "James Mill",
+        "Horace Hayman Wilson"
+      ],
+      "publication_year": 1840,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-001",
+      "caption": "Table 1",
+      "section_title": "CHAPTER II: From the Change of the Company into a Joint-stock Company, in 1612, till the Formation of the third Joint-stock in 1631\u20132",
+      "start_page": 87,
+      "end_page": 87,
+      "printed_folio": "31",
+      "column_count": 4,
+      "row_count": 4,
+      "tidy_observation_count": 12,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Vessels.",
+        "Investment. :: Bullion.",
+        "Investment. :: Goods."
+      ],
+      "reader_url": "/books/history-of-british-india-mill-vol-1/chapters/09-chapter-ii-from-the-change-of-the-company-into-a-joint-stock-/#page-87",
+      "diplomatic_csv_url": "/downloads/history-of-british-india-mill-vol-1/datasets/tables/tbl-001_p0087.csv",
+      "tidy_csv_url": "/downloads/history-of-british-india-mill-vol-1/datasets/tidy/tbl-001_p0087.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/historyofbritis01mill/page/n86/mode/1up"
+    },
+    {
+      "book_id": "history-of-the-sikhs-cunningham-1853",
+      "book_title": "A History of the Sikhs, from the Origin of the Nation to the Battles of the Sutlej",
+      "authors": [
+        "Joseph Davey Cunningham"
+      ],
+      "publication_year": 1853,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-001",
+      "caption": "Table 1",
+      "section_title": "Appendix II: Proportions of Races and Faiths: Population of India",
+      "start_page": 399,
+      "end_page": 399,
+      "printed_folio": "343",
+      "column_count": 2,
+      "row_count": 19,
+      "tidy_observation_count": 19,
+      "arithmetic_verified": true,
+      "units": [],
+      "column_headers_preview": [
+        "Villages."
+      ],
+      "reader_url": "/books/history-of-the-sikhs-cunningham-1853/chapters/19-appendix-ii-proportions-of-races-and-faiths-population-of-ind/#page-399",
+      "diplomatic_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tables/tbl-001_p0399.csv",
+      "tidy_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tidy/tbl-001_p0399.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/historyofsikhsfr00cunn_1/page/n398/mode/1up"
+    },
+    {
+      "book_id": "history-of-the-sikhs-cunningham-1853",
+      "book_title": "A History of the Sikhs, from the Origin of the Nation to the Battles of the Sutlej",
+      "authors": [
+        "Joseph Davey Cunningham"
+      ],
+      "publication_year": 1853,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-002",
+      "caption": "Table 2",
+      "section_title": "Appendix XXXI: Indus and Sutlej Toll Agreement of 1839",
+      "start_page": 480,
+      "end_page": 480,
+      "printed_folio": "422",
+      "column_count": 3,
+      "row_count": 6,
+      "tidy_observation_count": 12,
+      "arithmetic_verified": false,
+      "units": [
+        "maunds",
+        "Rs"
+      ],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3"
+      ],
+      "reader_url": "/books/history-of-the-sikhs-cunningham-1853/chapters/48-appendix-xxxi-indus-and-sutlej-toll-agreement-of-1839/#page-480",
+      "diplomatic_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tables/tbl-002_p0480.csv",
+      "tidy_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tidy/tbl-002_p0480.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/historyofsikhsfr00cunn_1/page/n479/mode/1up"
+    },
+    {
+      "book_id": "history-of-the-sikhs-cunningham-1853",
+      "book_title": "A History of the Sikhs, from the Origin of the Nation to the Battles of the Sutlej",
+      "authors": [
+        "Joseph Davey Cunningham"
+      ],
+      "publication_year": 1853,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-003",
+      "caption": "On Exports from the Punjab.",
+      "section_title": "Appendix XXXI: Indus and Sutlej Toll Agreement of 1839",
+      "start_page": 481,
+      "end_page": 481,
+      "printed_folio": "423",
+      "column_count": 3,
+      "row_count": 3,
+      "tidy_observation_count": 6,
+      "arithmetic_verified": false,
+      "units": [
+        "maunds"
+      ],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3"
+      ],
+      "reader_url": "/books/history-of-the-sikhs-cunningham-1853/chapters/48-appendix-xxxi-indus-and-sutlej-toll-agreement-of-1839/#page-481",
+      "diplomatic_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tables/tbl-003_p0481.csv",
+      "tidy_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tidy/tbl-003_p0481.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/historyofsikhsfr00cunn_1/page/n480/mode/1up"
+    },
+    {
+      "book_id": "history-of-the-sikhs-cunningham-1853",
+      "book_title": "A History of the Sikhs, from the Origin of the Nation to the Battles of the Sutlej",
+      "authors": [
+        "Joseph Davey Cunningham"
+      ],
+      "publication_year": 1853,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-004",
+      "caption": "Table 4",
+      "section_title": "Appendix XXXII: Indus and Sutlej Toll Agreement of 1840",
+      "start_page": 483,
+      "end_page": 483,
+      "printed_folio": "425",
+      "column_count": 2,
+      "row_count": 4,
+      "tidy_observation_count": 4,
+      "arithmetic_verified": true,
+      "units": [
+        "Rs"
+      ],
+      "column_headers_preview": [
+        "Column 2"
+      ],
+      "reader_url": "/books/history-of-the-sikhs-cunningham-1853/chapters/49-appendix-xxxii-indus-and-sutlej-toll-agreement-of-1840/#page-483",
+      "diplomatic_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tables/tbl-004_p0483.csv",
+      "tidy_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tidy/tbl-004_p0483.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/historyofsikhsfr00cunn_1/page/n482/mode/1up"
+    },
+    {
+      "book_id": "history-of-the-sikhs-cunningham-1853",
+      "book_title": "A History of the Sikhs, from the Origin of the Nation to the Battles of the Sutlej",
+      "authors": [
+        "Joseph Davey Cunningham"
+      ],
+      "publication_year": 1853,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-005",
+      "caption": "Table 5",
+      "section_title": "Appendix XXXII: Indus and Sutlej Toll Agreement of 1840",
+      "start_page": 483,
+      "end_page": 483,
+      "printed_folio": "425",
+      "column_count": 2,
+      "row_count": 4,
+      "tidy_observation_count": 4,
+      "arithmetic_verified": true,
+      "units": [
+        "Rs"
+      ],
+      "column_headers_preview": [
+        "Column 2"
+      ],
+      "reader_url": "/books/history-of-the-sikhs-cunningham-1853/chapters/49-appendix-xxxii-indus-and-sutlej-toll-agreement-of-1840/#page-483",
+      "diplomatic_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tables/tbl-005_p0483.csv",
+      "tidy_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tidy/tbl-005_p0483.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/historyofsikhsfr00cunn_1/page/n482/mode/1up"
+    },
+    {
+      "book_id": "history-of-the-sikhs-cunningham-1853",
+      "book_title": "A History of the Sikhs, from the Origin of the Nation to the Battles of the Sutlej",
+      "authors": [
+        "Joseph Davey Cunningham"
+      ],
+      "publication_year": 1853,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-006",
+      "caption": "Table 6",
+      "section_title": "Appendix XXXII: Indus and Sutlej Toll Agreement of 1840",
+      "start_page": 483,
+      "end_page": 483,
+      "printed_folio": "425",
+      "column_count": 2,
+      "row_count": 4,
+      "tidy_observation_count": 4,
+      "arithmetic_verified": true,
+      "units": [
+        "Rs"
+      ],
+      "column_headers_preview": [
+        "Column 2"
+      ],
+      "reader_url": "/books/history-of-the-sikhs-cunningham-1853/chapters/49-appendix-xxxii-indus-and-sutlej-toll-agreement-of-1840/#page-483",
+      "diplomatic_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tables/tbl-006_p0483.csv",
+      "tidy_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tidy/tbl-006_p0483.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/historyofsikhsfr00cunn_1/page/n482/mode/1up"
+    },
+    {
+      "book_id": "history-of-the-sikhs-cunningham-1853",
+      "book_title": "A History of the Sikhs, from the Origin of the Nation to the Battles of the Sutlej",
+      "authors": [
+        "Joseph Davey Cunningham"
+      ],
+      "publication_year": 1853,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-007",
+      "caption": "REVENUES OF THE PUNJAB, AS ESTIMATED IN 1844.",
+      "section_title": "Appendix XXXVIII: Revenues of the Punjab, as Estimated in 1844",
+      "start_page": 500,
+      "end_page": 503,
+      "printed_folio": "442",
+      "column_count": 3,
+      "row_count": 107,
+      "tidy_observation_count": 198,
+      "arithmetic_verified": true,
+      "units": [
+        "Rs"
+      ],
+      "column_headers_preview": [
+        "Rupees."
+      ],
+      "reader_url": "/books/history-of-the-sikhs-cunningham-1853/chapters/55-appendix-xxxviii-revenues-of-the-punjab-as-estimated-in-1844/#page-500",
+      "diplomatic_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tables/tbl-007_p0500.csv",
+      "tidy_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tidy/tbl-007_p0500.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/historyofsikhsfr00cunn_1/page/n499/mode/1up"
+    },
+    {
+      "book_id": "history-of-the-sikhs-cunningham-1853",
+      "book_title": "A History of the Sikhs, from the Origin of the Nation to the Battles of the Sutlej",
+      "authors": [
+        "Joseph Davey Cunningham"
+      ],
+      "publication_year": 1853,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-008",
+      "caption": "RECAPITULATION.",
+      "section_title": "Appendix XXXVIII: Revenues of the Punjab, as Estimated in 1844",
+      "start_page": 504,
+      "end_page": 504,
+      "printed_folio": "446",
+      "column_count": 2,
+      "row_count": 6,
+      "tidy_observation_count": 6,
+      "arithmetic_verified": true,
+      "units": [
+        "Rs"
+      ],
+      "column_headers_preview": [
+        "Rupees."
+      ],
+      "reader_url": "/books/history-of-the-sikhs-cunningham-1853/chapters/55-appendix-xxxviii-revenues-of-the-punjab-as-estimated-in-1844/#page-504",
+      "diplomatic_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tables/tbl-008_p0504.csv",
+      "tidy_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tidy/tbl-008_p0504.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/historyofsikhsfr00cunn_1/page/n503/mode/1up"
+    },
+    {
+      "book_id": "history-of-the-sikhs-cunningham-1853",
+      "book_title": "A History of the Sikhs, from the Origin of the Nation to the Battles of the Sutlej",
+      "authors": [
+        "Joseph Davey Cunningham"
+      ],
+      "publication_year": 1853,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-009",
+      "caption": "The Army of Lahore, as Recorded in 1844.",
+      "section_title": "Appendix XXXIX: The Army of Lahore, as Recorded in 1844",
+      "start_page": 504,
+      "end_page": 504,
+      "printed_folio": "446",
+      "column_count": 7,
+      "row_count": 14,
+      "tidy_observation_count": 84,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "The Regular Army. :: Description or Race of Men.",
+        "Infantry Regiments.",
+        "Cavalry Regiments.",
+        "Light Artillery.",
+        "Heavy Guns. :: Field.",
+        "Heavy Guns. :: Garrison."
+      ],
+      "reader_url": "/books/history-of-the-sikhs-cunningham-1853/chapters/56-appendix-xxxix-the-army-of-lahore-as-recorded-in-1844/#page-504",
+      "diplomatic_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tables/tbl-009_p0504.csv",
+      "tidy_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tidy/tbl-009_p0504.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/historyofsikhsfr00cunn_1/page/n503/mode/1up"
+    },
+    {
+      "book_id": "history-of-the-sikhs-cunningham-1853",
+      "book_title": "A History of the Sikhs, from the Origin of the Nation to the Battles of the Sutlej",
+      "authors": [
+        "Joseph Davey Cunningham"
+      ],
+      "publication_year": 1853,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-010",
+      "caption": "Army of Lahore, (continued).",
+      "section_title": "Appendix XXXIX: The Army of Lahore, as Recorded in 1844",
+      "start_page": 505,
+      "end_page": 505,
+      "printed_folio": "447",
+      "column_count": 7,
+      "row_count": 25,
+      "tidy_observation_count": 150,
+      "arithmetic_verified": true,
+      "units": [],
+      "column_headers_preview": [
+        "The Regular Army. :: Description or Race of Men.",
+        "Infantry Regiments.",
+        "Cavalry Regiments.",
+        "Light Artillery.",
+        "Heavy Guns. :: Field.",
+        "Heavy Guns. :: Garrison."
+      ],
+      "reader_url": "/books/history-of-the-sikhs-cunningham-1853/chapters/56-appendix-xxxix-the-army-of-lahore-as-recorded-in-1844/#page-505",
+      "diplomatic_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tables/tbl-010_p0505.csv",
+      "tidy_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tidy/tbl-010_p0505.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/historyofsikhsfr00cunn_1/page/n504/mode/1up"
+    },
+    {
+      "book_id": "history-of-the-sikhs-cunningham-1853",
+      "book_title": "A History of the Sikhs, from the Origin of the Nation to the Battles of the Sutlej",
+      "authors": [
+        "Joseph Davey Cunningham"
+      ],
+      "publication_year": 1853,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-011",
+      "caption": "Abstract of the whole Army.",
+      "section_title": "Appendix XXXIX: The Army of Lahore, as Recorded in 1844",
+      "start_page": 505,
+      "end_page": 505,
+      "printed_folio": "447",
+      "column_count": 3,
+      "row_count": 7,
+      "tidy_observation_count": 14,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3"
+      ],
+      "reader_url": "/books/history-of-the-sikhs-cunningham-1853/chapters/56-appendix-xxxix-the-army-of-lahore-as-recorded-in-1844/#page-505",
+      "diplomatic_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tables/tbl-011_p0505.csv",
+      "tidy_csv_url": "/downloads/history-of-the-sikhs-cunningham-1853/datasets/tidy/tbl-011_p0505.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/historyofsikhsfr00cunn_1/page/n504/mode/1up"
+    },
     {
       "book_id": "comprehensive-history-india-v1",
       "book_title": "A Comprehensive History of India, Vol. I",
@@ -1997,6 +2352,37 @@
       "ia_scan_url": "https://archive.org/details/beginningsofsout00krisuoft/page/n382/mode/1up"
     },
     {
+      "book_id": "commentary-of-father-monserrate-1922",
+      "book_title": "The Commentary of Father Monserrate, S.J., on his Journey to the Court of Akbar",
+      "authors": [
+        "Antonio Monserrate",
+        "John S. Hoyland",
+        "S. N. Banerjee"
+      ],
+      "publication_year": 1922,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-001",
+      "caption": "ABBREVIATIONS.",
+      "section_title": "Abbreviations",
+      "start_page": 34,
+      "end_page": 35,
+      "printed_folio": "xx",
+      "column_count": 2,
+      "row_count": 22,
+      "tidy_observation_count": 22,
+      "arithmetic_verified": false,
+      "units": [
+        "Rs"
+      ],
+      "column_headers_preview": [
+        "Column 2"
+      ],
+      "reader_url": "/books/commentary-of-father-monserrate-1922/chapters/06-abbreviations/#page-34",
+      "diplomatic_csv_url": "/downloads/commentary-of-father-monserrate-1922/datasets/tables/tbl-001_p0034.csv",
+      "tidy_csv_url": "/downloads/commentary-of-father-monserrate-1922/datasets/tidy/tbl-001_p0034.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/commentaryoffath00monsuoft/page/n33/mode/1up"
+    },
+    {
       "book_id": "ancient-india-aiyangar-1911",
       "book_title": "Ancient India",
       "authors": [
@@ -2604,6 +2990,515 @@
       "diplomatic_csv_url": "/downloads/early-history-of-india-1924/datasets/tables/tbl-015_p0505.csv",
       "tidy_csv_url": "/downloads/early-history-of-india-1924/datasets/tidy/tbl-015_p0505.tidy.csv",
       "ia_scan_url": "https://archive.org/details/earlyhistoryofin0000smit_e6k6/page/n504/mode/1up"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "book_title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-005",
+      "caption": "Table 5",
+      "section_title": "CHAPTER II: Population",
+      "start_page": 29,
+      "end_page": 29,
+      "printed_folio": "17",
+      "column_count": 2,
+      "row_count": 5,
+      "tidy_observation_count": 5,
+      "arithmetic_verified": true,
+      "units": [],
+      "column_headers_preview": [
+        "Column 2"
+      ],
+      "reader_url": "/books/remarks-husbandry-commerce-bengal-1804/chapters/05-chapter-ii-population/#page-29",
+      "diplomatic_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tables/tbl-005_p0029.csv",
+      "tidy_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tidy/tbl-005_p0029.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/remarksonhusband00cole/page/n28/mode/1up"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "book_title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-001",
+      "caption": "Table 1",
+      "section_title": "CHAPTER II: Population",
+      "start_page": 30,
+      "end_page": 30,
+      "printed_folio": "18",
+      "column_count": 2,
+      "row_count": 8,
+      "tidy_observation_count": 7,
+      "arithmetic_verified": true,
+      "units": [],
+      "column_headers_preview": [
+        "Column 2"
+      ],
+      "reader_url": "/books/remarks-husbandry-commerce-bengal-1804/chapters/05-chapter-ii-population/#page-30",
+      "diplomatic_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tables/tbl-001_p0030.csv",
+      "tidy_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tidy/tbl-001_p0030.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/remarksonhusband00cole/page/n29/mode/1up"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "book_title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-002",
+      "caption": "Perganas in Sircar Tajp\u00far, mea\u017fured in 1788.",
+      "section_title": "CHAPTER II: Population",
+      "start_page": 30,
+      "end_page": 30,
+      "printed_folio": "18",
+      "column_count": 2,
+      "row_count": 6,
+      "tidy_observation_count": 6,
+      "arithmetic_verified": true,
+      "units": [],
+      "column_headers_preview": [
+        "Column 2"
+      ],
+      "reader_url": "/books/remarks-husbandry-commerce-bengal-1804/chapters/05-chapter-ii-population/#page-30",
+      "diplomatic_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tables/tbl-002_p0030.csv",
+      "tidy_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tidy/tbl-002_p0030.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/remarksonhusband00cole/page/n29/mode/1up"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "book_title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-003",
+      "caption": "Table 3",
+      "section_title": "CHAPTER II: Population",
+      "start_page": 36,
+      "end_page": 36,
+      "printed_folio": "24",
+      "column_count": 2,
+      "row_count": 10,
+      "tidy_observation_count": 10,
+      "arithmetic_verified": true,
+      "units": [],
+      "column_headers_preview": [
+        "Rupiyas."
+      ],
+      "reader_url": "/books/remarks-husbandry-commerce-bengal-1804/chapters/05-chapter-ii-population/#page-36",
+      "diplomatic_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tables/tbl-003_p0036.csv",
+      "tidy_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tidy/tbl-003_p0036.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/remarksonhusband00cole/page/n35/mode/1up"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "book_title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-004",
+      "caption": "Table 4",
+      "section_title": "CHAPTER II: Population",
+      "start_page": 38,
+      "end_page": 39,
+      "printed_folio": "26",
+      "column_count": 5,
+      "row_count": 21,
+      "tidy_observation_count": 84,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Column 2",
+        "Deduct for lands nearly wa\u017fte.",
+        "Square miles according to Rennel.",
+        "Revenue of 1784."
+      ],
+      "reader_url": "/books/remarks-husbandry-commerce-bengal-1804/chapters/05-chapter-ii-population/#page-38",
+      "diplomatic_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tables/tbl-004_p0038.csv",
+      "tidy_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tidy/tbl-004_p0038.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/remarksonhusband00cole/page/n37/mode/1up"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "book_title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-006",
+      "caption": "Table 6",
+      "section_title": "CHAPTER V: Profits of Hu\u017fbandry in Bengal",
+      "start_page": 109,
+      "end_page": 109,
+      "printed_folio": "97",
+      "column_count": 4,
+      "row_count": 8,
+      "tidy_observation_count": 24,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3",
+        "Column 4"
+      ],
+      "reader_url": "/books/remarks-husbandry-commerce-bengal-1804/chapters/08-chapter-v-profits-of-husbandry-in-bengal/#page-109",
+      "diplomatic_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tables/tbl-006_p0109.csv",
+      "tidy_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tidy/tbl-006_p0109.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/remarksonhusband00cole/page/n108/mode/1up"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "book_title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-007",
+      "caption": "Table 7",
+      "section_title": "CHAPTER V: Profits of Hu\u017fbandry in Bengal",
+      "start_page": 112,
+      "end_page": 112,
+      "printed_folio": "100",
+      "column_count": 3,
+      "row_count": 5,
+      "tidy_observation_count": 10,
+      "arithmetic_verified": false,
+      "units": [
+        "Rs"
+      ],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3"
+      ],
+      "reader_url": "/books/remarks-husbandry-commerce-bengal-1804/chapters/08-chapter-v-profits-of-husbandry-in-bengal/#page-112",
+      "diplomatic_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tables/tbl-007_p0112.csv",
+      "tidy_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tidy/tbl-007_p0112.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/remarksonhusband00cole/page/n111/mode/1up"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "book_title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-008",
+      "caption": "Table 8",
+      "section_title": "CHAPTER V: Profits of Hu\u017fbandry in Bengal",
+      "start_page": 113,
+      "end_page": 113,
+      "printed_folio": "101",
+      "column_count": 6,
+      "row_count": 14,
+      "tidy_observation_count": 70,
+      "arithmetic_verified": false,
+      "units": [
+        "bighas"
+      ],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3",
+        "Column 4",
+        "Column 5",
+        "Column 6"
+      ],
+      "reader_url": "/books/remarks-husbandry-commerce-bengal-1804/chapters/08-chapter-v-profits-of-husbandry-in-bengal/#page-113",
+      "diplomatic_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tables/tbl-008_p0113.csv",
+      "tidy_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tidy/tbl-008_p0113.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/remarksonhusband00cole/page/n112/mode/1up"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "book_title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-009",
+      "caption": "Table 9",
+      "section_title": "CHAPTER V: Profits of Hu\u017fbandry in Bengal",
+      "start_page": 131,
+      "end_page": 131,
+      "printed_folio": "119",
+      "column_count": 4,
+      "row_count": 8,
+      "tidy_observation_count": 24,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3",
+        "Column 4"
+      ],
+      "reader_url": "/books/remarks-husbandry-commerce-bengal-1804/chapters/08-chapter-v-profits-of-husbandry-in-bengal/#page-131",
+      "diplomatic_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tables/tbl-009_p0131.csv",
+      "tidy_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tidy/tbl-009_p0131.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/remarksonhusband00cole/page/n130/mode/1up"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "book_title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-010",
+      "caption": "Table 10",
+      "section_title": "CHAPTER V: Profits of Hu\u017fbandry in Bengal",
+      "start_page": 140,
+      "end_page": 141,
+      "printed_folio": "128",
+      "column_count": 7,
+      "row_count": 14,
+      "tidy_observation_count": 84,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3",
+        "Column 4",
+        "Column 5",
+        "Column 6",
+        "Column 7"
+      ],
+      "reader_url": "/books/remarks-husbandry-commerce-bengal-1804/chapters/08-chapter-v-profits-of-husbandry-in-bengal/#page-140",
+      "diplomatic_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tables/tbl-010_p0140.csv",
+      "tidy_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tidy/tbl-010_p0140.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/remarksonhusband00cole/page/n139/mode/1up"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "book_title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-011",
+      "caption": "Table 11",
+      "section_title": "CHAPTER V: Profits of Hu\u017fbandry in Bengal",
+      "start_page": 141,
+      "end_page": 141,
+      "printed_folio": "129",
+      "column_count": 5,
+      "row_count": 10,
+      "tidy_observation_count": 40,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3",
+        "Column 4",
+        "Column 5"
+      ],
+      "reader_url": "/books/remarks-husbandry-commerce-bengal-1804/chapters/08-chapter-v-profits-of-husbandry-in-bengal/#page-141",
+      "diplomatic_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tables/tbl-011_p0141.csv",
+      "tidy_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tidy/tbl-011_p0141.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/remarksonhusband00cole/page/n140/mode/1up"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "book_title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-012",
+      "caption": "Table 12",
+      "section_title": "CHAPTER V: Profits of Hu\u017fbandry in Bengal",
+      "start_page": 149,
+      "end_page": 149,
+      "printed_folio": "137",
+      "column_count": 3,
+      "row_count": 7,
+      "tidy_observation_count": 14,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3"
+      ],
+      "reader_url": "/books/remarks-husbandry-commerce-bengal-1804/chapters/08-chapter-v-profits-of-husbandry-in-bengal/#page-149",
+      "diplomatic_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tables/tbl-012_p0149.csv",
+      "tidy_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tidy/tbl-012_p0149.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/remarksonhusband00cole/page/n148/mode/1up"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "book_title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-013",
+      "caption": "Table 13",
+      "section_title": "CHAPTER V: Profits of Hu\u017fbandry in Bengal",
+      "start_page": 157,
+      "end_page": 157,
+      "printed_folio": "145",
+      "column_count": 5,
+      "row_count": 13,
+      "tidy_observation_count": 48,
+      "arithmetic_verified": true,
+      "units": [],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3",
+        "Column 4",
+        "Column 5"
+      ],
+      "reader_url": "/books/remarks-husbandry-commerce-bengal-1804/chapters/08-chapter-v-profits-of-husbandry-in-bengal/#page-157",
+      "diplomatic_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tables/tbl-013_p0157.csv",
+      "tidy_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tidy/tbl-013_p0157.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/remarksonhusband00cole/page/n156/mode/1up"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "book_title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-014",
+      "caption": "Table 14",
+      "section_title": "CHAPTER VI: Internal Commerce\u2014Grain, Piece Goods, Saltpetre, and other objects of exportation",
+      "start_page": 191,
+      "end_page": 191,
+      "printed_folio": "179",
+      "column_count": 6,
+      "row_count": 14,
+      "tidy_observation_count": 70,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3",
+        "Column 4",
+        "Column 5",
+        "Column 6"
+      ],
+      "reader_url": "/books/remarks-husbandry-commerce-bengal-1804/chapters/09-chapter-vi-internal-commerce-grain-piece-goods-saltpetre-and-/#page-191",
+      "diplomatic_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tables/tbl-014_p0191.csv",
+      "tidy_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tidy/tbl-014_p0191.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/remarksonhusband00cole/page/n190/mode/1up"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "book_title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-016",
+      "caption": "Table 16",
+      "section_title": "CHAPTER VI: Internal Commerce\u2014Grain, Piece Goods, Saltpetre, and other objects of exportation",
+      "start_page": 194,
+      "end_page": 194,
+      "printed_folio": "182",
+      "column_count": 4,
+      "row_count": 8,
+      "tidy_observation_count": 24,
+      "arithmetic_verified": true,
+      "units": [],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3",
+        "Column 4"
+      ],
+      "reader_url": "/books/remarks-husbandry-commerce-bengal-1804/chapters/09-chapter-vi-internal-commerce-grain-piece-goods-saltpetre-and-/#page-194",
+      "diplomatic_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tables/tbl-016_p0194.csv",
+      "tidy_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tidy/tbl-016_p0194.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/remarksonhusband00cole/page/n193/mode/1up"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "book_title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-017",
+      "caption": "Table 17",
+      "section_title": "CHAPTER VI: Internal Commerce\u2014Grain, Piece Goods, Saltpetre, and other objects of exportation",
+      "start_page": 194,
+      "end_page": 194,
+      "printed_folio": "182",
+      "column_count": 4,
+      "row_count": 5,
+      "tidy_observation_count": 15,
+      "arithmetic_verified": true,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3",
+        "Column 4"
+      ],
+      "reader_url": "/books/remarks-husbandry-commerce-bengal-1804/chapters/09-chapter-vi-internal-commerce-grain-piece-goods-saltpetre-and-/#page-194",
+      "diplomatic_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tables/tbl-017_p0194.csv",
+      "tidy_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tidy/tbl-017_p0194.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/remarksonhusband00cole/page/n193/mode/1up"
+    },
+    {
+      "book_id": "remarks-husbandry-commerce-bengal-1804",
+      "book_title": "Remarks on the Husbandry and Internal Commerce of Bengal",
+      "authors": [
+        "Henry Thomas Colebrooke"
+      ],
+      "publication_year": 1804,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-015",
+      "caption": "Table 15",
+      "section_title": "CHAPTER VI: Internal Commerce\u2014Grain, Piece Goods, Saltpetre, and other objects of exportation",
+      "start_page": 195,
+      "end_page": 195,
+      "printed_folio": "183",
+      "column_count": 4,
+      "row_count": 9,
+      "tidy_observation_count": 27,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3",
+        "Column 4"
+      ],
+      "reader_url": "/books/remarks-husbandry-commerce-bengal-1804/chapters/09-chapter-vi-internal-commerce-grain-piece-goods-saltpetre-and-/#page-195",
+      "diplomatic_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tables/tbl-015_p0195.csv",
+      "tidy_csv_url": "/downloads/remarks-husbandry-commerce-bengal-1804/datasets/tidy/tbl-015_p0195.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/remarksonhusband00cole/page/n194/mode/1up"
     },
     {
       "book_id": "judicial-revenue-systems-india-rammohun-1832",
@@ -4981,6 +5876,153 @@
       "ia_scan_url": "https://archive.org/details/imperialgazette04hunt/page/n559/mode/1up"
     },
     {
+      "book_id": "india-and-the-tariff-problem-lees-smith-1909",
+      "book_title": "India and the Tariff Problem",
+      "authors": [
+        "H. B. Lees-Smith"
+      ],
+      "publication_year": 1909,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-001",
+      "caption": "Table 1",
+      "section_title": "CHAPTER VI: THE POSITION OF THE UNITED KINGDOM UNDER A SCHEME OF PREFERENTIAL TARIFFS WITH INDIA",
+      "start_page": 102,
+      "end_page": 102,
+      "printed_folio": "86",
+      "column_count": 2,
+      "row_count": 2,
+      "tidy_observation_count": 2,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Column 2"
+      ],
+      "reader_url": "/books/india-and-the-tariff-problem-lees-smith-1909/chapters/09-chapter-vi-the-position-of-the-united-kingdom-under-a-scheme-/#page-102",
+      "diplomatic_csv_url": "/downloads/india-and-the-tariff-problem-lees-smith-1909/datasets/tables/tbl-001_p0102.csv",
+      "tidy_csv_url": "/downloads/india-and-the-tariff-problem-lees-smith-1909/datasets/tidy/tbl-001_p0102.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/indiatariffprobl00leesrich/page/n101/mode/1up"
+    },
+    {
+      "book_id": "india-and-the-tariff-problem-lees-smith-1909",
+      "book_title": "India and the Tariff Problem",
+      "authors": [
+        "H. B. Lees-Smith"
+      ],
+      "publication_year": 1909,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-002",
+      "caption": "Table 2",
+      "section_title": "CHAPTER VI: THE POSITION OF THE UNITED KINGDOM UNDER A SCHEME OF PREFERENTIAL TARIFFS WITH INDIA",
+      "start_page": 102,
+      "end_page": 103,
+      "printed_folio": "86",
+      "column_count": 2,
+      "row_count": 2,
+      "tidy_observation_count": 2,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Column 2"
+      ],
+      "reader_url": "/books/india-and-the-tariff-problem-lees-smith-1909/chapters/09-chapter-vi-the-position-of-the-united-kingdom-under-a-scheme-/#page-102",
+      "diplomatic_csv_url": "/downloads/india-and-the-tariff-problem-lees-smith-1909/datasets/tables/tbl-002_p0102.csv",
+      "tidy_csv_url": "/downloads/india-and-the-tariff-problem-lees-smith-1909/datasets/tidy/tbl-002_p0102.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/indiatariffprobl00leesrich/page/n101/mode/1up"
+    },
+    {
+      "book_id": "india-and-the-tariff-problem-lees-smith-1909",
+      "book_title": "India and the Tariff Problem",
+      "authors": [
+        "H. B. Lees-Smith"
+      ],
+      "publication_year": 1909,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-003",
+      "caption": "Imports of Private Merchandise into British India from Principal Countries.",
+      "section_title": "CHAPTER VI: THE POSITION OF THE UNITED KINGDOM UNDER A SCHEME OF PREFERENTIAL TARIFFS WITH INDIA",
+      "start_page": 103,
+      "end_page": 103,
+      "printed_folio": "87",
+      "column_count": 4,
+      "row_count": 7,
+      "tidy_observation_count": 21,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "1805\u20146. :: \u00a3",
+        "1906\u20147. :: \u00a3",
+        "Increase. :: \u00a3"
+      ],
+      "reader_url": "/books/india-and-the-tariff-problem-lees-smith-1909/chapters/09-chapter-vi-the-position-of-the-united-kingdom-under-a-scheme-/#page-103",
+      "diplomatic_csv_url": "/downloads/india-and-the-tariff-problem-lees-smith-1909/datasets/tables/tbl-003_p0103.csv",
+      "tidy_csv_url": "/downloads/india-and-the-tariff-problem-lees-smith-1909/datasets/tidy/tbl-003_p0103.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/indiatariffprobl00leesrich/page/n102/mode/1up"
+    },
+    {
+      "book_id": "india-and-the-tariff-problem-lees-smith-1909",
+      "book_title": "India and the Tariff Problem",
+      "authors": [
+        "H. B. Lees-Smith"
+      ],
+      "publication_year": 1909,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-004",
+      "caption": "Table 4",
+      "section_title": "CHAPTER VI: THE POSITION OF THE UNITED KINGDOM UNDER A SCHEME OF PREFERENTIAL TARIFFS WITH INDIA",
+      "start_page": 106,
+      "end_page": 106,
+      "printed_folio": "90",
+      "column_count": 2,
+      "row_count": 14,
+      "tidy_observation_count": 14,
+      "arithmetic_verified": true,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Value of Imports from outside British Empire."
+      ],
+      "reader_url": "/books/india-and-the-tariff-problem-lees-smith-1909/chapters/09-chapter-vi-the-position-of-the-united-kingdom-under-a-scheme-/#page-106",
+      "diplomatic_csv_url": "/downloads/india-and-the-tariff-problem-lees-smith-1909/datasets/tables/tbl-004_p0106.csv",
+      "tidy_csv_url": "/downloads/india-and-the-tariff-problem-lees-smith-1909/datasets/tidy/tbl-004_p0106.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/indiatariffprobl00leesrich/page/n105/mode/1up"
+    },
+    {
+      "book_id": "india-and-the-tariff-problem-lees-smith-1909",
+      "book_title": "India and the Tariff Problem",
+      "authors": [
+        "H. B. Lees-Smith"
+      ],
+      "publication_year": 1909,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-005",
+      "caption": "Imports into Great Britain from India for 1906\u20147.",
+      "section_title": "CHAPTER VI: THE POSITION OF THE UNITED KINGDOM UNDER A SCHEME OF PREFERENTIAL TARIFFS WITH INDIA",
+      "start_page": 108,
+      "end_page": 108,
+      "printed_folio": "92",
+      "column_count": 2,
+      "row_count": 10,
+      "tidy_observation_count": 10,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Column 2"
+      ],
+      "reader_url": "/books/india-and-the-tariff-problem-lees-smith-1909/chapters/09-chapter-vi-the-position-of-the-united-kingdom-under-a-scheme-/#page-108",
+      "diplomatic_csv_url": "/downloads/india-and-the-tariff-problem-lees-smith-1909/datasets/tables/tbl-005_p0108.csv",
+      "tidy_csv_url": "/downloads/india-and-the-tariff-problem-lees-smith-1909/datasets/tidy/tbl-005_p0108.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/indiatariffprobl00leesrich/page/n107/mode/1up"
+    },
+    {
       "book_id": "english-factories-india-1630-1633-vol-04",
       "book_title": "The English Factories in India, 1630\u20131633",
       "authors": [
@@ -7329,6 +8371,241 @@
       "diplomatic_csv_url": "/downloads/india-at-the-death-of-akbar/datasets/tables/tbl-005_p0207.csv",
       "tidy_csv_url": "/downloads/india-at-the-death-of-akbar/datasets/tidy/tbl-005_p0207.tidy.csv",
       "ia_scan_url": "https://archive.org/details/indiaatdeathofak00moreuoft/page/n206/mode/1up"
+    },
+    {
+      "book_id": "reconstructing-india-visvesvaraya-1920",
+      "book_title": "Reconstructing India",
+      "authors": [
+        "M. Visvesvaraya"
+      ],
+      "publication_year": 1920,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-001",
+      "caption": "Table 1",
+      "section_title": "CHAPTER II: India in Relation to Progressive Countries",
+      "start_page": 38,
+      "end_page": 38,
+      "printed_folio": "26",
+      "column_count": 3,
+      "row_count": 5,
+      "tidy_observation_count": 10,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Army. millions \u00a3.",
+        "Navy. millions \u00a3."
+      ],
+      "reader_url": "/books/reconstructing-india-visvesvaraya-1920/chapters/05-chapter-ii-india-in-relation-to-progressive-countries/#page-38",
+      "diplomatic_csv_url": "/downloads/reconstructing-india-visvesvaraya-1920/datasets/tables/tbl-001_p0038.csv",
+      "tidy_csv_url": "/downloads/reconstructing-india-visvesvaraya-1920/datasets/tidy/tbl-001_p0038.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/reconstructingin00visvrich/page/n37/mode/1up"
+    },
+    {
+      "book_id": "reconstructing-india-visvesvaraya-1920",
+      "book_title": "Reconstructing India",
+      "authors": [
+        "M. Visvesvaraya"
+      ],
+      "publication_year": 1920,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-002",
+      "caption": "Table 2",
+      "section_title": "CHAPTER IV: Provincial Administration",
+      "start_page": 76,
+      "end_page": 76,
+      "printed_folio": "64",
+      "column_count": 3,
+      "row_count": 8,
+      "tidy_observation_count": 16,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Sq. miles.",
+        "Population."
+      ],
+      "reader_url": "/books/reconstructing-india-visvesvaraya-1920/chapters/07-chapter-iv-provincial-administration/#page-76",
+      "diplomatic_csv_url": "/downloads/reconstructing-india-visvesvaraya-1920/datasets/tables/tbl-002_p0076.csv",
+      "tidy_csv_url": "/downloads/reconstructing-india-visvesvaraya-1920/datasets/tidy/tbl-002_p0076.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/reconstructingin00visvrich/page/n75/mode/1up"
+    },
+    {
+      "book_id": "reconstructing-india-visvesvaraya-1920",
+      "book_title": "Reconstructing India",
+      "authors": [
+        "M. Visvesvaraya"
+      ],
+      "publication_year": 1920,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-003",
+      "caption": "Table 3",
+      "section_title": "CHAPTER IV: Provincial Administration",
+      "start_page": 78,
+      "end_page": 78,
+      "printed_folio": "66",
+      "column_count": 2,
+      "row_count": 5,
+      "tidy_observation_count": 5,
+      "arithmetic_verified": false,
+      "units": [
+        "%"
+      ],
+      "column_headers_preview": [
+        "Per cent."
+      ],
+      "reader_url": "/books/reconstructing-india-visvesvaraya-1920/chapters/07-chapter-iv-provincial-administration/#page-78",
+      "diplomatic_csv_url": "/downloads/reconstructing-india-visvesvaraya-1920/datasets/tables/tbl-003_p0078.csv",
+      "tidy_csv_url": "/downloads/reconstructing-india-visvesvaraya-1920/datasets/tidy/tbl-003_p0078.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/reconstructingin00visvrich/page/n77/mode/1up"
+    },
+    {
+      "book_id": "reconstructing-india-visvesvaraya-1920",
+      "book_title": "Reconstructing India",
+      "authors": [
+        "M. Visvesvaraya"
+      ],
+      "publication_year": 1920,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-004",
+      "caption": "Table 4",
+      "section_title": "CHAPTER VI: Finance",
+      "start_page": 122,
+      "end_page": 122,
+      "printed_folio": "110",
+      "column_count": 2,
+      "row_count": 4,
+      "tidy_observation_count": 4,
+      "arithmetic_verified": true,
+      "units": [
+        "Rs"
+      ],
+      "column_headers_preview": [
+        "Crores of Rupees."
+      ],
+      "reader_url": "/books/reconstructing-india-visvesvaraya-1920/chapters/09-chapter-vi-finance/#page-122",
+      "diplomatic_csv_url": "/downloads/reconstructing-india-visvesvaraya-1920/datasets/tables/tbl-004_p0122.csv",
+      "tidy_csv_url": "/downloads/reconstructing-india-visvesvaraya-1920/datasets/tidy/tbl-004_p0122.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/reconstructingin00visvrich/page/n121/mode/1up"
+    },
+    {
+      "book_id": "reconstructing-india-visvesvaraya-1920",
+      "book_title": "Reconstructing India",
+      "authors": [
+        "M. Visvesvaraya"
+      ],
+      "publication_year": 1920,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-005",
+      "caption": "Table 5",
+      "section_title": "CHAPTER VIII: Trade and Commerce",
+      "start_page": 148,
+      "end_page": 148,
+      "printed_folio": "136",
+      "column_count": 3,
+      "row_count": 4,
+      "tidy_observation_count": 8,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Trade per head in 1913\u201314. :: \u00a3",
+        "Trade per head in 1918\u201319. :: \u00a3"
+      ],
+      "reader_url": "/books/reconstructing-india-visvesvaraya-1920/chapters/11-chapter-viii-trade-and-commerce/#page-148",
+      "diplomatic_csv_url": "/downloads/reconstructing-india-visvesvaraya-1920/datasets/tables/tbl-005_p0148.csv",
+      "tidy_csv_url": "/downloads/reconstructing-india-visvesvaraya-1920/datasets/tidy/tbl-005_p0148.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/reconstructingin00visvrich/page/n147/mode/1up"
+    },
+    {
+      "book_id": "reconstructing-india-visvesvaraya-1920",
+      "book_title": "Reconstructing India",
+      "authors": [
+        "M. Visvesvaraya"
+      ],
+      "publication_year": 1920,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-006",
+      "caption": "Table 6",
+      "section_title": "CHAPTER XIV: Education",
+      "start_page": 269,
+      "end_page": 269,
+      "printed_folio": "257",
+      "column_count": 2,
+      "row_count": 5,
+      "tidy_observation_count": 5,
+      "arithmetic_verified": false,
+      "units": [
+        "Rs"
+      ],
+      "column_headers_preview": [
+        "Rs."
+      ],
+      "reader_url": "/books/reconstructing-india-visvesvaraya-1920/chapters/17-chapter-xiv-education/#page-269",
+      "diplomatic_csv_url": "/downloads/reconstructing-india-visvesvaraya-1920/datasets/tables/tbl-006_p0269.csv",
+      "tidy_csv_url": "/downloads/reconstructing-india-visvesvaraya-1920/datasets/tidy/tbl-006_p0269.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/reconstructingin00visvrich/page/n268/mode/1up"
+    },
+    {
+      "book_id": "reconstructing-india-visvesvaraya-1920",
+      "book_title": "Reconstructing India",
+      "authors": [
+        "M. Visvesvaraya"
+      ],
+      "publication_year": 1920,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-007",
+      "caption": "Children at School.",
+      "section_title": "CHAPTER XIV: Education",
+      "start_page": 269,
+      "end_page": 269,
+      "printed_folio": "257",
+      "column_count": 2,
+      "row_count": 6,
+      "tidy_observation_count": 6,
+      "arithmetic_verified": false,
+      "units": [
+        "Rs"
+      ],
+      "column_headers_preview": [
+        "Rs."
+      ],
+      "reader_url": "/books/reconstructing-india-visvesvaraya-1920/chapters/17-chapter-xiv-education/#page-269",
+      "diplomatic_csv_url": "/downloads/reconstructing-india-visvesvaraya-1920/datasets/tables/tbl-007_p0269.csv",
+      "tidy_csv_url": "/downloads/reconstructing-india-visvesvaraya-1920/datasets/tidy/tbl-007_p0269.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/reconstructingin00visvrich/page/n268/mode/1up"
+    },
+    {
+      "book_id": "reconstructing-india-visvesvaraya-1920",
+      "book_title": "Reconstructing India",
+      "authors": [
+        "M. Visvesvaraya"
+      ],
+      "publication_year": 1920,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-008",
+      "caption": "Table 8",
+      "section_title": "CHAPTER XIV: Education",
+      "start_page": 272,
+      "end_page": 272,
+      "printed_folio": "260",
+      "column_count": 4,
+      "row_count": 5,
+      "tidy_observation_count": 15,
+      "arithmetic_verified": true,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Scholars.",
+        "Proportion per 1,000 of the total population of B. India (260,000,000)",
+        "Cost in million \u00a3."
+      ],
+      "reader_url": "/books/reconstructing-india-visvesvaraya-1920/chapters/17-chapter-xiv-education/#page-272",
+      "diplomatic_csv_url": "/downloads/reconstructing-india-visvesvaraya-1920/datasets/tables/tbl-008_p0272.csv",
+      "tidy_csv_url": "/downloads/reconstructing-india-visvesvaraya-1920/datasets/tidy/tbl-008_p0272.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/reconstructingin00visvrich/page/n271/mode/1up"
     },
     {
       "book_id": "truth-about-indian-opium",
@@ -35604,6 +36881,919 @@
       "diplomatic_csv_url": "/downloads/english-factories-india-1624-1629-vol-03/datasets/tables/tbl-001_p0040.csv",
       "tidy_csv_url": "/downloads/english-factories-india-1624-1629-vol-03/datasets/tidy/tbl-001_p0040.tidy.csv",
       "ia_scan_url": "https://archive.org/details/englishfactories03fost/page/n39/mode/1up"
+    },
+    {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "book_title": "The Economic Transition in India",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-001",
+      "caption": "INDIA.",
+      "section_title": "CHAPTER I: ARCHAIC CONDITIONS OF INDUSTRY",
+      "start_page": 17,
+      "end_page": 17,
+      "printed_folio": "5",
+      "column_count": 6,
+      "row_count": 25,
+      "tidy_observation_count": 125,
+      "arithmetic_verified": true,
+      "units": [
+        "%"
+      ],
+      "column_headers_preview": [
+        "Total Supported.",
+        "Actual Workers. :: Total. :: Males.",
+        "Actual Workers. :: Total. :: Females.",
+        "Dependants. :: Both Sexes.",
+        "Percentage of Supported to total Population."
+      ],
+      "reader_url": "/books/economic-transition-in-india-morison-1911/chapters/03-chapter-i-archaic-conditions-of-industry/#page-17",
+      "diplomatic_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tables/tbl-001_p0017.csv",
+      "tidy_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tidy/tbl-001_p0017.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/economictransiti00moriuoft/page/n16/mode/1up"
+    },
+    {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "book_title": "The Economic Transition in India",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-002",
+      "caption": "ENGLAND.",
+      "section_title": "CHAPTER I: ARCHAIC CONDITIONS OF INDUSTRY",
+      "start_page": 18,
+      "end_page": 18,
+      "printed_folio": "6",
+      "column_count": 4,
+      "row_count": 25,
+      "tidy_observation_count": 75,
+      "arithmetic_verified": true,
+      "units": [],
+      "column_headers_preview": [
+        "Males.",
+        "Females.",
+        "Total of Males and Females."
+      ],
+      "reader_url": "/books/economic-transition-in-india-morison-1911/chapters/03-chapter-i-archaic-conditions-of-industry/#page-18",
+      "diplomatic_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tables/tbl-002_p0018.csv",
+      "tidy_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tidy/tbl-002_p0018.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/economictransiti00moriuoft/page/n17/mode/1up"
+    },
+    {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "book_title": "The Economic Transition in India",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-003",
+      "caption": "Table 3",
+      "section_title": "CHAPTER I: ARCHAIC CONDITIONS OF INDUSTRY",
+      "start_page": 24,
+      "end_page": 24,
+      "printed_folio": "12",
+      "column_count": 2,
+      "row_count": 4,
+      "tidy_observation_count": 4,
+      "arithmetic_verified": true,
+      "units": [],
+      "column_headers_preview": [
+        "Column 2"
+      ],
+      "reader_url": "/books/economic-transition-in-india-morison-1911/chapters/03-chapter-i-archaic-conditions-of-industry/#page-24",
+      "diplomatic_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tables/tbl-003_p0024.csv",
+      "tidy_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tidy/tbl-003_p0024.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/economictransiti00moriuoft/page/n23/mode/1up"
+    },
+    {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "book_title": "The Economic Transition in India",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-004",
+      "caption": "Table 4",
+      "section_title": "CHAPTER II: THE VILLAGE",
+      "start_page": 62,
+      "end_page": 62,
+      "printed_folio": "50",
+      "column_count": 2,
+      "row_count": 5,
+      "tidy_observation_count": 5,
+      "arithmetic_verified": false,
+      "units": [
+        "oz"
+      ],
+      "column_headers_preview": [
+        "Column 2"
+      ],
+      "reader_url": "/books/economic-transition-in-india-morison-1911/chapters/04-chapter-ii-the-village/#page-62",
+      "diplomatic_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tables/tbl-004_p0062.csv",
+      "tidy_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tidy/tbl-004_p0062.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/economictransiti00moriuoft/page/n61/mode/1up"
+    },
+    {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "book_title": "The Economic Transition in India",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-005",
+      "caption": "THE MODERN INDUSTRIES OF INDIA.",
+      "section_title": "CHAPTER VII: INDUSTRIAL TRANSITION",
+      "start_page": 186,
+      "end_page": 186,
+      "printed_folio": "174",
+      "column_count": 9,
+      "row_count": 38,
+      "tidy_observation_count": 240,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "1880-1",
+        "1885-6",
+        "1890-1",
+        "1895-6",
+        "1900-1",
+        "1905-6"
+      ],
+      "reader_url": "/books/economic-transition-in-india-morison-1911/chapters/09-chapter-vii-industrial-transition/#page-186",
+      "diplomatic_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tables/tbl-005_p0186.csv",
+      "tidy_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tidy/tbl-005_p0186.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/economictransiti00moriuoft/page/n185/mode/1up"
+    },
+    {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "book_title": "The Economic Transition in India",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-006",
+      "caption": "THE MODERN INDUSTRIES OF INDIA\u2014continued.",
+      "section_title": "CHAPTER VII: INDUSTRIAL TRANSITION",
+      "start_page": 187,
+      "end_page": 187,
+      "printed_folio": "175",
+      "column_count": 9,
+      "row_count": 33,
+      "tidy_observation_count": 232,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3",
+        "Column 4",
+        "Column 5",
+        "Column 6",
+        "Column 7"
+      ],
+      "reader_url": "/books/economic-transition-in-india-morison-1911/chapters/09-chapter-vii-industrial-transition/#page-187",
+      "diplomatic_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tables/tbl-006_p0187.csv",
+      "tidy_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tidy/tbl-006_p0187.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/economictransiti00moriuoft/page/n186/mode/1up"
+    },
+    {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "book_title": "The Economic Transition in India",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-007",
+      "caption": "EXCESS OF EXPORTS (000 OMITTED).",
+      "section_title": "CHAPTER VIII: THE \u201cDRAIN\u201d",
+      "start_page": 208,
+      "end_page": 208,
+      "printed_folio": "196",
+      "column_count": 10,
+      "row_count": 1,
+      "tidy_observation_count": 9,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "1900-1. :: \u00a3",
+        "1901-2. :: \u00a3",
+        "1902-3. :: \u00a3",
+        "1903-4. :: \u00a3",
+        "1904-5. :: \u00a3",
+        "1905-6. :: \u00a3"
+      ],
+      "reader_url": "/books/economic-transition-in-india-morison-1911/chapters/10-chapter-viii-the-drain/#page-208",
+      "diplomatic_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tables/tbl-007_p0208.csv",
+      "tidy_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tidy/tbl-007_p0208.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/economictransiti00moriuoft/page/n207/mode/1up"
+    },
+    {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "book_title": "The Economic Transition in India",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-008",
+      "caption": "HOME CHARGES (000 OMITTED).",
+      "section_title": "CHAPTER VIII: THE \u201cDRAIN\u201d",
+      "start_page": 210,
+      "end_page": 210,
+      "printed_folio": "198",
+      "column_count": 10,
+      "row_count": 1,
+      "tidy_observation_count": 9,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "1900-1. :: \u00a3",
+        "1901-2. :: \u00a3",
+        "1902-3. :: \u00a3",
+        "1903-4. :: \u00a3",
+        "1904-5. :: \u00a3",
+        "1905-6. :: \u00a3"
+      ],
+      "reader_url": "/books/economic-transition-in-india-morison-1911/chapters/10-chapter-viii-the-drain/#page-210",
+      "diplomatic_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tables/tbl-008_p0210.csv",
+      "tidy_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tidy/tbl-008_p0210.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/economictransiti00moriuoft/page/n209/mode/1up"
+    },
+    {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "book_title": "The Economic Transition in India",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-009",
+      "caption": "Table 9",
+      "section_title": "CHAPTER VIII: THE \u201cDRAIN\u201d",
+      "start_page": 214,
+      "end_page": 214,
+      "printed_folio": "202",
+      "column_count": 2,
+      "row_count": 2,
+      "tidy_observation_count": 2,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Column 2"
+      ],
+      "reader_url": "/books/economic-transition-in-india-morison-1911/chapters/10-chapter-viii-the-drain/#page-214",
+      "diplomatic_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tables/tbl-009_p0214.csv",
+      "tidy_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tidy/tbl-009_p0214.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/economictransiti00moriuoft/page/n213/mode/1up"
+    },
+    {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "book_title": "The Economic Transition in India",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-010",
+      "caption": "STATEMENT SHOWING EXCESS OF EXPORTS, Etc., FOR CERTAIN COUNTRIES.",
+      "section_title": "CHAPTER VIII: THE \u201cDRAIN\u201d",
+      "start_page": 218,
+      "end_page": 218,
+      "printed_folio": "206",
+      "column_count": 11,
+      "row_count": 10,
+      "tidy_observation_count": 100,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Excess of Exports in :: 1903. :: \u00a3",
+        "Excess of Exports in :: 1904. :: \u00a3",
+        "Excess of Exports in :: 1905. :: \u00a3",
+        "Excess of Exports in :: 1906. :: \u00a3",
+        "Excess of Exports in :: 1907. :: \u00a3",
+        "Excess of Exports in :: 1908. :: \u00a3"
+      ],
+      "reader_url": "/books/economic-transition-in-india-morison-1911/chapters/10-chapter-viii-the-drain/#page-218",
+      "diplomatic_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tables/tbl-010_p0218.csv",
+      "tidy_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tidy/tbl-010_p0218.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/economictransiti00moriuoft/page/n217/mode/1up"
+    },
+    {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "book_title": "The Economic Transition in India",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-011",
+      "caption": "Table 11",
+      "section_title": "CHAPTER VIII: THE \u201cDRAIN\u201d",
+      "start_page": 220,
+      "end_page": 220,
+      "printed_folio": "208",
+      "column_count": 5,
+      "row_count": 11,
+      "tidy_observation_count": 44,
+      "arithmetic_verified": false,
+      "units": [
+        "%",
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Date of Issue.",
+        "Amount.",
+        "Rate of Interest. :: Per Cent.",
+        "Place of Issue."
+      ],
+      "reader_url": "/books/economic-transition-in-india-morison-1911/chapters/10-chapter-viii-the-drain/#page-220",
+      "diplomatic_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tables/tbl-011_p0220.csv",
+      "tidy_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tidy/tbl-011_p0220.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/economictransiti00moriuoft/page/n219/mode/1up"
+    },
+    {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "book_title": "The Economic Transition in India",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-012",
+      "caption": "Table 12",
+      "section_title": "CHAPTER VIII: THE \u201cDRAIN\u201d",
+      "start_page": 221,
+      "end_page": 221,
+      "printed_folio": "209",
+      "column_count": 5,
+      "row_count": 11,
+      "tidy_observation_count": 44,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Date of Issue.",
+        "Amount.",
+        "Rate of Interest.",
+        "Place of Issue."
+      ],
+      "reader_url": "/books/economic-transition-in-india-morison-1911/chapters/10-chapter-viii-the-drain/#page-221",
+      "diplomatic_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tables/tbl-012_p0221.csv",
+      "tidy_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tidy/tbl-012_p0221.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/economictransiti00moriuoft/page/n220/mode/1up"
+    },
+    {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "book_title": "The Economic Transition in India",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-013",
+      "caption": "(Thousands omitted.)",
+      "section_title": "CHAPTER VIII: THE \u201cDRAIN\u201d",
+      "start_page": 224,
+      "end_page": 224,
+      "printed_folio": "212",
+      "column_count": 5,
+      "row_count": 20,
+      "tidy_observation_count": 80,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Total Imports and Exports of Merchandise. :: $",
+        "Excess of Exports over Imports. :: $",
+        "Excess of Imports or Exports of Gold. :: $",
+        "Excess of Exports of Silver. :: $"
+      ],
+      "reader_url": "/books/economic-transition-in-india-morison-1911/chapters/10-chapter-viii-the-drain/#page-224",
+      "diplomatic_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tables/tbl-013_p0224.csv",
+      "tidy_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tidy/tbl-013_p0224.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/economictransiti00moriuoft/page/n223/mode/1up"
+    },
+    {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "book_title": "The Economic Transition in India",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-014",
+      "caption": "PROFIT AND LOSS ACCOUNT for the Ninety-first half-year ending 31st October 1908.",
+      "section_title": "CHAPTER IX: THE \u201cDRAIN\u201d\u2014continued",
+      "start_page": 233,
+      "end_page": 233,
+      "printed_folio": "221",
+      "column_count": 10,
+      "row_count": 41,
+      "tidy_observation_count": 351,
+      "arithmetic_verified": true,
+      "units": [
+        "Rs"
+      ],
+      "column_headers_preview": [
+        "Dr. :: Rs.",
+        "Dr. :: As.",
+        "Dr. :: P."
+      ],
+      "reader_url": "/books/economic-transition-in-india-morison-1911/chapters/11-chapter-ix-the-drain-continued/#page-233",
+      "diplomatic_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tables/tbl-014_p0233.csv",
+      "tidy_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tidy/tbl-014_p0233.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/economictransiti00moriuoft/page/n232/mode/1up"
+    },
+    {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "book_title": "The Economic Transition in India",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-015",
+      "caption": "The Countries in which Great Britain has invested Capital in the year from 1st July 1908 to 30th June 1909.",
+      "section_title": "CHAPTER IX: THE \u201cDRAIN\u201d\u2014continued",
+      "start_page": 242,
+      "end_page": 243,
+      "printed_folio": "230",
+      "column_count": 6,
+      "row_count": 71,
+      "tidy_observation_count": 330,
+      "arithmetic_verified": true,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Governments. :: \u00a3",
+        "Municipalities. :: \u00a3",
+        "Railways. :: \u00a3",
+        "Other securities. :: \u00a3",
+        "Total\u2014all securities. :: \u00a3"
+      ],
+      "reader_url": "/books/economic-transition-in-india-morison-1911/chapters/11-chapter-ix-the-drain-continued/#page-242",
+      "diplomatic_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tables/tbl-015_p0242.csv",
+      "tidy_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tidy/tbl-015_p0242.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/economictransiti00moriuoft/page/n241/mode/1up"
+    },
+    {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "book_title": "The Economic Transition in India",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-016",
+      "caption": "HOME CHARGES",
+      "section_title": "CHAPTER IX: THE \u201cDRAIN\u201d\u2014continued",
+      "start_page": 246,
+      "end_page": 246,
+      "printed_folio": "234",
+      "column_count": 2,
+      "row_count": 41,
+      "tidy_observation_count": 38,
+      "arithmetic_verified": true,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Budget, 1910-11. :: \u00a3"
+      ],
+      "reader_url": "/books/economic-transition-in-india-morison-1911/chapters/11-chapter-ix-the-drain-continued/#page-246",
+      "diplomatic_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tables/tbl-016_p0246.csv",
+      "tidy_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tidy/tbl-016_p0246.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/economictransiti00moriuoft/page/n245/mode/1up"
+    },
+    {
+      "book_id": "economic-transition-in-india-morison-1911",
+      "book_title": "The Economic Transition in India",
+      "authors": [
+        "Theodore Morison"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-017",
+      "caption": "Table 17",
+      "section_title": "CHAPTER IX: THE \u201cDRAIN\u201d\u2014continued",
+      "start_page": 247,
+      "end_page": 247,
+      "printed_folio": "235",
+      "column_count": 2,
+      "row_count": 8,
+      "tidy_observation_count": 8,
+      "arithmetic_verified": true,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Column 2"
+      ],
+      "reader_url": "/books/economic-transition-in-india-morison-1911/chapters/11-chapter-ix-the-drain-continued/#page-247",
+      "diplomatic_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tables/tbl-017_p0247.csv",
+      "tidy_csv_url": "/downloads/economic-transition-in-india-morison-1911/datasets/tidy/tbl-017_p0247.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/economictransiti00moriuoft/page/n246/mode/1up"
+    },
+    {
+      "book_id": "gokhale-and-economic-reforms-kale-1916",
+      "book_title": "Gokhale and Economic Reforms",
+      "authors": [
+        "Vaman Govind Kale"
+      ],
+      "publication_year": 1916,
+      "edition_tier": "community",
+      "table_id": "tbl-001",
+      "caption": "Table 1",
+      "section_title": "VI Falling Exchange",
+      "start_page": 39,
+      "end_page": 39,
+      "printed_folio": "27",
+      "column_count": 3,
+      "row_count": 10,
+      "tidy_observation_count": 20,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Gross Revenue.",
+        "Gross Expenditure."
+      ],
+      "reader_url": "/books/gokhale-and-economic-reforms-kale-1916/chapters/08-vi-falling-exchange/#page-39",
+      "diplomatic_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tables/tbl-001_p0039.csv",
+      "tidy_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tidy/tbl-001_p0039.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/gokhaleeconomicr00kaleuoft/page/n38/mode/1up"
+    },
+    {
+      "book_id": "gokhale-and-economic-reforms-kale-1916",
+      "book_title": "Gokhale and Economic Reforms",
+      "authors": [
+        "Vaman Govind Kale"
+      ],
+      "publication_year": 1916,
+      "edition_tier": "community",
+      "table_id": "tbl-002",
+      "caption": "1895-96. Net Revenue under Principal Heads.",
+      "section_title": "IV Provincial Finance",
+      "start_page": 85,
+      "end_page": 85,
+      "printed_folio": "73",
+      "column_count": 3,
+      "row_count": 3,
+      "tidy_observation_count": 6,
+      "arithmetic_verified": true,
+      "units": [
+        "Rs",
+        "%"
+      ],
+      "column_headers_preview": [
+        "Crores of Rs.",
+        "Percentage."
+      ],
+      "reader_url": "/books/gokhale-and-economic-reforms-kale-1916/chapters/16-iv-provincial-finance/#page-85",
+      "diplomatic_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tables/tbl-002_p0085.csv",
+      "tidy_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tidy/tbl-002_p0085.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/gokhaleeconomicr00kaleuoft/page/n84/mode/1up"
+    },
+    {
+      "book_id": "gokhale-and-economic-reforms-kale-1916",
+      "book_title": "Gokhale and Economic Reforms",
+      "authors": [
+        "Vaman Govind Kale"
+      ],
+      "publication_year": 1916,
+      "edition_tier": "community",
+      "table_id": "tbl-003",
+      "caption": "Table 3",
+      "section_title": "III Phenomenon of Surpluses",
+      "start_page": 112,
+      "end_page": 112,
+      "printed_folio": "100",
+      "column_count": 5,
+      "row_count": 6,
+      "tidy_observation_count": 24,
+      "arithmetic_verified": true,
+      "units": [
+        "Rs"
+      ],
+      "column_headers_preview": [
+        "Deficit or Surplus in Crores of Rs.",
+        "Extra-ordinary charges for war and Famine relief.",
+        "Total surplus but for the extra charges.",
+        "Remarks."
+      ],
+      "reader_url": "/books/gokhale-and-economic-reforms-kale-1916/chapters/22-iii-phenomenon-of-surpluses/#page-112",
+      "diplomatic_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tables/tbl-003_p0112.csv",
+      "tidy_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tidy/tbl-003_p0112.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/gokhaleeconomicr00kaleuoft/page/n111/mode/1up"
+    },
+    {
+      "book_id": "gokhale-and-economic-reforms-kale-1916",
+      "book_title": "Gokhale and Economic Reforms",
+      "authors": [
+        "Vaman Govind Kale"
+      ],
+      "publication_year": 1916,
+      "edition_tier": "community",
+      "table_id": "tbl-004",
+      "caption": "Table 4",
+      "section_title": "VI The Surpluses Again",
+      "start_page": 128,
+      "end_page": 128,
+      "printed_folio": "116",
+      "column_count": 4,
+      "row_count": 3,
+      "tidy_observation_count": 9,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Revenue. :: \u00a3.",
+        "Expenditure. :: \u00a3.",
+        "Surplus. :: \u00a3."
+      ],
+      "reader_url": "/books/gokhale-and-economic-reforms-kale-1916/chapters/25-vi-the-surpluses-again/#page-128",
+      "diplomatic_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tables/tbl-004_p0128.csv",
+      "tidy_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tidy/tbl-004_p0128.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/gokhaleeconomicr00kaleuoft/page/n127/mode/1up"
+    },
+    {
+      "book_id": "gokhale-and-economic-reforms-kale-1916",
+      "book_title": "Gokhale and Economic Reforms",
+      "authors": [
+        "Vaman Govind Kale"
+      ],
+      "publication_year": 1916,
+      "edition_tier": "community",
+      "table_id": "tbl-005",
+      "caption": "Table 5",
+      "section_title": "XI Plethora of Revenues and Remission of Taxation",
+      "start_page": 152,
+      "end_page": 152,
+      "printed_folio": "140",
+      "column_count": 2,
+      "row_count": 4,
+      "tidy_observation_count": 4,
+      "arithmetic_verified": true,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "\u00a3"
+      ],
+      "reader_url": "/books/gokhale-and-economic-reforms-kale-1916/chapters/30-xi-plethora-of-revenues-and-remission-of-taxation/#page-152",
+      "diplomatic_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tables/tbl-005_p0152.csv",
+      "tidy_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tidy/tbl-005_p0152.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/gokhaleeconomicr00kaleuoft/page/n151/mode/1up"
+    },
+    {
+      "book_id": "gokhale-and-economic-reforms-kale-1916",
+      "book_title": "Gokhale and Economic Reforms",
+      "authors": [
+        "Vaman Govind Kale"
+      ],
+      "publication_year": 1916,
+      "edition_tier": "community",
+      "table_id": "tbl-006",
+      "caption": "Table 6",
+      "section_title": "Chapter IV (Persistent and Effective) \u2014 I A New Regime",
+      "start_page": 162,
+      "end_page": 162,
+      "printed_folio": "150",
+      "column_count": 4,
+      "row_count": 3,
+      "tidy_observation_count": 9,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Revenue :: \u00a3",
+        "Expenditure :: \u00a3",
+        "Surplus. :: \u00a3"
+      ],
+      "reader_url": "/books/gokhale-and-economic-reforms-kale-1916/chapters/32-chapter-iv-persistent-and-effective-i-a-new-regime/#page-162",
+      "diplomatic_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tables/tbl-006_p0162.csv",
+      "tidy_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tidy/tbl-006_p0162.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/gokhaleeconomicr00kaleuoft/page/n161/mode/1up"
+    },
+    {
+      "book_id": "gokhale-and-economic-reforms-kale-1916",
+      "book_title": "Gokhale and Economic Reforms",
+      "authors": [
+        "Vaman Govind Kale"
+      ],
+      "publication_year": 1916,
+      "edition_tier": "community",
+      "table_id": "tbl-007",
+      "caption": "Table 7",
+      "section_title": "III Growing Military Expenditure",
+      "start_page": 168,
+      "end_page": 168,
+      "printed_folio": "156",
+      "column_count": 3,
+      "row_count": 4,
+      "tidy_observation_count": 8,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3"
+      ],
+      "reader_url": "/books/gokhale-and-economic-reforms-kale-1916/chapters/34-iii-growing-military-expenditure/#page-168",
+      "diplomatic_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tables/tbl-007_p0168.csv",
+      "tidy_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tidy/tbl-007_p0168.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/gokhaleeconomicr00kaleuoft/page/n167/mode/1up"
+    },
+    {
+      "book_id": "gokhale-and-economic-reforms-kale-1916",
+      "book_title": "Gokhale and Economic Reforms",
+      "authors": [
+        "Vaman Govind Kale"
+      ],
+      "publication_year": 1916,
+      "edition_tier": "community",
+      "table_id": "tbl-008",
+      "caption": "Table 8",
+      "section_title": "VIII Budget for 1908\u201309",
+      "start_page": 187,
+      "end_page": 187,
+      "printed_folio": "175",
+      "column_count": 4,
+      "row_count": 3,
+      "tidy_observation_count": 9,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Revenue :: \u00a3",
+        "Expenditure :: \u00a3",
+        "Surplus. :: \u00a3"
+      ],
+      "reader_url": "/books/gokhale-and-economic-reforms-kale-1916/chapters/39-viii-budget-for-1908-09/#page-187",
+      "diplomatic_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tables/tbl-008_p0187.csv",
+      "tidy_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tidy/tbl-008_p0187.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/gokhaleeconomicr00kaleuoft/page/n186/mode/1up"
+    },
+    {
+      "book_id": "gokhale-and-economic-reforms-kale-1916",
+      "book_title": "Gokhale and Economic Reforms",
+      "authors": [
+        "Vaman Govind Kale"
+      ],
+      "publication_year": 1916,
+      "edition_tier": "community",
+      "table_id": "tbl-009",
+      "caption": "Table 9",
+      "section_title": "X Problem of High Prices",
+      "start_page": 196,
+      "end_page": 197,
+      "printed_folio": "184",
+      "column_count": 2,
+      "row_count": 6,
+      "tidy_observation_count": 6,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Crores."
+      ],
+      "reader_url": "/books/gokhale-and-economic-reforms-kale-1916/chapters/41-x-problem-of-high-prices/#page-196",
+      "diplomatic_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tables/tbl-009_p0196.csv",
+      "tidy_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tidy/tbl-009_p0196.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/gokhaleeconomicr00kaleuoft/page/n195/mode/1up"
+    },
+    {
+      "book_id": "gokhale-and-economic-reforms-kale-1916",
+      "book_title": "Gokhale and Economic Reforms",
+      "authors": [
+        "Vaman Govind Kale"
+      ],
+      "publication_year": 1916,
+      "edition_tier": "community",
+      "table_id": "tbl-010",
+      "caption": "Table 10",
+      "section_title": "X Problem of High Prices",
+      "start_page": 197,
+      "end_page": 197,
+      "printed_folio": "185",
+      "column_count": 2,
+      "row_count": 8,
+      "tidy_observation_count": 8,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Crores."
+      ],
+      "reader_url": "/books/gokhale-and-economic-reforms-kale-1916/chapters/41-x-problem-of-high-prices/#page-197",
+      "diplomatic_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tables/tbl-010_p0197.csv",
+      "tidy_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tidy/tbl-010_p0197.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/gokhaleeconomicr00kaleuoft/page/n196/mode/1up"
+    },
+    {
+      "book_id": "gokhale-and-economic-reforms-kale-1916",
+      "book_title": "Gokhale and Economic Reforms",
+      "authors": [
+        "Vaman Govind Kale"
+      ],
+      "publication_year": 1916,
+      "edition_tier": "community",
+      "table_id": "tbl-011",
+      "caption": "Table 11",
+      "section_title": "XI Last Year of the Old Order",
+      "start_page": 204,
+      "end_page": 204,
+      "printed_folio": "192",
+      "column_count": 4,
+      "row_count": 3,
+      "tidy_observation_count": 9,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Revenue :: \u00a3",
+        "Expenditure :: \u00a3",
+        "Surplus (+) or Deficit ( - ) :: \u00a3"
+      ],
+      "reader_url": "/books/gokhale-and-economic-reforms-kale-1916/chapters/42-xi-last-year-of-the-old-order/#page-204",
+      "diplomatic_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tables/tbl-011_p0204.csv",
+      "tidy_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tidy/tbl-011_p0204.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/gokhaleeconomicr00kaleuoft/page/n203/mode/1up"
+    },
+    {
+      "book_id": "gokhale-and-economic-reforms-kale-1916",
+      "book_title": "Gokhale and Economic Reforms",
+      "authors": [
+        "Vaman Govind Kale"
+      ],
+      "publication_year": 1916,
+      "edition_tier": "community",
+      "table_id": "tbl-012",
+      "caption": "Table 12",
+      "section_title": "V Growth of Expenditure",
+      "start_page": 222,
+      "end_page": 222,
+      "printed_folio": "210",
+      "column_count": 3,
+      "row_count": 4,
+      "tidy_observation_count": 8,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Annual Increase of Revenue.",
+        "Annual Increase of Expenditure."
+      ],
+      "reader_url": "/books/gokhale-and-economic-reforms-kale-1916/chapters/47-v-growth-of-expenditure/#page-222",
+      "diplomatic_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tables/tbl-012_p0222.csv",
+      "tidy_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tidy/tbl-012_p0222.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/gokhaleeconomicr00kaleuoft/page/n221/mode/1up"
+    },
+    {
+      "book_id": "gokhale-and-economic-reforms-kale-1916",
+      "book_title": "Gokhale and Economic Reforms",
+      "authors": [
+        "Vaman Govind Kale"
+      ],
+      "publication_year": 1916,
+      "edition_tier": "community",
+      "table_id": "tbl-013",
+      "caption": "Table 13",
+      "section_title": "VII The Opium Fund",
+      "start_page": 230,
+      "end_page": 230,
+      "printed_folio": "218",
+      "column_count": 4,
+      "row_count": 3,
+      "tidy_observation_count": 9,
+      "arithmetic_verified": false,
+      "units": [
+        "GBP"
+      ],
+      "column_headers_preview": [
+        "Gross Revenue :: \u00a3",
+        "Gross expenditure :: \u00a3",
+        "Surplus :: \u00a3"
+      ],
+      "reader_url": "/books/gokhale-and-economic-reforms-kale-1916/chapters/49-vii-the-opium-fund/#page-230",
+      "diplomatic_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tables/tbl-013_p0230.csv",
+      "tidy_csv_url": "/downloads/gokhale-and-economic-reforms-kale-1916/datasets/tidy/tbl-013_p0230.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/gokhaleeconomicr00kaleuoft/page/n229/mode/1up"
     },
     {
       "book_id": "englands-debt-to-india-lajpat-rai-1917",

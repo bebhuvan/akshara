@@ -1,0 +1,10 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+gokhale-and-economic-reforms-kale-1916,tbl-013,Table 13,230,218,1,data,,1909–10,2,Gross Revenue :: £,"74,593,495",74593495.0,GBP,False,False
+gokhale-and-economic-reforms-kale-1916,tbl-013,Table 13,230,218,1,data,,1909–10,3,Gross expenditure :: £,"73,986,854",73986854.0,GBP,False,False
+gokhale-and-economic-reforms-kale-1916,tbl-013,Table 13,230,218,1,data,,1909–10,4,Surplus :: £,"606,641",606641.0,GBP,False,False
+gokhale-and-economic-reforms-kale-1916,tbl-013,Table 13,230,218,2,data,,1910–11,2,Gross Revenue :: £,"80,682,473",80682473.0,GBP,False,False
+gokhale-and-economic-reforms-kale-1916,tbl-013,Table 13,230,218,2,data,,1910–11,3,Gross expenditure :: £,"76,746,186",76746186.0,GBP,False,False
+gokhale-and-economic-reforms-kale-1916,tbl-013,Table 13,230,218,2,data,,1910–11,4,Surplus :: £,"3,936,287",3936287.0,GBP,False,False
+gokhale-and-economic-reforms-kale-1916,tbl-013,Table 13,230,218,3,data,,1911–12,2,Gross Revenue :: £,"82,835,750",82835750.0,GBP,False,False
+gokhale-and-economic-reforms-kale-1916,tbl-013,Table 13,230,218,3,data,,1911–12,3,Gross expenditure :: £,"78,895,416",78895416.0,GBP,False,False
+gokhale-and-economic-reforms-kale-1916,tbl-013,Table 13,230,218,3,data,,1911–12,4,Surplus :: £,"3,940,334",3940334.0,GBP,False,False

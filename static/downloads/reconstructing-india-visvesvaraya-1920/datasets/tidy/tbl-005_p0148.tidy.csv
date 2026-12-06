@@ -1,0 +1,9 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+reconstructing-india-visvesvaraya-1920,tbl-005,Table 5,148,136,1,data,,United Kingdom,2,Trade per head in 1913–14. :: £,30,30.0,GBP,False,False
+reconstructing-india-visvesvaraya-1920,tbl-005,Table 5,148,136,1,data,,United Kingdom,3,Trade per head in 1918–19. :: £,40,40.0,GBP,False,False
+reconstructing-india-visvesvaraya-1920,tbl-005,Table 5,148,136,2,data,,Canada,2,Trade per head in 1913–14. :: £,2·9,2.9,GBP,False,False
+reconstructing-india-visvesvaraya-1920,tbl-005,Table 5,148,136,2,data,,Canada,3,Trade per head in 1918–19. :: £,7,7.0,GBP,False,False
+reconstructing-india-visvesvaraya-1920,tbl-005,Table 5,148,136,3,data,,United States,2,Trade per head in 1913–14. :: £,8·8,8.8,GBP,False,False
+reconstructing-india-visvesvaraya-1920,tbl-005,Table 5,148,136,3,data,,United States,3,Trade per head in 1918–19. :: £,18·4,18.4,GBP,False,False
+reconstructing-india-visvesvaraya-1920,tbl-005,Table 5,148,136,4,data,,India,2,Trade per head in 1913–14. :: £,·8,,GBP,False,False
+reconstructing-india-visvesvaraya-1920,tbl-005,Table 5,148,136,4,data,,India,3,Trade per head in 1918–19. :: £,·8,,GBP,False,False

@@ -1,0 +1,13 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+history-of-british-india-mill-vol-1,tbl-001,Table 1,87,31,1,data,,1613,2,Vessels.,8,8.0,,False,False
+history-of-british-india-mill-vol-1,tbl-001,Table 1,87,31,1,data,,1613,3,Investment. :: Bullion.,"18,810l.",,,False,False
+history-of-british-india-mill-vol-1,tbl-001,Table 1,87,31,1,data,,1613,4,Investment. :: Goods.,"12,446l.",,,False,False
+history-of-british-india-mill-vol-1,tbl-001,Table 1,87,31,2,data,,1614,2,Vessels.,8,8.0,,False,False
+history-of-british-india-mill-vol-1,tbl-001,Table 1,87,31,2,data,,1614,3,Investment. :: Bullion.,"13,942",13942.0,,False,False
+history-of-british-india-mill-vol-1,tbl-001,Table 1,87,31,2,data,,1614,4,Investment. :: Goods.,"23,000",23000.0,,False,False
+history-of-british-india-mill-vol-1,tbl-001,Table 1,87,31,3,data,,1615,2,Vessels.,6,6.0,,False,False
+history-of-british-india-mill-vol-1,tbl-001,Table 1,87,31,3,data,,1615,3,Investment. :: Bullion.,"26,660",26660.0,,False,False
+history-of-british-india-mill-vol-1,tbl-001,Table 1,87,31,3,data,,1615,4,Investment. :: Goods.,"26,065",26065.0,,False,False
+history-of-british-india-mill-vol-1,tbl-001,Table 1,87,31,4,data,,1616,2,Vessels.,7,7.0,,False,False
+history-of-british-india-mill-vol-1,tbl-001,Table 1,87,31,4,data,,1616,3,Investment. :: Bullion.,"52,087",52087.0,,False,False
+history-of-british-india-mill-vol-1,tbl-001,Table 1,87,31,4,data,,1616,4,Investment. :: Goods.,"16,506",16506.0,,False,False

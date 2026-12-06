@@ -1,0 +1,15 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+india-and-the-tariff-problem-lees-smith-1909,tbl-004,Table 4,106,90,1,data,,Dyeing and tanning materials,2,Value of Imports from outside British Empire.,"£631,000",631000.0,GBP,False,True
+india-and-the-tariff-problem-lees-smith-1909,tbl-004,Table 4,106,90,2,data,,Fruits and vegetables,2,Value of Imports from outside British Empire.,"60,000",60000.0,,False,True
+india-and-the-tariff-problem-lees-smith-1909,tbl-004,Table 4,106,90,3,data,,Grain and pulse,2,Value of Imports from outside British Empire.,"188,000",188000.0,,False,True
+india-and-the-tariff-problem-lees-smith-1909,tbl-004,Table 4,106,90,4,data,,Gums and resin,2,Value of Imports from outside British Empire.,"139,000",139000.0,,False,True
+india-and-the-tariff-problem-lees-smith-1909,tbl-004,Table 4,106,90,5,data,,"Hides and skins, pressed and tanned",2,Value of Imports from outside British Empire.,"178,000",178000.0,,False,True
+india-and-the-tariff-problem-lees-smith-1909,tbl-004,Table 4,106,90,6,data,,Horses,2,Value of Imports from outside British Empire.,"68,000",68000.0,,False,True
+india-and-the-tariff-problem-lees-smith-1909,tbl-004,Table 4,106,90,7,data,,Oil,2,Value of Imports from outside British Empire.,"1,529,000",1529000.0,,False,True
+india-and-the-tariff-problem-lees-smith-1909,tbl-004,Table 4,106,90,8,data,,Raw silk,2,Value of Imports from outside British Empire.,"323,000",323000.0,,False,True
+india-and-the-tariff-problem-lees-smith-1909,tbl-004,Table 4,106,90,9,data,,Spices,2,Value of Imports from outside British Empire.,"16,000",16000.0,,False,True
+india-and-the-tariff-problem-lees-smith-1909,tbl-004,Table 4,106,90,10,data,,Sugar,2,Value of Imports from outside British Empire.,"4,151,000",4151000.0,,False,True
+india-and-the-tariff-problem-lees-smith-1909,tbl-004,Table 4,106,90,11,data,,Tea,2,Value of Imports from outside British Empire.,"89,000",89000.0,,False,True
+india-and-the-tariff-problem-lees-smith-1909,tbl-004,Table 4,106,90,12,data,,Wood and manufactures of,2,Value of Imports from outside British Empire.,"574,000",574000.0,,False,True
+india-and-the-tariff-problem-lees-smith-1909,tbl-004,Table 4,106,90,13,data,,Raw wool,2,Value of Imports from outside British Empire.,"58,000",58000.0,,False,True
+india-and-the-tariff-problem-lees-smith-1909,tbl-004,Table 4,106,90,14,total,,Row 14,2,Value of Imports from outside British Empire.,"£8,004,000",8004000.0,GBP,False,True

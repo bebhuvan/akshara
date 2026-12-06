@@ -1,0 +1,15 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+remarks-husbandry-commerce-bengal-1804,tbl-012,Table 12,149,137,1,data,,"1140 bales of cotton containing 4000 cwt. nearly, provided at £. 2 15 per cwt",2,Column 2,"£. 11,000",,GBP,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-012,Table 12,149,137,1,data,,"1140 bales of cotton containing 4000 cwt. nearly, provided at £. 2 15 per cwt",3,Column 3,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-012,Table 12,149,137,2,data,,"Freight for 570 tons by meaſurement, at 15 £. per ton,",2,Column 2,"8,550",8550.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-012,Table 12,149,137,2,data,,"Freight for 570 tons by meaſurement, at 15 £. per ton,",3,Column 3,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-012,Table 12,149,137,3,data,,"Duties on the export from Calcutta Sa. Rs. 1762,",2,Column 2,204,204.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-012,Table 12,149,137,3,data,,"Duties on the export from Calcutta Sa. Rs. 1762,",3,Column 3,8,8.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-012,Table 12,149,137,4,data,,"Screwing, packing, porterage, boat-hire, &c. Sa. Rs. 5021,",2,Column 2,590,590.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-012,Table 12,149,137,4,data,,"Screwing, packing, porterage, boat-hire, &c. Sa. Rs. 5021,",3,Column 3,10,10.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-012,Table 12,149,137,5,data,,"Inſurance on £. 20,000, at 10 £",2,Column 2,"2,000",2000.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-012,Table 12,149,137,5,data,,"Inſurance on £. 20,000, at 10 £",3,Column 3,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-012,Table 12,149,137,6,data,,"Commiſſion on 11,000, at five per centum,",2,Column 2,550,550.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-012,Table 12,149,137,6,data,,"Commiſſion on 11,000, at five per centum,",3,Column 3,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-012,Table 12,149,137,7,total,,Row 7,2,Column 2,"£. 22,895",,GBP,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-012,Table 12,149,137,7,total,,Row 7,3,Column 3,2,2.0,,False,False

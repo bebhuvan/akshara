@@ -1,0 +1,8 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+remarks-husbandry-commerce-bengal-1804,tbl-001,Table 1,30,18,1,data,,Rivers and lakes (an eighth),2,Column 2,3,3.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-001,Table 1,30,18,2,data,,Deemed irreclaimable and barren (a ſixth),2,Column 2,4,4.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-001,Table 1,30,18,3,data,,"Site of towns and villages, high-ways, ponds, &c. (a twenty-fourth)",2,Column 2,1,1.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-001,Table 1,30,18,4,data,,Free lands (an eighth),2,Column 2,3,3.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-001,Table 1,30,18,6,data,Liable for Revenue,In tillage (three-eighths),2,Column 2,9,9.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-001,Table 1,30,18,7,data,Liable for Revenue,Waſte (a ſixth),2,Column 2,4,4.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-001,Table 1,30,18,8,total,,Row 8,2,Column 2,24,24.0,,False,True

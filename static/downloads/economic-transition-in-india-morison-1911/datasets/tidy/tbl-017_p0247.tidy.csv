@@ -1,0 +1,9 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+economic-transition-in-india-morison-1911,tbl-017,Table 17,247,235,1,data,,Interest on Debt,2,Column 2,"£11,107,400",11107400.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-017,Table 17,247,235,2,data,,Payments in connection with Civil Departments in India,2,Column 2,"139,625",139625.0,,False,True
+economic-transition-in-india-morison-1911,tbl-017,Table 17,247,235,3,data,,India Office (excluding Pensions),2,Column 2,"202,975",202975.0,,False,True
+economic-transition-in-india-morison-1911,tbl-017,Table 17,247,235,4,data,,Army and Marine effective charges,2,Column 2,"1,091,600",1091600.0,,False,True
+economic-transition-in-india-morison-1911,tbl-017,Table 17,247,235,5,data,,Stores of all kinds charged against revenue,2,Column 2,"1,046,800",1046800.0,,False,True
+economic-transition-in-india-morison-1911,tbl-017,Table 17,247,235,6,data,,Furlough Allowances,2,Column 2,"970,500",970500.0,,False,True
+economic-transition-in-india-morison-1911,tbl-017,Table 17,247,235,7,data,,Pensions and Gratuities,2,Column 2,"4,495,600",4495600.0,,False,True
+economic-transition-in-india-morison-1911,tbl-017,Table 17,247,235,8,total,,Row 8,2,Column 2,"£19,054,500",19054500.0,GBP,False,True

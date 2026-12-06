@@ -1,0 +1,11 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+reconstructing-india-visvesvaraya-1920,tbl-001,Table 1,38,26,1,data,,United States,2,Army. millions £.,30,30.0,GBP,False,False
+reconstructing-india-visvesvaraya-1920,tbl-001,Table 1,38,26,1,data,,United States,3,Navy. millions £.,27,27.0,GBP,False,False
+reconstructing-india-visvesvaraya-1920,tbl-001,Table 1,38,26,2,data,,United Kingdom,2,Army. millions £.,28,28.0,GBP,False,False
+reconstructing-india-visvesvaraya-1920,tbl-001,Table 1,38,26,2,data,,United Kingdom,3,Navy. millions £.,44,44.0,GBP,False,False
+reconstructing-india-visvesvaraya-1920,tbl-001,Table 1,38,26,3,data,,Japan,2,Army. millions £.,7·69,7.69,GBP,False,False
+reconstructing-india-visvesvaraya-1920,tbl-001,Table 1,38,26,3,data,,Japan,3,Navy. millions £.,5·4,5.4,GBP,False,False
+reconstructing-india-visvesvaraya-1920,tbl-001,Table 1,38,26,4,data,,Australia,2,Army. millions £.,2·5,2.5,GBP,False,False
+reconstructing-india-visvesvaraya-1920,tbl-001,Table 1,38,26,4,data,,Australia,3,Navy. millions £.,,,GBP,True,False
+reconstructing-india-visvesvaraya-1920,tbl-001,Table 1,38,26,5,data,,Canada,2,Army. millions £.,1·5,1.5,GBP,False,False
+reconstructing-india-visvesvaraya-1920,tbl-001,Table 1,38,26,5,data,,Canada,3,Navy. millions £.,,,GBP,True,False

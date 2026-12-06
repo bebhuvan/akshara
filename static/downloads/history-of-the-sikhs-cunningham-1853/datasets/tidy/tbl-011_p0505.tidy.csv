@@ -1,0 +1,15 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+history-of-the-sikhs-cunningham-1853,tbl-011,Abstract of the whole Army.,505,447,1,data,,"Sixty Regiments Infantry, at 700",2,Column 2,"42,000",42000.0,,False,False
+history-of-the-sikhs-cunningham-1853,tbl-011,Abstract of the whole Army.,505,447,1,data,,"Sixty Regiments Infantry, at 700",3,Column 3,,,,True,False
+history-of-the-sikhs-cunningham-1853,tbl-011,Abstract of the whole Army.,505,447,2,data,,"Ramghōls, Akalees",2,Column 2,"5,000",5000.0,,False,False
+history-of-the-sikhs-cunningham-1853,tbl-011,Abstract of the whole Army.,505,447,2,data,,"Ramghōls, Akalees",3,Column 3,,,,True,False
+history-of-the-sikhs-cunningham-1853,tbl-011,Abstract of the whole Army.,505,447,3,data,,"Irreg. Levies, Garrison Companies, &c.",2,Column 2,"45,000",45000.0,,False,False
+history-of-the-sikhs-cunningham-1853,tbl-011,Abstract of the whole Army.,505,447,3,data,,"Irreg. Levies, Garrison Companies, &c.",3,Column 3,"92,000 Infantry.",,,False,False
+history-of-the-sikhs-cunningham-1853,tbl-011,Abstract of the whole Army.,505,447,4,data,,"Eight Regiments Cavalry, at 600",2,Column 2,"4,800",4800.0,,False,False
+history-of-the-sikhs-cunningham-1853,tbl-011,Abstract of the whole Army.,505,447,4,data,,"Eight Regiments Cavalry, at 600",3,Column 3,,,,True,False
+history-of-the-sikhs-cunningham-1853,tbl-011,Abstract of the whole Army.,505,447,5,data,,“ Ghorchurras ” (Horse),2,Column 2,"12,000",12000.0,,False,False
+history-of-the-sikhs-cunningham-1853,tbl-011,Abstract of the whole Army.,505,447,5,data,,“ Ghorchurras ” (Horse),3,Column 3,,,,True,False
+history-of-the-sikhs-cunningham-1853,tbl-011,Abstract of the whole Army.,505,447,6,data,,Jagheerdaree Horse,2,Column 2,"15,000",15000.0,,False,False
+history-of-the-sikhs-cunningham-1853,tbl-011,Abstract of the whole Army.,505,447,6,data,,Jagheerdaree Horse,3,Column 3,"31,800 Cavalry.",,,False,False
+history-of-the-sikhs-cunningham-1853,tbl-011,Abstract of the whole Army.,505,447,7,data,,Field Artillery,2,Column 2,384 Guns.,,,False,False
+history-of-the-sikhs-cunningham-1853,tbl-011,Abstract of the whole Army.,505,447,7,data,,Field Artillery,3,Column 3,,,,True,False

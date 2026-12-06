@@ -1,0 +1,10 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+economic-transition-in-india-morison-1911,tbl-007,EXCESS OF EXPORTS (000 OMITTED).,208,196,1,data,,"13,841",2,1900-1. :: £,"10,983",10983.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-007,EXCESS OF EXPORTS (000 OMITTED).,208,196,1,data,,"13,841",3,1901-2. :: £,"17,989",17989.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-007,EXCESS OF EXPORTS (000 OMITTED).,208,196,1,data,,"13,841",4,1902-3. :: £,"18,570",18570.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-007,EXCESS OF EXPORTS (000 OMITTED).,208,196,1,data,,"13,841",5,1903-4. :: £,"24,893",24893.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-007,EXCESS OF EXPORTS (000 OMITTED).,208,196,1,data,,"13,841",6,1904-5. :: £,"20,227",20227.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-007,EXCESS OF EXPORTS (000 OMITTED).,208,196,1,data,,"13,841",7,1905-6. :: £,"22,360",22360.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-007,EXCESS OF EXPORTS (000 OMITTED).,208,196,1,data,,"13,841",8,1906-7. :: £,"13,713",13713.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-007,EXCESS OF EXPORTS (000 OMITTED).,208,196,1,data,,"13,841",9,1907-8. :: £,"2,665",2665.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-007,EXCESS OF EXPORTS (000 OMITTED).,208,196,1,data,,"13,841",10,1908-9. :: £,"5,271",5271.0,GBP,False,False

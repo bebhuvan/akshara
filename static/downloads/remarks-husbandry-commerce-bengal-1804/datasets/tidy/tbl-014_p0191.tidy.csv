@@ -1,0 +1,71 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,1,data,,"Price of one ton,",2,Column 2,31,31.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,1,data,,"Price of one ton,",3,Column 3,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,1,data,,"Price of one ton,",4,Column 4,30,30.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,1,data,,"Price of one ton,",5,Column 5,14,14.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,1,data,,"Price of one ton,",6,Column 6,6,6.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,2,data,,Deduct waſtage at five per centum,2,Column 2,1,1.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,2,data,,Deduct waſtage at five per centum,3,Column 3,11,11.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,2,data,,Deduct waſtage at five per centum,4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,2,data,,Deduct waſtage at five per centum,5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,2,data,,Deduct waſtage at five per centum,6,Column 6,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,3,subtotal,,Row 3,2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,3,subtotal,,Row 3,3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,3,subtotal,,Row 3,4,Column 4,29,29.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,3,subtotal,,Row 3,5,Column 5,9,9.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,3,subtotal,,Row 3,6,Column 6,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,4,total,,Loſs,2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,4,total,,Loſs,3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,4,total,,Loſs,4,Column 4,1,1.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,4,total,,Loſs,5,Column 5,5,5.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,4,total,,Loſs,6,Column 6,6,6.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,5,data,,"Prime coſt of a ton of ſaltpetre, to a free trader at an advanced price, ſhipped for eight rupiyas the bag, Rs. 107",2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,5,data,,"Prime coſt of a ton of ſaltpetre, to a free trader at an advanced price, ſhipped for eight rupiyas the bag, Rs. 107",3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,5,data,,"Prime coſt of a ton of ſaltpetre, to a free trader at an advanced price, ſhipped for eight rupiyas the bag, Rs. 107",4,Column 4,£. 10,,GBP,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,5,data,,"Prime coſt of a ton of ſaltpetre, to a free trader at an advanced price, ſhipped for eight rupiyas the bag, Rs. 107",5,Column 5,14,14.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,5,data,,"Prime coſt of a ton of ſaltpetre, to a free trader at an advanced price, ſhipped for eight rupiyas the bag, Rs. 107",6,Column 6,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,6,data,,"Freight, ſix pounds the ton,",2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,6,data,,"Freight, ſix pounds the ton,",3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,6,data,,"Freight, ſix pounds the ton,",4,Column 4,6,6.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,6,data,,"Freight, ſix pounds the ton,",5,Column 5,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,6,data,,"Freight, ſix pounds the ton,",6,Column 6,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,7,data,,"Intereſt, five per centum on 16 14",2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,7,data,,"Intereſt, five per centum on 16 14",3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,7,data,,"Intereſt, five per centum on 16 14",4,Column 4,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,7,data,,"Intereſt, five per centum on 16 14",5,Column 5,16,16.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,7,data,,"Intereſt, five per centum on 16 14",6,Column 6,9,9.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,8,data,,"Inſurance, ſix per centum on 21 10",2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,8,data,,"Inſurance, ſix per centum on 21 10",3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,8,data,,"Inſurance, ſix per centum on 21 10",4,Column 4,1,1.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,8,data,,"Inſurance, ſix per centum on 21 10",5,Column 5,5,5.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,8,data,,"Inſurance, ſix per centum on 21 10",6,Column 6,9,9.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,9,data,,"Charges of merchandiſe, at ten per centum on the prime coſt,",2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,9,data,,"Charges of merchandiſe, at ten per centum on the prime coſt,",3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,9,data,,"Charges of merchandiſe, at ten per centum on the prime coſt,",4,Column 4,1,1.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,9,data,,"Charges of merchandiſe, at ten per centum on the prime coſt,",5,Column 5,1,1.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,9,data,,"Charges of merchandiſe, at ten per centum on the prime coſt,",6,Column 6,6,6.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,10,data,,"Cuſtoms,",2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,10,data,,"Cuſtoms,",3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,10,data,,"Cuſtoms,",4,Column 4,7,7.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,10,data,,"Cuſtoms,",5,Column 5,15,15.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,10,data,,"Cuſtoms,",6,Column 6,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,11,data,,"Price per ton,",2,Column 2,31,31.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,11,data,,"Price per ton,",3,Column 3,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,11,data,,"Price per ton,",4,Column 4,27,27.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,11,data,,"Price per ton,",5,Column 5,13,13.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,11,data,,"Price per ton,",6,Column 6,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,12,data,,"Deduct waſtage, five per centum,",2,Column 2,1,1.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,12,data,,"Deduct waſtage, five per centum,",3,Column 3,11,11.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,12,data,,"Deduct waſtage, five per centum,",4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,12,data,,"Deduct waſtage, five per centum,",5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,12,data,,"Deduct waſtage, five per centum,",6,Column 6,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,13,subtotal,,Row 13,2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,13,subtotal,,Row 13,3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,13,subtotal,,Row 13,4,Column 4,29,29.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,13,subtotal,,Row 13,5,Column 5,9,9.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,13,subtotal,,Row 13,6,Column 6,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,14,total,,Profit,2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,14,total,,Profit,3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,14,total,,Profit,4,Column 4,1,1.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,14,total,,Profit,5,Column 5,16,16.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-014,Table 14,191,179,14,total,,Profit,6,Column 6,0,0.0,,False,False

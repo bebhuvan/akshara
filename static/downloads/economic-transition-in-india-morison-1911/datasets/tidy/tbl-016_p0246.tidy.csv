@@ -1,0 +1,39 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,1,data,,Interest and Management of Debt (excluding Interest charged in Railway Revenue and Irrigation Accounts),2,"Budget, 1910-11. :: £","2,238,200",2238200.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,2,data,,Railway Revenue Account,2,"Budget, 1910-11. :: £","8,757,500",8757500.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,3,data,,Irrigation: Interest on Debt,2,"Budget, 1910-11. :: £","111,700",111700.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,5,data,Civil Administration,"Payments on account of Departments in India, passage, outfit, &c",2,"Budget, 1910-11. :: £","46,000",46000.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,6,data,Civil Administration,Postal Subsidy,2,"Budget, 1910-11. :: £","54,600",54600.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,8,data,Telegraph,Red Sea Company’s Annuity,2,"Budget, 1910-11. :: £",...,,GBP,True,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,9,data,Telegraph,Indo-European,2,"Budget, 1910-11. :: £","23,500",23500.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,10,data,Telegraph,Joint Purse Guarantee,2,"Budget, 1910-11. :: £",...,,GBP,True,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,11,data,Telegraph,Public Works: Civil Engineering College,2,"Budget, 1910-11. :: £","1,000",1000.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,12,data,Telegraph,Other Charges,2,"Budget, 1910-11. :: £","1,500",1500.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,13,data,Telegraph,"Indian Civil Service: Allowances to Candidates, Examinations, &c",2,"Budget, 1910-11. :: £","12,500",12500.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,14,data,Telegraph,Lunatics: Maintenance,2,"Budget, 1910-11. :: £","1,500",1500.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,15,data,Telegraph,Political Charges: Persian Mission and Minor Consulates,2,"Budget, 1910-11. :: £","- 14,175",-14175.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,16,data,Telegraph,Pensions: Territorial and Political,2,"Budget, 1910-11. :: £","10,400",10400.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,17,data,Telegraph,Other Charges,2,"Budget, 1910-11. :: £","2,800",2800.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,18,data,Telegraph,India Office: Salaries of Establishment,2,"Budget, 1910-11. :: £","143,200",143200.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,19,data,Telegraph,Auditor’s Department,2,"Budget, 1910-11. :: £","6,700",6700.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,20,data,Telegraph,Store Department,2,"Budget, 1910-11. :: £","25,600",25600.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,21,data,Telegraph,India Store Depôt—additions to building,2,"Budget, 1910-11. :: £","1,500",1500.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,22,data,Telegraph,"Stationery, Postage, Telegrams, and other Charges",2,"Budget, 1910-11. :: £","25,975",25975.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,24,data,"Army, and Marine, Effective","Home charges of British forces serving in India (deducting receipt of £100,000 from War Office on account of Aden)",2,"Budget, 1910-11. :: £","851,700",851700.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,25,data,"Army, and Marine, Effective","Troop Service and Transport (deducting receipt of £130,000 from War Office)",2,"Budget, 1910-11. :: £","171,300",171300.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,26,data,"Army, and Marine, Effective",Receipt on account of Indian Native Regiments lent for service in the Colonies,2,"Budget, 1910-11. :: £","- 126,000",-126000.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,27,data,"Army, and Marine, Effective",His Majesty’s ships in Indian Seas,2,"Budget, 1910-11. :: £","100,100",100100.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,28,data,"Army, and Marine, Effective",Other charges,2,"Budget, 1910-11. :: £","94,500",94500.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,29,data,"Army, and Marine, Effective",Stores: Civil and Public Works,2,"Budget, 1910-11. :: £","307,700",307700.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,30,data,"Army, and Marine, Effective",Telegraph,2,"Budget, 1910-11. :: £","118,600",118600.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,31,data,"Army, and Marine, Effective",Marine,2,"Budget, 1910-11. :: £","94,700",94700.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,32,data,"Army, and Marine, Effective",Army,2,"Budget, 1910-11. :: £","492,000",492000.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,33,data,"Army, and Marine, Effective",Military Works,2,"Budget, 1910-11. :: £","26,300",26300.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,34,data,"Army, and Marine, Effective",Special Defences (1902),2,"Budget, 1910-11. :: £",...,,GBP,True,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,35,data,"Army, and Marine, Effective",Miscellaneous Charges,2,"Budget, 1910-11. :: £","7,500",7500.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,36,data,"Army, and Marine, Effective",Furlough: Civil,2,"Budget, 1910-11. :: £","398,000",398000.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,37,data,"Army, and Marine, Effective",Army and Marine,2,"Budget, 1910-11. :: £","498,000",498000.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,38,data,"Army, and Marine, Effective",Telegraph and Public Works,2,"Budget, 1910-11. :: £","74,500",74500.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,39,data,"Army, and Marine, Effective",Non-Effective Charges (including India Office Pensions): Civil,2,"Budget, 1910-11. :: £","1,438,300",1438300.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,40,data,"Army, and Marine, Effective",Army and Marine,2,"Budget, 1910-11. :: £","3,057,300",3057300.0,GBP,False,True
+economic-transition-in-india-morison-1911,tbl-016,HOME CHARGES,246,234,41,total,,Total,2,"Budget, 1910-11. :: £","19,054,500",19054500.0,GBP,False,True

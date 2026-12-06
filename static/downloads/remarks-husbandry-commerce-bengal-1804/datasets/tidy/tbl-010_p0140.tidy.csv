@@ -1,0 +1,85 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,1,data,,"15,000 factory ms. at 6 Sa.Rs",2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,1,data,,"15,000 factory ms. at 6 Sa.Rs",3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,1,data,,"15,000 factory ms. at 6 Sa.Rs",4,Column 4,"90,000",90000.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,1,data,,"15,000 factory ms. at 6 Sa.Rs",5,Column 5,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,1,data,,"15,000 factory ms. at 6 Sa.Rs",6,Column 6,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,1,data,,"15,000 factory ms. at 6 Sa.Rs",7,Column 7,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,2,data,,"Export duties and fees,",2,Column 2,"2,362",2362.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,2,data,,"Export duties and fees,",3,Column 3,8,8.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,2,data,,"Export duties and fees,",4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,2,data,,"Export duties and fees,",5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,2,data,,"Export duties and fees,",6,Column 6,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,2,data,,"Export duties and fees,",7,Column 7,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,3,data,,"Packing, porterage and boat hire,",2,Column 2,"5,418",5418.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,3,data,,"Packing, porterage and boat hire,",3,Column 3,12,12.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,3,data,,"Packing, porterage and boat hire,",4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,3,data,,"Packing, porterage and boat hire,",5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,3,data,,"Packing, porterage and boat hire,",6,Column 6,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,3,data,,"Packing, porterage and boat hire,",7,Column 7,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,4,data,,"Commiſſion on 90,000 Sa. Rs. at 5 per centum,",2,Column 2,"4,500",4500.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,4,data,,"Commiſſion on 90,000 Sa. Rs. at 5 per centum,",3,Column 3,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,4,data,,"Commiſſion on 90,000 Sa. Rs. at 5 per centum,",4,Column 4,"12,281",12281.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,4,data,,"Commiſſion on 90,000 Sa. Rs. at 5 per centum,",5,Column 5,4,4.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,4,data,,"Commiſſion on 90,000 Sa. Rs. at 5 per centum,",6,Column 6,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,4,data,,"Commiſſion on 90,000 Sa. Rs. at 5 per centum,",7,Column 7,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,5,subtotal,,Row 5,2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,5,subtotal,,Row 5,3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,5,subtotal,,Row 5,4,Column 4,"1,02,281",102281.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,5,subtotal,,Row 5,5,Column 5,4,4.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,5,subtotal,,Row 5,6,Column 6,"11,864",11864.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,5,subtotal,,Row 5,7,Column 7,12,12.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,6,data,,"Freight, at 6l. per ton,",2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,6,data,,"Freight, at 6l. per ton,",3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,6,data,,"Freight, at 6l. per ton,",4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,6,data,,"Freight, at 6l. per ton,",5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,6,data,,"Freight, at 6l. per ton,",6,Column 6,"3,000",3000.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,6,data,,"Freight, at 6l. per ton,",7,Column 7,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,7,data,,"Inſurance on the outlay, at 10 per centum,",2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,7,data,,"Inſurance on the outlay, at 10 per centum,",3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,7,data,,"Inſurance on the outlay, at 10 per centum,",4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,7,data,,"Inſurance on the outlay, at 10 per centum,",5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,7,data,,"Inſurance on the outlay, at 10 per centum,",6,Column 6,"1,186",1186.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,7,data,,"Inſurance on the outlay, at 10 per centum,",7,Column 7,9,9.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,8,data,,"Intereſt on the ſame, at 5 per centum for a year,",2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,8,data,,"Intereſt on the ſame, at 5 per centum for a year,",3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,8,data,,"Intereſt on the ſame, at 5 per centum for a year,",4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,8,data,,"Intereſt on the ſame, at 5 per centum for a year,",5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,8,data,,"Intereſt on the ſame, at 5 per centum for a year,",6,Column 6,652,652.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,8,data,,"Intereſt on the ſame, at 5 per centum for a year,",7,Column 7,10,10.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,9,subtotal,,Row 9,2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,9,subtotal,,Row 9,3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,9,subtotal,,Row 9,4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,9,subtotal,,Row 9,5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,9,subtotal,,Row 9,6,Column 6,"16,703",16703.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,9,subtotal,,Row 9,7,Column 7,11,11.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,10,data,,"Duty on 475 tons at 15s. as is paid on Weſt Indian ſugar,",2,Column 2,"7,125",7125.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,10,data,,"Duty on 475 tons at 15s. as is paid on Weſt Indian ſugar,",3,Column 3,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,10,data,,"Duty on 475 tons at 15s. as is paid on Weſt Indian ſugar,",4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,10,data,,"Duty on 475 tons at 15s. as is paid on Weſt Indian ſugar,",5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,10,data,,"Duty on 475 tons at 15s. as is paid on Weſt Indian ſugar,",6,Column 6,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,10,data,,"Duty on 475 tons at 15s. as is paid on Weſt Indian ſugar,",7,Column 7,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,11,data,,"Charges of merchandiſe, &c. as reckoned by the India Company, at 3 per centum on the value.",2,Column 2,997,997.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,11,data,,"Charges of merchandiſe, &c. as reckoned by the India Company, at 3 per centum on the value.",3,Column 3,10,10.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,11,data,,"Charges of merchandiſe, &c. as reckoned by the India Company, at 3 per centum on the value.",4,Column 4,"8,122",8122.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,11,data,,"Charges of merchandiſe, &c. as reckoned by the India Company, at 3 per centum on the value.",5,Column 5,10,10.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,11,data,,"Charges of merchandiſe, &c. as reckoned by the India Company, at 3 per centum on the value.",6,Column 6,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,11,data,,"Charges of merchandiſe, &c. as reckoned by the India Company, at 3 per centum on the value.",7,Column 7,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,12,total,,Row 12,2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,12,total,,Row 12,3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,12,total,,Row 12,4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,12,total,,Row 12,5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,12,total,,Row 12,6,Column 6,"24,826",24826.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,140,128,12,total,,Row 12,7,Column 7,1,1.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,141,128,13,data,,"Deduct from the quantity originally ſhipped 5 per centum for waſtage and uncovered riſks, the remaining 475 tons will produce, at 70 ſhillings the cwt",2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,141,128,13,data,,"Deduct from the quantity originally ſhipped 5 per centum for waſtage and uncovered riſks, the remaining 475 tons will produce, at 70 ſhillings the cwt",3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,141,128,13,data,,"Deduct from the quantity originally ſhipped 5 per centum for waſtage and uncovered riſks, the remaining 475 tons will produce, at 70 ſhillings the cwt",4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,141,128,13,data,,"Deduct from the quantity originally ſhipped 5 per centum for waſtage and uncovered riſks, the remaining 475 tons will produce, at 70 ſhillings the cwt",5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,141,128,13,data,,"Deduct from the quantity originally ſhipped 5 per centum for waſtage and uncovered riſks, the remaining 475 tons will produce, at 70 ſhillings the cwt",6,Column 6,"33,250",33250.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,141,128,13,data,,"Deduct from the quantity originally ſhipped 5 per centum for waſtage and uncovered riſks, the remaining 475 tons will produce, at 70 ſhillings the cwt",7,Column 7,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,141,128,14,total,,"Profit,",2,Column 2,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,141,128,14,total,,"Profit,",3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,141,128,14,total,,"Profit,",4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,141,128,14,total,,"Profit,",5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,141,128,14,total,,"Profit,",6,Column 6,"8,423",8423.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-010,Table 10,141,128,14,total,,"Profit,",7,Column 7,19,19.0,,False,False

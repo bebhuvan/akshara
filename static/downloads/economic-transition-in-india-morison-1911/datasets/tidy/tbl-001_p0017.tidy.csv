@@ -1,0 +1,126 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,1,data,,I.—Administration by State or by local bodies,2,Total Supported.,"3,814,495",3814495.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,1,data,,I.—Administration by State or by local bodies,3,Actual Workers. :: Total. :: Males.,"1,307,999",1307999.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,1,data,,I.—Administration by State or by local bodies,4,Actual Workers. :: Total. :: Females.,"70,973",70973.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,1,data,,I.—Administration by State or by local bodies,5,Dependants. :: Both Sexes.,"2,435,523",2435523.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,1,data,,I.—Administration by State or by local bodies,6,Percentage of Supported to total Population.,1·30,1.3,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,2,data,,"II.—Defence, military and naval",2,Total Supported.,"396,055",396055.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,2,data,,"II.—Defence, military and naval",3,Actual Workers. :: Total. :: Males.,"238,193",238193.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,2,data,,"II.—Defence, military and naval",4,Actual Workers. :: Total. :: Females.,455,455.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,2,data,,"II.—Defence, military and naval",5,Dependants. :: Both Sexes.,"157,407",157407.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,2,data,,"II.—Defence, military and naval",6,Percentage of Supported to total Population.,0·13,0.13,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,3,data,,"III.—Service of Foreign States, civil and military",2,Total Supported.,"1,397,635",1397635.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,3,data,,"III.—Service of Foreign States, civil and military",3,Actual Workers. :: Total. :: Males.,"558,852",558852.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,3,data,,"III.—Service of Foreign States, civil and military",4,Actual Workers. :: Total. :: Females.,"30,962",30962.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,3,data,,"III.—Service of Foreign States, civil and military",5,Dependants. :: Both Sexes.,"807,821",807821.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,3,data,,"III.—Service of Foreign States, civil and military",6,Percentage of Supported to total Population.,0·48,0.48,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,4,data,,IV.—Provision and care of animals,2,Total Supported.,"3,976,631",3976631.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,4,data,,IV.—Provision and care of animals,3,Actual Workers. :: Total. :: Males.,"2,199,278",2199278.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,4,data,,IV.—Provision and care of animals,4,Actual Workers. :: Total. :: Females.,"346,579",346579.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,4,data,,IV.—Provision and care of animals,5,Dependants. :: Both Sexes.,"1,430,774",1430774.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,4,data,,IV.—Provision and care of animals,6,Percentage of Supported to total Population.,1·35,1.35,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,5,data,,V.—Agriculture,2,Total Supported.,"191,691,731",191691731.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,5,data,,V.—Agriculture,3,Actual Workers. :: Total. :: Males.,"60,827,087",60827087.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,5,data,,V.—Agriculture,4,Actual Workers. :: Total. :: Females.,"27,520,631",27520631.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,5,data,,V.—Agriculture,5,Dependants. :: Both Sexes.,"103,344,013",103344013.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,5,data,,V.—Agriculture,6,Percentage of Supported to total Population.,65·16,65.16,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,6,data,,"VI.—Personal, household, and sanitary services",2,Total Supported.,"10,717,500",10717500.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,6,data,,"VI.—Personal, household, and sanitary services",3,Actual Workers. :: Total. :: Males.,"3,760,267",3760267.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,6,data,,"VI.—Personal, household, and sanitary services",4,Actual Workers. :: Total. :: Females.,"1,805,703",1805703.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,6,data,,"VI.—Personal, household, and sanitary services",5,Dependants. :: Both Sexes.,"5,151,530",5151530.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,6,data,,"VI.—Personal, household, and sanitary services",6,Percentage of Supported to total Population.,3·64,3.64,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,7,data,,"VII.—Provision of food, drink, and stimulants",2,Total Supported.,"16,758,726",16758726.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,7,data,,"VII.—Provision of food, drink, and stimulants",3,Actual Workers. :: Total. :: Males.,"4,796,381",4796381.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,7,data,,"VII.—Provision of food, drink, and stimulants",4,Actual Workers. :: Total. :: Females.,"3,330,834",3330834.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,7,data,,"VII.—Provision of food, drink, and stimulants",5,Dependants. :: Both Sexes.,"8,631,511",8631511.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,7,data,,"VII.—Provision of food, drink, and stimulants",6,Percentage of Supported to total Population.,5·70,5.7,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,8,data,,"VIII.—Provision of light, firing, and forage",2,Total Supported.,"1,461,286",1461286.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,8,data,,"VIII.—Provision of light, firing, and forage",3,Actual Workers. :: Total. :: Males.,"406,004",406004.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,8,data,,"VIII.—Provision of light, firing, and forage",4,Actual Workers. :: Total. :: Females.,"468,988",468988.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,8,data,,"VIII.—Provision of light, firing, and forage",5,Dependants. :: Both Sexes.,"586,294",586294.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,8,data,,"VIII.—Provision of light, firing, and forage",6,Percentage of Supported to total Population.,0·50,0.5,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,9,data,,IX.—Construction of buildings,2,Total Supported.,"1,579,760",1579760.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,9,data,,IX.—Construction of buildings,3,Actual Workers. :: Total. :: Males.,"551,482",551482.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,9,data,,IX.—Construction of buildings,4,Actual Workers. :: Total. :: Females.,"121,653",121653.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,9,data,,IX.—Construction of buildings,5,Dependants. :: Both Sexes.,"906,625",906625.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,9,data,,IX.—Construction of buildings,6,Percentage of Supported to total Population.,0·54,0.54,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,10,data,,X.—Construction of vehicles and vessels,2,Total Supported.,"132,160",132160.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,10,data,,X.—Construction of vehicles and vessels,3,Actual Workers. :: Total. :: Males.,"47,205",47205.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,10,data,,X.—Construction of vehicles and vessels,4,Actual Workers. :: Total. :: Females.,"2,145",2145.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,10,data,,X.—Construction of vehicles and vessels,5,Dependants. :: Both Sexes.,"82,810",82810.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,10,data,,X.—Construction of vehicles and vessels,6,Percentage of Supported to total Population.,0·04,0.04,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,11,data,,"XI.—Provision of supplementary requirements (tools, jewellery, etc.)",2,Total Supported.,"1,231,671",1231671.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,11,data,,"XI.—Provision of supplementary requirements (tools, jewellery, etc.)",3,Actual Workers. :: Total. :: Males.,"417,208",417208.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,11,data,,"XI.—Provision of supplementary requirements (tools, jewellery, etc.)",4,Actual Workers. :: Total. :: Females.,"123,807",123807.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,11,data,,"XI.—Provision of supplementary requirements (tools, jewellery, etc.)",5,Dependants. :: Both Sexes.,"690,656",690656.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,11,data,,"XI.—Provision of supplementary requirements (tools, jewellery, etc.)",6,Percentage of Supported to total Population.,0·42,0.42,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,12,data,,XII.—Provision of textile fabrics and dress,2,Total Supported.,"11,214,158",11214158.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,12,data,,XII.—Provision of textile fabrics and dress,3,Actual Workers. :: Total. :: Males.,"3,507,767",3507767.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,12,data,,XII.—Provision of textile fabrics and dress,4,Actual Workers. :: Total. :: Females.,"2,210,543",2210543.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,12,data,,XII.—Provision of textile fabrics and dress,5,Dependants. :: Both Sexes.,"5,495,848",5495848.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,12,data,,XII.—Provision of textile fabrics and dress,6,Percentage of Supported to total Population.,3·80,3.8,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,13,data,,XIII.—Provision of metals and precious stones,2,Total Supported.,"3,710,804",3710804.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,13,data,,XIII.—Provision of metals and precious stones,3,Actual Workers. :: Total. :: Males.,"1,281,163",1281163.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,13,data,,XIII.—Provision of metals and precious stones,4,Actual Workers. :: Total. :: Females.,"112,727",112727.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,13,data,,XIII.—Provision of metals and precious stones,5,Dependants. :: Both Sexes.,"2,316,914",2316914.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,13,data,,XIII.—Provision of metals and precious stones,6,Percentage of Supported to total Population.,1·26,1.26,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,14,data,,"XIV.—Provision of glass, earthen and stone ware",2,Total Supported.,"2,143,167",2143167.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,14,data,,"XIV.—Provision of glass, earthen and stone ware",3,Actual Workers. :: Total. :: Males.,"705,744",705744.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,14,data,,"XIV.—Provision of glass, earthen and stone ware",4,Actual Workers. :: Total. :: Females.,"337,688",337688.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,14,data,,"XIV.—Provision of glass, earthen and stone ware",5,Dependants. :: Both Sexes.,"1,099,735",1099735.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,14,data,,"XIV.—Provision of glass, earthen and stone ware",6,Percentage of Supported to total Population.,0·73,0.73,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,15,data,,"XV.—Provision of wood, cane, leaves, etc",2,Total Supported.,"3,790,492",3790492.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,15,data,,"XV.—Provision of wood, cane, leaves, etc",3,Actual Workers. :: Total. :: Males.,"1,288,655",1288655.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,15,data,,"XV.—Provision of wood, cane, leaves, etc",4,Actual Workers. :: Total. :: Females.,"433,363",433363.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,15,data,,"XV.—Provision of wood, cane, leaves, etc",5,Dependants. :: Both Sexes.,"2,068,474",2068474.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,15,data,,"XV.—Provision of wood, cane, leaves, etc",6,Percentage of Supported to total Population.,1·30,1.3,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,16,data,,"XVI.—Provision of drugs, dyes, gums, etc",2,Total Supported.,"455,763",455763.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,16,data,,"XVI.—Provision of drugs, dyes, gums, etc",3,Actual Workers. :: Total. :: Males.,"151,832",151832.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,16,data,,"XVI.—Provision of drugs, dyes, gums, etc",4,Actual Workers. :: Total. :: Females.,"64,103",64103.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,16,data,,"XVI.—Provision of drugs, dyes, gums, etc",5,Dependants. :: Both Sexes.,"239,828",239828.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,16,data,,"XVI.—Provision of drugs, dyes, gums, etc",6,Percentage of Supported to total Population.,0·16,0.16,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,17,data,,"XVII.—Provision of leather, hides and horns",2,Total Supported.,"3,241,935",3241935.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,17,data,,"XVII.—Provision of leather, hides and horns",3,Actual Workers. :: Total. :: Males.,"1,149,243",1149243.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,17,data,,"XVII.—Provision of leather, hides and horns",4,Actual Workers. :: Total. :: Females.,"251,956",251956.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,17,data,,"XVII.—Provision of leather, hides and horns",5,Dependants. :: Both Sexes.,"1,840,736",1840736.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,17,data,,"XVII.—Provision of leather, hides and horns",6,Percentage of Supported to total Population.,1·10,1.1,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,18,data,,XVIII.—Commerce,2,Total Supported.,"4,197,771",4197771.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,18,data,,XVIII.—Commerce,3,Actual Workers. :: Total. :: Males.,"1,380,654",1380654.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,18,data,,XVIII.—Commerce,4,Actual Workers. :: Total. :: Females.,"222,998",222998.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,18,data,,XVIII.—Commerce,5,Dependants. :: Both Sexes.,"2,594,119",2594119.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,18,data,,XVIII.—Commerce,6,Percentage of Supported to total Population.,1·42,1.42,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,19,data,,XIX.—Transport and storage,2,Total Supported.,"3,528,269",3528269.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,19,data,,XIX.—Transport and storage,3,Actual Workers. :: Total. :: Males.,"1,484,481",1484481.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,19,data,,XIX.—Transport and storage,4,Actual Workers. :: Total. :: Females.,"76,805",76805.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,19,data,,XIX.—Transport and storage,5,Dependants. :: Both Sexes.,"1,966,983",1966983.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,19,data,,XIX.—Transport and storage,6,Percentage of Supported to total Population.,1·20,1.2,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,20,data,,XX.—Learned and artistic professions,2,Total Supported.,"4,928,092",4928092.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,20,data,,XX.—Learned and artistic professions,3,Actual Workers. :: Total. :: Males.,"1,694,513",1694513.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,20,data,,XX.—Learned and artistic professions,4,Actual Workers. :: Total. :: Females.,"326,691",326691.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,20,data,,XX.—Learned and artistic professions,5,Dependants. :: Both Sexes.,"2,906,888",2906888.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,20,data,,XX.—Learned and artistic professions,6,Percentage of Supported to total Population.,1·68,1.68,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,21,data,,XXI.—Sport,2,Total Supported.,"128,043",128043.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,21,data,,XXI.—Sport,3,Actual Workers. :: Total. :: Males.,"49,943",49943.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,21,data,,XXI.—Sport,4,Actual Workers. :: Total. :: Females.,"9,711",9711.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,21,data,,XXI.—Sport,5,Dependants. :: Both Sexes.,"68,389",68389.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,21,data,,XXI.—Sport,6,Percentage of Supported to total Population.,0·04,0.04,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,22,data,,XXII.—Earthwork and general labour (not agricultural),2,Total Supported.,"17,953,261",17953261.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,22,data,,XXII.—Earthwork and general labour (not agricultural),3,Actual Workers. :: Total. :: Males.,"5,803,321",5803321.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,22,data,,XXII.—Earthwork and general labour (not agricultural),4,Actual Workers. :: Total. :: Females.,"4,043,577",4043577.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,22,data,,XXII.—Earthwork and general labour (not agricultural),5,Dependants. :: Both Sexes.,"8,106,363",8106363.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,22,data,,XXII.—Earthwork and general labour (not agricultural),6,Percentage of Supported to total Population.,6·10,6.1,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,23,data,,XXIII.—Indefinite and disreputable occupations,2,Total Supported.,"737,033",737033.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,23,data,,XXIII.—Indefinite and disreputable occupations,3,Actual Workers. :: Total. :: Males.,"211,740",211740.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,23,data,,XXIII.—Indefinite and disreputable occupations,4,Actual Workers. :: Total. :: Females.,"204,051",204051.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,23,data,,XXIII.—Indefinite and disreputable occupations,5,Dependants. :: Both Sexes.,"321,242",321242.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,23,data,,XXIII.—Indefinite and disreputable occupations,6,Percentage of Supported to total Population.,0·25,0.25,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,24,data,,"XXIV.—Independent of work (property, etc.)",2,Total Supported.,"5,001,608",5001608.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,24,data,,"XXIV.—Independent of work (property, etc.)",3,Actual Workers. :: Total. :: Males.,"1,890,268",1890268.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,24,data,,"XXIV.—Independent of work (property, etc.)",4,Actual Workers. :: Total. :: Females.,"929,959",929959.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,24,data,,"XXIV.—Independent of work (property, etc.)",5,Dependants. :: Both Sexes.,"2,181,381",2181381.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,24,data,,"XXIV.—Independent of work (property, etc.)",6,Percentage of Supported to total Population.,1·70,1.7,%,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,25,total,,Total,2,Total Supported.,"294,188,046",294188046.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,25,total,,Total,3,Actual Workers. :: Total. :: Males.,"95,709,280",95709280.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,25,total,,Total,4,Actual Workers. :: Total. :: Females.,"43,046,902",43046902.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,25,total,,Total,5,Dependants. :: Both Sexes.,"155,431,864",155431864.0,,False,True
+economic-transition-in-india-morison-1911,tbl-001,INDIA.,17,5,25,total,,Total,6,Percentage of Supported to total Population.,100·00,100.0,%,False,True

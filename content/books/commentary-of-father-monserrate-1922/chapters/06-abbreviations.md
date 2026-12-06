@@ -1,0 +1,23 @@
+---
+title: "Abbreviations"
+chapter_number: "FRONTMATTER"
+section_kind: "frontmatter"
+weight: 6
+start_page: 34
+end_page: 35
+printed_start_folio: "xx"
+printed_end_folio: "xxi"
+reading_time: 1
+footnotes_count: 0
+tables_count: 1
+book_id: "commentary-of-father-monserrate-1922"
+archive_id: "commentaryoffath00monsuoft"
+edition_tier: "machine_checked"
+edition_generation: "v6"
+proofing_base_url: "https://proof.akshara.ink"
+proofing_url: "https://proof.akshara.ink/#desk/commentary-of-father-monserrate-1922/34"
+prev: "/books/commentary-of-father-monserrate-1922/chapters/05-author-s-introduction/"
+next: "/books/commentary-of-father-monserrate-1922/chapters/07-text-of-commentary/"
+---
+
+<div class="page-rail-marker" id="page-34"><button type="button" class="folio-trigger" data-page="34" data-folio="xx" data-scan="https://archive.org/download/commentaryoffath00monsuoft/page/n33_w1400.jpg" aria-label="Inspect scan for page xx">[p. xx]</button></div><div class="ledger-table-block" id="tbl-001"><div class="table-toolbar"><span class="table-id-badge">TBL-001 · FOLIO 34</span><span class="table-csv-links"><a href="/downloads/commentary-of-father-monserrate-1922/datasets/tables/tbl-001_p0034.csv" download>Diplomatic CSV</a> · <a href="/downloads/commentary-of-father-monserrate-1922/datasets/tidy/tbl-001_p0034.tidy.csv" download>Tidy CSV</a></span></div><div class="ledger-table-wrap" role="region" aria-label="Statistical table" tabindex="0"><table class="ledger-table"><caption><span class="sca">ABBREVIATIONS</span>.</caption><tbody><tr class="row-data"><td>A. G.</td><td><em>The Ancient Geography of India</em> by Major-General Alexander Cunningham.</td></tr><tr class="row-data"><td>Ain.</td><td><em>Ain-i-Akbari</em> of Abul Fazl translated by Blochmann (Vol. I) and Jarret (Vol. II and III).</td></tr><tr class="row-data"><td>Al-Badaoni.</td><td><em>Muntakhab-ut-Tawarikh</em> by Abdul Qader Al-Badaoni, commonly known as <em>Badaoni</em> or <em>Al-Badaoni</em>. The first two volumes have been translated by Lowe and Ranking. The second volume contains an account of Akbar.</td></tr><tr class="row-data"><td>A. N.</td><td><em>Akbar-Nama</em> by Abul Fazl, translated by H. Beveridge. So far as published.</td></tr><tr class="row-data"><td>A. R.</td><td><em>Archæological Reports</em>.</td></tr><tr class="row-data"><td>Badaoni.</td><td>Same as <em>Al-Badaoni</em>.</td></tr><tr class="row-data"><td>B. G.</td><td><em>Bombay Gazetteer</em>.</td></tr><tr class="row-data"><td>Blochmann.</td><td><em>Ain-i-Akbari</em> Vol. I, translated by Henry Blochmann.</td></tr><tr class="row-data"><td>Campos.</td><td><em>A History of the Portuguese in Bengal</em> by Campos, Vols. 2.</td></tr><tr class="row-data"><td>Danvers.</td><td><em>The Portuguese in India</em> by F. C. Danvers. Vols. 2.</td></tr><tr class="row-data"><td>D. R. E.</td><td>A misprint for E. R. E. which stand for <em>Encyclopaedia of Religion and Ethics</em> edited by James Hastings.</td></tr><tr class="row-data"><td>E. D.</td><td><em>The History of India as told by its own Historians</em>, edited by Sir H. M. Elliot and Prof. J. Dowson, Vols. 8.</td></tr><tr class="row-data"><td>Elphinstone.</td><td><em>A History of India</em> by the Honourable Mountstuart Elphinstone, with notes and additions by E. B. Cowell.</td></tr><tr class="row-data"><td>I. G.</td><td><em>Imperial Gazetteer</em>.</td></tr><tr class="row-data"><td>Irvine.</td><td><em>Moghul Army and its organisation</em> by W. Irvine.</td></tr><tr class="row-data"><td><button type="button" class="folio-trigger folio-turn" id="page-35" data-page="35" data-folio="xxi" data-scan="https://archive.org/download/commentaryoffath00monsuoft/page/n34_w1400.jpg" aria-label="Inspect original scan for page xxi">[p. xxi]</button> Jarret.</td><td>Vols. II and III of Abul Fazl's <em>Ain-i-Akbari</em> translated by Jarret.</td></tr><tr class="row-data"><td>J A. S. B.</td><td><em>Journal of the Asiatic Society of Bengal.</em></td></tr><tr class="row-data"><td>J. B. B. R. A. S.</td><td><em>Journal of the Bombay Branch of the Royal Asiatic Society.</em></td></tr><tr class="row-data"><td>Ptolemy.</td><td><em>Ancient India as described by Ptolemy</em> by J. W. McCrindle.</td></tr><tr class="row-data"><td>Smith.</td><td><em>Akbar the Great Moghul</em> by V. A. Smith.</td></tr><tr class="row-data"><td>Strabo.</td><td><em>The Geography of Strabo</em> translated by H. C. Hamilton and W. Falconer. Vols. 3.</td></tr><tr class="row-data"><td>Von Noer.</td><td><em>Emperor Akbar</em> by Frederick Von Noer translated by Annette Beveridge. Vols. 2. In some places in the notes this author's name is misprinted Von Neor.</td></tr></tbody></table></div></div>

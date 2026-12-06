@@ -31,6 +31,7 @@ AUTHOR_SLUG_ALIASES: dict[str, str] = {
     "f-max-m-ller": "f-max-muller",
     "friedrich-max-muller": "f-max-muller",
     "john-nicol-farquhar": "j-n-farquhar",
+    "l-l-beh-ri-day": "lal-behari-day",
 }
 
 LEGACY_PROOFING_APP_URL = "https://akshara-proofing.r-bhuvanesh2007.workers.dev"

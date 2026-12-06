@@ -1,0 +1,7 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+remarks-husbandry-commerce-bengal-1804,tbl-002,"Perganas in Sircar Tajpúr, meaſured in 1788.",30,18,1,data,,"Waſte but reclaimable,",2,Column 2,"161,225",161225.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-002,"Perganas in Sircar Tajpúr, meaſured in 1788.",30,18,2,data,,"Barren,",2,Column 2,"123,747",123747.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-002,"Perganas in Sircar Tajpúr, meaſured in 1788.",30,18,3,data,,"Ponds and roads, &c",2,Column 2,"24,122",24122.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-002,"Perganas in Sircar Tajpúr, meaſured in 1788.",30,18,4,data,,"Free lands,",2,Column 2,"143,042",143042.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-002,"Perganas in Sircar Tajpúr, meaſured in 1788.",30,18,5,data,,"Cultivated,",2,Column 2,"301,131",301131.0,,False,True
+remarks-husbandry-commerce-bengal-1804,tbl-002,"Perganas in Sircar Tajpúr, meaſured in 1788.",30,18,6,total,,"Total Bíghas,",2,Column 2,"753,267",753267.0,,False,True

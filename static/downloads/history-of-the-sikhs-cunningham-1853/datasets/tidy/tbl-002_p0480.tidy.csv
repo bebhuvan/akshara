@@ -1,0 +1,13 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+history-of-the-sikhs-cunningham-1853,tbl-002,Table 2,480,422,1,data,,"Pushmeena,",2,Column 2,per maund,,maunds,False,False
+history-of-the-sikhs-cunningham-1853,tbl-002,Table 2,480,422,1,data,,"Pushmeena,",3,Column 3,10 rupees.,,Rs,False,False
+history-of-the-sikhs-cunningham-1853,tbl-002,Table 2,480,422,2,data,,Opium,2,Column 2,—,,,True,False
+history-of-the-sikhs-cunningham-1853,tbl-002,Table 2,480,422,2,data,,Opium,3,Column 3,7½ rupees.,,Rs,False,False
+history-of-the-sikhs-cunningham-1853,tbl-002,Table 2,480,422,3,data,,Indigo,2,Column 2,—,,,True,False
+history-of-the-sikhs-cunningham-1853,tbl-002,Table 2,480,422,3,data,,Indigo,3,Column 3,2½ rupees.,,Rs,False,False
+history-of-the-sikhs-cunningham-1853,tbl-002,Table 2,480,422,4,data,,Dried fruits,2,Column 2,—,,,True,False
+history-of-the-sikhs-cunningham-1853,tbl-002,Table 2,480,422,4,data,,Dried fruits,3,Column 3,1 rupee.,,Rs,False,False
+history-of-the-sikhs-cunningham-1853,tbl-002,Table 2,480,422,5,data,,"Superior silks, muslins, broad cloth, &c",2,Column 2,,,,True,False
+history-of-the-sikhs-cunningham-1853,tbl-002,Table 2,480,422,5,data,,"Superior silks, muslins, broad cloth, &c",3,Column 3,6 annas.,,,False,False
+history-of-the-sikhs-cunningham-1853,tbl-002,Table 2,480,422,6,data,,"Inferior silks, cottons, chintzes",2,Column 2,,,,True,False
+history-of-the-sikhs-cunningham-1853,tbl-002,Table 2,480,422,6,data,,"Inferior silks, cottons, chintzes",3,Column 3,4 annas.,,,False,False

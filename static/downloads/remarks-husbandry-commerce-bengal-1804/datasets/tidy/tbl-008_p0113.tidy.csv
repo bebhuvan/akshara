@@ -1,0 +1,71 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,1,data,,"Seven mans, equal to four mans and fifteen ſers of clean rice, at 12 anas, Rs",2,Column 2,3,3.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,1,data,,"Seven mans, equal to four mans and fifteen ſers of clean rice, at 12 anas, Rs",3,Column 3,4½,4.5,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,1,data,,"Seven mans, equal to four mans and fifteen ſers of clean rice, at 12 anas, Rs",4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,1,data,,"Seven mans, equal to four mans and fifteen ſers of clean rice, at 12 anas, Rs",5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,1,data,,"Seven mans, equal to four mans and fifteen ſers of clean rice, at 12 anas, Rs",6,Column 6,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,2,data,,"Three and a half mans at 10 anas,",2,Column 2,2,2.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,2,data,,"Three and a half mans at 10 anas,",3,Column 3,3,3.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,2,data,,"Three and a half mans at 10 anas,",4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,2,data,,"Three and a half mans at 10 anas,",5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,2,data,,"Three and a half mans at 10 anas,",6,Column 6,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,3,subtotal,,Row 3,2,Column 2,5,5.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,3,subtotal,,Row 3,3,Column 3,7½,7.5,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,3,subtotal,,Row 3,4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,3,subtotal,,Row 3,5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,3,subtotal,,Row 3,6,Column 6,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,4,data,,"Seed repaid, a twelfth; and expenſe of reaping &c. a ſixth,",2,Column 2,1,1.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,4,data,,"Seed repaid, a twelfth; and expenſe of reaping &c. a ſixth,",3,Column 3,6,6.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,4,data,,"Seed repaid, a twelfth; and expenſe of reaping &c. a ſixth,",4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,4,data,,"Seed repaid, a twelfth; and expenſe of reaping &c. a ſixth,",5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,4,data,,"Seed repaid, a twelfth; and expenſe of reaping &c. a ſixth,",6,Column 6,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,5,data,,"Labour of ſowing, weeding, &c. equal to two weedings, or forty day-labourers, at two and a half ſers—2ms. 20 ſrs. at 8 ans",2,Column 2,1,1.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,5,data,,"Labour of ſowing, weeding, &c. equal to two weedings, or forty day-labourers, at two and a half ſers—2ms. 20 ſrs. at 8 ans",3,Column 3,4,4.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,5,data,,"Labour of ſowing, weeding, &c. equal to two weedings, or forty day-labourers, at two and a half ſers—2ms. 20 ſrs. at 8 ans",4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,5,data,,"Labour of ſowing, weeding, &c. equal to two weedings, or forty day-labourers, at two and a half ſers—2ms. 20 ſrs. at 8 ans",5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,5,data,,"Labour of ſowing, weeding, &c. equal to two weedings, or forty day-labourers, at two and a half ſers—2ms. 20 ſrs. at 8 ans",6,Column 6,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,6,data,,"Labour of cattle for the plough, &c",2,Column 2,1,1.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,6,data,,"Labour of cattle for the plough, &c",3,Column 3,8,8.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,6,data,,"Labour of cattle for the plough, &c",4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,6,data,,"Labour of cattle for the plough, &c",5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,6,data,,"Labour of cattle for the plough, &c",6,Column 6,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,7,data,,"Rent, a fourth of the groſs produce, including all payments to the landholder or his officers,",2,Column 2,1,1.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,7,data,,"Rent, a fourth of the groſs produce, including all payments to the landholder or his officers,",3,Column 3,6,6.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,7,data,,"Rent, a fourth of the groſs produce, including all payments to the landholder or his officers,",4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,7,data,,"Rent, a fourth of the groſs produce, including all payments to the landholder or his officers,",5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,7,data,,"Rent, a fourth of the groſs produce, including all payments to the landholder or his officers,",6,Column 6,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,8,total,,Row 8,2,Column 2,5,5.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,8,total,,Row 8,3,Column 3,8,8.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,8,total,,Row 8,4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,8,total,,Row 8,5,Column 5,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,8,total,,Row 8,6,Column 6,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,9,header,,Row 9,2,Column 2,"Produce of a big-ha of 3600 Ilahi Guz, in mans aud ſers of 30 dams.",,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,9,header,,Row 9,3,Column 3,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,9,header,,Row 9,4,Column 4,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,9,header,,Row 9,5,Column 5,"The ſame produce reduced to the bigha of 1600 ſquare yards, in mans of 80 Sa. Wt. to the ſer.",,bighas,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,9,header,,Row 9,6,Column 6,,,,True,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,10,data,,"Clean rice, average of three ſorts,",2,Column 2,16,16.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,10,data,,"Clean rice, average of three ſorts,",3,Column 3,33,33.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,10,data,,"Clean rice, average of three ſorts,",4,Column 4,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,10,data,,"Clean rice, average of three ſorts,",5,Column 5,4,4.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,10,data,,"Clean rice, average of three ſorts,",6,Column 6,35,35.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,11,data,,"Wheat and barley,",2,Column 2,12,12.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,11,data,,"Wheat and barley,",3,Column 3,38,38.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,11,data,,"Wheat and barley,",4,Column 4,8,8.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,11,data,,"Wheat and barley,",5,Column 5,3,3.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,11,data,,"Wheat and barley,",6,Column 6,30,30.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,12,data,,"Peaſe, chiches, vetches, and other pulſe, average of eight kinds,",2,Column 2,7,7.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,12,data,,"Peaſe, chiches, vetches, and other pulſe, average of eight kinds,",3,Column 3,8,8.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,12,data,,"Peaſe, chiches, vetches, and other pulſe, average of eight kinds,",4,Column 4,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,12,data,,"Peaſe, chiches, vetches, and other pulſe, average of eight kinds,",5,Column 5,2,2.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,12,data,,"Peaſe, chiches, vetches, and other pulſe, average of eight kinds,",6,Column 6,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,13,data,,"Millet, average of two kinds,",2,Column 2,9,9.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,13,data,,"Millet, average of two kinds,",3,Column 3,27,27.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,13,data,,"Millet, average of two kinds,",4,Column 4,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,13,data,,"Millet, average of two kinds,",5,Column 5,2,2.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,13,data,,"Millet, average of two kinds,",6,Column 6,35,35.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,14,data,,"Seeds yielding oil, average of three kinds,",2,Column 2,6,6.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,14,data,,"Seeds yielding oil, average of three kinds,",3,Column 3,16,16.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,14,data,,"Seeds yielding oil, average of three kinds,",4,Column 4,0,0.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,14,data,,"Seeds yielding oil, average of three kinds,",5,Column 5,1,1.0,,False,False
+remarks-husbandry-commerce-bengal-1804,tbl-008,Table 8,113,101,14,data,,"Seeds yielding oil, average of three kinds,",6,Column 6,35,35.0,,False,False

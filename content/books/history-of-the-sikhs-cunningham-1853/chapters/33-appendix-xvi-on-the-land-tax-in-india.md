@@ -1,0 +1,23 @@
+---
+title: "Appendix XVI: On the Land-Tax in India"
+chapter_number: "APP. XVI"
+section_kind: "appendix"
+weight: 33
+start_page: 421
+end_page: 422
+printed_start_folio: "365"
+printed_end_folio: "366"
+reading_time: 2
+footnotes_count: 0
+tables_count: 0
+book_id: "history-of-the-sikhs-cunningham-1853"
+archive_id: "historyofsikhsfr00cunn_1"
+edition_tier: "machine_checked"
+edition_generation: "v6"
+proofing_base_url: "https://proof.akshara.ink"
+proofing_url: "https://proof.akshara.ink/#desk/history-of-the-sikhs-cunningham-1853/421"
+prev: "/books/history-of-the-sikhs-cunningham-1853/chapters/32-appendix-xv-on-the-use-of-arabic-and-sanscrit-for-the-purpose/"
+next: "/books/history-of-the-sikhs-cunningham-1853/chapters/34-appendix-xvii-the-adee-grunt-h-or-first-book-or-the-book-of-n/"
+---
+
+<span id="page-421" class="sec-page-anchor" aria-hidden="true"></span><h2 class="sec-h1">APPENDIX XVI.</h2><h3 class="sec-h2"><span class="sc">On the Land-Tax in India.</span></h3><div class="prose-unit"><p class="prose-p prose-opening"><span class="sc">The</span> proportions of the land-tax to the general revenues of British India are nearly as follows:—</p></div><div class="prose-unit"><p class="prose-p">Bengal, ⅖; Bombay, ⅔; Madras, ¾; Agra, ⅘. Average = ⅗ of the whole.</p></div><div class="prose-unit"><p class="prose-p">In some European states the proportions are nearly as below:—</p></div><div class="prose-unit"><p class="prose-p">England, <sup>1</sup>/<sub>24</sub>; France, ¼; Spain, <sup>1</sup>/<sub>17</sub> (perhaps some error); Belgium, <sup>2</sup>/<sub>11</sub>; Prussia, <sup>2</sup>/<sub>11</sub>; Naples, ¼; Austria, ½.</p></div><div class="prose-unit"><p class="prose-p">In the United States of America the revenue is almost wholly derived from customs.</p></div><div class="prose-unit"><p class="prose-p">It is now idle to revert to the theory of the ancient laws of the Hindoos, or of the more recent institutes of the Mahometans, although much clearness of view has resulted from <button type="button" class="folio-trigger folio-turn" id="page-422" data-page="422" data-folio="366" data-scan="https://archive.org/download/historyofsikhsfr00cunn_1/page/n421_w1400.jpg" aria-label="Inspect original scan for page 366">[p. 366]</button> the learned researches or laborious inquiries of Briggs and Munro, of Sykes and Halhed and Galloway. It is also idle to dispute whether the Indian farmer pays a “rent” or a “tax,” in a technical sense, since, practically, it is certain, 1. that the government (or its assign, the jagheerdar or grantee,) gets, in nearly all instances, almost the whole surplus produce of the land; and, 2. that the state, if the owner, does not perform its duty by not furnishing from its capital wells and other things, which correspond in difficulty of provision with barns and drains in England. In India no one thinks of investing capital or of spending money on the improvement of the land, excepting, directly, a few patriarchal chiefs through love of their homes; and, indirectly, the wealthy speculators in opium, sugar, &amp;c., through the love of gain. An ordinary village “head-man,” or the still poorer “ryot,” whether paying direct to government or through a revenue farmer, has just so much of the produce left as will enable him to provide the necessary seed, his own inferior food, and the most simple requisites of tillage; and as he has thus no means, he cannot incur the expense or run the risk of introducing improvements.</p></div><div class="prose-unit"><p class="prose-p">Hence it behoves England, if in doubt about Oriental “socage” and “freehold” tenures, to redistribute her taxation, to diminish her assessment on the soil, and to give her multitudes of subjects, who are practically “copyholders,” at least a permanent interest in the land, as she has done so largely by “customary” leaseholders within her own proper dominion. There should likewise be a limit to which such estates might be divided, and this could be advantageously done, by allowing the owner of a petty holding to dispose as he pleased, not of the land itself, but of what it might bring when sold.</p></div><div class="prose-unit"><p class="prose-p">For some just observations on the land tenures of India, see Lieutenant-Colonel Sleeman’s <em>Rambles and Recollections of an Indian Official</em>, i. 80, &amp;c.; and ii. 346, &amp;c.; while, for a <em>fiscal</em> description of the transition system now in force in the north-western provinces, the present Lieutenant-Governor’s <em>Directions for Settlement Officers</em>, and his <em>Remarks on the Revenue System</em>, may be profitably consulted.</p></div>

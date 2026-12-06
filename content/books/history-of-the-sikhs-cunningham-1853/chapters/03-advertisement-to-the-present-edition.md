@@ -1,0 +1,23 @@
+---
+title: "Advertisement to the Present Edition"
+chapter_number: "FRONTMATTER"
+section_kind: "frontmatter"
+weight: 3
+start_page: 11
+end_page: 12
+printed_start_folio: "v"
+printed_end_folio: "vi"
+reading_time: 2
+footnotes_count: 1
+tables_count: 0
+book_id: "history-of-the-sikhs-cunningham-1853"
+archive_id: "historyofsikhsfr00cunn_1"
+edition_tier: "machine_checked"
+edition_generation: "v6"
+proofing_base_url: "https://proof.akshara.ink"
+proofing_url: "https://proof.akshara.ink/#desk/history-of-the-sikhs-cunningham-1853/11"
+prev: "/books/history-of-the-sikhs-cunningham-1853/chapters/02-title-page/"
+next: "/books/history-of-the-sikhs-cunningham-1853/chapters/04-author-s-preface-to-the-second-edition/"
+---
+
+<div class="page-rail-marker" id="page-11"><button type="button" class="folio-trigger" data-page="11" data-folio="v" data-scan="https://archive.org/download/historyofsikhsfr00cunn_1/page/n10_w1400.jpg" aria-label="Inspect scan for page v">[p. v]</button></div><h2 class="sec-h1">ADVERTISEMENT</h2><h3 class="sec-h2"><span class="sc">to</span></h3><h3 class="sec-h2">THE PRESENT EDITION.</h3><div class="prose-unit"><p class="prose-p"><span class="sc">The</span> sheets of this Edition were seen and corrected by their Author, and were ready for publication several months previous to his death, in February, 1851. The reasons—of a painful, though temporary character—for the delay in the appearance of the work will be found in a Memoir already written and to be published hereafter, when regard for the living will no longer interfere with the truth of History.</p></div><div class="prose-unit"><p class="prose-p">The author fell a victim to the truth related in this book. He wrote History in advance of his time, and suffered for it; but posterity will, I feel assured, do justice to his memory.</p></div><div class="prose-unit"><p class="prose-p">My brother’s anxiety to be correct was evinced in the unceasing labour he took to obtain the most minute information. Wherever he has been proved to be wrong,—and this has been in very few instances,—he has, with ready frankness, admitted and corrected his error. In matters of opinion he made no change — <button type="button" class="folio-trigger folio-turn" id="page-12" data-page="12" data-folio="vi" data-scan="https://archive.org/download/historyofsikhsfr00cunn_1/page/n11_w1400.jpg" aria-label="Inspect original scan for page vi">[p. vi]</button> not from obstinacy, but from a firm conviction that he was right.</p></div><div class="prose-unit"><p class="prose-p">The new notes to this Edition are distinguished by square brackets; some contain information of moment, contributed by Lord Gough, Sir Charles Napier, and others, and all received my brother’s sanction.</p></div><div class="prose-unit"><p class="prose-p">The printed materials for the recent History of India are not of that character on which historians can rely. State Papers, presented to the people by “both Houses of Parliament,” have been altered to suit the temporary views of political warfare, or abridged out of mistaken regard to the tender feelings of survivors.<sup class="fn-ref"><a id="ref-sec-03-fn-001" href="#sec-03-fn-001" data-fn-target="sec-03-fn-001" role="doc-noteref">*</a></sup> In matters of private life, some tenderness may be shown to individual sensitiveness, but History, to be of any value, should be written by one superior to the influences of private or personal feelings. What Gibbon calls “truth, naked, unblushing truth, the first virtue of more serious history,” should alone direct the pen of the historian; and truth alone influenced the mind and guided the pen of the Author of this book.</p></div><div class="prose-unit"><p class="prose-p"><span class="sc">Peter Cunningham</span>.</p></div><div class="prose-unit"><p class="prose-p"><em>Kensington, 18th January</em>, 1853.</p></div><section class="apparatus-zone" aria-label="Footnotes"><h2 class="apparatus-heading">Critical Apparatus &amp; Notes</h2><ol class="apparatus-list"><li id="sec-03-fn-001" class="apparatus-item" role="doc-endnote"><a class="fn-backlink" href="#ref-sec-03-fn-001" aria-label="Return to text">*.</a> <span class="fn-body">The character and career of Alexander Burnes have both been misrepresented in those collections of State Papers which are supposed to furnish the best materials of history, but which are often only one-sided compilations of garbled documents, — counterfeits, which the ministerial stamp forces into currency, defrauding a present generation, and handing down to posterity a chain of dangerous lies. — <span class="sc">Kaye</span>, <em>Affghanistan</em> ii. 13.</span></li></ol></section>

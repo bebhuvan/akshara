@@ -335,3 +335,19 @@ crop = [0.020, 0.045, 0.985, 0.978]
 blank = [[0.89, 0.88, 1.0, 1.0]]
 mode = "line"
 what = "Heraldic seal of the University of Calcutta on the title page (scan p. 7)"
+
+[[plate]]
+key = "x-mill-hindoostan-map"
+book = "history-of-british-india-mill-vol-1"
+source = "static/figures/history-of-british-india-mill-vol-1/fig-001_p0056.webp"
+crop = [0.025, 0.025, 0.965, 0.965]
+mode = "line"
+what = "Map of Hindoostan drawn for Mill's History of British India by A. Arrowsmith, corrected to 1840 (scan p. 56)"
+
+[[plate]]
+key = "x-cunningham-punjab-map"
+book = "history-of-the-sikhs-cunningham-1853"
+source = "static/figures/history-of-the-sikhs-cunningham-1853/fig-002_p0052.webp"
+crop = [0.025, 0.025, 0.965, 0.955]
+mode = "line"
+what = "Map showing the political divisions of the Punjab after the Treaties of 1846, engraved by J. & C. Walker (scan p. 52)"

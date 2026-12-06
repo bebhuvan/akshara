@@ -1,0 +1,7 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+history-of-the-sikhs-cunningham-1853,tbl-003,On Exports from the Punjab.,481,423,1,data,,"Sugar, ghee, oil, drugs, ginger, saffron, and cotton",2,Column 2,per maund,,maunds,False,False
+history-of-the-sikhs-cunningham-1853,tbl-003,On Exports from the Punjab.,481,423,1,data,,"Sugar, ghee, oil, drugs, ginger, saffron, and cotton",3,Column 3,4 annas.,,,False,False
+history-of-the-sikhs-cunningham-1853,tbl-003,On Exports from the Punjab.,481,423,2,data,,Madder,2,Column 2,—,,,True,False
+history-of-the-sikhs-cunningham-1853,tbl-003,On Exports from the Punjab.,481,423,2,data,,Madder,3,Column 3,8 annas.,,,False,False
+history-of-the-sikhs-cunningham-1853,tbl-003,On Exports from the Punjab.,481,423,3,data,,Grain,2,Column 2,—,,,True,False
+history-of-the-sikhs-cunningham-1853,tbl-003,On Exports from the Punjab.,481,423,3,data,,Grain,3,Column 3,2 annas.,,,False,False

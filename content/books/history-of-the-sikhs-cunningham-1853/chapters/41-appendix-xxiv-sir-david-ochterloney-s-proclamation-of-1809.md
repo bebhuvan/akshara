@@ -1,0 +1,23 @@
+---
+title: "Appendix XXIV: Sir David Ochterloney's Proclamation of 1809"
+chapter_number: "APP. XXIV"
+section_kind: "appendix"
+weight: 41
+start_page: 462
+end_page: 463
+printed_start_folio: "404"
+printed_end_folio: "405"
+reading_time: 2
+footnotes_count: 1
+tables_count: 0
+book_id: "history-of-the-sikhs-cunningham-1853"
+archive_id: "historyofsikhsfr00cunn_1"
+edition_tier: "machine_checked"
+edition_generation: "v6"
+proofing_base_url: "https://proof.akshara.ink"
+proofing_url: "https://proof.akshara.ink/#desk/history-of-the-sikhs-cunningham-1853/462"
+prev: "/books/history-of-the-sikhs-cunningham-1853/chapters/40-appendix-xxiii-the-treaty-with-lahore-of-1806/"
+next: "/books/history-of-the-sikhs-cunningham-1853/chapters/42-appendix-xxv-the-treaty-with-lahore-of-1809/"
+---
+
+<span id="page-462" class="sec-page-anchor" aria-hidden="true"></span><h2 class="sec-h1">APPENDIX XXIV.</h2><h3 class="sec-h2"><span class="sca">SIR DAVID OCHTERLONEY’S PROCLAMATION OF</span> 1809.</h3><div class="prose-unit"><p class="prose-p prose-opening"><em>Precept or “Ittillah Nameh,” under the Seal of General St. Leger, and under the Seal and Signature of Colonel Ochterloney; written the</em> 9<em>th of February,</em> 1809, <em>corresponding to the</em> 23<em>d Zee Hijeh,</em> 1223, <em>Hijereh.</em></p></div><div class="prose-unit"><p class="prose-p"><span class="sc">The</span> British army having encamped near the frontiers of the Muharaja Runjeet Singh, it has been thought proper to signify the pleasure of the British Government, by means of this precept, in order to make all the Chiefs of the Muharaja acquainted with the sentiments of the British Government, which have solely for their object and aim to confirm the friendship with the Muharaja, and to prevent any injury to <button type="button" class="folio-trigger folio-turn" id="page-463" data-page="463" data-folio="405" data-scan="https://archive.org/download/historyofsikhsfr00cunn_1/page/n462_w1400.jpg" aria-label="Inspect original scan for page 405">[p. 405]</button> his country, the preservation of friendship between the two States depending on particular conditions which are hereby detailed.</p></div><div class="prose-unit"><p class="prose-p">The Thânnahs in the fortress of Khur’r, Khanpore, and other places on this side of the river Sutlej, which have been placed in the hands of the dependents of the Muharaja, shall be razed, and the same places restored to their ancient possessors.</p></div><div class="prose-unit"><p class="prose-p">The force of cavalry and infantry which may have crossed to this side of the Sutlej must be recalled to the other side, to the country of the Muharaja.</p></div><div class="prose-unit"><p class="prose-p">The troops stationed at the Ghaut of Philour must march thence, and depart to the other side of the river as described, and in future the troops of the Muharaja shall never advance into the country of the Chiefs situated on this side of the river, who have called in for their security and protection Thânnahs of the British Government; but if in the manner that the British have placed Thânnahs of moderate number on this side of the Sutlej, if in like manner a small force by way of Thânnah be stationed at the Ghaut of Philour, it will not be objected to.</p></div><div class="prose-unit"><p class="prose-p">If the Muharaja persevere in the fulfilment of the above stipulations, which he so repeatedly professed to do in presence of Mr. Metcalfe, such fulfilment will confirm the mutual friendship. In case of non-compliance with these stipulations, then shall it be plain that the Muharaja has no regard for the friendship of the British, but, on the contrary, resolves on enmity. In such case the victorious British army shall commence every mode of defence.</p></div><div class="prose-unit"><p class="prose-p">The communication of this precept is solely with the view of publishing the sentiments of the British, and to know those of the Muharaja. The British are confident that the Muharaja will consider the contents of this precept as abounding to his real advantage, and as affording a conspicuous proof of their friendship; that with their capacity for war, they are also intent on peace.</p></div><section class="apparatus-zone" aria-label="Footnotes"><h2 class="apparatus-heading">Critical Apparatus &amp; Notes</h2><ol class="apparatus-list"><li id="sec-41-fn-001" class="apparatus-item" role="doc-endnote"><strong class="fn-backlink">Note.</strong> <span class="fn-body"><em>Note.</em>—The recorded translation of this document has been preserved, although somewhat defective in style.</span></li></ol></section>

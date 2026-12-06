@@ -1,0 +1,17 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+reconstructing-india-visvesvaraya-1920,tbl-002,Table 2,76,64,1,data,,Assam,2,Sq. miles.,"53,015",53015.0,,False,False
+reconstructing-india-visvesvaraya-1920,tbl-002,Table 2,76,64,1,data,,Assam,3,Population.,"6,713,635",6713635.0,,False,False
+reconstructing-india-visvesvaraya-1920,tbl-002,Table 2,76,64,2,data,,Bengal,2,Sq. miles.,"78,699",78699.0,,False,False
+reconstructing-india-visvesvaraya-1920,tbl-002,Table 2,76,64,2,data,,Bengal,3,Population.,"45,483,077",45483077.0,,False,False
+reconstructing-india-visvesvaraya-1920,tbl-002,Table 2,76,64,3,data,,Bihar and Orissa,2,Sq. miles.,"83,181",83181.0,,False,False
+reconstructing-india-visvesvaraya-1920,tbl-002,Table 2,76,64,3,data,,Bihar and Orissa,3,Population.,"34,490,084",34490084.0,,False,False
+reconstructing-india-visvesvaraya-1920,tbl-002,Table 2,76,64,4,data,,Bombay,2,Sq. miles.,"123,059",123059.0,,False,False
+reconstructing-india-visvesvaraya-1920,tbl-002,Table 2,76,64,4,data,,Bombay,3,Population.,"19,672,642",19672642.0,,False,False
+reconstructing-india-visvesvaraya-1920,tbl-002,Table 2,76,64,5,data,,Central Provinces,2,Sq. miles.,"99,823",99823.0,,False,False
+reconstructing-india-visvesvaraya-1920,tbl-002,Table 2,76,64,5,data,,Central Provinces,3,Population.,"13,916,308",13916308.0,,False,False
+reconstructing-india-visvesvaraya-1920,tbl-002,Table 2,76,64,6,data,,Madras,2,Sq. miles.,"142,330",142330.0,,False,False
+reconstructing-india-visvesvaraya-1920,tbl-002,Table 2,76,64,6,data,,Madras,3,Population.,"41,405,404",41405404.0,,False,False
+reconstructing-india-visvesvaraya-1920,tbl-002,Table 2,76,64,7,data,,Punjab,2,Sq. miles.,"99,779",99779.0,,False,False
+reconstructing-india-visvesvaraya-1920,tbl-002,Table 2,76,64,7,data,,Punjab,3,Population.,"19,974,956",19974956.0,,False,False
+reconstructing-india-visvesvaraya-1920,tbl-002,Table 2,76,64,8,data,,United Provinces,2,Sq. miles.,"107,267",107267.0,,False,False
+reconstructing-india-visvesvaraya-1920,tbl-002,Table 2,76,64,8,data,,United Provinces,3,Population.,"47,182,044",47182044.0,,False,False

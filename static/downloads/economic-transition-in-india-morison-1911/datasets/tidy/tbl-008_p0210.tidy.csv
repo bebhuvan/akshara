@@ -1,0 +1,10 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+economic-transition-in-india-morison-1911,tbl-008,HOME CHARGES (000 OMITTED).,210,198,1,data,,"16,129",2,1900-1. :: £,"16,983",16983.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-008,HOME CHARGES (000 OMITTED).,210,198,1,data,,"16,129",3,1901-2. :: £,"16,877",16877.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-008,HOME CHARGES (000 OMITTED).,210,198,1,data,,"16,129",4,1902-3. :: £,"17,667",17667.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-008,HOME CHARGES (000 OMITTED).,210,198,1,data,,"16,129",5,1903-4. :: £,"17,400",17400.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-008,HOME CHARGES (000 OMITTED).,210,198,1,data,,"16,129",6,1904-5. :: £,"18,278",18278.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-008,HOME CHARGES (000 OMITTED).,210,198,1,data,,"16,129",7,1905-6. :: £,"17,666",17666.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-008,HOME CHARGES (000 OMITTED).,210,198,1,data,,"16,129",8,1906-7. :: £,"18,334",18334.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-008,HOME CHARGES (000 OMITTED).,210,198,1,data,,"16,129",9,1907-8. :: £,"17,769",17769.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-008,HOME CHARGES (000 OMITTED).,210,198,1,data,,"16,129",10,1908-9. :: £,"18,323",18323.0,GBP,False,False

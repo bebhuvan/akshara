@@ -1,0 +1,29 @@
+{
+  "version": "tables-dataset-v2",
+  "book_id": "commentary-of-father-monserrate-1922",
+  "collection": "general-heritage",
+  "title": "The Commentary of Father Monserrate, S.J., on his Journey to the Court of Akbar",
+  "publication_year": 1922,
+  "table_count": 1,
+  "tables": [
+    {
+      "table_id": "tbl-001",
+      "csv_file": "tables/tbl-001_p0034.csv",
+      "csv_path": "tables/tbl-001_p0034.csv",
+      "tidy_csv_file": "tidy/tbl-001_p0034.tidy.csv",
+      "tidy_csv_path": "tidy/tbl-001_p0034.tidy.csv",
+      "tidy_json_file": "tidy/tbl-001_p0034.tidy.json",
+      "parquet_file": null,
+      "caption": "ABBREVIATIONS.",
+      "section_id": "sec-06",
+      "start_page": 34,
+      "end_page": 35,
+      "printed_folio": "xx",
+      "column_count": 2,
+      "row_count": 22,
+      "tidy_observation_count": 22,
+      "arithmetic_verified": false,
+      "arithmetic_status": "no_total_row"
+    }
+  ]
+}

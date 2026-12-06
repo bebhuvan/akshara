@@ -1,0 +1,6 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+reconstructing-india-visvesvaraya-1920,tbl-003,Table 3,78,66,1,data,,England,2,Per cent.,75,75.0,%,False,False
+reconstructing-india-visvesvaraya-1920,tbl-003,Table 3,78,66,2,data,,Canada,2,Per cent.,48,48.0,%,False,False
+reconstructing-india-visvesvaraya-1920,tbl-003,Table 3,78,66,3,data,,United States,2,Per cent.,55,55.0,%,False,False
+reconstructing-india-visvesvaraya-1920,tbl-003,Table 3,78,66,4,data,,Japan,2,Per cent.,49,49.0,%,False,False
+reconstructing-india-visvesvaraya-1920,tbl-003,Table 3,78,66,5,data,,India,2,Per cent.,10,10.0,%,False,False

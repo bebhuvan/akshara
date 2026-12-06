@@ -1,0 +1,10 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+gokhale-and-economic-reforms-kale-1916,tbl-006,Table 6,162,150,1,data,,1904-05 (Accounts),2,Revenue :: £,"84,812,971",84812971.0,GBP,False,False
+gokhale-and-economic-reforms-kale-1916,tbl-006,Table 6,162,150,1,data,,1904-05 (Accounts),3,Expenditure :: £,"81,356,905",81356905.0,GBP,False,False
+gokhale-and-economic-reforms-kale-1916,tbl-006,Table 6,162,150,1,data,,1904-05 (Accounts),4,Surplus. :: £,"3,456,066",3456066.0,GBP,False,False
+gokhale-and-economic-reforms-kale-1916,tbl-006,Table 6,162,150,2,data,,1905-06 (Revised Estimates),2,Revenue :: £,"84,829,500",84829500.0,GBP,False,False
+gokhale-and-economic-reforms-kale-1916,tbl-006,Table 6,162,150,2,data,,1905-06 (Revised Estimates),3,Expenditure :: £,"83,073,800",83073800.0,GBP,False,False
+gokhale-and-economic-reforms-kale-1916,tbl-006,Table 6,162,150,2,data,,1905-06 (Revised Estimates),4,Surplus. :: £,"1,755,700",1755700.0,GBP,False,False
+gokhale-and-economic-reforms-kale-1916,tbl-006,Table 6,162,150,3,data,,1906-07 (Budget Estimates),2,Revenue :: £,"86,495,100",86495100.0,GBP,False,False
+gokhale-and-economic-reforms-kale-1916,tbl-006,Table 6,162,150,3,data,,1906-07 (Budget Estimates),3,Expenditure :: £,"85,621,000",85621000.0,GBP,False,False
+gokhale-and-economic-reforms-kale-1916,tbl-006,Table 6,162,150,3,data,,1906-07 (Budget Estimates),4,Surplus. :: £,"874,100",874100.0,GBP,False,False

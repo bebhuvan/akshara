@@ -1,0 +1,5 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+gokhale-and-economic-reforms-kale-1916,tbl-005,Table 5,152,140,1,data,,Remission of Taxation,2,£,"1,371,000",1371000.0,GBP,False,True
+gokhale-and-economic-reforms-kale-1916,tbl-005,Table 5,152,140,2,data,,Increase of Postal Facilities,2,£,"47,000",47000.0,GBP,False,True
+gokhale-and-economic-reforms-kale-1916,tbl-005,Table 5,152,140,3,data,,Reforms of Civil Administration,2,£,"1,077,000",1077000.0,GBP,False,True
+gokhale-and-economic-reforms-kale-1916,tbl-005,Table 5,152,140,4,total,,Total,2,£,"2,495,000",2495000.0,GBP,False,True

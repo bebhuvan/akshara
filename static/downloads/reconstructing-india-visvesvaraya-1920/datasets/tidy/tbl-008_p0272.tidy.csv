@@ -1,0 +1,16 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+reconstructing-india-visvesvaraya-1920,tbl-008,Table 8,272,260,1,data,,Elementary Schools,2,Scholars.,"36,400,000",36400000.0,,False,True
+reconstructing-india-visvesvaraya-1920,tbl-008,Table 8,272,260,1,data,,Elementary Schools,3,"Proportion per 1,000 of the total population of B. India (260,000,000)",140,140.0,,False,True
+reconstructing-india-visvesvaraya-1920,tbl-008,Table 8,272,260,1,data,,Elementary Schools,4,Cost in million £.,18,18.0,GBP,False,True
+reconstructing-india-visvesvaraya-1920,tbl-008,Table 8,272,260,2,data,,Secondary Schools,2,Scholars.,"3,640,000",3640000.0,,False,True
+reconstructing-india-visvesvaraya-1920,tbl-008,Table 8,272,260,2,data,,Secondary Schools,3,"Proportion per 1,000 of the total population of B. India (260,000,000)",14,14.0,,False,True
+reconstructing-india-visvesvaraya-1920,tbl-008,Table 8,272,260,2,data,,Secondary Schools,4,Cost in million £.,3·5,3.5,GBP,False,True
+reconstructing-india-visvesvaraya-1920,tbl-008,Table 8,272,260,3,data,,Universities,2,Scholars.,"390,000",390000.0,,False,True
+reconstructing-india-visvesvaraya-1920,tbl-008,Table 8,272,260,3,data,,Universities,3,"Proportion per 1,000 of the total population of B. India (260,000,000)",1·5,1.5,,False,True
+reconstructing-india-visvesvaraya-1920,tbl-008,Table 8,272,260,3,data,,Universities,4,Cost in million £.,3·0,3.0,GBP,False,True
+reconstructing-india-visvesvaraya-1920,tbl-008,Table 8,272,260,4,data,,Special Education,2,Scholars.,"130,000",130000.0,,False,True
+reconstructing-india-visvesvaraya-1920,tbl-008,Table 8,272,260,4,data,,Special Education,3,"Proportion per 1,000 of the total population of B. India (260,000,000)",·5,,,False,True
+reconstructing-india-visvesvaraya-1920,tbl-008,Table 8,272,260,4,data,,Special Education,4,Cost in million £.,·5,,GBP,False,True
+reconstructing-india-visvesvaraya-1920,tbl-008,Table 8,272,260,5,total,,Row 5,2,Scholars.,"40,560,000",40560000.0,,False,True
+reconstructing-india-visvesvaraya-1920,tbl-008,Table 8,272,260,5,total,,Row 5,3,"Proportion per 1,000 of the total population of B. India (260,000,000)",156,156.0,,False,True
+reconstructing-india-visvesvaraya-1920,tbl-008,Table 8,272,260,5,total,,Row 5,4,Cost in million £.,25,25.0,GBP,False,True

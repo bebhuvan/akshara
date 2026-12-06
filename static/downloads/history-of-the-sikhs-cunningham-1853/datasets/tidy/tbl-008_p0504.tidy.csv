@@ -1,0 +1,7 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+history-of-the-sikhs-cunningham-1853,tbl-008,RECAPITULATION.,504,446,1,data,,Land Revenue :— Tributary States,2,Rupees.,"5,65,000",565000.0,Rs,False,True
+history-of-the-sikhs-cunningham-1853,tbl-008,RECAPITULATION.,504,446,2,data,,Farms,2,Rupees.,"1,79,85,000",17985000.0,Rs,False,True
+history-of-the-sikhs-cunningham-1853,tbl-008,RECAPITULATION.,504,446,3,data,,Eleemosynary,2,Rupees.,"20,00,000",2000000.0,Rs,False,True
+history-of-the-sikhs-cunningham-1853,tbl-008,RECAPITULATION.,504,446,4,data,,Jagheers,2,Rupees.,"95,25,000",9525000.0,Rs,False,True
+history-of-the-sikhs-cunningham-1853,tbl-008,RECAPITULATION.,504,446,5,data,,"Customs, &c",2,Rupees.,"24,00,000",2400000.0,Rs,False,True
+history-of-the-sikhs-cunningham-1853,tbl-008,RECAPITULATION.,504,446,6,total,,Total,2,Rupees.,"3,24,75,000",32475000.0,Rs,False,True

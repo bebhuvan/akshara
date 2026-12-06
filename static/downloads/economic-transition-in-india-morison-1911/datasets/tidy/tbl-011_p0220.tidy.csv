@@ -1,0 +1,45 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,1,data,,Japanese Government 5 per cent. Loan,2,Date of Issue.,Oct. 1902,,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,1,data,,Japanese Government 5 per cent. Loan,3,Amount.,"Y50,000,000",,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,1,data,,Japanese Government 5 per cent. Loan,4,Rate of Interest. :: Per Cent.,5,5.0,%,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,1,data,,Japanese Government 5 per cent. Loan,5,Place of Issue.,London,,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,2,data,,Hokkaido Colliery Railway Debentures,2,Date of Issue.,Jan. 1906,,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,2,data,,Hokkaido Colliery Railway Debentures,3,Amount.,"£1,000,000",1000000.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,2,data,,Hokkaido Colliery Railway Debentures,4,Rate of Interest. :: Per Cent.,...,,%,True,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,2,data,,Hokkaido Colliery Railway Debentures,5,Place of Issue.,...,,,True,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,3,data,,Tokyo City Loan Bonds,2,Date of Issue.,July 1906,,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,3,data,,Tokyo City Loan Bonds,3,Amount.,"£1,500,000",1500000.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,3,data,,Tokyo City Loan Bonds,4,Rate of Interest. :: Per Cent.,...,,%,True,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,3,data,,Tokyo City Loan Bonds,5,Place of Issue.,...,,,True,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,4,data,,South Manchurian Railway Debentures,2,Date of Issue.,July 1907,,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,4,data,,South Manchurian Railway Debentures,3,Amount.,"£4,000,000",4000000.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,4,data,,South Manchurian Railway Debentures,4,Rate of Interest. :: Per Cent.,...,,%,True,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,4,data,,South Manchurian Railway Debentures,5,Place of Issue.,...,,,True,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,5,data,,South Manchurian Railway Debentures,2,Date of Issue.,June 1908,,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,5,data,,South Manchurian Railway Debentures,3,Amount.,"£2,000,000",2000000.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,5,data,,South Manchurian Railway Debentures,4,Rate of Interest. :: Per Cent.,...,,%,True,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,5,data,,South Manchurian Railway Debentures,5,Place of Issue.,...,,,True,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,6,data,,South Manchurian Railway Debentures,2,Date of Issue.,Dec. 1908,,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,6,data,,South Manchurian Railway Debentures,3,Amount.,"£2,000,000",2000000.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,6,data,,South Manchurian Railway Debentures,4,Rate of Interest. :: Per Cent.,...,,%,True,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,6,data,,South Manchurian Railway Debentures,5,Place of Issue.,...,,,True,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,7,data,,Industrial Bank of Japan Debentures,2,Date of Issue.,Nov. 1908,,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,7,data,,Industrial Bank of Japan Debentures,3,Amount.,"£2,000,000",2000000.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,7,data,,Industrial Bank of Japan Debentures,4,Rate of Interest. :: Per Cent.,...,,%,True,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,7,data,,Industrial Bank of Japan Debentures,5,Place of Issue.,London and Paris,,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,8,data,,Industrial Bank of Japan Shares,2,Date of Issue.,Mar. 1906,,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,8,data,,Industrial Bank of Japan Shares,3,Amount.,"Y7,500,000",,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,8,data,,Industrial Bank of Japan Shares,4,Rate of Interest. :: Per Cent.,...,,%,True,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,8,data,,Industrial Bank of Japan Shares,5,Place of Issue.,London,,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,9,data,,Osaka City Loan Bonds,2,Date of Issue.,April 1909,,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,9,data,,Osaka City Loan Bonds,3,Amount.,"Y30,220,000",,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,9,data,,Osaka City Loan Bonds,4,Rate of Interest. :: Per Cent.,5,5.0,%,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,9,data,,Osaka City Loan Bonds,5,Place of Issue.,...,,,True,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,10,data,,Yokohama City Loan Bonds,2,Date of Issue.,July 1909,,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,10,data,,Yokohama City Loan Bonds,3,Amount.,"£716,500",716500.0,GBP,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,10,data,,Yokohama City Loan Bonds,4,Rate of Interest. :: Per Cent.,...,,%,True,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,10,data,,Yokohama City Loan Bonds,5,Place of Issue.,...,,,True,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,11,data,,Fuji Paper Manufacturing Company Loan,2,Date of Issue.,Aug. 1908,,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,11,data,,Fuji Paper Manufacturing Company Loan,3,Amount.,"Y1,500,000",,,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,11,data,,Fuji Paper Manufacturing Company Loan,4,Rate of Interest. :: Per Cent.,6½,6.5,%,False,False
+economic-transition-in-india-morison-1911,tbl-011,Table 11,220,208,11,data,,Fuji Paper Manufacturing Company Loan,5,Place of Issue.,Tokyo,,,False,False

@@ -1,0 +1,7 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+gokhale-and-economic-reforms-kale-1916,tbl-002,1895-96. Net Revenue under Principal Heads.,85,73,1,data,,Imperial Share,2,Crores of Rs.,43,43.0,Rs,False,True
+gokhale-and-economic-reforms-kale-1916,tbl-002,1895-96. Net Revenue under Principal Heads.,85,73,1,data,,Imperial Share,3,Percentage.,69,69.0,%,False,True
+gokhale-and-economic-reforms-kale-1916,tbl-002,1895-96. Net Revenue under Principal Heads.,85,73,2,data,,Provincial Share,2,Crores of Rs.,19,19.0,Rs,False,True
+gokhale-and-economic-reforms-kale-1916,tbl-002,1895-96. Net Revenue under Principal Heads.,85,73,2,data,,Provincial Share,3,Percentage.,31,31.0,%,False,True
+gokhale-and-economic-reforms-kale-1916,tbl-002,1895-96. Net Revenue under Principal Heads.,85,73,3,total,,Total,2,Crores of Rs.,62,62.0,Rs,False,True
+gokhale-and-economic-reforms-kale-1916,tbl-002,1895-96. Net Revenue under Principal Heads.,85,73,3,total,,Total,3,Percentage.,100,100.0,%,False,True
