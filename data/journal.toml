@@ -7,3 +7,12 @@ pull = ["There’s a wide chasm between our boasts about the richness of our civ
 [akshara-take-two]
 pull = ["That some of the greatest books, letters, pamphlets, ideas, music, poetry, and philosophy ever created were freely available for anybody to read, watch, listen to, reuse, and build upon just shattered my already flimsy brain.", "I have no shame in admitting I’m just a monkey with Claude Code access."]
 books = ["life-and-letters-of-toru-dutt", "economic-history-india-early-british-dutt", "economic-history-india-victorian-age-dutt"]
+
+[s-krishnaswami-aiyangar]
+pull = ["To challenge colonial history, you had to out-archive the empire.", "What makes Aiyangar endure a century later is that he always showed his receipts."]
+books = ["ancient-india-aiyangar-1911", "beginnings-south-indian-history-aiyangar-1918", "sources-vijayanagar-history-aiyangar-1919", "early-history-vaishnavism-south-india-aiyangar-1920", "south-india-muhammadan-invaders-aiyangar-1921", "contributions-south-india-indian-culture-aiyangar-1923"]
+[s-krishnaswami-aiyangar.scan]
+src = "/img/scan-aiyangar-p234.webp"
+width = 760
+height = 1262
+caption = "Page 234 of S. K. Aiyangar’s <i>Sources of Vijayanagar History</i>, 1919, setting English, Sanskrit and Telugu on one leaf"

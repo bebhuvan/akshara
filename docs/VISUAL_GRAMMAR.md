@@ -339,13 +339,17 @@ Each is a class in `plate.css`; the comment above it says what it is for.
 - **Lists of pages (`.rows`).** One row per entry on hairlines; titles of books in italic. A list that follows
   a section heading shares the heading's rule and draws none of its own. The journal's earlier essays set the
   date in its own column on a wide screen, like a register.
-- **A journal essay (`.essay`, D33).** The plain page's column, plus a byline under the standfirst (the akṣara
-  in the shelf's ink, By Bhuvan, date, minutes); a first letter three lines tall, light, in the shelf's ink; the
+- **A journal essay (`.essay`, D33, D44).** The plain page's column, plus a byline under the standfirst (the akṣara
+  in the shelf's ink, By Bhuvan, date, minutes); an optional **Journal Etching** at the head of the prose (`1000 × 700`
+  `10:7` WebP in `static/img/<slug>.webp`: a centred architectural copperplate/pen-and-ink vignette in cool slate-charcoal
+  monochrome on `#FFFFFF`, shaded strictly by fine parallel hatching with open outer lines fading into ~20% white margin,
+  no human figures, no text labels, no colour washes, printed via `mix-blend-mode: multiply` on Light/Cotton paper and
+  inverted via `screen` on Dark paper); a first letter three lines tall, light, in the shelf's ink; the
   essay's own sentences set large in light italic in the shelf's ink under a large opening quotation mark and
   over a short 2px rule of that ink (`.pull`); links in the shelf's ink with a 1.5px underline of it that fills
   to a soft band of it on hover or focus; a quotation on a faint ground of the shelf's ink with a 3px rule of
   it at the left; a section break (`***`) drawn as ಅ in the shelf's ink; at the foot the signature, then "In the library" with the covers of the books it talks about, three to a
-  row, then Earlier and Later.
+  row, then Earlier and Later. On `/blog/`, the lead essay pairs its standfirst with an unretouched page photograph from one of the books it discusses (`scan` in `data/journal.toml`).
 - **The authors index (`.index`, `.ix`).** Filed by surname under a large light letter in the margin, as a
   printed index is, with a row of letters at the top to jump to. Each writer: the name, years and
   birthplace in `--ink-2`, one line on who they were (the record's `short_bio`; the pipeline's placeholder is

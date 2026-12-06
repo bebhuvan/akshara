@@ -1,4 +1,4 @@
-# Grounded editorial notes for all 66 Akshara book pages.
+# Grounded editorial notes for Akshara book pages.
 # Each entry provides:
 #   summary            — concise one-sentence hook used in the book header, meta description, and JSON-LD.
 #   wikipedia          — verified English Wikipedia URL for the book (when one exists).
@@ -832,4 +832,82 @@ Published in London in 1909 in Probsthain’s Oriental Series with a foreword by
 Across six concise chapters—covering the village craftsman, the craft guilds of the great cities (including Ahmadābād and epic or Buddhist sources), the feudal craftsman in India and Ceylon, guild regulation and trade standards, religious conceptions centred on *Viśvakarma*, and traditional workshop education—Coomaraswamy contrasts hereditary guild security and aesthetic responsibility with industrial wage labour.
 
 Eleven comparative appendices gather substantial readings from Sir George Birdwood on the village potter and Indian machinery, William Morris on commercial war, E. B. Havell on official patronage and craftsmanship, Lafcadio Hearn on Japanese craft guilds and patrons, Marco Polo on Hangzhou, Bhikkhu P. C. Jinavaravaṁsa on Siamese crafts, inscriptions on municipal institutions, and a short reading list.
+"""
+
+["romantic-tales-panjab-swynnerton-1908"]
+summary = "Charles Swynnerton’s 1908 one-volume collection of Punjabi folk romances, fables, and Rasâlu legends gathered along the Upper Indus."
+about = """
+Published in London by Archibald Constable & Co. in 1908, *Romantic Tales from the Panjab, with Indian Nights’ Entertainment* brings together in a single 512-page popular volume two earlier collections gathered over many years in the Peshawar Valley by the retired senior chaplain Charles Swynnerton. Translated from the Punjabi oral tradition of the Upper Indus, the book preserves the stories told around blazing winter logs in the village *hûjrâ* (guest-house) by wandering minstrels and passing wayfarers.
+
+Across 102 numbered tales and episodes, Swynnerton alternates full-scale tragic romances—*The Love Story of Hîr and Rânjha*, *Mîrza and Sâhibânh*, and *Pûran Bhagat*—with a twelve-part cycle of *The Rasâlu Legends*, tracking the hero Rasâlu from his revolt and encounters with Râja Bhôj and Râja Sirikap to the giants of Gandgarh and Koklâ’s treason. Between these long cycles sit dozens of compact village fables, comic anecdotes of weavers, fakirs, Pathâns, and misers, and animal tales.
+
+Backed by 110 explanatory footnotes on Punjabi idioms, proverbs, and frontier geography, the collection documents North-West Indian oral storytelling at the turn of the twentieth century without smoothing its brisk vernacular cadence into Victorian parlour prose.
+"""
+
+["ancient-india-aiyangar-1911"]
+summary = "S. Krishnaswami Aiyangar’s 1911 foundational essays on Chola statecraft, Mysore, Sangam chronology, and South Indian bhakti, introduced by Vincent A. Smith."
+author_wikipedia = "https://en.wikipedia.org/wiki/S._Krishnaswami_Aiyangar"
+about = """
+Issued jointly in 1911 by Luzac & Co. in London and the S.P.C.K. Depository at Vepery, Madras—with a publication grant from the Madras School Book and Literature Society—*Ancient India* brought S. Krishnaswami Aiyangar’s early Mysore and Madras lectures and *M.A.* research into permanent book form three years before he assumed the inaugural chair of Indian History and Archaeology at the University of Madras.
+
+Vincent A. Smith’s four-page Oxford introduction frames why the 490-page volume mattered immediately. Earlier histories of Indian literature and politics, Smith observes, wrote almost exclusively from Sanskrit and Prakrit sources and treated the peninsula south of the Vindhyas as a blank. He singles out Aiyangar’s hundred-page sixth chapter on the Chola Empire (pp. 90–191) for proving from temple inscriptions that cultivated holdings in the Tamil country were systematically surveyed and registered a full century before William the Conqueror’s Domesday Book of 1086, while recording the nineteenth-century dismantling of Gangaikoṇḍachōḷapuram’s granite sculptures for the Lower Coleroon dam.
+
+Across nineteen chapters, 307 footnotes, and ten plates and maps (including *South India about A.D. 1100* and *South India at the Sangam Period*), Aiyangar moves from an all-India survey up to A.D. 700 through Chola administration, the life and times of Śrī Rāmānujāchārya, Hoysala Viṣṇuvardhana, Bijjala, and Mysore under the Wodeyars.
+
+The closing group of essays turns directly to method: *The Value of Literature in the Construction of Indian History*, the Third Tamil Sangam, the “Augustan Age” of Tamil poetry, pre-sati forms of self-immolation, the *Agnikula* legend, and the epigraphic and astronomical dating of Nammāḻvār and Tirumaṅgai Āḻvār.
+"""
+
+["beginnings-south-indian-history-aiyangar-1918"]
+summary = "S. Krishnaswami Aiyangar’s 1918 Madras University lectures dating early South India through Asokan edicts, Mauryan memories, and Sangam poetry."
+author_wikipedia = "https://en.wikipedia.org/wiki/S._Krishnaswami_Aiyangar"
+about = """
+Delivered at the University of Madras in January and February 1918 and printed on Mount Road the following month, *The Beginnings of South Indian History* forms the Second Series of Madras University Special Lectures on Indian History and Archaeology. Aiyangar prefixes two programmatic addresses—his intended inaugural lecture, *Research in Indian History*, and *The Value of Literature*—laying out how vernacular poetry must be cross-examined beside inscriptions, foreign notices, and archaeology before it can yield firm political dates.
+
+In his preface Aiyangar pays tribute to V. Kanakasabhai Pillai’s pioneering *Tamils Eighteen Hundred Years Ago* while pointing out its chief methodological gap: citing Sangam poems without testing the chronological layer of each anthology piece. Across seven chapters and 175 footnotes, this 406-page study undertakes that source-by-source critique, arguing first for South India as a distinct historical arena and then tracing Mauryan southward expansion through Asoka’s edicts, Māmūlanār’s Tamil verses on the *Vamba Mōriyar*, and early trade notices around the dawn of the Christian era.
+
+The second half reconstructs a working Sangam synchronism centred on the poet Paraṇar, the Ceṅkuṭṭuvaṉ–Gajabāhu synchronism with Ceylon, and the Pāṇḍya king Neḍuñjeḻiyaṉ of Talaiyālaṅgānam, closing with a detailed test of astronomical references in *Śilappadikāram* and *Paripāḍal*. Together these lectures gave early Tamil literary history its first university-grade chronological scaffolding.
+"""
+
+["sources-vijayanagar-history-aiyangar-1919"]
+summary = "S. Krishnaswami Aiyangar’s 1919 polyglot sourcebook of 100 Sanskrit, Telugu, Kannada, and Tamil texts and inscriptions on the Vijayanagar Empire."
+author_wikipedia = "https://en.wikipedia.org/wiki/S._Krishnaswami_Aiyangar"
+about = """
+Inaugurating *The Madras University Historical Series* in 1919, *Sources of Vijayanagar History* grew out of research student A. Rangaswami Sarasvati’s systematic search through published books and palm-leaf manuscripts in Madras and Tanjore under S. Krishnaswami Aiyangar’s supervision. When Robert Sewell recovered Vijayanagar for English readers in *A Forgotten Empire* (1900), he relied chiefly on Portuguese travelers (Nuniz and Paes) and Persian chronicles such as Firishta. Aiyangar designed this 422-page volume to supply the missing indigenous archive.
+
+After an analytical introduction reconstructing imperial succession from Harihara and Bukka down to Śrī Ranga III, the book prints exactly one hundred numbered source extracts, pairing English historical headnotes and summaries with original passages set in Devanagari, Telugu, Kannada, and Tamil scripts. Quoting Sir George Grierson’s endorsement in the preface, Aiyangar demonstrates how court poems, prefaces, colophons, dramas, and devotional biographies preserve dynastic synchronisms, military campaigns, and ministerial lineages nowhere recorded in foreign travelogues.
+
+The extracts span Gaṅgādēvī’s Sanskrit *Kamparāyacharitram* on Kumāra Kampana’s southern campaign, Rājanātha Diṇḍima’s *Sāḷuvābhyudayam*, Sāyaṇa’s Vedic commentaries, Śrīnātha’s Telugu *chāṭu* verses, Krishṇadēvarāya’s *Āmuktamālyada*, Nandi Timmana’s *Pārijātāpaharaṇamu*, Tirumalāmbā’s *Varadāmbikāpariṇayam*, Rāmarājabhūshaṇa’s *Vasucharitramu*, and Jesuit letters from Father Pimenta onward, rounded out by genealogical tables. It remains one of the cornerstone primary sourcebooks of Deccan historiography.
+"""
+
+["early-history-vaishnavism-south-india-aiyangar-1920"]
+summary = "S. Krishnaswami Aiyangar’s 1920 Oxford University Press lectures re-dating the Tamil Āḻvārs against R. G. Bhandarkar’s chronology of South Indian bhakti."
+author_wikipedia = "https://en.wikipedia.org/wiki/S._Krishnaswami_Aiyangar"
+about = """
+Originally conceived for the International Congress of Orientalists planned at Oxford before the outbreak of the First World War—after conversations with Sir George Grierson on making Tamil Vaiṣṇava literature accessible to European scholars—*Early History of Vaishnavism in South India* was delivered as the Fourth Series of Madras University Special Lectures and published by Oxford University Press in 1920.
+
+Across four tightly argued lectures (138 pages, 71 footnotes, and two comparative chronological tables), Aiyangar engages directly with Sir R. G. Bhandarkar’s influential 1913 treatise *Vaiṣṇavism, Śaivism and Minor Religious Systems*. Writing primarily from Sanskrit materials in western India, Bhandarkar had placed several leading Tamil Āḻvārs comparatively late. Aiyangar tests every link of that chronology against internal Tamil poetic evidence, temple inscriptions, and Pallava–Pāṇḍya royal synchronisms.
+
+Lecture I surveys early Vaiṣṇava doctrine and the traditional roster of Āḻvārs and Āchāryas prior to Rāmānuja. Lecture II isolates Kulaśēkhara Āḻvār, scrutinising his royal titles in *Mukundamālā* and *Perumāḷ Tirumoḻi*. Lecture III asks whether Nammāḻvār (*Tiruvāymoḻi*) was truly the last of the saints and assesses Periyāḻvār’s historical markers, while Lecture IV pushes back to the earliest trio—Poygai, Bhūtam, and Pēy—alongside Tirumaḻiśai Āḻvār and the *Paripāḍal* hymns, arguing that Tamil *bhakti* took shape centuries earlier than Sanskrit-only histories assumed.
+"""
+
+["south-india-muhammadan-invaders-aiyangar-1921"]
+summary = "S. Krishnaswami Aiyangar’s 1921 Oxford University Press study of Chola decline, Pāṇḍya revival, and the Khalji and Tughluq campaigns into South India."
+author_wikipedia = "https://en.wikipedia.org/wiki/S._Krishnaswami_Aiyangar"
+about = """
+Published by Humphrey Milford at Oxford University Press in 1921, *South India and Her Muhammadan Invaders* originated while S. Krishnaswami Aiyangar was drafting the opening chapter of a history of Vijayanagar and realized that no critical account existed of how thirteenth- and fourteenth-century South India fractured before Vijayanagar’s rise. Delivered as the Third Course of Special Lectures at the University of Madras, the 316-page volume bridges the end of imperial Chola rule and the founding of the Sangama dynasty.
+
+Six lectures trace the political sequence from both sides of the Vindhyas: the twelfth- and thirteenth-century breakup of the Chola Empire under feudatory chiefs and Hoysala intervention at Kaṇṇanūr; the Pāṇḍya resurgence under Māravarman and Jaṭāvarman Sundara Pāṇḍya; Alā-ud-dīn Khaljī’s raid on Dēvagiri and Malik Kāfūr’s deep marches to Dvārasamudra, Warangal, Śrīrangam, and Madura; and the fuller administrative incorporation attempted under Ghiyās-ud-dīn and Muhammad bin Tughluq, culminating in the short-lived Sultanate of Ma’bar at Madura and the Bahmanī revolt.
+
+Aiyangar cross-checks Barnī, Amīr Khusrau, Wassāf, and Firishta line by line against South Indian stone inscriptions, supported by 231 footnotes, geographical notes identifying medieval route-stations, eighteen architectural photographs and maps (from Gangaikoṇḍachōḷapuram and Chidambaram to the Warangal *tōraṇa* gateway), full Tamil epigraphic texts in Appendix A (including Hijra-dated inscriptions at Tirukkoḷakkuḍi and Kaṇḍadēvi), and an annotated translation of Ibn Battūta’s South Indian travels in Appendix B.
+"""
+
+["contributions-south-india-indian-culture-aiyangar-1923"]
+summary = "S. Krishnaswami Aiyangar’s 1923 Calcutta University Readership Lectures synthesising South India’s role in bhakti, Pallava statecraft, Vijayanagar, and maritime Asia."
+author_wikipedia = "https://en.wikipedia.org/wiki/S._Krishnaswami_Aiyangar"
+about = """
+Invited in 1919 by Sir Asutosh Mukherjee, President of the Council of Post-Graduate Teaching at the University of Calcutta, S. Krishnaswami Aiyangar prepared *Some Contributions of South India to Indian Culture* as a flagship Readership course presenting peninsular history to an audience in Bengal accustomed to North-Indian narratives. Published by the University of Calcutta in 1923 (474 pages, 203 footnotes), it stands as Aiyangar’s broadest single-volume synthesis.
+
+Across nineteen chapters, Aiyangar traces two millennia of intellectual, religious, and institutional exchange between Tamilakam, the Deccan, North India, and Sri Lanka. Early chapters follow pre-Pallava Tamil society, Vedic Brahmanism in the Tamil country, chronic warfare and monastic ties with Ceylon, the ethical classicism of the *Tirukkuṛaḷ*, and the rise of the *bhakti* movement. Five middle chapters reconstruct Pallava origins, Ganga relations, and Kāñchīpuram as a cosmopolitan seat of Sanskrit, Prakrit, Buddhist, and Tamil scholarship, followed by chapters on Śaiva Siddhānta, Vīraśaivism, and South Indian Vaiṣṇavism.
+
+The closing four chapters draw together the themes that defined the Madras school of historiography: the fourteenth-century Sultanate invasions, “the character and significance of the Vijayanagar Empire” as an institutional bulwark of peninsular polity, South Indian maritime commerce and cultural expansion across Southeast Asia (*Greater India*, including Śrīvijaya and Chola naval expeditions), and the long continuity of self-governing South Indian village assemblies (*sabha* and *ūr*) documented in temple inscriptions.
 """

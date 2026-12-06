@@ -639,3 +639,22 @@ inscriptions in matching book-serif type without third-party font hosts (D4).
 
 **Rejected.** Google Fonts CDN (`D4` privacy/no third parties); bundling Indic glyphs into `ebgaramond-*.woff2` (bloats
 every English chapter).
+
+## D44: House style for Journal cover illustrations ("Journal Etchings") and lead scans (2026-12-06)
+
+**Decision.** Every illustrated Journal dispatch opens with a **Journal Etching** (`static/img/<slug>.webp`, `1000 × 700`
+`10:7` WebP): a centred architectural pen-and-ink / copperplate line vignette in cool slate-charcoal monochrome ink on
+pure `#FFFFFF`, shaded solely with fine parallel hatching and cross-hatching, surrounded by ~20% open white margin with
+outer architectural lines tapering into the page (never a boxed border, colour wash, gradient, human figure, or text
+label), depicting a quiet Indian architectural threshold or study space tied to the dispatch's archive. `.essay .prose >
+p:has(> img:only-child) img` prints through `mix-blend-mode: multiply` on Light and Cotton paper and inverts via
+`mix-blend-mode: screen` in dark mode so the etching sits directly on every paper without a white box. On `/blog/`,
+`data/journal.toml` gains an optional `scan` table (`src`, `width`, `height`, `caption`) so the leading essay shows a
+real photographed page from one of the books it discusses.
+
+**Why.** Establishing a repeatable copperplate architectural grammar (building directly on `akshara-take-two.webp`) keeps
+Journal dispatches visually unified with Akshara's print-series restraint rather than drifting into generic AI blog art,
+while pairing `/blog/`'s index lead with an authentic camera leaf grounds each dispatch in the physical books.
+
+**Rejected.** Colour editorial illustrations, portraits of historical figures drawn by AI (banned by Principle 1 & 5), or
+hard-coding R. C. Dutt's scan on `/blog/` when another author leads.

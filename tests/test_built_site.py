@@ -126,25 +126,35 @@ class JournalEssay(unittest.TestCase):
         # The labels were swapped: the 2025 essay was offered as "Later" under the 2026 one.
         foot = self.html[self.html.index('aria-label=Journal'):]
         self.assertRegex(foot, r"<small>Earlier</small><b>Introducing Akshara</b>")
-        self.assertNotIn("<small>Later</small>", foot)
+        self.assertRegex(foot, r"<small>Later</small><b>Six Books by S\. Krishnaswami Aiyangar</b>")
+        newest = (PUBLIC / "blog/s-krishnaswami-aiyangar/index.html").read_text(encoding="utf-8")
+        newest_foot = newest[newest.index('aria-label=Journal'):]
+        self.assertRegex(newest_foot, r"<small>Earlier</small><b>Akshara, Take Two</b>")
+        self.assertNotIn("<small>Later</small>", newest_foot)
 
     def test_byline_names_the_writer_and_reading_time(self):
         self.assertRegex(self.html, r"By Bhuvan .*?\d+ minutes")
 
     def test_pull_quotes_are_the_essays_own_words_and_hidden_from_screen_readers(self):
-        pulls = re.findall(r'<figure class=pull aria-hidden=true><blockquote><p>(.*?)</p>', self.html)
-        expected = self.journal["akshara-take-two"]["pull"]
-        self.assertEqual(len(pulls), len(expected))
-        body = html.unescape(re.sub(r'<figure class=pull.*?</figure>', "", self.html))
-        for s in expected:
-            self.assertIn(s, body, "a pull quote must be a sentence the essay itself contains")
+        for slug, entry in self.journal.items():
+            page_html = (PUBLIC / "blog" / slug / "index.html").read_text(encoding="utf-8")
+            pulls = re.findall(r'<figure class=pull aria-hidden=true><blockquote><p>(.*?)</p>', page_html)
+            expected = entry.get("pull", [])
+            self.assertEqual(len(pulls), len(expected), slug)
+            body = html.unescape(re.sub(r'<figure class=pull.*?</figure>', "", page_html))
+            for s in expected:
+                self.assertIn(s, body, f"{slug}: a pull quote must be a sentence the essay itself contains")
 
     def test_books_the_essay_names_are_shown(self):
-        for book in self.journal["akshara-take-two"]["books"]:
-            self.assertIn(f'href=/books/{book}/', self.html)
+        for slug, entry in self.journal.items():
+            page_html = (PUBLIC / "blog" / slug / "index.html").read_text(encoding="utf-8")
+            for book in entry.get("books", []):
+                self.assertIn(f'href=/books/{book}/', page_html, slug)
 
     def test_a_pull_quote_never_sits_against_a_section_break(self):
-        self.assertNotRegex(self.html, r"</figure>\s*<hr")
+        for slug in self.journal:
+            page_html = (PUBLIC / "blog" / slug / "index.html").read_text(encoding="utf-8")
+            self.assertNotRegex(page_html, r"</figure>\s*<hr", slug)
 
 
 ATTR = r'="?([^"\s>]+)'

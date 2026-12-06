@@ -1064,7 +1064,8 @@ html[data-theme="dark"] { color-scheme: dark; --paper: #17181A; --ink: #E6E2DA; 
 /* photographs of pages keep their paper but are dimmed a little; the book's own figures are printed light on dark */
 html[data-theme="dark"] .made-scan img, html[data-theme="dark"] .jl-art img, html[data-theme="dark"] .leaf .leaf-img img { filter: brightness(.82) contrast(1.05); }
 html[data-theme="dark"] #chapter-text .archival-plate img,
-html[data-theme="dark"] #chapter-text .fn-plate img { mix-blend-mode: screen; filter: invert(1) brightness(.85) contrast(1.1); }
+html[data-theme="dark"] #chapter-text .fn-plate img,
+html[data-theme="dark"] .essay .prose > p:has(> img:only-child) img { mix-blend-mode: screen; filter: invert(1) brightness(.85) contrast(1.1); }
 html[data-theme="dark"] .leaf .leaf-img { background: #222326; }
 html[data-theme="dark"] .cover::after { opacity: .55; }
 html[data-theme="dark"] .bk-head .cover { background: color-mix(in srgb, var(--g) 70%, black); }
@@ -1133,7 +1134,7 @@ html[data-theme="dark"] .readon:hover { color: var(--paper); }
 .essay .prose > p:first-child:not(:has(img))::first-letter,
 .essay .prose > p:has(> img:only-child) + p::first-letter {
   float: left; font-size: 3.35em; line-height: .78; font-weight: 300; color: var(--k); margin: .1em .08em 0 -.02em; }
-.essay .prose > p:has(> img:only-child) img { width: 100%; height: auto; }
+.essay .prose > p:has(> img:only-child) img { width: 100%; height: auto; mix-blend-mode: multiply; }
 .essay .prose .pull { margin: 2.2em 0; }
 .essay .prose .pull blockquote { position: relative; border: 0; padding: 0; color: var(--k); font-size: var(--fs-quote);
   line-height: 1.3; font-weight: 300; font-style: italic; text-wrap: balance; }

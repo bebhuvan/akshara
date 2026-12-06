@@ -3,7 +3,9 @@
 {{- $posts := .Pages.ByDate.Reverse -}}
 {{- $lead := index $posts 0 -}}
 {{- $ln := partial "journal/name.html" $lead -}}
-{{- $lq := index (index hugo.Data.journal (path.Base (strings.TrimSuffix "/" $lead.RelPermalink)) | default dict) "pull" | default slice -}}
+{{- $lj := index hugo.Data.journal (path.Base (strings.TrimSuffix "/" $lead.RelPermalink)) | default dict -}}
+{{- $lq := $lj.pull | default slice -}}
+{{- $scan := $lj.scan | default (dict "src" "/img/scan-dutt-p5.webp" "width" 760 "height" 1224 "caption" "Page 5 of R. C. Dutt’s <i>India in the Victorian Age</i>, 1904, as photographed") -}}
 <section class="wrap su">
   <header class="pg-h">
     <h1>The Journal</h1>
@@ -12,8 +14,8 @@
 
   <article class="jl pg-body">
     <a class="jl-art" href="{{ $lead.RelPermalink }}" aria-hidden="true" tabindex="-1">
-      <img src="/img/scan-dutt-p5.webp" width="760" height="1224" alt="" loading="lazy">
-      <span>Page 5 of R. C. Dutt’s <i>India in the Victorian Age</i>, 1904, as photographed</span>
+      <img src="{{ $scan.src }}" width="{{ $scan.width }}" height="{{ $scan.height }}" alt="" loading="lazy">
+      <span>{{ $scan.caption | safeHTML }}</span>
     </a>
     <div class="jl-text">
       <p class="jl-k">{{ with $lead.Params.category }}{{ . }} · {{ end }}{{ $lead.Date.Format "2 January 2006" }}</p>
