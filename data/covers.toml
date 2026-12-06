@@ -306,3 +306,28 @@ plate = "x-opium-arms"
 ["while-sewing-sandals"]
 kind = "photo"
 plate = "x-sandals"
+
+["ancient-india-aiyangar-1911"]
+kind = "map"
+plate = "x-aiyangar-sangam-map"
+
+["beginnings-south-indian-history-aiyangar-1918"]
+kind = "type"
+why = "text-only 1918 Madras University lecture edition"
+
+["sources-vijayanagar-history-aiyangar-1919"]
+kind = "type"
+why = "only typeset genealogical tables in the book; no pictorial plates, maps or devices"
+
+["early-history-vaishnavism-south-india-aiyangar-1920"]
+kind = "type"
+why = "text-only 1920 Oxford University Press lecture edition"
+
+["south-india-muhammadan-invaders-aiyangar-1921"]
+kind = "photo"
+plate = "x-warangal-torana"
+inset = "40% 11% 14% 11%"
+
+["contributions-south-india-indian-culture-aiyangar-1923"]
+kind = "device"
+plate = "x-calcutta-univ-arms"

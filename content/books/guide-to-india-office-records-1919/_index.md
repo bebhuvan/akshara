@@ -11,7 +11,7 @@ pages: 156
 extracted_pages: 151
 reread_pages: 0
 human_verified_pages: 0
-chapters: 13
+chapters: 16
 footnotes_count: 91
 tables_count: 14
 figures_count: 2
@@ -151,7 +151,7 @@ tables_list:
     cols: 2
     diplomatic_csv: "/downloads/guide-to-india-office-records-1919/datasets/tables/tbl-008_p0092.csv"
     tidy_csv: "/downloads/guide-to-india-office-records-1919/datasets/tidy/tbl-008_p0092.tidy.csv"
-    section_url: "/books/guide-to-india-office-records-1919/chapters/11-consultations-68-accounts/#tbl-008"
+    section_url: "/books/guide-to-india-office-records-1919/chapters/14-madras/#tbl-008"
   - table_id: "tbl-009"
     caption: "Table 9"
     printed_folio: "94"
@@ -159,7 +159,7 @@ tables_list:
     cols: 2
     diplomatic_csv: "/downloads/guide-to-india-office-records-1919/datasets/tables/tbl-009_p0114.csv"
     tidy_csv: "/downloads/guide-to-india-office-records-1919/datasets/tidy/tbl-009_p0114.tidy.csv"
-    section_url: "/books/guide-to-india-office-records-1919/chapters/12-bombay/#tbl-009"
+    section_url: "/books/guide-to-india-office-records-1919/chapters/15-bombay/#tbl-009"
   - table_id: "tbl-010"
     caption: "Table 10"
     printed_folio: "100"
@@ -167,7 +167,7 @@ tables_list:
     cols: 2
     diplomatic_csv: "/downloads/guide-to-india-office-records-1919/datasets/tables/tbl-010_p0120.csv"
     tidy_csv: "/downloads/guide-to-india-office-records-1919/datasets/tidy/tbl-010_p0120.tidy.csv"
-    section_url: "/books/guide-to-india-office-records-1919/chapters/12-bombay/#tbl-010"
+    section_url: "/books/guide-to-india-office-records-1919/chapters/15-bombay/#tbl-010"
   - table_id: "tbl-011"
     caption: "Table 11"
     printed_folio: "102"
@@ -175,7 +175,7 @@ tables_list:
     cols: 2
     diplomatic_csv: "/downloads/guide-to-india-office-records-1919/datasets/tables/tbl-011_p0122.csv"
     tidy_csv: "/downloads/guide-to-india-office-records-1919/datasets/tidy/tbl-011_p0122.tidy.csv"
-    section_url: "/books/guide-to-india-office-records-1919/chapters/12-bombay/#tbl-011"
+    section_url: "/books/guide-to-india-office-records-1919/chapters/15-bombay/#tbl-011"
   - table_id: "tbl-012"
     caption: "Table 12"
     printed_folio: "103"
@@ -183,7 +183,7 @@ tables_list:
     cols: 2
     diplomatic_csv: "/downloads/guide-to-india-office-records-1919/datasets/tables/tbl-012_p0123.csv"
     tidy_csv: "/downloads/guide-to-india-office-records-1919/datasets/tidy/tbl-012_p0123.tidy.csv"
-    section_url: "/books/guide-to-india-office-records-1919/chapters/12-bombay/#tbl-012"
+    section_url: "/books/guide-to-india-office-records-1919/chapters/15-bombay/#tbl-012"
   - table_id: "tbl-013"
     caption: "Table 13"
     printed_folio: "104"
@@ -191,7 +191,7 @@ tables_list:
     cols: 2
     diplomatic_csv: "/downloads/guide-to-india-office-records-1919/datasets/tables/tbl-013_p0124.csv"
     tidy_csv: "/downloads/guide-to-india-office-records-1919/datasets/tidy/tbl-013_p0124.tidy.csv"
-    section_url: "/books/guide-to-india-office-records-1919/chapters/12-bombay/#tbl-013"
+    section_url: "/books/guide-to-india-office-records-1919/chapters/15-bombay/#tbl-013"
   - table_id: "tbl-014"
     caption: "Table 14"
     printed_folio: "109"
@@ -199,7 +199,7 @@ tables_list:
     cols: 2
     diplomatic_csv: "/downloads/guide-to-india-office-records-1919/datasets/tables/tbl-014_p0129.csv"
     tidy_csv: "/downloads/guide-to-india-office-records-1919/datasets/tidy/tbl-014_p0129.tidy.csv"
-    section_url: "/books/guide-to-india-office-records-1919/chapters/12-bombay/#tbl-014"
+    section_url: "/books/guide-to-india-office-records-1919/chapters/15-bombay/#tbl-014"
 cascade:
   type: "chapters"
 editorial_note_markdown: |-

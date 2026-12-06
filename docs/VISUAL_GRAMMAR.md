@@ -121,6 +121,7 @@ light on dark becomes a negative. Cotton (`html[data-paper="cotton"]`) is a warm
   `--fsz` sizes each to read alike. Name `--clear` and `--plain` only under `html[data-type=…]`, so no reader
   downloads a face they did not choose.
 - **Noto Serif Kannada**, weight 500, only for the mark ಅಕ್ಷರ (`--kn`, class `.kn`).
+- **Noto Serif Indic** (`Akshara Indic`, D43), self-hosted for Devanagari, Bengali, Tamil, Telugu and Kannada passages inside the books, gated by `unicode-range` so pages without those scripts fetch nothing.
 - No sans-serif anywhere except Plain, which only a reader can choose. No third-party font hosts.
 
 ### The scale

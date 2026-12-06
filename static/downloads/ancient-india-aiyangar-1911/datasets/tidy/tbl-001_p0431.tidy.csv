@@ -1,0 +1,25 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+ancient-india-aiyangar-1911,tbl-001,Table 1,431,403,1,data,,Ancient,2,Column 2,Poygai Āḻvār,,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,431,403,1,data,,Ancient,3,Column 3,4203 B. C.,,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,431,403,2,data,,Row 2,2,Column 2,Bhūtattār,,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,431,403,2,data,,Row 2,3,Column 3,"4203 ,,",4203.0,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,431,403,3,data,,Row 3,2,Column 2,Pēy Āḻvār,,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,431,403,3,data,,Row 3,3,Column 3,"4203 ,,",4203.0,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,431,403,4,data,,Row 4,2,Column 2,Tirumaḻiśai Āḻvār,,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,431,403,4,data,,Row 4,3,Column 3,"4203 ,,",4203.0,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,432,403,5,data,,Middle,2,Column 2,Nammāl̤vār,,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,432,403,5,data,,Middle,3,Column 3,3102 b. c.,,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,432,403,6,data,,Row 6,2,Column 2,Madhurakavi,,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,432,403,6,data,,Row 6,3,Column 3,"3102 ,,",3102.0,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,432,403,7,data,,Row 7,2,Column 2,Kulaśēkhara,,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,432,403,7,data,,Row 7,3,Column 3,"3075 ,,",3075.0,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,432,403,8,data,,Row 8,2,Column 2,Periy Āl̤vār,,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,432,403,8,data,,Row 8,3,Column 3,"3056 ,,",3056.0,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,432,403,9,data,,Row 9,2,Column 2,Āṇḍāl,,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,432,403,9,data,,Row 9,3,Column 3,"3005 ,,",3005.0,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,432,403,10,data,,Last,2,Column 2,Toṇḍaraḍippoḍi,,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,432,403,10,data,,Last,3,Column 3,"2814 ,,",2814.0,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,432,403,11,data,,Row 11,2,Column 2,Tiruppāṇ Āl̤vār,,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,432,403,11,data,,Row 11,3,Column 3,"2760 ,,",2760.0,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,432,403,12,data,,Row 12,2,Column 2,Tirumangai Āl̤vār,,,False,False
+ancient-india-aiyangar-1911,tbl-001,Table 1,432,403,12,data,,Row 12,3,Column 3,"2706 ,,",2706.0,,False,False

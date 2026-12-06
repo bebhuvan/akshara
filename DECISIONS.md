@@ -623,3 +623,19 @@ ledger rows in the exact 420px column match the book's contents and study lists 
 
 **Rejected.** Keeping a run-on prose sentence with five underlines; adding more boxed buttons under `Read it whole`
 (which competes with `Begin reading`).
+
+## D43: Self-hosted `unicode-range` Indic reading faces (`Akshara Indic`) for multi-script editions (2026-12-06)
+
+**Decision.** Add five self-hosted SIL OFL 1.1 Noto Serif WOFF2 files in `static/fonts/` (`noto-serif-devanagari.woff2`,
+`noto-serif-bengali.woff2`, `noto-serif-tamil.woff2`, `noto-serif-telugu.woff2`, `noto-serif-kannada.woff2`, covered by
+`OFL-NotoSerif.txt`) under `font-family: "Akshara Indic"` with script-specific `unicode-range` descriptors, placed right
+after the Latin reading face in `--serif`, `--book`, `--clear` and `--plain`.
+
+**Why.** Multi-script Indological editions (such as S. Krishnaswami Aiyangar's *Sources of Vijayanagar History*, carrying
+Devanagari, Telugu incl. archaic `ఴ` U+0C34, Kannada and Tamil, and *South India and Her Muhammadan Invaders*, carrying
+epigraphic Tamil incl. `௳` U+0BF3) otherwise fell through to OS system UI fonts or missing-glyph boxes on phones and
+desktops. `unicode-range` gating keeps Latin and IAST pages at zero extra bytes while rendering Indic verse and
+inscriptions in matching book-serif type without third-party font hosts (D4).
+
+**Rejected.** Google Fonts CDN (`D4` privacy/no third parties); bundling Indic glyphs into `ebgaramond-*.woff2` (bloats
+every English chapter).

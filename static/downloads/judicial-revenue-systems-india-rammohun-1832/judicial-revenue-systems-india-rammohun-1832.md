@@ -551,7 +551,7 @@ Par. 3. In conclusion, I deem it proper to state, that in preparing my replies t
 [^sec-04-fn-005]: (*) In the case of those parties who do not understand English, the draft regulations, when sent to them, should be accompanied with a translation.
 
 
-## III. Do. Do. on the Revenue System of India
+## III. Questions and Answers on the Revenue System of India
 
 
 <!-- page: 81 | folio: 57 -->

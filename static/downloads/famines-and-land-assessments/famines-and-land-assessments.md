@@ -1214,7 +1214,7 @@ To conclude our story : While the proposal of a Permanent Settlement was abandon
 Unfortunately even this moderate and equitable proposal was rejected by the Secretary of State for India in his despatch of the 8th January 1885. And thus it happens that the cultivators of Madras and Bombay, who pay the Land Revenue direct to the State, are to this day unprotected by any equitable rule against excessive enhancements and harassing settlement operations. India is a great agricultural country; but agriculture cannot flourish without some adequate protection to agriculturists; permanent improvements cannot be made without some adequate security against uncertain enhancements at recurring settlements.
 
 
-## Appendix J: Proposal of Do. in the Central Provinces
+## Appendix J: Proposal of a Permanent Settlement in the Central Provinces
 
 
 ### APPENDIX J
@@ -1254,7 +1254,7 @@ Your No. 2038 of the 7th October 1861, and subsequent letter, No. 1474 of the 20
 [^sec-20-fn-001]: (1) To Government Foreign Department.
 
 
-## Appendix K: Proposal of Do. in Madras
+## Appendix K: Proposal of a Permanent Settlement in Madras
 
 
 <!-- page: 188 | folio: 164 -->
@@ -1324,7 +1324,7 @@ I am directed by the Honourable the Governor in Council to acknowledge the recei
 [^sec-21-fn-001]: (1) Return showing under what Tenures, and subject to what Land-tax, Lands are held under the several Presidencies of India (Mr William Ewart); ordered, by the House of Commons, to be printed, 22nd June 1857.
 
 
-## Appendix L: Proposal of Do. in Bombay
+## Appendix L: Proposal of a Permanent Settlement in Bombay
 
 
 <!-- page: 196 | folio: 172 -->

@@ -16,7 +16,7 @@ edition_tier: "community"
 edition_generation: "v6"
 proofing_base_url: "https://proof.akshara.ink"
 proofing_url: "https://proof.akshara.ink/#desk/famines-and-land-assessments/201"
-prev: "/books/famines-and-land-assessments/chapters/22-appendix-l-proposal-of-do-in-bombay/"
+prev: "/books/famines-and-land-assessments/chapters/22-appendix-l-proposal-of-a-permanent-settlement-in-bombay/"
 next: "/books/famines-and-land-assessments/chapters/24-appendix-n-sir-louis-mallet-s-further-minute/"
 ---
 

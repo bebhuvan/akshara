@@ -310,3 +310,28 @@ source = "https://archive.org/download/indiancraftsman00coomuoft/page/n4_w1400.j
 crop = [0.13, 0.28, 0.78, 0.62]
 mode = "line"
 what = "Probsthain's Oriental Series rising-sun publisher's device on the half-title leaf (scan p. 5)"
+
+[[plate]]
+key = "x-aiyangar-sangam-map"
+book = "ancient-india-aiyangar-1911"
+source = "static/figures/ancient-india-aiyangar-1911/fig-010_p0395.webp"
+crop = [0.036, 0.018, 0.952, 0.934]
+mode = "line"
+what = "Map of South India and Ceylon at the Sangam Period (scan p. 395)"
+
+[[plate]]
+key = "x-warangal-torana"
+book = "south-india-muhammadan-invaders-aiyangar-1921"
+source = "static/figures/south-india-muhammadan-invaders-aiyangar-1921/fig-014_p0180.webp"
+crop = [0.032, 0.085, 0.972, 0.962]
+mode = "halftone"
+what = "Kākatīya tōraṇa gateway of Warangal Fort (scan p. 180)"
+
+[[plate]]
+key = "x-calcutta-univ-arms"
+book = "contributions-south-india-indian-culture-aiyangar-1923"
+source = "static/figures/contributions-south-india-indian-culture-aiyangar-1923/fig-001_p0007.webp"
+crop = [0.020, 0.045, 0.985, 0.978]
+blank = [[0.89, 0.88, 1.0, 1.0]]
+mode = "line"
+what = "Heraldic seal of the University of Calcutta on the title page (scan p. 7)"

@@ -87,6 +87,17 @@
 /* Noto Serif Kannada, fixed at weight 500 and cut to the five letters of ಅಕ್ಷರ (3 KB): it only ever sets the mark. */
 @font-face { font-family: "Akshara Kannada"; font-style: normal; font-weight: 300 700; font-display: swap;
   src: url("/fonts/noto-serif-kannada-500-mark.woff2") format("woff2"); unicode-range: U+0C85, U+0C95, U+0CB0, U+0CB7, U+0CCD, U+200C-200D; }
+/* Self-hosted Noto Serif Indic faces (D43): gated by unicode-range so English/IAST pages fetch zero extra bytes. */
+@font-face { font-family: "Akshara Indic"; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url("/fonts/noto-serif-devanagari.woff2") format("woff2"); unicode-range: U+0900-097F, U+1CD0-1CFF, U+A8E0-A8FF; }
+@font-face { font-family: "Akshara Indic"; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url("/fonts/noto-serif-bengali.woff2") format("woff2"); unicode-range: U+0980-09FF; }
+@font-face { font-family: "Akshara Indic"; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url("/fonts/noto-serif-tamil.woff2") format("woff2"); unicode-range: U+0B80-0BFF; }
+@font-face { font-family: "Akshara Indic"; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url("/fonts/noto-serif-telugu.woff2") format("woff2"); unicode-range: U+0C00-0C7F; }
+@font-face { font-family: "Akshara Indic"; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url("/fonts/noto-serif-kannada.woff2") format("woff2"); unicode-range: U+0C80-0CFF; }
 
 /* ---------- Tokens ---------- */
 :root {
@@ -102,12 +113,12 @@
   --shadow: 30, 29, 27;
   --g: #ECEBE6;
   --k: #4A4740;
-  --serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --serif: "Newsreader", "Akshara Indic", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --kn: "Akshara Kannada", "Noto Serif Kannada", "Tunga", serif;
   /* the book's own text, in the face the reader chose in the panel (D35, D36); everything around it is Newsreader */
-  --book: "Akshara Book", "EB Garamond", Garamond, "Iowan Old Style", Georgia, serif;
-  --clear: "Akshara Clear", "Noto Serif", Georgia, serif;
-  --plain: "Akshara Plain", "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --book: "Akshara Book", "Akshara Indic", "EB Garamond", Garamond, "Iowan Old Style", Georgia, serif;
+  --clear: "Akshara Clear", "Akshara Indic", "Noto Serif", Georgia, serif;
+  --plain: "Akshara Plain", "Akshara Indic", "Source Sans 3", "Segoe UI", system-ui, sans-serif;
   --gut: max(20px, env(safe-area-inset-left, 0px));
   --gut-r: max(20px, env(safe-area-inset-right, 0px));
   /* Type: one scale, named by role. Display sizes grow with the screen. */

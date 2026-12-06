@@ -1,0 +1,19 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,1,data,,88,2,Line,8,8.0,,False,False
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,1,data,,88,3,Error,,,,True,False
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,1,data,,88,4,Correction,"omit , after Deogir",,,False,False
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,2,data,,128,2,Line,1,1.0,,False,False
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,2,data,,128,3,Error,Jazia,,,False,False
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,2,data,,128,4,Correction,Jizia,,,False,False
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,3,data,,144,2,Line,6,6.0,,False,False
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,3,data,,144,3,Error,Dekhan,,,False,False
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,3,data,,144,4,Correction,Dakhan,,,False,False
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,4,data,,172,2,Line,12,12.0,,False,False
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,4,data,,172,3,Error,Same Virupaksha Paṭṭanam,,,False,False
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,4,data,,172,4,Correction,Same as Virupaksha paṭṭanam,,,False,False
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,5,data,,194,2,Line,3,3.0,,False,False
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,5,data,,194,3,Error,Calld,,,False,False
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,5,data,,194,4,Correction,Called,,,False,False
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,6,data,,203,2,Line,33,33.0,,False,False
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,6,data,,203,3,Error,Margossa,,,False,False
+south-india-muhammadan-invaders-aiyangar-1921,tbl-001,ERRATA,26,26,6,data,,203,4,Correction,Margosa,,,False,False

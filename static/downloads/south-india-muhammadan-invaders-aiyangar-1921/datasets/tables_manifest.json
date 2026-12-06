@@ -1,0 +1,29 @@
+{
+  "version": "tables-dataset-v2",
+  "book_id": "south-india-muhammadan-invaders-aiyangar-1921",
+  "collection": "general-heritage",
+  "title": "South India and Her Muhammadan Invaders",
+  "publication_year": 1921,
+  "table_count": 1,
+  "tables": [
+    {
+      "table_id": "tbl-001",
+      "csv_file": "tables/tbl-001_p0026.csv",
+      "csv_path": "tables/tbl-001_p0026.csv",
+      "tidy_csv_file": "tidy/tbl-001_p0026.tidy.csv",
+      "tidy_csv_path": "tidy/tbl-001_p0026.tidy.csv",
+      "tidy_json_file": "tidy/tbl-001_p0026.tidy.json",
+      "parquet_file": null,
+      "caption": "ERRATA",
+      "section_id": "sec-03",
+      "start_page": 26,
+      "end_page": 26,
+      "printed_folio": "26",
+      "column_count": 4,
+      "row_count": 6,
+      "tidy_observation_count": 18,
+      "arithmetic_verified": false,
+      "arithmetic_status": "no_total_row"
+    }
+  ]
+}

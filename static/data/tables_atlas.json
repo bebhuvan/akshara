@@ -1,6 +1,6 @@
 {
   "version": "tables-atlas-site-v1",
-  "total_tables": 1308,
+  "total_tables": 1316,
   "tables": [
     {
       "book_id": "comprehensive-history-india-v1",
@@ -1937,6 +1937,237 @@
       "diplomatic_csv_url": "/downloads/people-of-india/datasets/tables/tbl-044_p0464.csv",
       "tidy_csv_url": "/downloads/people-of-india/datasets/tidy/tbl-044_p0464.tidy.csv",
       "ia_scan_url": "https://archive.org/details/cu31924024114773/page/n463/mode/1up"
+    },
+    {
+      "book_id": "beginnings-south-indian-history-aiyangar-1918",
+      "book_title": "The Beginnings of South Indian History",
+      "authors": [
+        "S. Krishnaswami Aiyangar"
+      ],
+      "publication_year": 1918,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-001",
+      "caption": "Table 1",
+      "section_title": "CHAPTER I: South India a Distinct Entity",
+      "start_page": 97,
+      "end_page": 98,
+      "printed_folio": "77",
+      "column_count": 6,
+      "row_count": 14,
+      "tidy_observation_count": 70,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3",
+        "Bhikhus from"
+      ],
+      "reader_url": "/books/beginnings-south-indian-history-aiyangar-1918/chapters/06-chapter-i-south-india-a-distinct-entity/#page-97",
+      "diplomatic_csv_url": "/downloads/beginnings-south-indian-history-aiyangar-1918/datasets/tables/tbl-001_p0097.csv",
+      "tidy_csv_url": "/downloads/beginnings-south-indian-history-aiyangar-1918/datasets/tidy/tbl-001_p0097.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/beginningsofsout00krisuoft/page/n96/mode/1up"
+    },
+    {
+      "book_id": "beginnings-south-indian-history-aiyangar-1918",
+      "book_title": "The Beginnings of South Indian History",
+      "authors": [
+        "S. Krishnaswami Aiyangar"
+      ],
+      "publication_year": 1918,
+      "edition_tier": "machine_checked",
+      "table_id": "tbl-002",
+      "caption": "ERRATA.",
+      "section_title": "ERRATA.",
+      "start_page": 383,
+      "end_page": 384,
+      "printed_folio": "363",
+      "column_count": 4,
+      "row_count": 45,
+      "tidy_observation_count": 135,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Line.",
+        "Column 3",
+        "Column 4"
+      ],
+      "reader_url": "/books/beginnings-south-indian-history-aiyangar-1918/chapters/15-errata/#page-383",
+      "diplomatic_csv_url": "/downloads/beginnings-south-indian-history-aiyangar-1918/datasets/tables/tbl-002_p0383.csv",
+      "tidy_csv_url": "/downloads/beginnings-south-indian-history-aiyangar-1918/datasets/tidy/tbl-002_p0383.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/beginningsofsout00krisuoft/page/n382/mode/1up"
+    },
+    {
+      "book_id": "ancient-india-aiyangar-1911",
+      "book_title": "Ancient India",
+      "authors": [
+        "S. Krishnaswami Aiyangar"
+      ],
+      "publication_year": 1911,
+      "edition_tier": "community",
+      "table_id": "tbl-001",
+      "caption": "Table 1",
+      "section_title": "CHAPTER XIX TIRUMANGAI ALVAR AND HIS DATE",
+      "start_page": 431,
+      "end_page": 432,
+      "printed_folio": "403",
+      "column_count": 3,
+      "row_count": 12,
+      "tidy_observation_count": 24,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3"
+      ],
+      "reader_url": "/books/ancient-india-aiyangar-1911/chapters/22-chapter-xix-tirumangai-alvar-and-his-date/#page-431",
+      "diplomatic_csv_url": "/downloads/ancient-india-aiyangar-1911/datasets/tables/tbl-001_p0431.csv",
+      "tidy_csv_url": "/downloads/ancient-india-aiyangar-1911/datasets/tidy/tbl-001_p0431.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/ancientindia0000unse/page/n430/mode/1up"
+    },
+    {
+      "book_id": "sources-vijayanagar-history-aiyangar-1919",
+      "book_title": "Sources of Vijayanagar History",
+      "authors": [
+        "S. Krishnaswami Aiyangar"
+      ],
+      "publication_year": 1919,
+      "edition_tier": "community",
+      "table_id": "tbl-001",
+      "caption": "Table 1",
+      "section_title": "57. R\u0101mar\u0101jiyamu, A\u1e37iya R\u0101ma and his children",
+      "start_page": 206,
+      "end_page": 208,
+      "printed_folio": "182",
+      "column_count": 2,
+      "row_count": 52,
+      "tidy_observation_count": 52,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Significance."
+      ],
+      "reader_url": "/books/sources-vijayanagar-history-aiyangar-1919/chapters/61-57-ramarajiyamu-aliya-rama-and-his-children/#page-206",
+      "diplomatic_csv_url": "/downloads/sources-vijayanagar-history-aiyangar-1919/datasets/tables/tbl-001_p0206.csv",
+      "tidy_csv_url": "/downloads/sources-vijayanagar-history-aiyangar-1919/datasets/tidy/tbl-001_p0206.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/sourcesofvijayan00krisrich/page/n205/mode/1up"
+    },
+    {
+      "book_id": "early-history-vaishnavism-south-india-aiyangar-1920",
+      "book_title": "Early History of Vaishnavism in South India",
+      "authors": [
+        "S. Krishnaswami Aiyangar"
+      ],
+      "publication_year": 1920,
+      "edition_tier": "community",
+      "table_id": "tbl-001",
+      "caption": "Table 1",
+      "section_title": "LECTURE I: VAISHNAVISM: WHAT IT IS",
+      "start_page": 31,
+      "end_page": 31,
+      "printed_folio": "13",
+      "column_count": 2,
+      "row_count": 14,
+      "tidy_observation_count": 10,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "ANCIENT."
+      ],
+      "reader_url": "/books/early-history-vaishnavism-south-india-aiyangar-1920/chapters/05-lecture-i-vaishnavism-what-it-is/#page-31",
+      "diplomatic_csv_url": "/downloads/early-history-vaishnavism-south-india-aiyangar-1920/datasets/tables/tbl-001_p0031.csv",
+      "tidy_csv_url": "/downloads/early-history-vaishnavism-south-india-aiyangar-1920/datasets/tidy/tbl-001_p0031.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/earlyhistoryofva00aiyauoft/page/n30/mode/1up"
+    },
+    {
+      "book_id": "early-history-vaishnavism-south-india-aiyangar-1920",
+      "book_title": "Early History of Vaishnavism in South India",
+      "authors": [
+        "S. Krishnaswami Aiyangar"
+      ],
+      "publication_year": 1920,
+      "edition_tier": "community",
+      "table_id": "tbl-002",
+      "caption": "OTHER WORKS AND PUBLICATIONS BY THE AUTHOR..",
+      "section_title": "OTHER WORKS AND PUBLICATIONS BY THE AUTHOR",
+      "start_page": 131,
+      "end_page": 131,
+      "printed_folio": "113",
+      "column_count": 4,
+      "row_count": 11,
+      "tidy_observation_count": 24,
+      "arithmetic_verified": false,
+      "units": [
+        "Rs"
+      ],
+      "column_headers_preview": [
+        "Rs.",
+        "A.",
+        "P."
+      ],
+      "reader_url": "/books/early-history-vaishnavism-south-india-aiyangar-1920/chapters/11-other-works-and-publications-by-the-author/#page-131",
+      "diplomatic_csv_url": "/downloads/early-history-vaishnavism-south-india-aiyangar-1920/datasets/tables/tbl-002_p0131.csv",
+      "tidy_csv_url": "/downloads/early-history-vaishnavism-south-india-aiyangar-1920/datasets/tidy/tbl-002_p0131.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/earlyhistoryofva00aiyauoft/page/n130/mode/1up"
+    },
+    {
+      "book_id": "south-india-muhammadan-invaders-aiyangar-1921",
+      "book_title": "South India and Her Muhammadan Invaders",
+      "authors": [
+        "S. Krishnaswami Aiyangar"
+      ],
+      "publication_year": 1921,
+      "edition_tier": "community",
+      "table_id": "tbl-001",
+      "caption": "ERRATA",
+      "section_title": "Preface",
+      "start_page": 26,
+      "end_page": 26,
+      "printed_folio": "26",
+      "column_count": 4,
+      "row_count": 6,
+      "tidy_observation_count": 18,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Line",
+        "Error",
+        "Correction"
+      ],
+      "reader_url": "/books/south-india-muhammadan-invaders-aiyangar-1921/chapters/03-preface/#page-26",
+      "diplomatic_csv_url": "/downloads/south-india-muhammadan-invaders-aiyangar-1921/datasets/tables/tbl-001_p0026.csv",
+      "tidy_csv_url": "/downloads/south-india-muhammadan-invaders-aiyangar-1921/datasets/tidy/tbl-001_p0026.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/southindiahermuh00krisuoft/page/n25/mode/1up"
+    },
+    {
+      "book_id": "contributions-south-india-indian-culture-aiyangar-1923",
+      "book_title": "Some Contributions of South India to Indian Culture",
+      "authors": [
+        "S. Krishnaswami Aiyangar"
+      ],
+      "publication_year": 1923,
+      "edition_tier": "community",
+      "table_id": "tbl-001",
+      "caption": "ERRATA.",
+      "section_title": "ERRATA.",
+      "start_page": 469,
+      "end_page": 469,
+      "printed_folio": "431",
+      "column_count": 6,
+      "row_count": 10,
+      "tidy_observation_count": 50,
+      "arithmetic_verified": false,
+      "units": [],
+      "column_headers_preview": [
+        "Column 2",
+        "Column 3",
+        "Column 4",
+        "Column 5",
+        "Column 6"
+      ],
+      "reader_url": "/books/contributions-south-india-indian-culture-aiyangar-1923/chapters/24-errata/#page-469",
+      "diplomatic_csv_url": "/downloads/contributions-south-india-indian-culture-aiyangar-1923/datasets/tables/tbl-001_p0469.csv",
+      "tidy_csv_url": "/downloads/contributions-south-india-indian-culture-aiyangar-1923/datasets/tidy/tbl-001_p0469.tidy.csv",
+      "ia_scan_url": "https://archive.org/details/somecontribution00krisuoft/page/n468/mode/1up"
     },
     {
       "book_id": "early-history-of-india-1924",
@@ -6777,7 +7008,7 @@
       "edition_tier": "machine_checked",
       "table_id": "tbl-008",
       "caption": "Miscellaneous.",
-      "section_title": "Consultations, 68 ; Accounts",
+      "section_title": "Madras",
       "start_page": 92,
       "end_page": 92,
       "printed_folio": "72",
@@ -6789,7 +7020,7 @@
       "column_headers_preview": [
         "Column 2"
       ],
-      "reader_url": "/books/guide-to-india-office-records-1919/chapters/11-consultations-68-accounts/#page-92",
+      "reader_url": "/books/guide-to-india-office-records-1919/chapters/14-madras/#page-92",
       "diplomatic_csv_url": "/downloads/guide-to-india-office-records-1919/datasets/tables/tbl-008_p0092.csv",
       "tidy_csv_url": "/downloads/guide-to-india-office-records-1919/datasets/tidy/tbl-008_p0092.tidy.csv",
       "ia_scan_url": "https://archive.org/details/guidetoindiaoffi00greauoft/page/n91/mode/1up"
@@ -6816,7 +7047,7 @@
       "column_headers_preview": [
         "Column 2"
       ],
-      "reader_url": "/books/guide-to-india-office-records-1919/chapters/12-bombay/#page-114",
+      "reader_url": "/books/guide-to-india-office-records-1919/chapters/15-bombay/#page-114",
       "diplomatic_csv_url": "/downloads/guide-to-india-office-records-1919/datasets/tables/tbl-009_p0114.csv",
       "tidy_csv_url": "/downloads/guide-to-india-office-records-1919/datasets/tidy/tbl-009_p0114.tidy.csv",
       "ia_scan_url": "https://archive.org/details/guidetoindiaoffi00greauoft/page/n113/mode/1up"
@@ -6843,7 +7074,7 @@
       "column_headers_preview": [
         "Column 2"
       ],
-      "reader_url": "/books/guide-to-india-office-records-1919/chapters/12-bombay/#page-120",
+      "reader_url": "/books/guide-to-india-office-records-1919/chapters/15-bombay/#page-120",
       "diplomatic_csv_url": "/downloads/guide-to-india-office-records-1919/datasets/tables/tbl-010_p0120.csv",
       "tidy_csv_url": "/downloads/guide-to-india-office-records-1919/datasets/tidy/tbl-010_p0120.tidy.csv",
       "ia_scan_url": "https://archive.org/details/guidetoindiaoffi00greauoft/page/n119/mode/1up"
@@ -6870,7 +7101,7 @@
       "column_headers_preview": [
         "Column 2"
       ],
-      "reader_url": "/books/guide-to-india-office-records-1919/chapters/12-bombay/#page-122",
+      "reader_url": "/books/guide-to-india-office-records-1919/chapters/15-bombay/#page-122",
       "diplomatic_csv_url": "/downloads/guide-to-india-office-records-1919/datasets/tables/tbl-011_p0122.csv",
       "tidy_csv_url": "/downloads/guide-to-india-office-records-1919/datasets/tidy/tbl-011_p0122.tidy.csv",
       "ia_scan_url": "https://archive.org/details/guidetoindiaoffi00greauoft/page/n121/mode/1up"
@@ -6897,7 +7128,7 @@
       "column_headers_preview": [
         "Column 2"
       ],
-      "reader_url": "/books/guide-to-india-office-records-1919/chapters/12-bombay/#page-123",
+      "reader_url": "/books/guide-to-india-office-records-1919/chapters/15-bombay/#page-123",
       "diplomatic_csv_url": "/downloads/guide-to-india-office-records-1919/datasets/tables/tbl-012_p0123.csv",
       "tidy_csv_url": "/downloads/guide-to-india-office-records-1919/datasets/tidy/tbl-012_p0123.tidy.csv",
       "ia_scan_url": "https://archive.org/details/guidetoindiaoffi00greauoft/page/n122/mode/1up"
@@ -6924,7 +7155,7 @@
       "column_headers_preview": [
         "Column 2"
       ],
-      "reader_url": "/books/guide-to-india-office-records-1919/chapters/12-bombay/#page-124",
+      "reader_url": "/books/guide-to-india-office-records-1919/chapters/15-bombay/#page-124",
       "diplomatic_csv_url": "/downloads/guide-to-india-office-records-1919/datasets/tables/tbl-013_p0124.csv",
       "tidy_csv_url": "/downloads/guide-to-india-office-records-1919/datasets/tidy/tbl-013_p0124.tidy.csv",
       "ia_scan_url": "https://archive.org/details/guidetoindiaoffi00greauoft/page/n123/mode/1up"
@@ -6951,7 +7182,7 @@
       "column_headers_preview": [
         "Column 2"
       ],
-      "reader_url": "/books/guide-to-india-office-records-1919/chapters/12-bombay/#page-129",
+      "reader_url": "/books/guide-to-india-office-records-1919/chapters/15-bombay/#page-129",
       "diplomatic_csv_url": "/downloads/guide-to-india-office-records-1919/datasets/tables/tbl-014_p0129.csv",
       "tidy_csv_url": "/downloads/guide-to-india-office-records-1919/datasets/tidy/tbl-014_p0129.tidy.csv",
       "ia_scan_url": "https://archive.org/details/guidetoindiaoffi00greauoft/page/n128/mode/1up"

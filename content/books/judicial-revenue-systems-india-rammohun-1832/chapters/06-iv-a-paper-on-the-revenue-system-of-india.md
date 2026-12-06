@@ -16,7 +16,7 @@ edition_tier: "machine_checked"
 edition_generation: "v6"
 proofing_base_url: "https://proof.akshara.ink"
 proofing_url: "https://proof.akshara.ink/#desk/judicial-revenue-systems-india-rammohun-1832/111"
-prev: "/books/judicial-revenue-systems-india-rammohun-1832/chapters/05-iii-do-do-on-the-revenue-system-of-india/"
+prev: "/books/judicial-revenue-systems-india-rammohun-1832/chapters/05-iii-questions-and-answers-on-the-revenue-system-of-india/"
 next: "/books/judicial-revenue-systems-india-rammohun-1832/chapters/07-v-additional-queries-respecting-the-condition-of-india/"
 ---
 

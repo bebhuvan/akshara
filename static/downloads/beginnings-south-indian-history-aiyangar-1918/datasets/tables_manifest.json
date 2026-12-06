@@ -1,0 +1,48 @@
+{
+  "version": "tables-dataset-v2",
+  "book_id": "beginnings-south-indian-history-aiyangar-1918",
+  "collection": "general-heritage",
+  "title": "The Beginnings of South Indian History",
+  "publication_year": 1918,
+  "table_count": 2,
+  "tables": [
+    {
+      "table_id": "tbl-001",
+      "csv_file": "tables/tbl-001_p0097.csv",
+      "csv_path": "tables/tbl-001_p0097.csv",
+      "tidy_csv_file": "tidy/tbl-001_p0097.tidy.csv",
+      "tidy_csv_path": "tidy/tbl-001_p0097.tidy.csv",
+      "tidy_json_file": "tidy/tbl-001_p0097.tidy.json",
+      "parquet_file": null,
+      "caption": "Table 1",
+      "section_id": "sec-06",
+      "start_page": 97,
+      "end_page": 98,
+      "printed_folio": "77",
+      "column_count": 6,
+      "row_count": 14,
+      "tidy_observation_count": 70,
+      "arithmetic_verified": false,
+      "arithmetic_status": "no_total_row"
+    },
+    {
+      "table_id": "tbl-002",
+      "csv_file": "tables/tbl-002_p0383.csv",
+      "csv_path": "tables/tbl-002_p0383.csv",
+      "tidy_csv_file": "tidy/tbl-002_p0383.tidy.csv",
+      "tidy_csv_path": "tidy/tbl-002_p0383.tidy.csv",
+      "tidy_json_file": "tidy/tbl-002_p0383.tidy.json",
+      "parquet_file": null,
+      "caption": "ERRATA.",
+      "section_id": "sec-15",
+      "start_page": 383,
+      "end_page": 384,
+      "printed_folio": "363",
+      "column_count": 4,
+      "row_count": 45,
+      "tidy_observation_count": 135,
+      "arithmetic_verified": false,
+      "arithmetic_status": "no_total_row"
+    }
+  ]
+}

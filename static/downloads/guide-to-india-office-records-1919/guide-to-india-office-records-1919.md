@@ -2324,9 +2324,12 @@ The India Office records relating to the Presidency of Agra are detailed in the 
 The correspondence with England will be found under the section devoted to that subject (pp. 11–28).
 
 
+## The North-Western Provinces
+
+
 ### **THE NORTH-WESTERN PROVINCES.**
 
-The earlier history of these territories, first as part of Bengal and then as a separate administration termed the Presidency of Agra, has already been narrated. The despatch from the Court of Directors, enclosing copies of the Act of 1835, and intimating their decision to suspend accordingly the provisions of section 38 of the earlier enactment, reached Calcutta at the end of Feb. 1836, and a proclamation was at once issued giving effect to the suspension, and, as a temporary measure, appointing Mr. Ross “Lieutenant-Governor of the Western Provinces,” with the same powers as he had exercised as Governor of Agra. The permanent post was offered to and accepted by Sir Charles Metcalfe, who was thereupon (28 March) gazetted as [p. 68] " Lieutenant-Governor of the North-Western Provinces,"[^sec-10-fn-001] with Agra as his headquarters. He assumed charge on 13 April 1836. The area of the new administrative unit was much the same as that of the present province of Agra, except that it did not yet comprise Jhansi and most part of Jalaun, while on the other hand it included the Delhi territories, which were afterwards made over to the Punjab. In addition, the Lieutenant-Governor was entrusted with the superintendence of the Political Agencies in Rajputana (including Ajmer) and " The Saugor and Nerbudda Territories." The latter agency was taken away in 1843, but restored in 1853, and remained part of the province until the creation of the "Central Provinces" in 1861.[^sec-10-fn-002] Between 1840 and 1853 Jhansi and parts of Jalaun and Hamirpur were added to the North-Western Provinces. On the other hand the Delhi territories were in 1858 transferred to the Punjab.
+The earlier history of these territories, first as part of Bengal and then as a separate administration termed the Presidency of Agra, has already been narrated. The despatch from the Court of Directors, enclosing copies of the Act of 1835, and intimating their decision to suspend accordingly the provisions of section 38 of the earlier enactment, reached Calcutta at the end of Feb. 1836, and a proclamation was at once issued giving effect to the suspension, and, as a temporary measure, appointing Mr. Ross “Lieutenant-Governor of the Western Provinces,” with the same powers as he had exercised as Governor of Agra. The permanent post was offered to and accepted by Sir Charles Metcalfe, who was thereupon (28 March) gazetted as [p. 68] " Lieutenant-Governor of the North-Western Provinces,"[^sec-11-fn-001] with Agra as his headquarters. He assumed charge on 13 April 1836. The area of the new administrative unit was much the same as that of the present province of Agra, except that it did not yet comprise Jhansi and most part of Jalaun, while on the other hand it included the Delhi territories, which were afterwards made over to the Punjab. In addition, the Lieutenant-Governor was entrusted with the superintendence of the Political Agencies in Rajputana (including Ajmer) and " The Saugor and Nerbudda Territories." The latter agency was taken away in 1843, but restored in 1853, and remained part of the province until the creation of the "Central Provinces" in 1861.[^sec-11-fn-002] Between 1840 and 1853 Jhansi and parts of Jalaun and Hamirpur were added to the North-Western Provinces. On the other hand the Delhi territories were in 1858 transferred to the Punjab.
 
 Oudh was annexed in 1856, and was made a Chief Commissionership under the Government of India. The India Office possesses no separate proceedings for that province during the period of the Company's administration.
 
@@ -2358,8 +2361,8 @@ Revenue. 1836-58 (except Feb.-Dec. 1857 and July-Sept. 1858). Ditto. 1842-43. (B
 
 ### Notes
 
-[^sec-10-fn-001]: (*) This followed the actual wording of the Act, though the term is therein used in a descriptive sense only. The Directors in their despatch referred to the post as that of "Lieutenant-Governor of Agra," and, as mentioned above, the title first employed described the territory as "the Western Provinces."
-[^sec-10-fn-002]: (†) Press lists of the records now at Nagpur, extending from 1798 to 1841, have recently been printed.
+[^sec-11-fn-001]: (*) This followed the actual wording of the Act, though the term is therein used in a descriptive sense only. The Directors in their despatch referred to the post as that of "Lieutenant-Governor of Agra," and, as mentioned above, the title first employed described the territory as "the Western Provinces."
+[^sec-11-fn-002]: (†) Press lists of the records now at Nagpur, extending from 1798 to 1841, have recently been printed.
 
 
 ## Consultations, 68 ; Accounts
@@ -2374,6 +2377,9 @@ For correspondence recourse must be had to the Proceedings.
 An account of the records preserved in India will be found in *Notes on the English Pre-Mutiny Records in the United Provinces*, by D. Dewar, I.C.S. (1911).
 
 
+## The Punjab
+
+
 ### **THE PUNJAB.**
 
 This province was not made a Lieutenant-Governorship until the beginning of 1859, having previously (from 1849) been governed, first by a Board of Administration (presided over by Sir Henry Lawrence), and then by a Chief Commissioner (John Lawrence). The India Office has no separate records for this period, except General Journals and Ledgers, 1849-51, Treasury Accounts, 1849-51, and the correspondence mentioned on p. 30. For other information it is necessary to go to the Proceedings and Correspondence of the Government of India.
@@ -2381,7 +2387,10 @@ This province was not made a Lieutenant-Governorship until the beginning of 1859
 The records at Lahore begin in 1804. They include many relating to the Delhi territories while they formed part, first of Bengal, and then of the North-Western Provinces. Eleven press lists, extending from that date to 1857, and eight volumes of extracts (1807-58), have been printed.
 
 
-### **MADRAS.**[^sec-11-fn-001]
+## Madras
+
+
+### **MADRAS.**[^sec-14-fn-001]
 
 As in the case of Bengal and Bombay, the early history of the Madras Presidency is concerned merely with a few trading [p. 70] stations along the coast or a short distance inland. The earliest British factories were those established in 1611 at Masulipatam and Petapoli (now Nizampatam), both of them ports of the then kingdom of Golconda. Ten years later, the East India Company's servants were admitted to the Dutch settlement of Pulicat under an agreement that the trade should be shared between the two nations in equal portions ; but this arrangement broke down and the English factors withdrew in 1623. Early in 1626 a settlement was made at Armagon (now Durgarayapatnam), situated in Hindu territory, about 40 miles north of Pulicat; and from this station the factors removed in 1640 to the village of Madraspatam, about 20 miles south of Pulicat. Here, on a strip of ground rented from a representative of the old Vijayanagar dynasty, they erected Fort St. George, which thereupon became the headquarters of the Agency instead of Masulipatam. During the remaining part of the 17th century other factories were established, including Fort St. David, which was built near Cuddalore in 1690. The definitive establishment of Madras as a Presidency took place in 1684.
 
@@ -2395,12 +2404,12 @@ The documents relating to this stage are to be found principally in the *Origina
 
 #### <span class="sc">Masulipatam.</span>
 
-Consultations, 1670–71, 1675–82,[^sec-11-fn-002] 1684–85 (4 vols.). Copies of letters sent, 1638, 1640, 1666, 1670–73, 1675–77, 1682–86 (4 vols.). Copies of letters received, 1622–23, 1666, 1670–73, 1675– 78 (with gaps), 1682, 1685 (3 vols.). Diary of William Puckle, 1675–76 (1 vol.). Proceedings of the New Company's representatives, 1699– 1700 (1 vol.).
+Consultations, 1670–71, 1675–82,[^sec-14-fn-002] 1684–85 (4 vols.). Copies of letters sent, 1638, 1640, 1666, 1670–73, 1675–77, 1682–86 (4 vols.). Copies of letters received, 1622–23, 1666, 1670–73, 1675– 78 (with gaps), 1682, 1685 (3 vols.). Diary of William Puckle, 1675–76 (1 vol.). Proceedings of the New Company's representatives, 1699– 1700 (1 vol.).
 
 
 #### <span class="sc">Fort St. George.</span>
 
-Diaries and consultations, 1655, 1662, 1672–73, 1675–76, 1677–78, 1680–81, 1683–85, 1686–90, 1693–99 (with gaps), 1701–4 (13 vols.).[^sec-11-fn-003] Copies of letters sent, 1661–65 (with gaps), 1668–71 (with gaps), 1673–77, 1679, 1681, 1687–88, 1692–94, 1696–1700, 1704 (12 vols.). Copies of letters received, 1669-77, 1680-81, 1687–88, 1692–94, 1696–97, 1700, 1703–4 (10 vols.). Papers of Richard Mohun, 1676–79 (1 vol.). Letterbook of Thomas Lucas, 1683 (1 vol.). Proceedings in the Court of Judicature, 1678 and 1693-94 (1 vol.). Correspondence with the country powers, 1703–5 (1 vol.).
+Diaries and consultations, 1655, 1662, 1672–73, 1675–76, 1677–78, 1680–81, 1683–85, 1686–90, 1693–99 (with gaps), 1701–4 (13 vols.).[^sec-14-fn-003] Copies of letters sent, 1661–65 (with gaps), 1668–71 (with gaps), 1673–77, 1679, 1681, 1687–88, 1692–94, 1696–1700, 1704 (12 vols.). Copies of letters received, 1669-77, 1680-81, 1687–88, 1692–94, 1696–97, 1700, 1703–4 (10 vols.). Papers of Richard Mohun, 1676–79 (1 vol.). Letterbook of Thomas Lucas, 1683 (1 vol.). Proceedings in the Court of Judicature, 1678 and 1693-94 (1 vol.). Correspondence with the country powers, 1703–5 (1 vol.).
 
 
 #### <span class="sc">Madapollam.</span>
@@ -2432,7 +2441,7 @@ Diary and consultations, 1684, 1692–95 (1 vol.).
 
 #### <span class="sc">Fort St. David</span>.
 
-Consultations, 1690, 1696–1712, 1723–51,[^sec-11-fn-004] 1752–56 (8 vols.). Correspondence, 1692–1759 (3 vols.). It will be noticed that these papers cover the period (1746– 52) during which Fort St. David was the seat of government, owing to the capture of Madras by the French (*infra*, p. 73).
+Consultations, 1690, 1696–1712, 1723–51,[^sec-14-fn-004] 1752–56 (8 vols.). Correspondence, 1692–1759 (3 vols.). It will be noticed that these papers cover the period (1746– 52) during which Fort St. David was the seat of government, owing to the capture of Madras by the French (*infra*, p. 73).
 
 
 #### <span class="sc">Miscellaneous</span>.
@@ -2467,13 +2476,13 @@ The *Colin Mackenzie MSS.* in the India Office Library include copies of some of
 
 The Fort St. George Diaries and Consultations already mentioned are continued from Jan. 1705 in the *List of Proceedings, &c.: Madras*, under the head of “Public Proceedings” (p. 125). This, however, is a misnomer as regards the earlier volumes, since the distinction between “Public” and other consultations did not arise until a secret series was instituted at the end of 1750.
 
-The India Office set is complete down to 16 June 1746,[^sec-11-fn-005] including, doubtless, the last instalment sent home before the capture of Madras by the French in the following September. By this event the government of the English settlements devolved upon Mr. Hinde, the Deputy-Governor at Fort St. David, and his Council, and by a despatch dated 24 July 1747, the Company appointed him to be President and Governor of Fort St. David, &c. He had died, however, before these orders were issued, and had been succeeded (15 April 1747) by Charles Floyer, with the title of Governor. On the arrival of the Company’s despatch (31 March 1748), Floyer assumed office as President and Governor, while Major Stringer Lawrence became Third in Council. On Floyer’s dismissal, Thomas Saunders became President at Fort St. David (18 Sept. 1750). Fort St. George had, in the meantime, been handed back by the French on 21 Aug. 1749, and, after a short period of administration by [p. 74] Major Lawrence, its control was taken over in 1749 by Richard Prince, who had been appointed Deputy-Governor, and his Council. Madras was thus subordinated to Fort St. David ; but the position was reversed on 6 April 1752, when Saunders, under orders from the Company, moved to Fort St. George, and that place became once more the headquarters of the Presidency.
+The India Office set is complete down to 16 June 1746,[^sec-14-fn-005] including, doubtless, the last instalment sent home before the capture of Madras by the French in the following September. By this event the government of the English settlements devolved upon Mr. Hinde, the Deputy-Governor at Fort St. David, and his Council, and by a despatch dated 24 July 1747, the Company appointed him to be President and Governor of Fort St. David, &c. He had died, however, before these orders were issued, and had been succeeded (15 April 1747) by Charles Floyer, with the title of Governor. On the arrival of the Company’s despatch (31 March 1748), Floyer assumed office as President and Governor, while Major Stringer Lawrence became Third in Council. On Floyer’s dismissal, Thomas Saunders became President at Fort St. David (18 Sept. 1750). Fort St. George had, in the meantime, been handed back by the French on 21 Aug. 1749, and, after a short period of administration by [p. 74] Major Lawrence, its control was taken over in 1749 by Richard Prince, who had been appointed Deputy-Governor, and his Council. Madras was thus subordinated to Fort St. David ; but the position was reversed on 6 April 1752, when Saunders, under orders from the Company, moved to Fort St. George, and that place became once more the headquarters of the Presidency.
 
-Meanwhile, an important change had taken place in the recording of the consultations. Those of a secret nature, whether military[^sec-11-fn-006] or political, had, from 8 Dec. 1750, been kept apart from the rest, under the title of “ Extraordinary Occurrences and Consultations.” These are termed by the Madras Record Office “ Military Consultations,” though “ Secret Military and Political ” would be a more correct description. The following will show what consultations the India Office possesses for the period under review :—
+Meanwhile, an important change had taken place in the recording of the consultations. Those of a secret nature, whether military[^sec-14-fn-006] or political, had, from 8 Dec. 1750, been kept apart from the rest, under the title of “ Extraordinary Occurrences and Consultations.” These are termed by the Madras Record Office “ Military Consultations,” though “ Secret Military and Political ” would be a more correct description. The following will show what consultations the India Office possesses for the period under review :—
 
 Diary and Consultations of the President and Council at Fort St. George, 1 Jan. to 16 June 1746. Range 240, vol. 7.
 
-Diary and Consultations of the Deputy-Governor and Council at Fort St. David, 7 Jan. 1740 to 29 Dec. 1746.[^sec-11-fn-007] *Factory Records : Fort St. David*, vol. 5.
+Diary and Consultations of the Deputy-Governor and Council at Fort St. David, 7 Jan. 1740 to 29 Dec. 1746.[^sec-14-fn-007] *Factory Records : Fort St. David*, vol. 5.
 
 Diary and Consultations of the Deputy-Governor (and afterwards Governor) and Council at Fort St. David, 4 Jan. 1747 to 30 March 1748, and of the President and Council at Fort St. David, 31 March 1748 to 30 Dec. 1749. *Factory Records, Fort St. David*, vol. 6.
 
@@ -2485,13 +2494,13 @@ Diary and (Public) Consultations of the President and Council at Fort St. David,
 
 Ditto for 1753. Range 240, vol. 11.
 
-Secret Military and Political Consultations of the President and Council at Fort St. David, 8 Dec. 1750 to 30 March 1752, and at Fort St. George, 13 April 1752 to 25 Oct. 1753.[^sec-11-fn-008] Range 240, vol. 9.
+Secret Military and Political Consultations of the President and Council at Fort St. David, 8 Dec. 1750 to 30 March 1752, and at Fort St. George, 13 April 1752 to 25 Oct. 1753.[^sec-14-fn-008] Range 240, vol. 9.
 
-From 1753 the ordinary (Public) Consultations are continued to the end of the Company's rule, though, from the India Office files, the volumes for the second halves of the years 1767 and 1769 [p. 75] and the last quarter of 1779 are missing.[^sec-11-fn-009] The series is indexed throughout, and for 1779 and 1791 there are "Miscellany Books" containing correspondence referred to in the consultations.
+From 1753 the ordinary (Public) Consultations are continued to the end of the Company's rule, though, from the India Office files, the volumes for the second halves of the years 1767 and 1769 [p. 75] and the last quarter of 1779 are missing.[^sec-14-fn-009] The series is indexed throughout, and for 1779 and 1791 there are "Miscellany Books" containing correspondence referred to in the consultations.
 
 The other and more important series of consultations (the Secret) had a more varied career. It went on under the title of "Extraordinary Occurrences and Consultations" during the greater part of 1754; then, in the middle of September, arrived a despatch from the Court of Directors, dated 2 March, ordering that transactions with the "Country Powers" should be carried on by a Committee consisting of the Governor and four members of his Council. Accordingly, from 16 Sept. 1754 the series changes into a record of the proceedings of "the Committee for Transacting Affairs with the Country Government," with occasional entries of consultations held by the whole Board on secret matters of special importance. This continues until December 1758, though from the beginning of 1756 the title is altered to "Diary and Proceedings of the Select Committee for Transacting Country Affairs." Not only political but also military matters requiring secrecy were dealt with by the Committee and entered on its proceedings. The volume for 1754 is missing from the India Office file, but this deficiency is made up for by the fact that those consultations have been printed *in extenso* at Madras (as also the 1755 and 1756 volumes) under the title of *Diary and Consultation Book, Military Department*. The India Office copies for 1755–58 (with duplicates of portions of the first and last of those years) form vols. 48–53 of Range C (Press List, p. 250).
 
-Lally besieged Madras from 12 Dec. 1758 to Feb. 17, 1759. During this period no consultations were held, the administration being committed to Governor Pigot and Major Stringer Lawrence.[^sec-11-fn-010] When the Council resumed its functions, the two regular series began again; but this time there was no question of a Select Committee, as secret matters were dealt with by the whole Board "in their Secret Department." These "Proceedings in Military Affairs and Transactions with the Country Government," commencing 18 Feb. 1759, are shown in the India Office press list (on p. 69), under the head of "Madras Military and Secret Proceedings." They run on to 19 July 1778.
+Lally besieged Madras from 12 Dec. 1758 to Feb. 17, 1759. During this period no consultations were held, the administration being committed to Governor Pigot and Major Stringer Lawrence.[^sec-14-fn-010] When the Council resumed its functions, the two regular series began again; but this time there was no question of a Select Committee, as secret matters were dealt with by the whole Board "in their Secret Department." These "Proceedings in Military Affairs and Transactions with the Country Government," commencing 18 Feb. 1759, are shown in the India Office press list (on p. 69), under the head of "Madras Military and Secret Proceedings." They run on to 19 July 1778.
 
 By a letter dated 13 March 1761 the Company, while approving the transaction of business in the two departments [p. 76] already established, ordered the re-appointment of a Select Committee for the management of affairs requiring special secrecy. Accordingly a Committee, consisting, as before, of the Governor and four members of his Council, assembled on 11 Dec. 1761. This is the only meeting recorded at the India Office (Range C., vol. 54); so presumably the Council reverted at once to the practice of dealing with all secret matters in the Military and Secret Department. Matters remained on this footing until the beginning of Sept. 1769, when a despatch (dated 17 March) arrived from home, directing the formation of a Select Committee to deal with political questions and military operations arising therefrom. This body remained in being until Oct. 1775, and their proceedings will be found in the Press List, at p. 250. As already mentioned, the Military and Secret Consultations of the Board run on side by side with the proceedings of the Select Committee.
 
@@ -2505,17 +2514,17 @@ In imitation of the system prescribed at the same time for Bengal, the Court of 
 
 The East India Company’s copies of the Proceedings of the Military Board, 1786–1856, were destroyed in 1860 and 1867. The Madras Record Office, however, possesses four volumes of the early proceedings, 1786–88 (*Military Sundry Books*, Nos. 69, 70, 71, 73). The records of the Board of Trade were similarly destroyed in 1860. The Proceedings of the Board of Revenue, 1786–1858, are extant, and will be found at p. 181 of the India Office press list. The reports of the Board of Revenue, 1786–1800, 1815, 1817–36, are entered at p. 297 of the *List of General Records*.
 
-In connexion with land revenue matters, some special collections may here be mentioned. In Dec. 1781 the Nawab of the Carnatic surrendered to the Company the collection of his revenues for a period of five years at least; and a “Committee of Assigned Revenue” was appointed to transact the necessary business. Of its proceedings only the volume for the period Dec. 1784 to Dec. 1785 has survived; but there are ten volumes of correspondence, 1782–85, two journals, 1782–85, and two ledgers for the same period (*see* p. 244 of the India Office press list). The assignment was cancelled in 1785, under orders from the Board of Control; but the extravagance and misgovernment of the Nawab soon rendered necessary a fresh arrangement of a similar kind. On 23 July 1790, the Board of Revenue was directed to act also as a Board of Assigned[^sec-11-fn-011] Revenue, for the purpose of supervising the collection of the revenues of the Carnatic, and also of Tanjore; and a separate set of Proceedings was commenced accordingly on 26 July. These extend to Feb. 1794, with Journals and Ledgers for 1790–93; while there is a separate set of Proceedings for Tanjore, extending from Dec. 1790 to Oct. 1792. Details will be found on p. 245 of the India Office press list.
+In connexion with land revenue matters, some special collections may here be mentioned. In Dec. 1781 the Nawab of the Carnatic surrendered to the Company the collection of his revenues for a period of five years at least; and a “Committee of Assigned Revenue” was appointed to transact the necessary business. Of its proceedings only the volume for the period Dec. 1784 to Dec. 1785 has survived; but there are ten volumes of correspondence, 1782–85, two journals, 1782–85, and two ledgers for the same period (*see* p. 244 of the India Office press list). The assignment was cancelled in 1785, under orders from the Board of Control; but the extravagance and misgovernment of the Nawab soon rendered necessary a fresh arrangement of a similar kind. On 23 July 1790, the Board of Revenue was directed to act also as a Board of Assigned[^sec-14-fn-011] Revenue, for the purpose of supervising the collection of the revenues of the Carnatic, and also of Tanjore; and a separate set of Proceedings was commenced accordingly on 26 July. These extend to Feb. 1794, with Journals and Ledgers for 1790–93; while there is a separate set of Proceedings for Tanjore, extending from Dec. 1790 to Oct. 1792. Details will be found on p. 245 of the India Office press list.
 
 Another series of interest (*ibid.*, p. 181) is that of the Proceedings of the Special Commission for the Settlement of the Permanent Land Revenue, 1802–3 (12 vols., and index).
 
-From May 1796, under orders from home, secret matters were entered in a new series of Secret Consultations, which extends to 1848.[^sec-11-fn-012] In consequence, military and political affairs were dealt with in two branches—the new Secret and the old Military and Political Consultations. In June 1800, again by order of the Directors, two separate series were established for military and for political transactions. Both then run on to the end of the Company’s rule. “Foreign” Consultations (*i.e.*, relating to Foreign European Administrations in India or [p. 78] to Americans), were separated from Political at the beginning of 1816; but this separation lasted only until March 1847.
+From May 1796, under orders from home, secret matters were entered in a new series of Secret Consultations, which extends to 1848.[^sec-14-fn-012] In consequence, military and political affairs were dealt with in two branches—the new Secret and the old Military and Political Consultations. In June 1800, again by order of the Directors, two separate series were established for military and for political transactions. Both then run on to the end of the Company’s rule. “Foreign” Consultations (*i.e.*, relating to Foreign European Administrations in India or [p. 78] to Americans), were separated from Political at the beginning of 1816; but this separation lasted only until March 1847.
 
-According to Mr. Dodwell's *Report* (p. 56), Judicial Consultations began in 1798; but the earliest instalment now at the India Office commences at the end of Feb. 1799, and extends to 13 Aug. 1802.[^sec-11-fn-013] There is then a gap until the beginning of 1803, after which the series is continuous till 1858. Before 1798 all such matters had been dealt with in the Public Department.
+According to Mr. Dodwell's *Report* (p. 56), Judicial Consultations began in 1798; but the earliest instalment now at the India Office commences at the end of Feb. 1799, and extends to 13 Aug. 1802.[^sec-14-fn-013] There is then a gap until the beginning of 1803, after which the series is continuous till 1858. Before 1798 all such matters had been dealt with in the Public Department.
 
 The Proceedings of a Madras Police Committee in 1814 fill four volumes (Range 328, vols. 56–59).
 
-Further changes took place during the first half of the nineteenth century, all of which were directed towards lightening the burden of the Public Department. Financial Consultations were separated from the Public in Sept. 1811, Law in 1815, Commercial in the same year, Ecclesiastical in May 1818, and Marine[^sec-11-fn-014] twenty years later. Of these the Commercial Series ceased in 1848, and the Law in 1858; the others became permanent features. Some interesting remarks on the contents of these series will be found at pp. 56 and 57 of Mr. Dodwell's *Report*.
+Further changes took place during the first half of the nineteenth century, all of which were directed towards lightening the burden of the Public Department. Financial Consultations were separated from the Public in Sept. 1811, Law in 1815, Commercial in the same year, Ecclesiastical in May 1818, and Marine[^sec-14-fn-014] twenty years later. Of these the Commercial Series ceased in 1848, and the Law in 1858; the others became permanent features. Some interesting remarks on the contents of these series will be found at pp. 56 and 57 of Mr. Dodwell's *Report*.
 
 The Madras Public Works Department was started in 1855. Before that date public works were dealt with in various departments—Public, Revenue, Military, &c.—according to their situation or their nature. A series of "Board of Revenue Public Works Proceedings" extends from 1834 to 1845, and another of "Revenue Public Works Proceedings" from Aug. 1843 to Dec. 1854. The regular Public Works series commences in Jan. 1855. From Aug. 1855 to June 1857 the Proceedings of the Chief Engineer are recorded separately from those of the Department itself.
 
@@ -2640,7 +2649,7 @@ Certain other journals and ledgers are mentioned on pp. 77 and 81.
 
 In the settlement of Fort St. George, justice was administered by the Agent and his Council, or by Justices appointed by them. A Court of Admiralty was erected in 1686, and a Mayor’s Court in 1688. The latter was absorbed into a Recorder’s Court, established in 1798 ; and this in turn was superseded by a Supreme Court of Judicature three years later. For suits between Indians, there were, besides District Courts for civil suits and Courts of Circuit for criminal cases, a Sadr Adalat for civil, and a Faujdari Adalat for criminal appeals, whose functions were in 1862 merged in those of a new High Court.
 
-Apart from certain volumes in the *Home Miscellaneous* series, vols. 427–431, the only records under this head at the India Office relate to the Mayor’s Court,[^sec-11-fn-015] and are as follows :—
+Apart from certain volumes in the *Home Miscellaneous* series, vols. 427–431, the only records under this head at the India Office relate to the Mayor’s Court,[^sec-14-fn-015] and are as follows :—
 
 
 <!-- page: 101 | folio: 81 -->
@@ -2695,21 +2704,21 @@ An account of the Mayor’s Court records still preserved at Madras will be foun
 
 ### Notes
 
-[^sec-11-fn-001]: (*) For more detailed information about the Madras Records, the reader may be referred to Mr. Henry Dodwell's excellent *Report* on the subject published at Madras in 1916.
-[^sec-11-fn-002]: (*) The Madras Government published in 1916 the Masulipatam Consultations from 14 Aug. 1682 to the end of 1683.
-[^sec-11-fn-003]: (†) *See* p. 73 for means of filling some of the gaps.
-[^sec-11-fn-004]: (*) Selections from the Fort St. David consultations for 1740 and 1741 were published at Madras in 1916.
-[^sec-11-fn-005]: (*) The volume for 1741 has been printed at Madras.
-[^sec-11-fn-006]: (*) Routine military matters, such as the granting of commissions, continued for some years to be dealt with in the civil or “ Public ” consultations (Dodwell's *Report on the Madras Records*, p. 20).
-[^sec-11-fn-007]: (†) Selections from the Fort St. David Consultations for 1740 and 1741 have recently been printed at Madras.
-[^sec-11-fn-008]: (‡) These consultations for the years 1752 and 1753 (including some portions missing from the India Office files) have been printed by the Madras Record Office under the title of *Diary and Consultation Book, Military Department*.
-[^sec-11-fn-009]: (*) These deficiencies are partially supplied by the entries in the *Press Lists of Ancient Documents in Fort St. George*, under which title the Madras Government has printed a full analysis of the Public, Military, &c. Consultations and Correspondence, beginning with 1670 and ending with 1800. Though the usefulness of these volumes is marred by the absence of an index, the student will find them of considerable assistance in tracing the course of events. A calendar of the documents of 1740–44 was issued by the Madras Record Office in 1917. Many of the eighteenth century Miscellany Books have now been printed in full at Madras.
-[^sec-11-fn-010]: (†) The *Journal of Transactions during the Siege of Fort St. George (Sundry Book, Public Department*, No. 13) was printed at Madras in 1915.
-[^sec-11-fn-011]: (*) The term ‘Assumed’ was shortly after substituted.
-[^sec-11-fn-012]: (†) The series at Madras continues till 1850.
-[^sec-11-fn-013]: (*) A Report (with Appendix) by the Board of Revenue on the Madras Judicial System in Sept. 1799 forms vols. 103 and 104 of Range 316.
-[^sec-11-fn-014]: (†) A Marine Board was established at Madras in 1800. The East India House set of its Proceedings (from 1804) was destroyed in 1867.
-[^sec-11-fn-015]: (*) *See*, however, an entry on p. 71.
+[^sec-14-fn-001]: (*) For more detailed information about the Madras Records, the reader may be referred to Mr. Henry Dodwell's excellent *Report* on the subject published at Madras in 1916.
+[^sec-14-fn-002]: (*) The Madras Government published in 1916 the Masulipatam Consultations from 14 Aug. 1682 to the end of 1683.
+[^sec-14-fn-003]: (†) *See* p. 73 for means of filling some of the gaps.
+[^sec-14-fn-004]: (*) Selections from the Fort St. David consultations for 1740 and 1741 were published at Madras in 1916.
+[^sec-14-fn-005]: (*) The volume for 1741 has been printed at Madras.
+[^sec-14-fn-006]: (*) Routine military matters, such as the granting of commissions, continued for some years to be dealt with in the civil or “ Public ” consultations (Dodwell's *Report on the Madras Records*, p. 20).
+[^sec-14-fn-007]: (†) Selections from the Fort St. David Consultations for 1740 and 1741 have recently been printed at Madras.
+[^sec-14-fn-008]: (‡) These consultations for the years 1752 and 1753 (including some portions missing from the India Office files) have been printed by the Madras Record Office under the title of *Diary and Consultation Book, Military Department*.
+[^sec-14-fn-009]: (*) These deficiencies are partially supplied by the entries in the *Press Lists of Ancient Documents in Fort St. George*, under which title the Madras Government has printed a full analysis of the Public, Military, &c. Consultations and Correspondence, beginning with 1670 and ending with 1800. Though the usefulness of these volumes is marred by the absence of an index, the student will find them of considerable assistance in tracing the course of events. A calendar of the documents of 1740–44 was issued by the Madras Record Office in 1917. Many of the eighteenth century Miscellany Books have now been printed in full at Madras.
+[^sec-14-fn-010]: (†) The *Journal of Transactions during the Siege of Fort St. George (Sundry Book, Public Department*, No. 13) was printed at Madras in 1915.
+[^sec-14-fn-011]: (*) The term ‘Assumed’ was shortly after substituted.
+[^sec-14-fn-012]: (†) The series at Madras continues till 1850.
+[^sec-14-fn-013]: (*) A Report (with Appendix) by the Board of Revenue on the Madras Judicial System in Sept. 1799 forms vols. 103 and 104 of Range 316.
+[^sec-14-fn-014]: (†) A Marine Board was established at Madras in 1800. The East India House set of its Proceedings (from 1804) was destroyed in 1867.
+[^sec-14-fn-015]: (*) *See*, however, an entry on p. 71.
 
 
 ## Bombay
@@ -2723,7 +2732,7 @@ m IO 1438
 
 
 <!-- page: 102 | folio: 82 -->
-Throughout the eighteenth century the possessions of the English on the western side of India were confined to a few settlements on the coast. In 1800 Surat District was definitely recognised as British, and in 1802 and again in 1817 its area was enlarged. The extinction of the Peshwa's kingdom in 1817-18 added a considerable extent of territory to the English dominions. Subsequent lapses of native states, the acquisition of Aden (1839) and Sind[^sec-12-fn-001] (1847), and the lease of the Panch Mahals from Sindhia (1853) brought the Presidency almost to its present dimensions, though the district of North Kanara was not transferred from Madras until 1861.
+Throughout the eighteenth century the possessions of the English on the western side of India were confined to a few settlements on the coast. In 1800 Surat District was definitely recognised as British, and in 1802 and again in 1817 its area was enlarged. The extinction of the Peshwa's kingdom in 1817-18 added a considerable extent of territory to the English dominions. Subsequent lapses of native states, the acquisition of Aden (1839) and Sind[^sec-15-fn-001] (1847), and the lease of the Panch Mahals from Sindhia (1853) brought the Presidency almost to its present dimensions, though the district of North Kanara was not transferred from Madras until 1861.
 
 
 ### <span class="sc">The Early Factories</span>.
@@ -3125,7 +3134,7 @@ The Madras Government published in 1908 a calendar of notifications issued (1779
 Trade with Mokha was first attempted in 1609, but remained for long of an intermittent character. The records of this period must be sought in the *Original Correspondence*, the *Surat* section of the Factory Records, and the early *Marine Journals*. Some early eighteenth century correspondence is contained in vol. 7<span class="sc">a</span> of the *Factory Miscellaneous* series. From that period Mokha became important as the centre of the coffee trade. The papers referring to Egypt are mostly connected with the agencies established in connexion with the overland route to India.
 
 - 1–3. Letters, &c., from Mokha, 1644; 1710–26; 1728– 1815.
-- 4. Mokha Journal and Ledger, 1821–28.[^sec-12-fn-002]
+- 4. Mokha Journal and Ledger, 1821–28.[^sec-15-fn-002]
 - 5. Miscellaneous, 1773–99, including correspondence regarding overland routes through Syria and Egypt; Mr. Baldwin's attempts to open up a route through the latter country; and French negotiations for trade there.
 - 6. Occupation of Perim, 1799. Mission of Sir Home Popham to Arabia, 1801. Expedition from India to Egypt, 1801. Letters from Lord Elgin at Constantinople, 1800–3. Miscellaneous Papers, 1787–1807.
 - 7. Copies of letters from Constantinople, Cairo, &c., to the Company, 1819–25.
@@ -3488,7 +3497,7 @@ In addition, the Company from an early date employed shipping of their own in In
 
 From the earliest days it was the rule that the commander and other principal officers should keep a full account of the voyage, to be handed in on return; and from about the beginning of the eighteenth century these were supplemented by an official log, to be kept in a special form book supplied by the Company.
 
-In March 1818 the existence of a vast accumulation of such books was brought to the notice of the Court of Directors, and on the 18th of that month orders were given that in all cases where there existed the captain's journal and the Company's log book in good preservation, the chief and second mates' journals were to be destroyed, for all voyages previous to 1800. The boatswains' books and surveyors' books were to share the same fate; and for the future similar destructions were to be carried out at intervals of ten years, all such books being kept for a period of twenty years only. Finally, in 1860, there was a general destruction of journals, &c., other than the official logs.[^sec-12-fn-003]
+In March 1818 the existence of a vast accumulation of such books was brought to the notice of the Court of Directors, and on the 18th of that month orders were given that in all cases where there existed the captain's journal and the Company's log book in good preservation, the chief and second mates' journals were to be destroyed, for all voyages previous to 1800. The boatswains' books and surveyors' books were to share the same fate; and for the future similar destructions were to be carried out at intervals of ten years, all such books being kept for a period of twenty years only. Finally, in 1860, there was a general destruction of journals, &c., other than the official logs.[^sec-15-fn-003]
 
 A complete account of the journals and logs now extant at the India Office is given in the *List of Marine Records* (1906). The former extend from 1605 to 1705, though with many gaps (particularly one between 1645 and 1660); the latter are fairly continuous from 1702 to 1833, after which the list contains only journals kept on board various vessels of the Indian Navy, 1836–56. The Department of MSS. at the British Museum has certain early logs of voyages to the East Indies, and a few [p. 107] others will be found in the Rawlinson collection at the Bodleian Library. Extracts from those at the India Office were printed in 1877 by the Hakluyt Society in a volume edited by Sir Clements Markham, entitled *The Voyages of Sir James Lancaster, &c.*
 
@@ -3847,7 +3856,7 @@ Bengal, 1794–1862 (5 vols.). Madras, 1794–1862 (4 vols.). Bombay, 1794–186
 
 - 1. Lists of Assistant Surgeons, 1791–1814.
 - 2. East India Cadets at Woolwich Academy, 1796–1809.
-- 3. MS. History of Addiscombe Seminary, 1809–60.[^sec-12-fn-004]
+- 3. MS. History of Addiscombe Seminary, 1809–60.[^sec-15-fn-004]
 - 4. Cadets passed before the Court, 1810–19.
 - 5. List of Cadets at the Seminary, 1809–21.
 - 6. List of Cadets to be brought forward for examination, 1823–60.
@@ -3866,7 +3875,7 @@ Reports of Committee for passing Military Appointments, 1811–27 (5 vols.).
 
 
 <!-- page: 137 | folio: 117 -->
-As regards service in India, the sources of information are numerous. In addition to the MS. returns detailed below, there are printed Army Lists for Bengal from 1819, for Madras from 1810,[^sec-12-fn-005] and for Bombay from 1823, but all three series are incomplete, especially in the earlier years. The *East-India Register* also gives particulars of regiments and their officers year by year. Of special works on the subject the following may be mentioned :—
+As regards service in India, the sources of information are numerous. In addition to the MS. returns detailed below, there are printed Army Lists for Bengal from 1819, for Madras from 1810,[^sec-15-fn-005] and for Bombay from 1823, but all three series are incomplete, especially in the earlier years. The *East-India Register* also gives particulars of regiments and their officers year by year. Of special works on the subject the following may be mentioned :—
 
 *Alphabetical List of the Officers of the Indian Army, with the dates of their respective promotion, resignation, or death,* 1760–1834, with corrections to 1837. By Edward Dodwell and J. S. Miles (1838).
 
@@ -4081,11 +4090,11 @@ Under this heading may be also mentioned a series entitled *Europeans in India*,
 
 ### Notes
 
-[^sec-12-fn-001]: (*) Upon the annexation of Sind in 1843 Sir Charles Napier was appointed Governor. His correspondence with the Government of India is recorded in its Political and Foreign Proceedings. When Napier retired, he was succeeded, in Sept. 1847, by Mr. R. K. Pringle as Commissioner, and the superintendence of the administration was transferred to the Government of Bombay.
-[^sec-12-fn-002]: (*) For the corresponding Cash Accounts, *see* p. 89.
-[^sec-12-fn-003]: (*) *See* Sir Clements Markham's *Memoir on the Indian Surveys*, p. 3, where it is also stated that "all log books dating further back than 1855 have been burnt at Calcutta."
-[^sec-12-fn-004]: (*) In 1894 Col. H. M. Vibart published a work on *Addiscombe : Its Heroes and Men of Note*, giving a full history of the Seminary, with a list of the cadets from 1809 to 1861, when the institution was closed.
-[^sec-12-fn-005]: (*) The Record Department has a printed list of officers serving on the Coromandel Coast in 1788, while the Library possesses a similar publication for 1804.
+[^sec-15-fn-001]: (*) Upon the annexation of Sind in 1843 Sir Charles Napier was appointed Governor. His correspondence with the Government of India is recorded in its Political and Foreign Proceedings. When Napier retired, he was succeeded, in Sept. 1847, by Mr. R. K. Pringle as Commissioner, and the superintendence of the administration was transferred to the Government of Bombay.
+[^sec-15-fn-002]: (*) For the corresponding Cash Accounts, *see* p. 89.
+[^sec-15-fn-003]: (*) *See* Sir Clements Markham's *Memoir on the Indian Surveys*, p. 3, where it is also stated that "all log books dating further back than 1855 have been burnt at Calcutta."
+[^sec-15-fn-004]: (*) In 1894 Col. H. M. Vibart published a work on *Addiscombe : Its Heroes and Men of Note*, giving a full history of the Seminary, with a list of the cadets from 1809 to 1861, when the institution was closed.
+[^sec-15-fn-005]: (*) The Record Department has a printed list of officers serving on the Coromandel Coast in 1788, while the Library possesses a similar publication for 1804.
 
 
 ## Index

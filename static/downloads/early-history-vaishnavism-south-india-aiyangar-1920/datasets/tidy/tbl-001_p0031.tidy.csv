@@ -1,0 +1,11 @@
+book_id,table_id,caption,page_number,printed_folio,row_index,row_role,row_group,row_label,column_index,column_header,raw_text,value_numeric,unit,is_null_or_leader,arithmetic_verified
+early-history-vaishnavism-south-india-aiyangar-1920,tbl-001,Table 1,31,13,1,data,,Saroyogin,2,ANCIENT.,(Poygai Alvar),,,False,False
+early-history-vaishnavism-south-india-aiyangar-1920,tbl-001,Table 1,31,13,2,data,,Bhutayogin,2,ANCIENT.,(Bhutattalvar),,,False,False
+early-history-vaishnavism-south-india-aiyangar-1920,tbl-001,Table 1,31,13,3,data,,Mahadyogin or Bhrantayogin,2,ANCIENT.,(Pey Alvar),,,False,False
+early-history-vaishnavism-south-india-aiyangar-1920,tbl-001,Table 1,31,13,4,data,,Bhaktisara,2,ANCIENT.,(Tirumalisai Alvar),,,False,False
+early-history-vaishnavism-south-india-aiyangar-1920,tbl-001,Table 1,31,13,6,data,MIDDLE,Sathakopa,2,ANCIENT.,(Nam Alvar),,,False,False
+early-history-vaishnavism-south-india-aiyangar-1920,tbl-001,Table 1,31,13,9,data,Kulasekhara,Vishnuchitta,2,ANCIENT.,(Periya Alvar),,,False,False
+early-history-vaishnavism-south-india-aiyangar-1920,tbl-001,Table 1,31,13,10,data,Kulasekhara,Goda,2,ANCIENT.,(Andal),,,False,False
+early-history-vaishnavism-south-india-aiyangar-1920,tbl-001,Table 1,31,13,12,data,LAST,Bhaktanghrirenu,2,ANCIENT.,(Tondarappodi Alvar),,,False,False
+early-history-vaishnavism-south-india-aiyangar-1920,tbl-001,Table 1,31,13,13,data,LAST,Yogivaha,2,ANCIENT.,(Tiruppan Alvar),,,False,False
+early-history-vaishnavism-south-india-aiyangar-1920,tbl-001,Table 1,31,13,14,data,LAST,Parakala,2,ANCIENT.,(Tirumangai Alvar),,,False,False
